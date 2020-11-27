@@ -1,1 +1,2 @@
 Szivárványszínű, világító folyadék, már egy csepp is elég belőle, hogy nagy távolságokat sokszoros gyorsasággal megtegyen az erre képes űrhajó.
+A naftát lehet hamisítani. Ez egy semmire sem jó folyadék, de ránézésre pont olyan, mint az igazi, viszont megbetegíti évtizedekre az élő hajtóműveket. Az egyetlen ismert naftaszőkítő Bifff.
