@@ -1,6 +1,6 @@
-Kövér ugla fajú űrfuvaros és naftaszőkítő. Egy ápolatlan, igénytelen, kőbunkó suttyó. Nem túl okos, de ezt kompenzálja a gátlástalansága. Felelősségvállalásra képtelen, ő az Univerzum közepe.
+Kövér ugla fajú űrfuvaros és naftaszőkítő. Egy ápolatlan, igénytelen, kőbunkó, gyáva suttyó. Nem túl okos, de ezt kompenzálja a gátlástalansága. Felelősségvállalásra képtelen, ő az Univerzum közepe.
 Igazi seftes, minden szarral (akár szó szerint is) üzletel. Például pöcegödörből kinyert olajat ad el kétes hírű zabáldáknak, és ezek után jóízűen falatozik a főztjükből.
 Afroditét azzal sértette meg, hogy hamis naftát adott el neki, amitől évtizedekig volt beteg. A naftahamisítás titkát már csak ő ismeri az egész Orionban.
-Bifff igen erőszakos és hirtelen haragú, szeret kötözködni a gyengébbekkel, verekedni és lövöldözni. Egy kézi gránátvető revolver a fegyvere, beépített géppisztollyal. A valódi veszélytől összeszarja magát és sunyi módon elmenekül.
+Bifff a gyengébbekkel igen erőszakos és hirtelen haragú, szeret kötözködni, verekedni és lövöldözni. A valódi veszélytől összeszarja magát és sunyi, gyáva módon elmenekül. Emiatt élte meg az ezer évet is. Egy kézi gránátvető revolver a fegyvere, beépített géppisztollyal. 
 
 Űrhajójának neve: "Homok a napszélben"
