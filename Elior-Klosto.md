@@ -3,4 +3,4 @@
 Syle fajú maffiózó.
 Kelin majdnem apósa. Kelin esküvői szökése után adósává tette az apát.
 Műkincseket is gyűjt.
-A FŰRÉSZ Únió Expójára elküldte Kelin apját, hogy szerezze meg a "Szépség vége III"-at.
+A FŰRÉSZ Únió Expójára elküldte Kelin apját, hogy szerezze meg a "Szépség Vége 3"-at.
