@@ -1,0 +1,1 @@
+Ők adták a biztonsági szolgálatot az úniós expó alatt a brutalista bolygón.
