@@ -2,6 +2,6 @@
 Egy fekete lyuk körül kering. A körülötte levő összesűrűsödött korongból bányásznak hasznos anyagokat.
 Az idő itt még nem torzul, de a fény már igen.
 
-Dokkmester: sneeper fajú, hegyes, csúnya fogakkal, testhezálló, overáll, 150 cm magas.
+Dokkmester: Sly, aki egy sneeper fajú, hegyes, csúnya fogakkal, testhezálló, overáll, 150 cm magas.
 Hajó napi díj dokkolás: 50 kredit
 Karbantartással: 200 kredit
