@@ -1,1 +1,3 @@
-Kövér ugla fajú űrfuvaros
+Kövér ugla fajú űrfuvaros. Egy ápolatlan, igénytelen, kőbunkó suttyó. Nem túl okos, de ezt kompenzálja a gátlástalansága.
+Igazi seftes, minden szarral (akár szó szerint is) üzletel. Például pöcegödörből kinyert olajat ad el kétes hírű zabáldáknak, és ezek után jóízűen falatozik a főztjükből.
+Afroditét azzal sértette meg, hogy hamis naftát adott el neki, amitől évtizedekig volt beteg. A naftahamisítás titkát már csak ő ismeri az egész Trapéziumban.
