@@ -1,1 +1,1 @@
-Welcome to the missions wiki!
+Wilky Ways Finest univerzum szócikkei
