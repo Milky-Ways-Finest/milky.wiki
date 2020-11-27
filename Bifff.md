@@ -7,3 +7,5 @@ Látása gyenge, de nem hord szemüveget.
 Űrhajójának neve: "Homok a napszélben"
 
 Már több, mint 1000 éve a [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) lakója. Mindent ismer ott.
+
+Quick: +1
