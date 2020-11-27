@@ -1,0 +1,1 @@
+Szivárványszínű, világító folyadék, már egy csepp is elég belőle, hogy nagy távolságokat sokszoros gyorsasággal megtegyen az erre képes űrhajó.
