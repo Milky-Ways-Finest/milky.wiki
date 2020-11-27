@@ -1,0 +1,1 @@
+Az Orion csillagködön belüli szektor.
