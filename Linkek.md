@@ -1,1 +1,0 @@
-Fate Dice: https://matita.github.io/fatedice/
