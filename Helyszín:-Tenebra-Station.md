@@ -4,5 +4,4 @@ Az idő itt még nem torzul, de a fény már igen.
 
 Dokkmester: Sly, aki egy sneeper fajú, hegyes, csúnya fogakkal, testhezálló, overáll, 150 cm magas. Bifff összeszűrte a levet a feleségével és lányával.
 
-Hajó napi díj dokkolás: 50 kredit
-Karbantartással: 200 kredit
+Hajó napi díj dokkolás: 50 kredit, karbantartással: 200 kredit
