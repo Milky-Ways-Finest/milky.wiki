@@ -1,1 +1,1 @@
-Ygro Muta űrhajója. Felrobbant 
+Ygro Muta űrhajója. Felrobbant [Krr'takh parancsnokkal](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Krr'takh-parancsnok) együtt.
