@@ -1,0 +1,9 @@
+A Technoid föderáció eredetileg csupán az [Orion-köd](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Orion-k%C3%B6d) ízeltlábúinak érdekszövetsége volt. Mára a föderáción belül a technológiával való egyesülés, a kibernetikus evolúció térnyerése átalakította az erőviszonyokat, és a laza érdekszövetségen túlmenően kialakult egy erőteljes technokrácia, amelynek alapja a mérnöki és harcászati összefogás.
+
+### Felépítése
+Technokrácia. A föderációnak nincs egy személyű de facto vezetője, hanem minden szövetséges faj delegál egy képviselőt, akit Főmérnöknek (Chief Engineer) neveznek.
+
+A különböző részfeladatokat, pl. diplomáciát stb. Specialisták és Adminisztrátorok látják el. Az alsóbb szintű vezető pozíciókban Főellenőröket (Supervisor), Direktorokat találunk. Az alsó pozíciókban Ügynököket, Végrehajtókat, Kivitelezőket stb.
+
+### Haderő
+Jelentős a kibernetikus és teljesen automatizált haderejük egyaránt.
