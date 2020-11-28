@@ -28,7 +28,7 @@ A helységnevek gyakran a múlt homályába vesző történelmi, kulturális uta
 
 ### Civilizációk
 
-A **Humán birodalom** és a **Konzorcium** az emberi faj által leginkább meghatározott civilizációk.
+A [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) és a [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium) az emberi faj által leginkább meghatározott civilizációk.
 
 ### Ideálisnak tartott párkapcsolati modell
 Kultúrától függően az emberek monogám vagy poligám kapcsolatokra törekszenek. A dekadens Humán birodalom közismerten legálisan monogám, gyakorlatban poligám.
