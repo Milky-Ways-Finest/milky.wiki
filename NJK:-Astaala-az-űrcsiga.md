@@ -13,3 +13,7 @@
 ### Jellemzők
 Rendkívül intelligens, a memóriája több száz évet ölel fel.
 
+### Jellemzők, tevékenység
+Astaala a Trapezium egyik legbefolyásosabb kereskedője (nem maffiózó!).
+Egy értékes ősi térkapu darabjait gyűjtögeti.
+
