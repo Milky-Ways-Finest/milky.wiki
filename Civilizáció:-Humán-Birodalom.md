@@ -5,7 +5,7 @@ Nagyjából az európai nemesi rangokból épül fel a nemesi hierarchia: vikomt
 * Canmore őrgrófja
 ...
 
-## Fennhatósága (Bolygók)
+## Fennhatósága (rendszerek)
 * Tarsus
 * Dunsinane
 * Canmore
