@@ -14,3 +14,6 @@ Nagyjából az európai nemesi rangokból épül fel a nemesi hierarchia: vikomt
 * Corioli
 * Elsinore
 * Illyria
+
+## Uralkodó
+Jelenleg [XIII. Carvallo a Wyburn házból, Dunming őrlordja](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-XIII.-Carvallo-a-Wyburn-h%C3%A1zb%C3%B3l) a Humán birodalom uralkodója. 
