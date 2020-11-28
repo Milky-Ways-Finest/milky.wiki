@@ -8,4 +8,4 @@ Látása gyenge, de nem hord szemüveget.
 
 Már több, mint 1000 éve a [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) lakója. Mindent ismer ott.
 
-Quick: +1
+⟩ [Értékei](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/npc/Bifff.md)
