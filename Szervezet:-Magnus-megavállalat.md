@@ -1,1 +1,1 @@
-A Trapezeum egyik megavállalata.
+A Trapezeum egyik megavállalata volt, csődje után felszerelései, űrhajói, ipari gépei a szektorban széthagyva ebek harmincadjára jutottak.
