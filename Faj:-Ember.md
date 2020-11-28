@@ -33,8 +33,8 @@ A **Humán birodalom** és a **Konzorcium** az emberi faj által leginkább megh
 ### Ideálisnak tartott párkapcsolati modell
 Kultúrától függően az emberek monogám vagy poligám kapcsolatokra törekszenek. A dekadens Humán birodalom közismerten legálisan monogám, gyakorlatban poligám.
 
-## Fejlettség szintje
+### Fejlettség szintje
 Az emberek történelmük során megszámolhatatlan összeomláson, fellendülésen, luddita korszakon és technológiai progresszión mentek keresztül, ma pedig már akkora távolságok választják el egymástól diaszpórájuk egyes részeit, hogy megtalálunk köztük biogenetikusan továbbfejlődő poszthumánokat és feudális nagyurakat egyaránt.
 
-## Nyelvcsaládok és dialektusok
+### Nyelvcsaládok és dialektusok
 A humánok többsége megérti a Humán birodalom által is adoptált hivatalos nyelvet, amelynek neve **Singlo**.
