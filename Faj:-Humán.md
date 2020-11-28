@@ -2,7 +2,7 @@ Az emberi faj a galaxis egyik legelterjedtebb, legszaporább népsége. Bár meg
 
 _* az emberek kivétel nélkül mind két lábbal, két karral és egy fejjel rendelkeznek, míg sok kultúra és faj tagjai ennél sokkal vegyesebb külső jellemzőket mutatnak._
 
-Az **Orion-ködben** is a legnépesebb fajok egyike az emberi, az egyik domináns kultúrát, az egyszerűen csak **Humán birodalom** néven emlegetett társadalmat is ők uralják. De emberek nemcsak a birodalom alattvalói közül kerülnek ki. Kalózok, kereskedők, vállalkozók között mindenhol gyakoriak az emberek, a **Konzorcium** is közismerten diverzitásproblémákkal küzd amiatt, hogy a magas beosztású pozíciókat a cégben túlnyomórészt emberek töltik be.
+Az [Orion-köd](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Orion-k%C3%B6d) is a legnépesebb fajok egyike az emberi, az egyik domináns kultúrát, az egyszerűen csak [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium) néven emlegetett társadalmat is ők uralják. De emberek nemcsak a birodalom alattvalói közül kerülnek ki. Kalózok, kereskedők, vállalkozók között mindenhol gyakoriak az emberek, a [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium) is közismerten diverzitásproblémákkal küzd amiatt, hogy a magas beosztású pozíciókat a cégben túlnyomórészt emberek töltik be.
 
 Az emberek több százféle nyelven beszélnek, tízezres nagyságrendű a dialektusaik száma, nem csoda, hogy az alacsony kategóriás tolmácsrobotok sokszor meg sem tudnak birkózni az emberi diplomáciai kapcsolatokkal. Ebből kifolyólag a neveik is változatosak, amelyek a beszélt nyelvtől és kultúrától függően egészen eltérő hangzásúak lehetnek.
 
