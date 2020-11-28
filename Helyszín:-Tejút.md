@@ -1,0 +1,1 @@
+Az [Orion-ködöt](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Orion-k%C3%B6d) is magába foglaló galaxis.
