@@ -4,7 +4,7 @@ Afroditét azzal sértette meg, hogy hamis naftát adott el neki, amitől az év
 Bifff a gyengébbekkel igen erőszakos és hirtelen haragú, szeret kötözködni, verekedni és lövöldözni. A valódi veszélytől összeszarja magát és sunyi, gyáva módon elmenekül. Emiatt élte meg az ezer évet is. Egy kézi gránátvető revolver a fegyvere, beépített géppisztollyal. 
 Látása gyenge, de nem hord szemüveget.
 
-Űrhajójának neve: "Homok a napszélben"
+Űrkamionjának neve: "Homok a napszélben"
 
 Már több, mint 1000 éve a [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) lakója. Mindent ismer ott.
 
