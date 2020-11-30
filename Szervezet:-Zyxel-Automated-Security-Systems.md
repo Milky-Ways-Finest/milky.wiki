@@ -1,1 +1,1 @@
-Ők adták a biztonsági szolgálatot az [úniós](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Diszfunkcion%C3%A1lis-%C3%9Ani%C3%B3) expó alatt a brutalista bolygón.
+Ők adták a biztonsági szolgálatot az [úniós](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) expó alatt a brutalista bolygón.
