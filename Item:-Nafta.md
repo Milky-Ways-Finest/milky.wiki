@@ -6,4 +6,4 @@ Ha valaki egy normál hajtómű meghajtására használja a különleges üzeman
 
 A naftát lehet hamisítani. Ez egy semmire sem jó folyadék a "_pöceolaj_", de ránézésre pont olyan, mint az igazi, viszont megbetegíti évtizedekre az élő hajtóműveket. Az egyetlen ismert naftaszőkítő [Bifff](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bifff).
 
-Hivatalos jelölése: GK 77+ Enchanced Fuel Concentrate
+Hivatalos jelölése: _**GK 77+ Enchanced Fuel Concentrate**_
