@@ -1,7 +1,7 @@
 # Milky Way’s Finest
 **Zsáner**: Low-life multikulturális űropera
 
-**Lépték**: szektor
+**Lépték**: szektor (Orion-köd)
 
 **Inspirációk**
 * Guardians of the Galaxy - weird shit, családias csapat, rengeteg bolygó, humor
@@ -10,10 +10,12 @@
 * Farscape - élő űrhajó, növényember, szokatlan fajok, random faszságok
 * Firefly - űrkolonizálás, megavállalatok versengése, csempész low-life, nem godmode
 
-**Tabutémák**
+**Tabutémák**: istenek, központi nagyhatalom, realisztikus hackelés, (jelenkori) Föld, időutazás, univerzális nyelv/fordító, dimenziók, kulturális utalások, kolonizált monoklímás bolygók (pl. Hoth, Arrakis), fajkeveredés (se gasztronómiai, se szexuális), “szaurián brandy” és hasonló fajnév + ételnév kombinációk, rabszolgatartás.
 
-Istenek, központi nagyhatalom, realisztikus hackelés, (jelenkori) Föld, időutazás, univerzális nyelv/fordító, dimenziók, kulturális utalások, kolonizált monoklímás bolygók (pl. Hoth, Arrakis), fajkeveredés (se gasztronómiai, se szexuális), “szaurián brandy” és hasonló fajnév + ételnév kombinációk, rabszolgatartás.
+**Preferált témák**: nem szerves létformák (pl. ásványi alapú), mechanikus létformák, összeesküvések, ritka implantátumok, erős de ritka mágia, fantasyfajok kicsavarva, űrgárdisták, megavállalatok, alvilág, ősi fajok, tüköruniverzum, alvilág és politika összefonódása, feudális társadalmak (bárók, hercegek, stb.)
 
-**Preferált témák**
-
-Nem szerves létformák (pl. ásványi alapú), mechanikus létformák, összeesküvések, ritka implantátumok, erős de ritka mágia, fantasyfajok kicsavarva, űrgárdisták, megavállalatok, alvilág, ősi fajok, tüköruniverzum, alvilág és politika összefonódása, feudális társadalmak (bárók, hercegek, stb.), 
+### Fajok, társadalmak viszonya
+A legtöbb társadalom multikulturális, és keverednek a fajok
+Az űrállomásokon is vannak külön területek a különféle életteret igénylő fajok számára, pl. vízalatti szárny a vízi fajok részére.
+Nincs fajok közti szaporodás
+Vannak céhek (mesterségek, kereskedők stb. interplanetáris érdekvédelmi szervezete)
