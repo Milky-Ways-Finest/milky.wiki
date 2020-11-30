@@ -1,0 +1,1 @@
+Tudós hernyókból álló, békés faj.
