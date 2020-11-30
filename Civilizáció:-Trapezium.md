@@ -10,5 +10,8 @@ A Trapezium az Orion-köd csillagbölcsője, amelyet olyan sűrű részecskeköd
 ### Élővilág
 A Trapeziumban nem él őshonos intelligens létforma, egyszerűen annyira barátságtalan vidék, hogy az életnek is alig van esélye a kialakulásra. Vagy ha sikerül is kialakulnia, a következő aszteroidabecsapódáskor rögtön ki is hal. Ellenben az Orion-köd összes értelmes faja, sőt, néhány kalandor a szomszédos szektorokból is megtalálható itt, már ha kellően elvetemült ahhoz, hogy megvesse a lábát idebent.
 
+Ma már ide küldik a száműzött kitagadott bűnözőket, és ide menekülnek a több csillagrendszerben körözött bűnözők.
+
+
 ### Nyersanyagok
 Hidrogénizotópok, illetve számtalan nehezen bányászható nyersanyag, amelyek a csillagok születésekor melléktermékként keletkeznek.
