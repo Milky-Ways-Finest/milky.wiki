@@ -1,4 +1,4 @@
-Más néven FŰRÉSZ Únió.
+Diszfunkcionális Unió, hivatalos nevén FŰRÉSZ Únió.
 * **F**üggetlen
 * **R**endszeres
 * **E**gyesült
