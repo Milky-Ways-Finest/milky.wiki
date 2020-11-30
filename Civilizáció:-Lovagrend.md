@@ -1,0 +1,1 @@
+Más néven Űrgárdisták. Sziklaóriássárkányok esszenciáját, életerejét kell kivonni, hogy abból létrehozzák az űrgárdistákat. Bármilyen értelmes faj tagjából lehet űrgárdistát teremteni. A sziklaóriássárkányokból kevés van, nehéz őket elkapni.
