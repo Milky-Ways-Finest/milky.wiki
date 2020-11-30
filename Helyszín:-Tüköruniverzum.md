@@ -1,0 +1,1 @@
+A Terror egy több millió évvel ezelőtti háborúban csapott össze ősi fajokkal, és a háborúban tönkretették az akkor még egybefüggő [hiperteret](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Hipert%C3%A9r). A háború során jött létre a tüköruniverzum, ahol a Terror mindmáig az elnyomó faj. A Terror tagjai toronymagas, változatos külsejű lények.
