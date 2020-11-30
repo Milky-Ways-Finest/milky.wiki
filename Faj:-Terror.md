@@ -1,0 +1,1 @@
+A [hiperteret](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Hipert%C3%A9r) tönkretevő háború fő okozói és aggresszorai. A háború során jött létre a [tüköruniverzum](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum), ahol a Terror mindmáig az elnyomó faj. A Terror tagjai toronymagas, változatos külsejű lények.
