@@ -1,0 +1,1 @@
+Technokrata ízeltlábúak (rokon fajok szövetsége). Számos ízeltlábú faj él a szektorban, köztük egy fejlett pókszerű faj, amelyat a szektorban arról ismernek, hogy a katonáik kibernetikusan beültetett energiafegyverekkel rendelkeznek.
