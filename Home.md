@@ -31,3 +31,13 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 
 1. [Agra Verdant](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Agra-Verdant)
 2. [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3)
+3. [Galateán császárság](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g)
+4. [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom)
+5. [Hydo szövetség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hydo-Sz%C3%B6vets%C3%A9g)
+6. [Karaván](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n)
+7. [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium)
+8. [Lovagrend](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Lovagrend)
+9. [Technoid föderáció](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Technoid-f%C3%B6der%C3%A1ci%C3%B3)
+10. [Torfok](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Torfok)
+11. [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium)
+12. [Tudós hernyók](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tud%C3%B3s-herny%C3%B3k-(n%C3%A9v%3F)) (név nélkül egyelőre)
