@@ -1,0 +1,1 @@
+Hódító fasiszta nép. Hüllőszerű humanoidok. Szolgafajokat tartanak, mint amilyenek a nekkek. A nekkek tenyésztett, satnya, humanoid, rusnya lények szerzetesi csuklyában.
