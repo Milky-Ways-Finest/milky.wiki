@@ -14,6 +14,9 @@
 
 **Preferált témák**: nem szerves létformák (pl. ásványi alapú), mechanikus létformák, összeesküvések, ritka implantátumok, erős de ritka mágia, fantasyfajok kicsavarva, űrgárdisták, megavállalatok, alvilág, ősi fajok, tüköruniverzum, alvilág és politika összefonódása, feudális társadalmak (bárók, hercegek, stb.)
 
+### Világ felépítése
+A játék a [Tejút](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tej%C3%BAt) galaxison belül az [Orion-köd](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Orion-k%C3%B6d) szektorban játszódik elsődlegesen, bár [térkapukon](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-T%C3%A9rkapu) keresztül más szektorok is elérhetőek
+
 ### Fajok, társadalmak viszonya
 A legtöbb társadalom multikulturális, és keverednek a fajok
 Az űrállomásokon is vannak külön területek a különféle életteret igénylő fajok számára, pl. vízalatti szárny a vízi fajok részére.
