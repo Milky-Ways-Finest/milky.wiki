@@ -7,3 +7,6 @@ Ha valaki egy normál hajtómű meghajtására használja a különleges üzeman
 A naftát lehet hamisítani. Ez egy semmire sem jó folyadék a "_pöceolaj_", de ránézésre pont olyan, mint az igazi, viszont megbetegíti évtizedekre az élő hajtóműveket. Az egyetlen ismert naftaszőkítő [Bifff](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bifff).
 
 Hivatalos jelölése: _**GK 77+ Enchanced Fuel Concentrate**_
+
+## TODO!
+A szuperüzemanyag előállítása: egy kvazár(??) körül keringő bányászállomás (név???) végzi a nyersanyag kitermelést és annak feldolgozását a Konzorcium megbízásából - a volt csillag felszínéről XXX (???) öntudatlan lények segítségével. Ez utóbbi tény megdőlt nemrég, kiderült, hogy a lényeg valójában rendelkeznek tudattal, így a rabszolgatartás tilalma miatt a termelés azonnal leállt, a nafta amúgy is magas ára az egekbe szökött. A Konzorcium aktuális vezérigazgatóját menesztette az igazgatótanács.
