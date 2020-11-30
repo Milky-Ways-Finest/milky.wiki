@@ -28,3 +28,6 @@ A legtöbb társadalom multikulturális, és keverednek a fajok. Az űrállomás
 
 ### Civilizációk
 Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényezőnek számít. Van néhány erősebb közülük amely más szektorokban is kiépített már némi befolyást. A civilizációk sokszor nem fajhoz kötöttek, inkább kultúrális, gazdasági, érdekszövetségi alapon tömörülnek. Kivétel persze akad.
+
+1. [Agra Verdant](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Agra-Verdant)
+2. [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3)
