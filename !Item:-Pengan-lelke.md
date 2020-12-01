@@ -1,1 +1,1 @@
-x
+((Márkra vár a szócikk :))
