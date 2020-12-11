@@ -1,4 +1,4 @@
-Űrállomás a Trapezium területén.
+Űrállomás a [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) területén.
 Egy fekete lyuk körül kering. A körülötte levő összesűrűsödött korongból bányásznak hasznos anyagokat.
 Az idő itt még nem torzul, de a fény már igen.
 
