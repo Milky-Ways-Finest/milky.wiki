@@ -6,3 +6,7 @@ A névadó "Konzorcium" csak egyike a számos nagyvállalatnak. Akkora a hatalmu
 A vállalat vezetője a Menedzsment, egy ismeretlen felépítésű szervezet. A Konzorcium rengeteg részlegét igazgatók irányítják. Részvényesek osztoznak a hasznon és vesznek részt a döntéshozatalban közvetett módokon. Rengeteg alvállalkozó, külső beszállító áll kapcsolatban a Konzorciummal.
 
 Rossz nyelvek szerint valójában egy mesterséges intelligencia irányítja a háttérből.
+Valójában viszont nem AI, hanem egy öntudatra ébredt kapitalizmus démon. Ez úgy történt, hogy a civilizációban élő lények már vallásos hittel imádták a céget - ez adja az erejét. Ő maga a vállalati szervezetben él, befolyásolja az embereket. Aki menedzser lesz, arra rögtön kiterjed a hatása.
+
+### Térségek
+Űrjapánok térsége: alakváltó szexrobotokat fejlesztenek.
