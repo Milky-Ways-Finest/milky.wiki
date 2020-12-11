@@ -20,3 +20,5 @@ Jelenleg [XIII. Carvallo a Wyburn házból, Dunming őrlordja](https://github.co
 
 ## TODO
 A Google doksiban levő szöveg beolvasztása: "_Vezetőjük a császár. Habsburgokat vesszük alapul, bárók, hercegek stb. Dűne feeling, uniformisokat hordanak az előkelőségek. Az emberi fajnak ők a fő képviselői. Dekadens kultúra, kicsit a szultánra is emlékeztet a császár. Több bolygóra kiterjedő hatalom, az egyes bolygókon egy vagy több főnemes uralkodik (kontinensenként egy ház vagy hasonló)._ "
+
+Futurisztikus barokk stílus
