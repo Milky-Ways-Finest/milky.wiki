@@ -7,3 +7,6 @@ Az élő hajtóművek teste szerves fém és meglehetősen sokfélék külsőre,
 A hagyomány szerint a befogadó űrhajó átveszi a hajtómű nevét. Állítólag vannak vénségesen vén hajtóművek, akik már sokadik választott nevüket használják, így kerülve el korábbi korokban történt neves, vagy nemtelen események hozzájuk kötését.
 
 **TODO**: ((valami köznapi nevet kitalálni nekik))
+
+### Ismert intelligens hajtóművek
+[Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md)
