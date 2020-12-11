@@ -1,0 +1,1 @@
+A Nyolcak egyike - nyolc kegytárgy egyike, amelyek gamma-123-as izotópot sugároznak.
