@@ -8,5 +8,5 @@ A hagyomány szerint a befogadó űrhajó átveszi a hajtómű nevét. Állító
 
 **TODO**: ((valami köznapi nevet kitalálni nekik))
 
-### Ismert intelligens hajtóművek
+### Ismert élő hajtóművek
 [Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md)
