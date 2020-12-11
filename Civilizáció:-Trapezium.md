@@ -12,6 +12,8 @@ A Trapeziumban nem él őshonos intelligens létforma, egyszerűen annyira bará
 
 Ma már ide küldik a száműzött kitagadott bűnözőket, és ide menekülnek a több csillagrendszerben körözött bűnözők.
 
-
 ### Nyersanyagok
 Hidrogénizotópok, illetve számtalan nehezen bányászható nyersanyag, amelyek a csillagok születésekor melléktermékként keletkeznek.
+
+### Helyszínek
+[Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station)
