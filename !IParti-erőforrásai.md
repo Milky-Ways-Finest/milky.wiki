@@ -1,6 +1,3 @@
-### Járművek
-[Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md) az élő hajtómű és űrhajó
-
 ### Készpénz
 7500 kredit
 
@@ -8,6 +5,11 @@
 * [Pengan Lelke ékkő](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Pengan-lelke)
 * [Odrienne könnye ékkő](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Odrienne-k%C3%B6nnye-%C3%A9kk%C5%91)
 * 3 raklap űrjapán szexrobot
+
+### Járművek
+[Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md) az élő hajtómű és űrhajó
+
+###  Üzemanyag
 * [Nafta](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Nafta) (hiperüzemanyag): **xx** liter
 
 ### Kontaktok
