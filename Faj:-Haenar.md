@@ -1,0 +1,1 @@
+Medúza szerű humaniodok.
