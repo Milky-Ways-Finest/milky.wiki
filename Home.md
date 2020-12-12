@@ -48,9 +48,10 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 * [Kelin Broslowski](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Kelin.md) a mestertolvaj macskalény
 
 ### A csapat NJK segítői
+* [Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md) az élő hajtómű és űrhajó
 * [Kilégzés](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Kil%C3%A9gz%C3%A9s) a hacker gombatelep
-* [Overkill](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Overkill)
-* [Művésznő](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-M%C5%B1v%C3%A9szn%C5%91)
+* [Overkill](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Overkill) a cuki mesterlövészcsaj
+* [Művésznő](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-M%C5%B1v%C3%A9szn%C5%91) az alakváltó beszivárgó
 
 ### Nem állandó segítők
 * Hhur, aki különféle frissen elhalt lények testébe képes költözni, majd tovább egy másikba
