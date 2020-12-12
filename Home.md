@@ -58,3 +58,5 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 ### Nem állandó segítők
 * Hhur, aki különféle frissen elhalt lények testébe képes költözni, majd tovább egy másikba
 * libertárius sáskalény (név?)
+
+### [Parti erőforrásai](https://github.com/Milky-Ways-Finest/missions/wiki/!IParti-er%C5%91forr%C3%A1sok)
