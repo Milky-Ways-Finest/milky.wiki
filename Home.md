@@ -41,3 +41,8 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 10. [Torfok](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Torfok)
 11. [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium)
 12. [Tudós hernyók](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tud%C3%B3s-herny%C3%B3k-(n%C3%A9v%3F)) (név nélkül egyelőre)
+
+### Játékos karakterek
+* [Ulfur](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Ulfur.md) az űrviking
+* [Imperator Rex](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Imperator.md) a bulicsászár
+* [Kelin Broslowski](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Kelin.md) a mestertolvaj macskalény
