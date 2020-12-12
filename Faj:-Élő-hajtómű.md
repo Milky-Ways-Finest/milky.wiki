@@ -6,5 +6,7 @@ Az élő hajtóművek teste szerves fém és meglehetősen sokfélék külsőre,
 
 A hagyomány szerint a befogadó űrhajó átveszi a hajtómű nevét. Állítólag vannak vénségesen vén hajtóművek, akik már sokadik választott nevüket használják, így kerülve el korábbi korokban történt neves, vagy nemtelen események hozzájuk kötését.
 
+A fajuk valódi nevéről, származásukról, szaporodásukról(?) nem hajlandóak beszélni és eddig senkinek nem is sikerült kihúzni belőlük bármi információt erre vonatkozóan.
+
 ### Ismert élő hajtóművek
 [Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md)
