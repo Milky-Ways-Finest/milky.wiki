@@ -1,10 +1,10 @@
 **Faj**: Sáskaember, hímnemű
 
-**Karakter típus**: Az "Egy bogár életének" a főgonosz sáskája egy elmebeteg Gene Hackmannel keresztezve. 
+**Karakter típus**: Az "Egy bogár életének" főgonosz sáskája egy elmebeteg Gene Hackmannel keresztezve. 
 
 **Halál dátuma**: 6235 
 
-**Fizikai állapot**: csúcsformában van, már amennyire kibernetikus beültetésekkel ezt lehetséges elérni egy sáskaember számára. A fél arca szétroncsolódott, és kibernetikus beültetésekkel pótolták.
+**Fizikai állapot**: csúcsformában van, már amennyire kibernetikus beültetésekkel ezt lehetséges elérni egy sáskaember számára. A fél arca szétroncsolódott, ezt kibernetikus beültetésekkel pótolták.
 
 ### Képességei
 Teste nagy részét beültetett páncélzat fedi, amely sérült exoskeletonját helyettesíti.
