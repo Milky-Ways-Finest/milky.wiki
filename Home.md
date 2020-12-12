@@ -10,7 +10,7 @@
 * Farscape - élő űrhajó, növényember, szokatlan fajok, random faszságok
 * Firefly - űrkolonizálás, megavállalatok versengése, csempész low-life, nem godmode
 
-**Tabutémák**: istenek, központi nagyhatalom, realisztikus hackelés, (jelenkori) Föld, időutazás, univerzális nyelv/fordító, dimenziók, kulturális utalások, kolonizált monoklímás bolygók (pl. Hoth, Arrakis), fajkeveredés (se gasztronómiai, se szexuális), “szaurián brandy” és hasonló fajnév + ételnév kombinációk, rabszolgatartás.
+**Tabutémák**: istenek, központi nagyhatalom, mesterséges intelligencia (AI), tudattal rendelkező robotok, realisztikus hackelés, (jelenkori) Föld, időutazás, univerzális nyelv/fordító, dimenziók, kulturális utalások, kolonizált monoklímás bolygók (pl. Hoth, Arrakis), fajkeveredés (se gasztronómiai, se szexuális), “szaurián brandy” és hasonló fajnév + ételnév kombinációk, rabszolgatartás.
 
 **Preferált témák**: nem szerves létformák (pl. ásványi alapú), mechanikus létformák, összeesküvések, ritka implantátumok, erős de ritka mágia, fantasy fajok kicsavarva, űrgárdisták, megavállalatok, alvilág, ősi fajok, [tüköruniverzum](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum), alvilág és politika összefonódása, feudális társadalmak (bárók, hercegek, stb.)
 
