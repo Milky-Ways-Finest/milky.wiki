@@ -7,7 +7,8 @@
 * 3 raklap űrjapán szexrobot
 
 ### Járművek
-[Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md) az élő hajtómű és űrhajó
+* [Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md) az élő hajtómű és űrhajó
+* [Hátsó Szándék](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-H%C3%A1ts%C3%B3-sz%C3%A1nd%C3%A9k) behatolóegység
 
 ###  Üzemanyag
 * [Nafta](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Nafta) (hiperüzemanyag): **xx** liter
@@ -15,4 +16,5 @@
 ### Kontaktok
 * [Visszhang, infobróker](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Visszhang-(infobr%C3%B3ker))
 * [Astaala, az űrcsiga](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Astaala-az-%C5%B1rcsiga)
+* [Bexter Pandora](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bexter-Pandora), a mestertolvaj
 * [Stekina Danmore](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Stekina-Danmore), a [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) igazgatónője
