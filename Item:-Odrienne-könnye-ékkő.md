@@ -1,4 +1,13 @@
-* Egykori humán birodalmi dinasztia koronázási ékszere volt
+* Egykori humán birodalmi dinasztia koronázási ékszere volt, mitológiai babonák kötődnek hozzá. Szerencsét, prosperálást, hadi sikereket hozott annak az uralkodónak, aki koronázáskor megkapta.
 * Hasonló a [Pengán lelkéhez](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Pengan-lelke)
 * Erre is licitáltak a brutalista bolygón tartott úniós Expo VIP részén (legálisan)
 * A parti elszedte a vevőtől az Expo WC-jében, Kelin tartja magánál
+
+### Események
+A [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) igazgatónője Stekina Danmore tanulányozta a parti beleegyezésével. Kiderült, hogy egy 8 darabból álló egység része. Később Kelin és Ulfur is beszélni tudott a kővel, a Pengan lelkével való összeérintés segítségével. Ott az alábbiak derültek ki:
+* Sio a valódi neve, Oubros fajú
+* Nincsenek fizikai szükségletei, mindig is ő volt ez a kő. Testvérei is azok, egykor 9-en alkottak egy egységet. Egyikük az elveszett testvér, akiről senki nem tud semmit.. Egyesülni akarnak, ha ez megtörténik, akkor "boldogság lesz".
+* Érezni egy régi, egykor megvolt hatalom hiányát. Nem uralkodás tipusú hatalom, inkább képesség.
+* Igazságtalanség érzet, honvágy szerű hiány árad belőle.
+* Hosszú, de nem örökéletű. Meg kell hosszabbítani
+* Alkukat köt életerőért cserébe, amellyel meghosszabbítja az életét
