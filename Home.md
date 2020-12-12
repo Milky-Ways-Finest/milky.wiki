@@ -46,3 +46,12 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 * [Ulfur](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Ulfur.md) az űrviking
 * [Imperator Rex](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Imperator.md) a bulicsászár
 * [Kelin Broslowski](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Kelin.md) a mestertolvaj macskalény
+
+### A csapat NJK segítői
+* [Kilégzés](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Kil%C3%A9gz%C3%A9s) a hacker gombatelep
+* [Overkill](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Overkill)
+* [Művésznő](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-M%C5%B1v%C3%A9szn%C5%91)
+
+### Nem állandó segítők
+* Hhur, aki különféle frissen elhalt lények testébe képes költözni, majd tovább egy másikba
+* libertárius sáskalény (név?)
