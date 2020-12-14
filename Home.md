@@ -3,6 +3,8 @@
 
 **Lépték**: szektor (Orion-köd)
 
+**Galaxis**: [Tejút](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tej%C3%BAt)
+
 **Inspirációk**
 * Guardians of the Galaxy - weird shit, családias csapat, rengeteg bolygó, humor
 * Star Wars - változatos, grandiózus, western, köztársaságok
