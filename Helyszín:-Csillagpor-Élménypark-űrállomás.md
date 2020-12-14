@@ -1,5 +1,7 @@
 Szuperlenyűgöző élménypark űrállomás az egész család számára :)
 
+Lokáció: **???????**
+
 Menedzser: Zrbiz, hernyó
 
 ### Események
