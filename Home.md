@@ -62,4 +62,4 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 * libertárius sáskalény (név?)
 
 ### [Parti eddigi kalandjai](https://github.com/Milky-Ways-Finest/missions/wiki/!Parti-eddigi-kalandjai)
-### [Parti erőforrásai](https://github.com/Milky-Ways-Finest/missions/wiki/!IParti-er%C5%91forr%C3%A1sai)
+### [Parti erőforrásai](https://github.com/Milky-Ways-Finest/missions/wiki/!!Parti-er%C5%91forr%C3%A1sai)
