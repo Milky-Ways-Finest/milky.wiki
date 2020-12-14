@@ -1,0 +1,8 @@
+Faj: Tengeri csillag
+
+Foglalkozás: űrhajó kapitány
+
+### Események
+??? Hol találkoztunk vele ???
+
+??? Mit csinált ???
