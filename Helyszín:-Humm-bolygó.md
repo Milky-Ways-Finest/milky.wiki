@@ -1,6 +1,6 @@
 A Trapezium szélén található bolygó.
 
-Lakói tecuesan csigalények.
+Lakói [tecuesan](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Tecuesan) csigalények.
 
 
 ### Események
