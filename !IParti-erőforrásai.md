@@ -15,6 +15,7 @@
 
 ### Kontaktok
 * [Visszhang](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Visszhang-(infobr%C3%B3ker)) infobróker
+* [Agrox](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Agrox-(infobroker)) infobróker
 * [Astaala](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Astaala-az-%C5%B1rcsiga) az űrcsiga
 * [Bexter Pandora](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bexter-Pandora) a mestertolvaj
 * [Stekina Danmore](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Stekina-Danmore) a [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) igazgatónője
