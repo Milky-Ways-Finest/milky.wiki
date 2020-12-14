@@ -5,7 +5,7 @@
 ### Események
 A parti elszedte a vevőtől az Expo WC-jében, Kelin vette magához.
 
-Később a [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) igazgatónője Stekina Danmore tanulmányozta a parti beleegyezésével. Kiderült, hogy egy 8 darabból álló egység része. Később Kelin és Ulfur is beszélni tudott a kővel, a Pengan lelkével való összeérintés segítségével. Ott az alábbiak derültek ki:
+Később a [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) igazgatónője [Stekina Danmore](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Stekina-Danmore) tanulmányozta a parti beleegyezésével. Kiderült, hogy egy 8 darabból álló egység része. Később Kelin és Ulfur is beszélni tudott a kővel, a Pengan lelkével való összeérintés segítségével. Ott az alábbiak derültek ki:
 * Sio a valódi neve, Oubros fajú
 * Nincsenek fizikai szükségletei, mindig is ő volt ez a kő. Testvérei is azok, egykor 9-en alkottak egy egységet. Egyikük az elveszett testvér, akiről senki nem tud semmit.. Egyesülni akarnak, ha ez megtörténik, akkor "boldogság lesz".
 * Érezni egy régi, egykor megvolt hatalom hiányát. Nem uralkodás tipusú hatalom, inkább képesség.
