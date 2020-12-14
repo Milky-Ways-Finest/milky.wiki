@@ -11,3 +11,6 @@ A [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3
 * Igazságtalanség érzet, honvágy szerű hiány árad belőle.
 * Hosszú, de nem örökéletű. Meg kell hosszabbítani
 * Alkukat köt életerőért cserébe, amellyel meghosszabbítja az életét
+
+### Kapcsolódó kaland
+[Afrodité felszerelése a Hátsó szándékkal](https://github.com/Milky-Ways-Finest/missions/issues/3)
