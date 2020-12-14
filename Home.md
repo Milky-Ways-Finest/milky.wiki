@@ -1,7 +1,7 @@
 # Milky Way’s Finest
 **Zsáner**: Low-life multikulturális űropera
 
-**Lépték**: szektor (Orion-köd)
+**Lépték**: szektor ([Orion-köd](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Orion-k%C3%B6d))
 
 **Galaxis**: [Tejút](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tej%C3%BAt)
 
