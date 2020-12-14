@@ -1,3 +1,5 @@
+* Valódi neve: Sio
+* Faja: Oubros
 * Egykori humán birodalmi dinasztia koronázási ékszere volt, mitológiai babonák kötődnek hozzá. Szerencsét, prosperálást, hadi sikereket hozott annak az uralkodónak, aki koronázáskor megkapta.
 * Ékkő, kegytárgy, a "Nyolcak" egyike, amelyek gamma-123-as izotópot sugároznak. Hasonló a [Pengán lelkéhez](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Pengan-lelke), mely szintén a "Nyolcak" közé tartozik.
 * Erre is licitáltak a brutalista bolygón tartott úniós Expo VIP részén (legálisan)
