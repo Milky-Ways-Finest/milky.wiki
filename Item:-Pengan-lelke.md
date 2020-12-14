@@ -1,6 +1,6 @@
 Valódi neve Royo.
 
-A Nyolcak egyike - nyolc kegytárgy egyike, amelyek gamma-123-as izotópot sugároznak.
+Ékkő, kegytárgy, a "Nyolcak" egyike, amelyek gamma-123-as izotópot sugároznak.
 
 Az [Odrienne könnye](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Odrienne-k%C3%B6nnye-%C3%A9kk%C5%91) ékkővel valaha egyek voltak, a "Nyolcak" (valójában "Kilencek") részeként.
 
