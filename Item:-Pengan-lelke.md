@@ -7,4 +7,5 @@ Az [Odrienne könnye](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-O
 Jelenleg [Imperator Rex](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Imperator.md) mellkasába építve létezik.
 
 ### Események
-A [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) igazgatónője, [Stekina Danmore](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Stekina-Danmore) megvizsgálta és érdekes megállapításokat tett.
+A [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) igazgatónője, [Stekina Danmore](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Stekina-Danmore) megvizsgálta és érdekes megállapításokat tett: nyugtalan, nem stabil.
+Imperatornak sikerült vele beszélni, mikor az Odrienne könnyét hozzáérintette. A kő valódi neve Royo és bosszút akar állni egy galateánon, aki megalázta - a halálát kívánja. Imperator vállalta a megbízást.
