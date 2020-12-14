@@ -1,1 +1,1 @@
-Csigalények a Humm bolygóról.
+Csigalények a [Humm](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Humm-bolyg%C3%B3) bolygóról.
