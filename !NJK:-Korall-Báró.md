@@ -3,6 +3,4 @@ Faj: Tengeri csillag
 Foglalkozás: űrhajó kapitány
 
 ### Események
-??? Hol találkoztunk vele ???
-
-??? Mit csinált ???
+A Bálnahányás gyűjtésnél őt fogadtuk fel az akcióhoz.
