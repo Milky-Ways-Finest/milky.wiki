@@ -1,5 +1,5 @@
 ### Készpénz
-* 7500 kredit
+* 12500 kredit
 
 ### Vagyontárgyak
 * [Pengan Lelke ékkő](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Pengan-lelke)
@@ -11,7 +11,7 @@
 * [Hátsó Szándék](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-H%C3%A1ts%C3%B3-sz%C3%A1nd%C3%A9k) behatolóegység
 
 ###  Üzemanyag
-* [Nafta](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Nafta) (hiperüzemanyag): **xx** liter
+* [Nafta](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Nafta) (hiperüzemanyag): 3 utazásra elég
 
 ### Kontaktok
 * [Visszhang](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Visszhang-(infobr%C3%B3ker)) infobróker
