@@ -16,5 +16,7 @@ xxx
 xxx
 
 ### Események
+A parti üldözőbe vette [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto), a syle maffiózó hajóját, hogy végezzenek vele és megszerezzék műkincseit.
 
 ### Kapcsolódó kalandok
+[Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/missions/issues/4)
