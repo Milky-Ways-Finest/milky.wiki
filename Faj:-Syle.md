@@ -1,0 +1,2 @@
+Humanoid macskalények. Embernél magasabb, jellemzően vékony testalkatú lények, de vannak ettől jelentősen eltérő testalkatú egyedeik is.
+Az [Orion-köd](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Orion-k%C3%B6d) számos területén megtalálhatóak már, de szülőviláguk a Syle naprendszer.
