@@ -14,8 +14,8 @@ A másik tudományos verzió egy idegen faj mesterséges biomérnökeit sejtette
 
 Ekkor egy Tudós Hernyó űrhajó érkezett egy küldöttséggel, amelynek tagjai beszámoltak róla, hogy az ő fajuk génmérnökei állnak a syle faj megteremtése/átalakítása mögött.
 
-A bejelentés óriási káoszt okozott, a delegátus elhagyta a bolygót, csak 5 évvel később tértek vissza. Ez idő alatt lezajlott egy vallási vs világi háború, nemzetek szakadtak szét, szekták alakultak. Végül az államok összefogtak és megfékezték az erőszakot. A vallásos szárny egy külön kontinenst kapott, ahonnan a szekuláris gondolkodók kivonultak. A szakrális erők izolációba vonultak.
-Hogy még jobban megbolondítsa a helyzetet ekkortájt kezdtek megszaporodni a vallásos rituálék során történt csodás, dokumentált események. Úgy tűnt, hogy a fanatizálódó vallásos tömegek között a papi kaszt kezdett valamilyen korlátozott szintű, de valós misztikus hatalomra szert tenni.
+A bejelentés óriási káoszt okozott, a delegátus elhagyta a bolygót, csak 5 évvel később tértek vissza. Ez idő alatt lezajlott egy vallási vs világi háború, nemzetek szakadtak szét, szekták alakultak. Végül az államok összefogtak és megfékezték az erőszakot. A vallásos szárny egy külön kontinenst kapott, ahol izolációba vonultak és ahonnan a szekuláris meggyőződésű syle-ok kivonultak (vagy kitelepítették őket).
+Hogy még jobban megbolondítsa a helyzetet, ekkortájt kezdtek megszaporodni a vallásos rituálék során történt csodás, dokumentált események. Úgy tűnt, hogy a fanatizálódó vallásos tömegek között a papi kaszt kezdett valamilyen korlátozott szintű, de valós misztikus hatalomra szert tenni.
 
 K.U == Kapcsolat után
 K.U 5: a Hernyó küldöttség visszatér a Pensa-ra. Társadalmi és kereskedelmi élet indul meg a két faj között.
