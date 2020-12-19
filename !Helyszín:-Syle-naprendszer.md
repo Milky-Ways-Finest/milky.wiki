@@ -10,9 +10,19 @@ A harmadik, még kolonizálás alatt álló bolygó a **Fulgetta**.
 Az első syle-ok által lakott bolygó. Három különböző, egymással néhol furcsán harmonizáló, néhol szöges ellentétben álló eredettörténet van. A vallásos verzió szerint a Pensa állatai közt élő macskákat egy másik világból menekülő istenség, Apedemak ruházta fel magasabb szintű értelemmel és lénye egy részének átadásával fizikailag is átformálva őket. Így született meg a syle faj, akik védelmezői és hű szolgálói lettek az istenségnek. Apedemak az Erényes Lustaság, a Rövid Játékok és az Kényszerű Egység.
 
 A korábbi tudományos verzió szerint egyszerű evolució vezetett az intelligens faj kifejlődéséhez, bár a historikus leletekben volt pár nem teljesen megmagyarázható fejlettségi ugrás.
-A másik tudományos verzió egy idegen faj mesterséges biomérnökeit sejtette a háttérben. Ez még az űrkutatás és más értelmes fajok felfedezése előttre tehető.
+A másik tudományos verzió egy idegen faj mesterséges biomérnökeit sejtette a háttérben. A fentiek még a Kapcsolat napja előtti időszakra vonatkoznak, amely pontosan 498 évvel ezelőtt történt.
 
+Ekkor egy Tudós Hernyó űrhajó érkezett egy küldöttséggel, amelynek tagjai beszámoltak róla, hogy az ő fajuk génmérnökei állnak a syle faj megteremtése/átalakítása mögött.
 
+A bejelentés óriási káoszt okozott, a delegátus elhagyta a bolygót, csak 5 évvel később tértek vissza. Ez idő alatt lezajlott egy vallási vs világi háború, nemzetek szakadtak szét, szekták alakultak. Végül az államok összefogtak és megfékezték az erőszakot. A vallásos szárny egy külön kontinenst kapott, ahonnan a szekuláris gondolkodók kivonultak. A  izolációba vonultak.
+
+K.U == Kapcsolat után
+K.U 5: a Hernyó küldöttség visszatér a Pensa-ra. Társadalmi és kereskedelmi élet indul meg a két faj között.
+K.U 44: első expedíciók a Puerre.
+K.U 52: a Hernyóktól kapott terraformáló berendezésekkel kolonizáló csapatok indulása a Puerre.
+K.U 97: II. vallásháború kitörése. A külön kontinensen élő vallásos syle szekták terrorista akciókat indítanak a szekuláris államok ellen. Több békekötés, majd újabb kirobbanó konfliktusok.
+K.U 141: A terraformálás befejeződött. A szekuláris államok meghozzák a lehető legnagyobb áldozatot: elhagyják a Pensát és áttelepülnek a Puerre, a Pensát a vallási szektáknak hagyják. Több évtizedes költözési projekt indul, ami minden maradék vagyont felemészt, a gazdaság utolsó erejével még legyárt mindent, ami az újrakezdéshez kell.
+K.U: 177: Az utolsó transzport is elhagyja a Pensát. Hátramarad egy kb. 200 milliós csoport, akik a szekuláris állam hívei, de nem hajlandóak elhagyni az ősbolygót. Őket alávetik a vallási erők.
 
 
 
