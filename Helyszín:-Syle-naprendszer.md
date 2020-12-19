@@ -27,7 +27,7 @@ Hogy még jobban megbolondítsa a helyzetet, ekkortájt kezdtek megszaporodni a 
 
 
 ### Puer
-xxx
+Jelen: Puer i.sz. szerint: 421
 
 ### Fulgetta
 xxx
