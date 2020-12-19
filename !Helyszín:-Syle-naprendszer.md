@@ -17,13 +17,13 @@ Ekkor egy Tudós Hernyó űrhajó érkezett egy küldöttséggel, amelynek tagja
 A bejelentés óriási káoszt okozott, a delegátus elhagyta a bolygót, csak 5 évvel később tértek vissza. Ez idő alatt lezajlott egy vallási vs világi háború, nemzetek szakadtak szét, szekták alakultak. Végül az államok összefogtak és megfékezték az erőszakot. A vallásos szárny egy külön kontinenst kapott, ahol izolációba vonultak és ahonnan a szekuláris meggyőződésű syle-ok kivonultak (vagy kitelepítették őket).
 Hogy még jobban megbolondítsa a helyzetet, ekkortájt kezdtek megszaporodni a vallásos rituálék során történt csodás, dokumentált események. Úgy tűnt, hogy a fanatizálódó vallásos tömegek között a papi kaszt kezdett valamilyen korlátozott szintű, de valós misztikus hatalomra szert tenni.
 
-K.U == Kapcsolat után
-K.U 5: a Hernyó küldöttség visszatér a Pensa-ra. Társadalmi és kereskedelmi élet indul meg a két faj között.
-K.U 44: első expedíciók a Puerre.
-K.U 52: a Hernyóktól kapott terraformáló berendezésekkel kolonizáló csapatok indulása a Puerre.
-K.U 97: II. nagy vallásháború kitörése. A külön kontinensen élő vallásos syle szekták terrorista akciókat indítanak a szekuláris államok ellen. Több békekötés, majd újabb kirobbanó konfliktusok, a stabil béke egy soha el nem érhető vágyálomnak tűnik.
-K.U 141: A terraformálás befejeződött. A szekuláris államok meghozzák a lehető legnagyobb áldozatot: elhagyják a Pensát és áttelepülnek a Puerre, a Pensát a vallási szektáknak hagyják. Több évtizedes költözési projekt indul, ami minden maradék vagyont felemészt, a gazdaság utolsó erejével még legyárt mindent, ami az újrakezdéshez kell.
-K.U: 177: Az utolsó transzport is elhagyja a Pensát. Hátramarad egy kb. 200 milliós csoport, akik a szekuláris állam hívei, de nem hajlandóak elhagyni az ősbolygót. Őket életmódjukban alávetik a vallási erők, de a vérontás nélkül. K.U 77 hivatalosan az "Elszakadt Testvérek" éve, sokan innen új időszámítást indítanak. Puer hivatalos időszámítása is innen datálódik.
+**K.U == Kapcsolat után**
+* K.U 5: a Hernyó küldöttség visszatér a Pensa-ra. Társadalmi és kereskedelmi élet indul meg a két faj között.
+* K.U 44: első expedíciók a Puerre.
+* K.U 52: a Hernyóktól kapott terraformáló berendezésekkel kolonizáló csapatok indulása a Puerre.
+* K.U 97: II. nagy vallásháború kitörése. A külön kontinensen élő vallásos syle szekták terrorista akciókat indítanak a szekuláris államok ellen. Több békekötés, majd újabb kirobbanó konfliktusok, a stabil béke egy soha el nem érhető vágyálomnak tűnik.
+* K.U 141: A terraformálás befejeződött. A szekuláris államok meghozzák a lehető legnagyobb áldozatot: elhagyják a Pensát és áttelepülnek a Puerre, a Pensát a vallási szektáknak hagyják. Több évtizedes költözési projekt indul, ami minden maradék vagyont felemészt, a gazdaság utolsó erejével még legyárt mindent, ami az újrakezdéshez kell.
+* K.U: 177: Az utolsó transzport is elhagyja a Pensát. Hátramarad egy kb. 200 milliós csoport, akik a szekuláris állam hívei, de nem hajlandóak elhagyni az ősbolygót. Őket életmódjukban alávetik a vallási erők, de a vérontás nélkül. K.U 77 hivatalosan az "Elszakadt Testvérek" éve, sokan innen új időszámítást indítanak. Puer hivatalos időszámítása is innen datálódik.
 
 
 ### Puer
