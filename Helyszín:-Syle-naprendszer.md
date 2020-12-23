@@ -24,9 +24,13 @@ Hogy még jobban megbolondítsa a helyzetet, ekkortájt kezdtek megszaporodni a 
 * K.U 97: II. nagy vallásháború kitörése. A külön kontinensen élő vallásos syle szekták terrorista akciókat indítanak a szekuláris államok ellen. Több békekötés, majd újabb kirobbanó konfliktusok, a stabil béke egy soha el nem érhető vágyálomnak tűnik.
 * K.U 141: A terraformálás befejeződött. A szekuláris államok meghozzák a lehető legnagyobb áldozatot: elhagyják a Pensát és áttelepülnek a Puerre, a Pensát a vallási szektáknak hagyják. Több évtizedes költözési projekt indul, ami minden maradék vagyont felemészt, a gazdaság utolsó erejével még legyárt mindent, ami az újrakezdéshez kell.
 * K.U 177: Az utolsó transzport is elhagyja a Pensát. Hátramarad egy kb. 200 milliós csoport, akik a szekuláris állam hívei, de nem hajlandóak elhagyni az ősbolygót. Őket életmódjukban alávetik a vallási erők, de vérontás nélkül. K.U 177 hivatalosan az "Elszakadt Testvérek" éve, sokan innen új időszámítást indítanak. Puer hivatalos időszámítása is innen datálódik.
-* K.U 498: Jelen.
+* K.U 498: Jelen
 
 ### Puer
+A gigantikus költözési projekt komoly próbatétel volt. Az új lakhely jelentős, pár évtizedes átmeneti komfort csökkenéssel járt, ami sok feszültséget okozott a kényelmet az első prioritások között tartó syle-ok között.
+
+xxx
+
 Jelen: Puer i.sz. szerint: 321
 
 ### Fulgetta
