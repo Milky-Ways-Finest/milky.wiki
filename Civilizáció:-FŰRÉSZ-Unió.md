@@ -1,11 +1,11 @@
-Diszfunkcionális Unió, hivatalos nevén FŰRÉSZ Únió.
+Diszfunkcionális Unió, hivatalos nevén FŰRÉSZ Unió.
 * **F**üggetlen
 * **R**endszeres
 * **E**gyesült
 * **Sz**övetségek
 * **Ú**niója
 
-Megszámlálhatatlan számú faj nehézkes, lomhán működő szuper PC úniója.
+Megszámlálhatatlan számú faj nehézkes, lomhán működő szuper PC uniója.
 
 ### Helyszínek
 * [Syle naprendszer](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer)
