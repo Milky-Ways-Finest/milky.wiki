@@ -6,3 +6,7 @@ Diszfunkcionális Unió, hivatalos nevén FŰRÉSZ Únió.
 * **Ú**niója
 
 Megszámlálhatatlan számú faj nehézkes, lomhán működő szuper PC úniója.
+
+### Helyszínek
+[Syle naprendszer](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer)
+[Triplicat bolygó](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Triplicat-bolyg%C3%B3)
