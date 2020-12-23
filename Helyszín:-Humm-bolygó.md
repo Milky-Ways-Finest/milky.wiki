@@ -1,4 +1,4 @@
-A Trapezium szélén található bolygó.
+A [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) szélén található bolygó.
 
 Lakói [tecuesan](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Tecuesan) csigalények.
 
