@@ -35,7 +35,7 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 2. [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3)
 3. [Galateán császárság](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g)
 4. [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom)
-5. [Hydro szövetség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hydo-Sz%C3%B6vets%C3%A9g)
+5. [Hydro szövetség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g)
 6. [Karaván](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n)
 7. [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium)
 8. [Lovagrend](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Lovagrend)
