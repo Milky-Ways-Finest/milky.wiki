@@ -1,1 +1,1 @@
-Ők adták a biztonsági szolgálatot az [úniós](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) expó alatt a brutalista bolygón.
+Ők adták a biztonsági szolgálatot az [uniós](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) expó alatt a brutalista [Triplicat bolygón](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Triplicat-bolyg%C3%B3).
