@@ -1,6 +1,8 @@
 Ulfur birtokába került ex-kalóz űrhajó.
 
-_(Felrobbant..??)_
+_(??? Felrobbant ???)_
+
+_(??? Mi történt ???)_
 
 **Ára**: 80 000 kredit
 
