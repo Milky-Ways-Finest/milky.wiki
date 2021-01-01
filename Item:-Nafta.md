@@ -1,4 +1,4 @@
-A szuperüzemanyag szleng elnevezése. Hihetetlenül ritka szivárványszínű, világító folyadék, az [élő hajtóművek](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) üzemanyaga, amely térközi utazást tesz lehetővé. Iszonyú drága kis mennyiségben is, pár deciből is komplett birtokokat vagy egy jól felszerelt űrhajót lehet venni.
+A szuperüzemanyag szleng elnevezése. Hihetetlenül ritka, szivárványszínű, világító folyadék, az [élő hajtóművek](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) üzemanyaga, amely térközi utazást tesz lehetővé. Iszonyú drága kis mennyiségben is, pár deciből is komplett birtokokat vagy egy jól felszerelt űrhajót lehet venni.
 
 Már egy csepp is elég belőle, hogy nagy távolságokat sokszoros gyorsasággal megtegyenek a különleges, [élő, tudattal rendelkező hajtóművel](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) felszerelt űrhajók, amelyek képesek a megnövekedett sebességhez igazodva végezni a navigációs számításokat. Ezek a hajók jóval drágábbak az átlagosnál. 
 
