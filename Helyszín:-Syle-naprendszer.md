@@ -30,6 +30,7 @@ Hogy még jobban megbolondítsa a helyzetet, ekkortájt kezdtek megszaporodni a 
 * K.U 177: Az utolsó transzport is elhagyja a Pensát. Hátramarad egy kb. 200 milliós csoport, akik a szekuláris állam hívei, de nem hajlandóak elhagyni az ősbolygót. Őket életmódjukban alávetik a vallási erők, de vérontás nélkül. K.U 177 hivatalosan az "Elszakadt Testvérek" éve, sokan innen új időszámítást indítanak. Puer hivatalos időszámítása is innen datálódik.
 * K.U 178 / P.sz 1: Az Unió békefenntartói a hosszú bürokratikus folyamat és szavazások után végre megérkeznek a Pensára, de mivel a szekuláris erők épp távoztak és így a háború befejeződött - nincs igazán teendőjük. Így hát egy lelkesítő beszéd után - amiben a békét és a józan ész győzelmét méltatják - elhagyják a bolygót.
 * K.U 441 / P.sz 264: Megkezdődik a Fulgetta terraformálása, amely jelentősen nehezebben megy, mint a Puer esetén.
+* K.U 490 / P.sz 313: Kellemetlen meglepetés: kiderül, hogy a Fulgettán a terraformáló kolóniákkal átellenben, a bolygó túlsó oldalán sunyiban bázist építettek a pensai szakrális erők. A távolság egyelőre nagy és a természeti viszonyok sem alkalmasak még rendes életre, de a feszültség egyre nő. Eközben számos furcsa esemény és csapatok rejtélyes eltűnései borzolják mindkét fél idegeit.
 * K.U 498: Jelen
 
 ### Puer
@@ -40,7 +41,8 @@ Mivel a Puer méretében kisebb a Pensánál - valamint számos létfontosságú
 Jelen: Puer i.sz. szerint: 321
 
 ### Fulgetta
-Alig fél évszázada tart a terraformálás, de számos nehézségbe ütközött eddig. A terraformáló berendezések meghibásodása extrém magas, melynek az okára eddig nem jöttek rá.
+Alig fél évszázada tart a terraformálás, de számos nehézségbe ütközött eddig. A terraformáló berendezések meghibásodása extrém magas, melynek az okára eddig nem jöttek rá. A légkör még nagyon gyér, lassabb megfulladásra elég, mohák, gombák, fűfélék már megjelentek.
+A 
 
 ## **((PLOT SPACEHOLDER FOR FULGETTA))**
 
