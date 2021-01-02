@@ -49,7 +49,7 @@ A bolygót kb. egy évtizede fedezte fel magának a pueri bűnözés. Illegális
 További fejfájást okoz a titokban megépített pensai kolónia, amelyet nemrég fedeztek fel.
 
 ### Események
-A parti üldözőbe vette [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto), a syle maffiózó hajóját, hogy végezzenek vele és megszerezzék műkincseit.
+A parti üldözőbe vette [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto), a syle maffiózó hajóját, hogy végezzenek vele és megszerezzék műkincseit. A rajtaütés a Syle naprendszerbe érve történt meg.
 
 ### Kapcsolódó kalandok
 [Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/missions/issues/4)
