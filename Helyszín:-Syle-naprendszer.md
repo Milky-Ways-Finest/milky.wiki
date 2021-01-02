@@ -31,14 +31,12 @@ Hogy még jobban megbolondítsa a helyzetet, ekkortájt kezdtek megszaporodni a 
 * K.U 178 / P.sz 1: Az Unió békefenntartói a hosszú bürokratikus folyamat és szavazások után végre megérkeznek a Pensára, de mivel a szekuláris erők épp távoztak és így a háború befejeződött - nincs igazán teendőjük. Így hát egy lelkesítő beszéd után - amiben a békét és a józan ész győzelmét méltatják - elhagyják a bolygót.
 * K.U 441 / P.sz 264: Megkezdődik a Fulgetta terraformálása, amely jelentősen nehezebben megy, mint a Puer esetében.
 * K.U 490 / P.sz 313: Kellemetlen meglepetés: kiderül, hogy a Fulgettán a terraformáló kolóniákkal átellenben, a bolygó túlsó oldalán sunyiban bázist építettek a pensai szakrális erők. A távolság egyelőre nagy és a természeti viszonyok sem alkalmasak még rendes életre, de a feszültség egyre nő. Eközben számos furcsa esemény és csapatok rejtélyes eltűnései borzolják mindkét fél idegeit.
-* K.U 498: Jelen
+* K.U 498 / P.sz 321: Jelen
 
 ### Puer
 A gigantikus költözési projekt komoly próbatétel volt. Az új lakhely jelentős, pár évtizedes átmeneti komfort csökkenéssel járt, ami sok feszültséget okozott a kényelmet az első prioritások között tartó syle-ok között. Kiderül: a terraformálásban még kezdő syle-ok kezdő hibát vétettek - a telepített növényeket és organizmusokat nem kontrollálták, így a felgyorsult evolúció ment amerre fejlődni tudott. Így számos kellemetlen faj fejlődött ki, amik eddig a Pensán nem voltak megtalálhatóak. A legnagyobb gyakorlati és etikai problémát a [cornu](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Cornu) nevű szárnyas faj jelenti, amely mentális fejlettségben egy 10 éves gyerek szintjére is képes elérni, valamint beszélni is tud már.
 
 Mivel a Puer méretében kisebb a Pensánál - valamint számos létfontosságú ércben hiányt szenved - a Tudós hernyók segítségével - P.sz 264-ben megkezdték a Fulgetta terraformálását.
-
-Jelen: Puer i.sz. szerint: 321
 
 ### Fulgetta
 Puerhez hasonlói nagyságú bolygó, melyet közepesen sűrű aszteroidamező vesz körbe, amely valószínűleg elpusztult holdjának maradványaiból alakult ki. A leszállás, megközelítés a fenti okok miatt nem egyszerű feladat, illetve hasonló okokból a magasabb keringési pályájú műholdak telepítése szinte lehetetlen.
