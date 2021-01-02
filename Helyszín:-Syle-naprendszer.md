@@ -39,7 +39,7 @@ A gigantikus költözési projekt komoly próbatétel volt. Az új lakhely jelen
 Mivel a Puer méretében kisebb a Pensánál - valamint számos létfontosságú ércben hiányt szenved - a Tudós hernyók segítségével - P.sz 264-ben megkezdték a Fulgetta terraformálását.
 
 ### Fulgetta
-Puerhez hasonlói nagyságú bolygó, melyet közepesen sűrű aszteroidamező vesz körbe, amely valószínűleg elpusztult holdjának maradványaiból alakult ki. A leszállás, megközelítés a fenti okok miatt nem egyszerű feladat, illetve hasonló okokból a magasabb keringési pályájú műholdak telepítése szinte lehetetlen.
+A Puerhez hasonló méretű bolygó, melyet közepesen sűrű aszteroidamező vesz körbe, amely valószínűleg elpusztult holdjának maradványaiból alakult ki. A leszállás, megközelítés a fenti okok miatt nem egyszerű feladat, illetve hasonló okokból a magasabb keringési pályájú műholdak telepítése szinte lehetetlen.
 
 Alig fél évszázada tart a terraformálás, de számos váratlan nehézségbe ütközött eddig. A terraformáló berendezések meghibásodása extrém magas, melynek az okaira eddig nem jöttek rá. A légkör még elég gyér, nagyjából 5x lassabb megfulladásra elég. A növenyzet is elég kezdetleges: bizonyos mohák, gombák, fűfélék már megjelentek. 
 
