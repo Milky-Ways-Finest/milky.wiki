@@ -41,7 +41,7 @@ Mivel a Puer méretében kisebb a Pensánál - valamint számos létfontosságú
 Jelen: Puer i.sz. szerint: 321
 
 ### Fulgetta
-Alig fél évszázada tart a terraformálás, de számos nehézségbe ütközött eddig. A terraformáló berendezések meghibásodása extrém magas, melynek az okára eddig nem jöttek rá. A légkör még elég gyér, kb. 5x lassabb megfulladásra elég. A növenyzet még elég kezdetleges: mohák, gombák, fűfélék már megjelentek. A titokban megépített pensai kolónia sok fejfájást okoz.
+Alig fél évszázada tart a terraformálás, de számos nehézségbe ütközött eddig. A terraformáló berendezések meghibásodása extrém magas, melynek az okára eddig nem jöttek rá. A légkör még elég gyér, kb. 5x lassabb megfulladásra elég. A növenyzet is elég kezdetleges: mohák, gombák, fűfélék már megjelentek. A titokban megépített pensai kolónia sok fejfájást okoz.
 
 A bolygót kb. egy évtizede fedezte fel magának a pueri bűnözés. Illegális, rejtett lerakatok, bázisok épültek a nagyon gyengén felügyelt bolygón. A terraformálási folyamat miatt a bolygó felületén és légkörében a távolsági érzékelők, radarok kb. használtatlanok. 
 
