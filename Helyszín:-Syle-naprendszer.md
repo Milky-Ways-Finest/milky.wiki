@@ -43,7 +43,7 @@ Mivel a Puer méretében kisebb a Pensánál - valamint számos létfontosságú
 ### Fulgetta
 A Puerhez hasonló méretű bolygó, melyet közepesen sűrű aszteroidamező vesz körbe, amely valószínűleg elpusztult holdjának maradványaiból alakult ki. A leszállás, megközelítés a fenti okok miatt nem egyszerű feladat, illetve hasonló okokból a magasabb keringési pályájú műholdak telepítése szinte lehetetlen.
 
-Alig fél évszázada tart a terraformálás, de számos váratlan nehézségbe ütközött eddig. A terraformáló berendezések meghibásodása extrém magas, melynek az okaira eddig nem jöttek rá. A légkör még elég gyér, nagyjából 5x lassabb megfulladásra elég. A növenyzet is elég kezdetleges: bizonyos mohák, gombák, fűfélék már megjelentek. 
+Alig fél évszázada tart a terraformálás, de számos váratlan nehézségbe ütközött eddig. A terraformáló berendezések meghibásodása extrém magas, melynek okaira eddig nem jöttek rá. A légkör még elég gyér, nagyjából 5x lassabb megfulladásra elég. A növenyzet is elég kezdetleges: bizonyos mohák, gombák, fűfélék már megjelentek. 
 
 A bolygót kb. egy évtizede fedezte fel magának a pueri bűnözés. Illegális, rejtett lerakatok, bázisok épültek a nagyon gyengén felügyelt bolygón. A terraformálási folyamat miatt a bolygó felületén és légkörében a távolsági érzékelők, radarok kb. használtatlanok.
 További fejfájást okoz a titokban megépített pensai kolónia, amelyet nemrég fedeztek fel.
