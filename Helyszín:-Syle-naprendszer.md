@@ -6,6 +6,8 @@ A naprendszer 11 bolygóból áll, ezek közül 1 már lakott volt, 1 terraform�
 A syle faj eredet bolygója a **Pensa** (2 holddal). Másik, teljesen terraformált bolygójuk a **Puer** (1 holddal).
 A harmadik, még kolonizálás alatt álló bolygó a **Fulgetta**, amely körül törmelékmező kering - valószínűleg elpusztult holdjának maradványai.
 
+A naprendszerben ragadt egy üstökös, a **Rubrum** is, amely a Pensa és a Puer között kering a csillag körül - de ellentétes irányban. A rajta levő ércek miatt a napszél vöröses csóvát kölcsönöz neki. Méretre elég nagy, közepes hold nagyságú. Mindkét bolygóról jól látszik, nagy, vörös pöttyként tündököl az égen csóvájával - évente kétszer. Ezt világnézettől függetlenül minden syle közösség valamilyen formában megünnepli.
+
 ### Pensa
 Az első syle-ok által lakott bolygó. A syle fajnak három különböző, egymással néhol furcsán harmonizáló, néhol szöges ellentétben álló eredettörténete van. A vallásos verzió szerint a Pensa állatai közt élő macskákat egy másik világból menekülő istenség, Apedemak ruházta fel magasabb szintű értelemmel és lénye egy részének átadásával fizikailag is átformálta őket. Így született meg a syle faj, akik védelmezői és hű szolgálói lettek az istenségnek. Apedemak az Erényes Lustaság, a Rövid Játékok és a Kényszerű Egység istene.
 
