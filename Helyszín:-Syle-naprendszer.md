@@ -4,7 +4,7 @@ Lakói [syle](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Syle) faj�
 A naprendszer 11 bolygóból áll, ezek közül 1 már lakott volt, 1 terraformált, egy harmadik pedig korai szakaban jár ez utóbbi folyamatban.
 
 A syle faj eredet bolygója a **Pensa** (2 holddal). Másik, teljesen terraformált bolygójuk a **Puer** (1 holddal).
-A harmadik, még kolonizálás alatt álló bolygó a **Fulgetta**.
+A harmadik, még kolonizálás alatt álló bolygó a **Fulgetta**, amely körül törmelékmező kering, valószínűleg elpusztult holdjának maradványai.
 
 ### Pensa
 Az első syle-ok által lakott bolygó. A syle fajnak három különböző, egymással néhol furcsán harmonizáló, néhol szöges ellentétben álló eredettörténete van. A vallásos verzió szerint a Pensa állatai közt élő macskákat egy másik világból menekülő istenség, Apedemak ruházta fel magasabb szintű értelemmel és lénye egy részének átadásával fizikailag is átformálta őket. Így született meg a syle faj, akik védelmezői és hű szolgálói lettek az istenségnek. Apedemak az Erényes Lustaság, a Rövid Játékok és a Kényszerű Egység istene.
@@ -41,9 +41,12 @@ Mivel a Puer méretében kisebb a Pensánál - valamint számos létfontosságú
 Jelen: Puer i.sz. szerint: 321
 
 ### Fulgetta
-Alig fél évszázada tart a terraformálás, de számos nehézségbe ütközött eddig. A terraformáló berendezések meghibásodása extrém magas, melynek az okára eddig nem jöttek rá. A légkör még elég gyér, kb. 5x lassabb megfulladásra elég. A növenyzet is elég kezdetleges: mohák, gombák, fűfélék már megjelentek. A titokban megépített pensai kolónia sok fejfájást okoz.
+Puerhez hasonlói nagyságú bolygó, melyet közepesen sűrű aszteroidamező vesz körbe, amely valószínűleg elpusztult holdjának maradványaiból alakult ki. A leszállás, megközelítés a fenti okok miatt nem egyszerű feladat, illetve hasonló okokból a magasabb keringési pályájú műholdak telepítése szinte lehetetlen.
 
-A bolygót kb. egy évtizede fedezte fel magának a pueri bűnözés. Illegális, rejtett lerakatok, bázisok épültek a nagyon gyengén felügyelt bolygón. A terraformálási folyamat miatt a bolygó felületén és légkörében a távolsági érzékelők, radarok kb. használtatlanok. 
+Alig fél évszázada tart a terraformálás, de számos váratlan nehézségbe ütközött eddig. A terraformáló berendezések meghibásodása extrém magas, melynek az okaira eddig nem jöttek rá. A légkör még elég gyér, nagyjából 5x lassabb megfulladásra elég. A növenyzet is elég kezdetleges: bizonyos mohák, gombák, fűfélék már megjelentek. 
+
+A bolygót kb. egy évtizede fedezte fel magának a pueri bűnözés. Illegális, rejtett lerakatok, bázisok épültek a nagyon gyengén felügyelt bolygón. A terraformálási folyamat miatt a bolygó felületén és légkörében a távolsági érzékelők, radarok kb. használtatlanok.
+További fejfájást okoz a titokban megépített pensai kolónia, amelyet nemrég fedeztek fel.
 
 ### Események
 A parti üldözőbe vette [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto), a syle maffiózó hajóját, hogy végezzenek vele és megszerezzék műkincseit.
