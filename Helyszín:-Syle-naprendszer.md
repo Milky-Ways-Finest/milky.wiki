@@ -4,7 +4,7 @@ Lakói [syle](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Syle) faj�
 A naprendszer 11 bolygóból áll, ezek közül 1 már lakott volt, 1 terraformált, egy harmadik pedig korai szakaban jár ez utóbbi folyamatban.
 
 A syle faj eredet bolygója a **Pensa** (2 holddal). Másik, teljesen terraformált bolygójuk a **Puer** (1 holddal).
-A harmadik, még kolonizálás alatt álló bolygó a **Fulgetta**, amely körül törmelékmező kering, valószínűleg elpusztult holdjának maradványai.
+A harmadik, még kolonizálás alatt álló bolygó a **Fulgetta**, amely körül törmelékmező kering - valószínűleg elpusztult holdjának maradványai.
 
 ### Pensa
 Az első syle-ok által lakott bolygó. A syle fajnak három különböző, egymással néhol furcsán harmonizáló, néhol szöges ellentétben álló eredettörténete van. A vallásos verzió szerint a Pensa állatai közt élő macskákat egy másik világból menekülő istenség, Apedemak ruházta fel magasabb szintű értelemmel és lénye egy részének átadásával fizikailag is átformálta őket. Így született meg a syle faj, akik védelmezői és hű szolgálói lettek az istenségnek. Apedemak az Erényes Lustaság, a Rövid Játékok és a Kényszerű Egység istene.
