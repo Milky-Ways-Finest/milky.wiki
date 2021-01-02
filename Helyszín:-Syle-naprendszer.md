@@ -45,7 +45,7 @@ A Puerhez hasonló méretű bolygó, melyet közepesen sűrű aszteroidamező ve
 
 Alig fél évszázada tart a terraformálás, de számos váratlan nehézségbe ütközött eddig. A terraformáló berendezések meghibásodása extrém magas, melynek okaira eddig nem jöttek rá. A légkör még elég gyér, nagyjából 5x lassabb megfulladásra elég. A növenyzet is elég kezdetleges: bizonyos mohák, gombák, fűfélék már megjelentek. 
 
-A bolygót kb. egy évtizede fedezte fel magának a pueri bűnözés. Illegális, rejtett lerakatok, bázisok épültek a nagyon gyengén felügyelt bolygón. A terraformálási folyamat miatt a bolygó felületén és légkörében a távolsági érzékelők, radarok kb. használtatlanok.
+A bolygót kb. egy évtizede fedezte fel magának a pueri bűnözés. Illegális, rejtett lerakatok, bázisok épültek a nagyon gyengén felügyelt bolygón. A terraformálási folyamat miatt a bolygó felületén és légkörében a távolsági érzékelők, radarok kb. használhatatlanok.
 További fejfájást okoz a titokban megépített pensai kolónia, amelyet nemrég fedeztek fel.
 
 ### Események
