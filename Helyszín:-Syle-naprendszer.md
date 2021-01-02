@@ -26,11 +26,11 @@ Hogy még jobban megbolondítsa a helyzetet, ekkortájt kezdtek megszaporodni a 
 * K.U 109: Az Unió békehadtestének vizsgálóbizottsága megérkezik a Pensára hogy felmérje a polgárháború mértékét. Fél évvel később elhagyják a bolygót, jelentés készül a tapasztalatokról. Parázs vita indul a beavatkozás szükségességéről.
 * K.U 141: A terraformálás befejeződött. A szekuláris államok meghozzák a lehető legnagyobb áldozatot: elhagyják a Pensát és áttelepülnek a Puerre, a Pensát a vallási szektáknak hagyják. Több évtizedes költözési projekt indul, ami minden maradék vagyont felemészt, a gazdaság utolsó erejével még legyárt mindent, ami az újrakezdéshez kell.
 * K.U 177: Az utolsó transzport is elhagyja a Pensát. Hátramarad egy kb. 200 milliós csoport, akik a szekuláris állam hívei, de nem hajlandóak elhagyni az ősbolygót. Őket életmódjukban alávetik a vallási erők, de vérontás nélkül. K.U 177 hivatalosan az "Elszakadt Testvérek" éve, sokan innen új időszámítást indítanak. Puer hivatalos időszámítása is innen datálódik.
-* K.U 178: Az Unió békefenntartói a hosszú bürokratikus folyamat és szavazások után végre megérkeztek a Pensára, de mivel a szekuláris erők épp távoztak és így a háború befejeződött - nincs igazán teendőjük. Így hát egy lelkesítő beszéd után - amiben a békét és a józan ész győzelmét méltatják - elhagyják a bolygót.
+* K.U 178: Az Unió békefenntartói a hosszú bürokratikus folyamat és szavazások után végre megérkeznek a Pensára, de mivel a szekuláris erők épp távoztak és így a háború befejeződött - nincs igazán teendőjük. Így hát egy lelkesítő beszéd után - amiben a békét és a józan ész győzelmét méltatják - elhagyják a bolygót.
 * K.U 498: Jelen
 
 ### Puer
-A gigantikus költözési projekt komoly próbatétel volt. Az új lakhely jelentős, pár évtizedes átmeneti komfort csökkenéssel járt, ami sok feszültséget okozott a kényelmet az első prioritások között tartó syle-ok között.
+A gigantikus költözési projekt komoly próbatétel volt. Az új lakhely jelentős, pár évtizedes átmeneti komfort csökkenéssel járt, ami sok feszültséget okozott a kényelmet az első prioritások között tartó syle-ok között. Kiderül: a terraformálásban még kezdő syle-ok kezdő hibát vétettek - a telepített növényeket és organizmusokat nem kontrollálták, így a felgyorsult evolúció ment amerre fejlődni tudott. Így számos kellemetlen faj fejlődött ki, amik eddig a Pensán nem voltak megtalálhatóak. A legnagyobb gyakorlati és etikai problémát a [cornu](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Cornu) nevű szárnyas faj jelenti, amely mentális fejlettségben egy 10 éves gyerek szintjére is képes elérni, valamint beszélni is tud már.
 
 xxx
 
