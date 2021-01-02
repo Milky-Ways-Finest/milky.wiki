@@ -18,6 +18,8 @@ Már egy idegen faj megjelenése (illetve léte) is döbbenetet váltott ki, de 
 Hogy még jobban megbolondítsa a helyzetet, ekkortájt kezdtek megszaporodni a vallásos rituálék során történt csodás, dokumentált események. Úgy tűnt, hogy a fanatizálódó vallásos tömegek között a papi kaszt kezdett valamilyen korlátozott szintű, de valós misztikus hatalomra szert tenni.
 
 **K.U == Kapcsolat után**
+
+**P.sz == Puer szerint**
 * K.U 5: a Hernyó küldöttség visszatér a Pensa-ra. Társadalmi és kereskedelmi élet indul meg a két faj között.
 * K.U 44: első expedíciók a Puerre.
 * K.U 52: a Hernyóktól kapott terraformáló berendezésekkel kolonizáló csapatok indulása a Puerre.
@@ -26,18 +28,21 @@ Hogy még jobban megbolondítsa a helyzetet, ekkortájt kezdtek megszaporodni a 
 * K.U 109: Az Unió békehadtestének vizsgálóbizottsága megérkezik a Pensára hogy felmérje a polgárháború mértékét. Fél évvel később elhagyják a bolygót, jelentés készül a tapasztalatokról. Parázs vita indul a beavatkozás szükségességéről.
 * K.U 141: A terraformálás befejeződött. A szekuláris államok meghozzák a lehető legnagyobb áldozatot: elhagyják a Pensát és áttelepülnek a Puerre, a Pensát a vallási szektáknak hagyják. Több évtizedes költözési projekt indul, ami minden maradék vagyont felemészt, a gazdaság utolsó erejével még legyárt mindent, ami az újrakezdéshez kell.
 * K.U 177: Az utolsó transzport is elhagyja a Pensát. Hátramarad egy kb. 200 milliós csoport, akik a szekuláris állam hívei, de nem hajlandóak elhagyni az ősbolygót. Őket életmódjukban alávetik a vallási erők, de vérontás nélkül. K.U 177 hivatalosan az "Elszakadt Testvérek" éve, sokan innen új időszámítást indítanak. Puer hivatalos időszámítása is innen datálódik.
-* K.U 178: Az Unió békefenntartói a hosszú bürokratikus folyamat és szavazások után végre megérkeznek a Pensára, de mivel a szekuláris erők épp távoztak és így a háború befejeződött - nincs igazán teendőjük. Így hát egy lelkesítő beszéd után - amiben a békét és a józan ész győzelmét méltatják - elhagyják a bolygót.
+* K.U 178 / P.sz 1: Az Unió békefenntartói a hosszú bürokratikus folyamat és szavazások után végre megérkeznek a Pensára, de mivel a szekuláris erők épp távoztak és így a háború befejeződött - nincs igazán teendőjük. Így hát egy lelkesítő beszéd után - amiben a békét és a józan ész győzelmét méltatják - elhagyják a bolygót.
+* K.U 441 / P.sz 264: Megkezdődik a Fulgetta terraformálása, amely jelentősen nehezebben megy, mint a Puer esetén.
 * K.U 498: Jelen
 
 ### Puer
 A gigantikus költözési projekt komoly próbatétel volt. Az új lakhely jelentős, pár évtizedes átmeneti komfort csökkenéssel járt, ami sok feszültséget okozott a kényelmet az első prioritások között tartó syle-ok között. Kiderül: a terraformálásban még kezdő syle-ok kezdő hibát vétettek - a telepített növényeket és organizmusokat nem kontrollálták, így a felgyorsult evolúció ment amerre fejlődni tudott. Így számos kellemetlen faj fejlődött ki, amik eddig a Pensán nem voltak megtalálhatóak. A legnagyobb gyakorlati és etikai problémát a [cornu](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Cornu) nevű szárnyas faj jelenti, amely mentális fejlettségben egy 10 éves gyerek szintjére is képes elérni, valamint beszélni is tud már.
 
-xxx
+Mivel a Puer méretében kisebb a Pensánál - valamint számos létfontosságú ércben hiányt szenved - a Tudós hernyók segítségével - P.sz 264-ben megkezdték a Fulgetta terraformálását.
 
 Jelen: Puer i.sz. szerint: 321
 
 ### Fulgetta
-xxx
+Alig fél évszázada tart a terraformálás, de számos nehézségbe ütközött eddig. A terraformáló berendezések meghibásodása extrém magas, melynek az okára eddig nem jöttek rá.
+
+## **((PLOT SPACEHOLDER FOR FULGETTA))**
 
 ### Események
 A parti üldözőbe vette [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto), a syle maffiózó hajóját, hogy végezzenek vele és megszerezzék műkincseit.
