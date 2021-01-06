@@ -40,6 +40,8 @@ A gigantikus költözési projekt komoly próbatétel volt. Az új lakhely jelen
 
 Mivel a Puer méretében kisebb a Pensánál - valamint számos létfontosságú ércben hiányt szenved - a Tudós hernyók segítségével - P.sz 264-ben megkezdték a Fulgetta terraformálását.
 
+Érdekesség: mivel a Tudós hernyók végezték a biomérnöki munkát a syle faj "kifejlesztésekor", ezért kiváló ismerői annak anatómiájának. Így számos hernyó dolgozik doktori, vagy orvosi oktatói minőségben kórházakban, egyetemeken.
+
 ### Fulgetta
 A Puerhez hasonló méretű bolygó, melyet közepesen sűrű aszteroidamező vesz körbe, amely valószínűleg elpusztult holdjának maradványaiból alakult ki. A leszállás, megközelítés a fenti okok miatt nem egyszerű feladat, illetve hasonló okokból a magasabb keringési pályájú műholdak telepítése szinte lehetetlen.
 
