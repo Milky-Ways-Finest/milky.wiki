@@ -3,7 +3,7 @@ Diszfunkcionális Unió, hivatalos nevén FŰRÉSZ Unió.
 * **R**endszeres
 * **E**gyesült
 * **Sz**övetségek
-* **Ú**niója
+* **U**niója
 
 Megszámlálhatatlan számú faj nehézkes, lomhán működő szuper PC uniója.
 
