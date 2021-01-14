@@ -1,5 +1,5 @@
 ### Készpénz
-* 12500 kredit
+* 12500 kredit (FŰRÉSZÓ) (ld. [Pénznemek])
 
 ### Vagyontárgyak
 * [Pengan Lelke ékkő](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Pengan-lelke)
