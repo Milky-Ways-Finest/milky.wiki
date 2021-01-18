@@ -12,6 +12,10 @@ Az emberek leginkább a bőrszínűkben, testmagasságukban, testfelépítésük
 
 Változó az is, hogy mennyi szőrrel rendelkeznek, bár ez leginkább divat, semmint genetika kérdése. A Humán birodalomban gyakori az arcszőrzet és a rövid haj, míg a vándornépek közt a hosszú haj az elterjedtebb viselet.
 
+### Ismert alfajok
+Gnómok: A Humán birodalom közepén, egy eldugott, mágikusan igen aktív világán fejlődött ki évszázadok alatt az azt terraformáló telepesekből. Termetük kicsi, körülbelül egy méter magasak, az arányaik nagyrészt megegyeznek az emberekével. Viszont a galaxis azon kevés fajába tartoznak, amelyek aktív mágikus képességekkel rendelkeznek. Tudnak repülni, telepatikusan megértik más értelmes lények beszédét, és őket is megértik más lények. Képesek "tűzgolyót" lőni a kezükből. Emellett kellő gyakorlással képesek egyéb, gyenge hatásokat is létrehozni. De a mágikus potenciáljuk nagy részét elemésztik a fentebb említett képességek, illetve az emberekénél jóval hosszabb élettartamuk fenntartása.
+Egyszerű életet élnek, mérsékelt égövi erdőségekben érzik otthonosan magukat. Épületeiket főként fából építik. a kultúrájukban központi szerepet tölt be a lakomázás és a társasági alkoholizmus.
+
 ### Ökológia és élőhely
 Az emberi faj igen mostoha körülmények között is képes eléldegélni, amíg a légkör összetétele elegendő oxigént biztosít.
 
