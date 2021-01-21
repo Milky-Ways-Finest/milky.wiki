@@ -15,37 +15,36 @@
 * Minden klánban mindenfajta hivatású tag megtalálható, de általában van pár domináns céhük, amelyek meghatározzák a fő erejüket. Az egyszerűség kedvéért ezek szerint csoportosítjuk őket. Tehát egy "harcos" klánban is vannak agrármérnökök és orvosok, de a legerősebb céhük harcosokat nevel.
 * Sámánok minden klánban vannak
 
-# Klánok
-## Harcos klánok
+## Klánok
+### Harcos klánok
 Elsődlegesen harci feladatok (portyázás, fosztogatás, zsákmányolás) elvégzése vág legjobban profiljukba. Pár nevesebb harcos klán:
 * Kievan Rus: az "Űrvikingek". Vezetőjük Galnur Skondarson.
 * Űrmagyarok
 * Assassin
 
-## Agrár klánok
+### Agrár klánok
 növénytartás, állattartás, gomba, élesztőtermesztés. Gyűjtik a humuszt.
 
-## Tudományos klánok
+### Tudományos klánok
 Ők a Tudás őrzői. Írott és szájhagyomány formájában.
 
-## Bányász klánok
+### Bányász klánok
 Jellemzően (de nem kizárólagosan) leginkább kisebb fajok találták meg itt a számításaikat, akik alkalmasabbak erre a tevékenységre.
 
-## Orvos klánok
+### Orvos klánok
 xx
 
-## Technikus, szerelő klánok
+### Technikus, szerelő klánok
 * precíz, nulláról építők
 * berhelő, újrahasznosítók
 * építészek
 * "Jó lesz az úgy" klán
 
-## Kereskedő klánok
+### Kereskedő klánok
 Elsődleges profiljuk a belső és külső kereskedelem.
 
-## Művész klánok
+### Művész klánok
 Színészek, írók, költők, festészek, artisták.
 
-## Vallási fanatikus klán
+### Vallási fanatikus klán
 Ez egy konkrét klán, akik a Karaván legendáiban szereplő "Szent kapu" keresésébe őrültek bele, így egyfajta olvasztótégely szegény megháborodott tagoknak. Más klánok tagjai nem szívesen keresik a társaságukat.
-
