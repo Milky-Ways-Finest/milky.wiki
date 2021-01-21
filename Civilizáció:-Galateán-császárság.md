@@ -9,8 +9,10 @@ A civilizáció alapítója és uralokodója Invictus császár.
 
 ### Invictus, a császár
 Ő az első Galateán. Születése a legendák ködébe vész. Akkor lépett színre, amikor a mai Galateán Császárság területén a Démonlord nevű szörnyeteg uralkodott, és egy galaktikus méretű háborút készített elő. Gigászi párharcban győzte le a szörnyet. Majd nekilátott a Császárság megalapításának.
-Invictus istenszerű lény. Toronyház magas, a többi galateántól eltérően nem festi magát, vakító fehérben pompázik. Külseje az aewoqolisi ideális férfiszépségnek felel meg. Szépsége matematikailag tökéletes, milliméterre pontosak az arányai.
+Invictus istenszerű lény. Toronyház magas, a többi galateántól eltérően nem festi magát, vakító fehérben pompázik. Külseje az aewoqolisi ideális férfiszépségnek felel meg. Szépsége matematikailag tökéletes, milliméterre pontosak az arányai az utolsó kifaragott szempilláig is. A legendák szerint képes csodákat tenni. Idejének nagy részében úton van, járja a Császárságot. Mindenhol bulizik egyet és tanít egy új tánckoreográfiát a bolygó lakóinak. Mivel a galateánok korlátlan ideig élhetnek, így már legalább egyszer szinte mindegyikük bulizhatott együtt személyesen is az istenként imádott uralkodójukkal. Ez rendkívül nagy összetartó erővel bír.
 
+### Genius Perfectum, a társ-császár (posztumusz)
+Hivatalosan létezik a társ-császár cím is. Azonban ezt posztumusz adományozta Invictus a valaha élt legnagyobb hatású, legjelentősebb, legzseniálisabb művésznek, Genius Perfectumnak.
 
 ### Bolygók, helyszínek
 A Császárság központja a Galatea bolygó. Az egykori Aewoqolis tartomány terraformált üdülő parkbolygója. Az egész bolygó Invictus palotájának számít, minden lakója a palota dolgozója. A szárazföldek területének 99%-a gondosan karbantartott extravagáns kertek és parkok. Körülbelül úgy kell elképzelni, ahogy Atlantist szokták ábrázolni. Ókori görög futurizmus.
