@@ -19,6 +19,6 @@ Meglepő módon, de hát a nép akaratát nem lehet semmibe venni, mindig I. Rey
 
 A kísérletezések Royon azóta sem értek véget, hisz az ország főtudósának kutatnia is kell. Időről időre sikerült új képességeket kicsikarni belőle. Legutóbb például sikerült vele El Presidente Rey Generalissimo Excelencia szivarjának ízét feljavítania a segítségével, miután a helyi erőmű teljes kapacitását belevezette az ékkőbe.
 
-A paradicsomi idill egészen a közelmúltig tartott. Az elmúlt évszázadok alatt a humánokon keresztül csak-csak szivárogtak be a Galateán Császárságba hírek Penganról, a vicces kis színesek között még közepes hírportálok is említést tettek róla. A királyválasztással már egy egész cikk foglalkozott!
+A paradicsomi idill egészen a közelmúltig tartott. Az elmúlt évszázadok alatt a humánokon keresztül csak-csak szivárogtak be a Galateán Császárságba hírek Penganról, a vicces kis színesek között még közepes hírportálok is említést tettek róla. A királyválasztással már egy egész cikk foglalkozott! Ez nagyon felkeltette egy Geoniboi nevű kommandós érdeklődését, aki a Palotában szolgált a Császár elit testőrségében.
 
 
