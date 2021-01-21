@@ -31,6 +31,9 @@ A Genius Perfectum megemlékezést azóta is minden évben megtartják két hét
 A Császárság központja a Galatea bolygó. Az egykori Aewoqolis tartomány terraformált üdülő parkbolygója. Az egész bolygó Invictus palotájának számít, minden lakója a palota dolgozója. A szárazföldek területének 99%-a gondosan karbantartott extravagáns kertek és parkok. Körülbelül úgy kell elképzelni, ahogy Atlantist szokták ábrázolni. Ókori görög futurizmus.
 Az egyetlen terület, ahova a Palota dolgozóin kívül bárki beléphet, az a Koncert-fennsík. Tulajdonképpen ez egy város, egy tánctér és egy zenei fesztivál keveréke. Minden évben zarándokok milliói jönnek ide A Genius Perfectum ünnepre.
 
+A galateán faj ősbolygója a Torrens Igneus. Ez a Császárság mágikus erővonalainak az egyik csomópontjában található. Egy még újszülött bolygóról van szó. A felszíne már nagyjából megszilárdult, de keresztül-kasul szövik még lávafolyók, lávatavak és aktív vulkánok. A későbbi galateánokká váló faj volt az egyetlen létforma a bolygón, ami a hihetetlen mértékű mágikus energiáknak köszönheti létrejöttét.
+Invictus az összes létformát elköltöztette a bolygóról, és tiltott területté nyilvánította. Pontos helyét szigorúan őrzött titokként kezelik.
+
 ### Szövetségesek, ellenségek
 A Humán Birodalom és a Galateán Császárság kezdettől fogva egymás természetes szövetségesei, a barátság a két civilizáció között töretlen. A humán császár gyakran kap kölcsön galateán hadosztályokat, ha háborút vív valakivel.
 
