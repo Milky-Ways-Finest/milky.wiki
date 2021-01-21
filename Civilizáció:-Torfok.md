@@ -6,6 +6,6 @@ Családcentrikusak, nemzetségeik vannak. Nem egységes faj, nincs egységkormá
 
 A Torf központi bizottság az egyedüli ernyőszervezet, de korlátozott a hatalma. Külpolitikában, stb. van szerepük, haderejük is van, elit torf kommandósok.
 
-## Nevek
+## Nevek
 
 Gyakori hangzók a nevekben: x, z. Ihletés: azték istenek.
