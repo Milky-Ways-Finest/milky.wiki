@@ -5,7 +5,7 @@ Eredetileg lávából kivált alaktalan lények voltak, csak pár ezer éve, Inv
 
 A Galateán Császárság a Humán Birodalom területéből vált ki. Hivatalosan a humán császár adományozta Invictusnak Aewoqolis tartományt. A gyakorlatban azonban már nem volt a Birodalom fennhatósága alatt, és épp pusztító háborúra készült vele szemben Invictus színre lépése előtt. A Galateán Császárság mérete a Humán Birodaloménak körülbelül egyharmada. 
 
-A civilizáció alapítója és uralokodója Invictus császár.
+A civilizáció alapítója és uralkodója Invictus császár.
 
 ### Invictus, a császár
 Ő az első Galateán. Születése a legendák ködébe vész. Akkor lépett színre, amikor a mai Galateán Császárság területén a Démonlord nevű szörnyeteg uralkodott, és egy galaktikus méretű háborút készített elő. Gigászi párharcban győzte le a szörnyet. Majd nekilátott a Császárság megalapításának.
