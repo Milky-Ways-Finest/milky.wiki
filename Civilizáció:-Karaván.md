@@ -2,6 +2,50 @@
 
 33 klánjuk mindegyikének más fajú a vezetője, de a klánokon belül is hatalmas a diverzitás. Ezt úgy tartják fenn, hogy a pároknak örökbe kell adniuk az újszülöttjeiket, akik először dajkákhoz kerülnek, majd amint lehet, eltérő fajú nevelőszülőkhöz kerülnek. Így érik el, hogy a klántagok identitása elsősorban a klánhoz, és ne a születési fajukhoz kötődjön. 
 
-## Kievan Rus
+## A Karaván Törvénye
+* minden tag szerves létforma
+* nincs testmódosítás
+* gyerekedet adoptáltasd azonnal
+* semmit nem dobunk ki
+* minden szervest újrahasznosítunk
+* nem háborúzol másik klán ellen
+* azt teszel a testeddel, amit akarsz
 
-"Űrvikingek". A Karaván egyik klánja, harcos nép. A vezetőjük Galnur Skondarson.
+## Általánosságok
+* Minden klánban mindenfajta hivatású tag megtalálható, de általában van pár domináns céhük, amelyek meghatározzák a fő erejüket. Az egyszerűség kedvéért ezek szerint csoportosítjuk őket. Tehát egy "harcos" klánban is vannak agrármérnökök és orvosok, de a legerősebb céhük harcosokat nevel.
+* Sámánok minden klánban vannak
+
+# Klánok
+## Harcos klánok
+Elsődlegesen harci feladatok (portyázás, fosztogatás, zsákmányolás) elvégzése vág legjobban profiljukba. Pár nevesebb harcos klán:
+* Kievan Rus: az "Űrvikingek". Vezetőjük Galnur Skondarson.
+* Űrmagyarok
+* Assassin
+
+## Agrár klánok
+növénytartás, állattartás, gomba, élesztőtermesztés. Gyűjtik a humuszt.
+
+## Tudományos klánok
+Ők a Tudás őrzői. Írott és szájhagyomány formájában.
+
+## Bányász klánok
+Jellemzően (de nem kizárólagosan) leginkább kisebb fajok találták meg itt a számításaikat, akik alkalmasabbak erre a tevékenységre.
+
+## Orvos klánok
+xx
+
+## Technikus, szerelő klánok
+* precíz, nulláról építők
+* berhelő, újrahasznosítók
+* építészek
+* "Jó lesz az úgy" klán
+
+## Kereskedő klánok
+Elsődleges profiljuk a belső és külső kereskedelem.
+
+## Művész klánok
+Színészek, írók, költők, festészek, artisták.
+
+## Vallási fanatikus klán
+Ez egy konkrét klán, akik a Karaván legendáiban szereplő "Szent kapu" keresésébe őrültek bele, így egyfajta olvasztótégely szegény megháborodott tagoknak. Más tagok nem szívesen keresik a társaságukat.
+
