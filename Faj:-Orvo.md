@@ -1,1 +1,1 @@
-Humanoid madár faj. A FŰRÉSZ unió tagjai.
+Humanoid madár faj. Bagolymedvék. A FŰRÉSZ unió tagjai.
