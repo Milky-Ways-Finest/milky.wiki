@@ -1,4 +1,4 @@
-A FŰRÉSZ unió tagjai. Szőrös humanoid faj. 
+A FŰRÉSZ unió tagjai. Szőrös humanoid faj (Csubakka, Pompom).
 
 ## Tagok
 
