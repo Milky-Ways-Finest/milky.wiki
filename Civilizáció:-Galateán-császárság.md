@@ -8,8 +8,8 @@ A Galateán Császárság a Humán Birodalom területéből vált ki. Hivatalosa
 A civilizáció alapítója és uralokodója Invictus császár.
 
 ### Invictus, a császár
-Ő az első Galateán. Születése a legendák ködébe vész. Akkor lépett színre, amikor a mai Galateán Császárság területén a Démonlord nevű szörnyeteg uralkodott, és egy galaktikus méretű háborút készített elő. Gigászi párharcban győzte le őt Invictus. Majd nekilátott a Császárság megalapításának.
-Invictus istenszerű lény. Toronyház magas, a többi galateántól eltérően nem festi magát, vakító fehérben pompázik. 
+Ő az első Galateán. Születése a legendák ködébe vész. Akkor lépett színre, amikor a mai Galateán Császárság területén a Démonlord nevű szörnyeteg uralkodott, és egy galaktikus méretű háborút készített elő. Gigászi párharcban győzte le a szörnyet. Majd nekilátott a Császárság megalapításának.
+Invictus istenszerű lény. Toronyház magas, a többi galateántól eltérően nem festi magát, vakító fehérben pompázik. Külseje az aewoqolisi ideális férfiszépségnek felel meg. Szépsége matematikailag tökéletes, milliméterre pontosak az arányai.
 
 
 ### Bolygók, helyszínek
