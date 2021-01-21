@@ -3,10 +3,18 @@ Tagjai ókori kőszoborszerű, gyönyörű lények. Élvhajhász, szépségimád
 
 Eredetileg lávából kivált alaktalan lények voltak, csak pár ezer éve, más fajokkal való találkozás után, azok kulturális hatásának következtében kezdték magukat véséssel humanoid formára hozni. Ennek nagy divatja van, a minél tökéletesebb, szoborszerű test kifaragása nem egyszerű munka, de az eredmény mindent megér.
 
-A civilizáció uralokodója a császár.
+A Galateán Császárság a Humán Birodalom területéből vált ki. Hivatalosan a humán császár adományozta Invictusnak Aewoqolis tartományt. A gyakorlatban azonban már nem volt a Birodalom fennhatósága alatt, és épp pusztító háborúra készült vele szemben Invictus színre lépése előtt. A Galateán Császárság mérete a Humán Birodaloménak körülbelül egyharmada. 
+
+A civilizáció alapítója és uralokodója Invictus császár.
+
+### Invictus, a császár
+Ő az első Galateán. Születése a legendák ködébe vész. Akkor lépett színre, amikor a mai Galateán Császárság területén a Démonlord nevű szörnyeteg uralkodott, és egy galaktikus méretű háborút készített elő. Gigászi párharcban győzte le őt Invictus. Majd nekilátott a Császárság megalapításának.
+Invictus istenszerű lény. Toronyház magas, a többi galateántól eltérően nem festi magát, vakító fehérben pompázik. 
+
 
 ### Bolygók, helyszínek
-xxx
+A Császárság központja a Galatea bolygó. Az egykori Aewoqolis tartomány terraformált üdülő parkbolygója. Az egész bolygó Invictus palotájának számít, minden lakója a palota dolgozója. A szárazföldek területének 99%-a gondosan karbantartott extravagáns kertek és parkok. Körülbelül úgy kell elképzelni, ahogy Atlantist szokták ábrázolni. Ókori görög futurizmus.
+Az egyetlen terület, ahova a Palota dolgozóin kívül bárki beléphet, az a Koncert-fennsík. Tulajdonképpen ez egy város, egy tánctér és egy zenei fesztivál keveréke. Minden évben zarándokok milliói jönnek ide A Genius Perfectum ünnepre.
 
 ### Szövetségesek, ellenségek
-xxx
+A Humán Birodalom és a Galateán Császárság azóta is egymás természetes szövetségesei, a barátság a két civilizáció között a kezdetektől fogva töretlen.
