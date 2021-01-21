@@ -47,5 +47,5 @@ Elsődleges profiljuk a belső és külső kereskedelem.
 Színészek, írók, költők, festészek, artisták.
 
 ## Vallási fanatikus klán
-Ez egy konkrét klán, akik a Karaván legendáiban szereplő "Szent kapu" keresésébe őrültek bele, így egyfajta olvasztótégely szegény megháborodott tagoknak. Más tagok nem szívesen keresik a társaságukat.
+Ez egy konkrét klán, akik a Karaván legendáiban szereplő "Szent kapu" keresésébe őrültek bele, így egyfajta olvasztótégely szegény megháborodott tagoknak. Más klánok tagjai nem szívesen keresik a társaságukat.
 
