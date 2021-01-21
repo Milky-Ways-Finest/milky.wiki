@@ -8,3 +8,9 @@ Végül rátaláltak egy újsághirdetésben egy eladó bolygóra. IV. Brynd Hal
 Pengan természetesen saját magáról nevezte el a bolygót, és királlyá koronáztatta magát I. Rey néven. A koronázási ékszer Royo volt, amit immár Pengan lelkének hívtak. Az első cselekedete királyként az volt, hogy kitiltott minden nem szektatag galateánt a bolygóról és a Galateán Császárságot Pengan örökös ellenségévé nyilvánította. Majd hivatalosan is hadat üzent személyesen Invictusnak. Amikor jóval később eljutott a hadüzenet a császárhoz, az olyan hangos nevetésben tört ki, hogy betörtek a palota ablakai. Azóta már Pengan létezésének a ténye is kiment a fejéből.
 
 A kellemes klímát és ökoszisztémát kihasználva turistaparadicsomot hoztak létre a bolygóból, ahova elsősorban a Humán Birodalom felső középosztálya, illetve kisnemesei rétege járt kikapcsolódni és a forró latin ritmusokra bulizni a helyiekkel. Százasával özönlöttek a csoportok salsa táborozni a direkt erre létrehozott tengerparti tánccentrumokba.
+
+Azonban egy dolgot minden turistának tiszteletben kellett tartania, mert a törvény megszegéséért kitiltás, súlyos vétség esetén börtön is járhatott. Ez pedig, hogy idegen zenét behozni a bolygóra tilos! Az ilyen zenét tartalmazó adathordozókat az űrkikötőben távozásig le kellett adni.
+
+Teltek-múltak az évek, és I. Rey úgy érezte, itt az ideje demokratizálni az országot. Az államformát republikánus monarchiára változtatta. A Király szerepe ezentúl szigorúan szakrális (muzikális), az ország vezetője immár az Elnök. Az Elnök kabinetjét a miniszterek alkotják, élükön a Miniszterelnökkel, aki az alelnök szerepének felel meg más prezidentális köztársaságokban.
+
+És mivel nagyon demokratikus lett az ország, így minden vezető pozíciót választással döntöttek el. 
