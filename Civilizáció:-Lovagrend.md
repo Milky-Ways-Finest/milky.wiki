@@ -3,3 +3,5 @@ Az átnemesítő rituálét 2 év "felkészítés" előzi meg, amely során a c�
 A rituálé során a jelölt megőrül - ezt az őrületet irányítja és formálja szigorú princípiumokká a levezető pap.
 
 3x300 űrgárdista van, a létszámuk nagyjából állandó, de ez nem annyira szigorúan vett.
+
+A gárdisták elsődleges feladata nemcsak a szektor, de az egész Galaxis védelme a [Terror](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Terror) fajjal szemben, melynek tagjai a [hiperteret](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Hipert%C3%A9r) pusztítják.
