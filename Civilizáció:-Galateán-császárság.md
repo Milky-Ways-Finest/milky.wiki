@@ -17,6 +17,7 @@ A személyisége mintha a többi galateán prototípusa lenne. Hedonista, mindig
 
 ### Genius Perfectum, a társ-császár (posztumusz)
 Hivatalosan létezik a társ-császár cím is. Azonban ezt posztumusz adományozta Invictus a valaha élt legnagyobb hatású, legjelentősebb, legzseniálisabb művésznek, Genius Perfectumnak.
+Genius Perfectum úgy ezer évvel ezelőtt alkotta meg élete fő művét, a valaha volt legfontosabb galateán művészeti alkotást, az epikus opera műfajába tartozó, több mint 100 óra hosszú "Geokk Kapitány fantasztikus utazásai"-t. Ez egy pszichedelikus utazás a galateán térben, időben és pszichében. A főszereplő Geokk Kapitányon kívül is minden szereplője legendás státuszba emelkedett. Külön könyvtárakat töltenek meg az egyes karterekről, dalokról, jelenetekről írt elemzések. Fred és Max párharca, Willy használja Billy Kölyköt, Doktor Szerelem üzekedései, a Dadogó Ember, a Babalány, a Két Határtalan számára nincs határ, a Búskomor Kardművész, a Fogorvos, a Pamutszemű Juhász, a Két Rendőr Négy Gránátos, Coco, Bobo. Ha ezek a nevek és címek elhangzanak, a Császárság valamennyi lakója azonnal táncra perdül. 
 
 ### Bolygók, helyszínek
 A Császárság központja a Galatea bolygó. Az egykori Aewoqolis tartomány terraformált üdülő parkbolygója. Az egész bolygó Invictus palotájának számít, minden lakója a palota dolgozója. A szárazföldek területének 99%-a gondosan karbantartott extravagáns kertek és parkok. Körülbelül úgy kell elképzelni, ahogy Atlantist szokták ábrázolni. Ókori görög futurizmus.
