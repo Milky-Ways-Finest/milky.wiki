@@ -10,6 +10,8 @@ A civilizáció alapítója és uralokodója Invictus császár.
 ### Invictus, a császár
 Ő az első Galateán. Születése a legendák ködébe vész. Akkor lépett színre, amikor a mai Galateán Császárság területén a Démonlord nevű szörnyeteg uralkodott, és egy galaktikus méretű háborút készített elő. Gigászi párharcban győzte le a szörnyet. Majd nekilátott a Császárság megalapításának.
 Invictus istenszerű lény. Toronyház magas, a többi galateántól eltérően nem festi magát, vakító fehérben pompázik. Külseje az aewoqolisi ideális férfiszépségnek felel meg. Szépsége matematikailag tökéletes, milliméterre pontosak az arányai az utolsó kifaragott szempilláig is. A legendák szerint képes csodákat tenni. Idejének nagy részében úton van, járja a Császárságot. Mindenhol bulizik egyet és tanít egy új tánckoreográfiát a bolygó lakóinak. Mivel a galateánok korlátlan ideig élhetnek, így már legalább egyszer szinte mindegyikük bulizhatott együtt személyesen is az istenként imádott uralkodójukkal. Ez rendkívül nagy összetartó erővel bír.
+A személyisége mintha a többi galateán prototípusa lenne. Hedonista, mindig vidámságot árasztó, optimista, szépségimádó. Szétvetik a kreatív energiák, állandóan kedveskedni akar másoknak. A Császárság legnagyobb táncosa. Azonban ha megtámadják a népét, nem fél személyesen is belevetni magát a küzdelembe, ahol vicces egysorosok kíséretében zúzza szét ellenségeit. Erre ritkán kerül sor, csak néha van egy-egy határvillongás többnyire a nagy civilizációkon kívülről érkező teljesen őrült hadurakkal. Az egész Orion-köd megtanulta már, hogy a galateánokkal szemben a totális háborún kívül mással nem érdemes próbálkozni.
+A Nagy Alapító Hadjárat óta csak egy háborút vívtak a Császárság területén
 
 ### Genius Perfectum, a társ-császár (posztumusz)
 Hivatalosan létezik a társ-császár cím is. Azonban ezt posztumusz adományozta Invictus a valaha élt legnagyobb hatású, legjelentősebb, legzseniálisabb művésznek, Genius Perfectumnak.
@@ -19,4 +21,4 @@ A Császárság központja a Galatea bolygó. Az egykori Aewoqolis tartomány te
 Az egyetlen terület, ahova a Palota dolgozóin kívül bárki beléphet, az a Koncert-fennsík. Tulajdonképpen ez egy város, egy tánctér és egy zenei fesztivál keveréke. Minden évben zarándokok milliói jönnek ide A Genius Perfectum ünnepre.
 
 ### Szövetségesek, ellenségek
-A Humán Birodalom és a Galateán Császárság azóta is egymás természetes szövetségesei, a barátság a két civilizáció között a kezdetektől fogva töretlen.
+A Humán Birodalom és a Galateán Császárság kezdettől fogva egymás természetes szövetségesei, a barátság a két civilizáció között töretlen. A humán császár gyakran kap kölcsön galateán hadosztályokat, ha háborút vív valakivel.
