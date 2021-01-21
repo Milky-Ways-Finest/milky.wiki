@@ -1,0 +1,1 @@
+Humanoid madár faj. A FŰRÉSZ unió tagjai.
