@@ -22,3 +22,6 @@ Az egyetlen terület, ahova a Palota dolgozóin kívül bárki beléphet, az a K
 
 ### Szövetségesek, ellenségek
 A Humán Birodalom és a Galateán Császárság kezdettől fogva egymás természetes szövetségesei, a barátság a két civilizáció között töretlen. A humán császár gyakran kap kölcsön galateán hadosztályokat, ha háborút vív valakivel.
+
+A galateánok ellenséges viszonyt ápolnak a torfokkal. Szinte minden városban találni veteránokat, akik személyesen is részt vettek az ellenük vívott háborúban.
+A torfok évezredek után sem tudták megbocsájtani a rájuk mért megalázó vereséget. Halálra ítélték Invictust, és máig élő elfogató parancs van érvényben ellene. A torfok fővárosának egyik látványossága az a kiállított 1 gigatonnás hidrogénbomba, ami évezredek óta az élesítésre vár, hogy végrehajtsák vele az ítéletet.
