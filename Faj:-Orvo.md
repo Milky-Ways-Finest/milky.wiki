@@ -1,1 +1,5 @@
-Humanoid madár faj. Bagolymedvék. A FŰRÉSZ unió tagjai.
+A FŰRÉSZ unió tagjai. Szőrös humanoid faj. 
+
+## Tagok
+
+Lian Bastul
