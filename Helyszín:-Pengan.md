@@ -31,3 +31,7 @@ El Presidente Rey Generalissimo Excelencia az első naptól kezdve a bosszúra k
 
 ### Kultúrája 
 Egy karibi hangulatú banánköztársaságra emlékeztet, ahol folyamatosan szól a latin zene. Az Elnökkirály az élet minden területét leuralja
+
+### Fontos személyek
+
+## El Presidente Rey Generalissimo Excelencia
