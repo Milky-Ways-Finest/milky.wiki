@@ -1,4 +1,4 @@
 Tudós hernyókból álló, békés faj.
 
-A civilizáció neve a Tudományos Életközösség. Békés civilizáció, államformája scientokrácia. A államigazgatási pozíciókat nem választással döntik el, hanem a releváns tudományokban elért eredmények alapján az objektíven legjobb jelentkező tölti be automatikusan.
+A civilizáció neve Tudományos Életközösség. Békés civilizáció, államformája scientokrácia. A államigazgatási pozíciókat nem választással döntik el, hanem a releváns tudományokban elért eredmények alapján az objektíven legjobb jelentkező tölti be automatikusan.
 A polgáraik többségét a tudós hernyók adják. Ez a hivatalos nevük. Civilizációjuk hajnalán a többi faj hívta így őket, mert nehéz volt kiejteni a saját magukra használt szót, ráadásul túlságosan hosszú is volt. Megtetszett nekik, és magukra is elkezdték használni. Idővel jelentésmódosuláson esett át az eredeti szó, és mára egy nagyon-nagyon súlyos sértésnek számít. Körülbelül azt jelenti, hogy "műveletlen, tudománytagadó, ostoba, plagizáló, kontár szakbarbár"
