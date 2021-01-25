@@ -1,6 +1,6 @@
 Pengan egy kellemes klímájúra terraformált üdülőbolygó a Humán Birodalom határában, jó messze a galateán űrtől. Bár a birodalmi nyilvántartásban máig a Halusky nemesi ház birtokaként szerepel XKQT846-9/Y cikkszámon, valójában már több mint 1268 éve eladta IV. Brynd Halusky báró a már régóta lakatlan és parlagon álló bolygót egy galateán szektának. A galateánoknál azok számítanak szektásoknak, akik olyan zenét szeretnek, amit Invictus nem.
 
-### Története
+## Története
 1276 évvel ezelőtt egy Pengan nevű galateán tudós és énekes hozzájutott egy páratlan ritkaságú ereklyéhez, egy élő ékkőhöz, aminek Royo a neve. Royo számára rendkívül kellemetlen kísérleteket hajtott végre rajta. Rájött, hogyan használhatja fel a kő hatalmát a maga céljaira Royo akarata ellenére. Pengan tagja volt egy föld alatti mozgalomnak, ahol a mainstreamtől eltérő zenéket hallgattak (salsa, bachata stb.). A kő erejének segítségével sikerült a szekta élére törnie. De ennyivel nem elégedett meg. Nyílt uralkodásra vágyott. A később Nagy Exodusnak nevezett esemény keretében az immár "Pengan népe" névre hallgató csoportosulás elindult új hazát keresni, ahol nem üldözik őket a "hitük" miatt. Valóban vettek egy hatalmas, de lepukkant teherszállító hajót, és pár ezren elutaztak rajta. A kutyát nem érdekelte amúgy, hogy szar zenét hallgatnak, semmi illegális nem volt a dologban. Invictus sem tiltotta, hogy valaki másfajta zenét szeressen, csak mondott rá pár bénán gúnyos egysorost ("Ez a Boy George miért nem inkább Girl George?" szintű poénokra kell gondolni, csak nem szexista változatban).
 
 Végül rátaláltak egy újsághirdetésben egy eladó bolygóra. IV. Brynd Halusky báró jelentős összegekkel lógott kártyatartozások miatt más nemeseknek, és hogy azok nehogy bemószerolják a Birodalom császáránál, ami akár a nemesi cím elvesztését is jelentheti, így gyorsan kellett pénzt szereznie. Kétségbeesésében a teherszállító hajóra elcserélte az egész XKQT846-9/Y bolygót, mert azt sokkal könnyebb eladni.  
@@ -27,11 +27,18 @@ A Penganon most először szólalt meg Genius Perfectum mesterműve. A pszichoti
 
 Az események gyorsan történnek. Geoniboit megválasztják királynak, majd elnöknek. És az összes többi pozícióra. A megkoronázásakor nem tudja mit kell tennie Pengan lelkével, így hirtelen ötlettől vezérelve a mellkasához nyomja, az pedig összeolvad vele. Immár Imperator Rex néven soha nem látott reformokat vezet be. Megnyitja a határokat mindenki számára. Több, mint egy évezred után új zenék tömkelege árad be. Azonnal megjelenik a Konzorcium, hogy a lakosság újonnan megjelent igényeit kielégítse. És mint mindig amikor ilyen hirtelen történik a változás, gazdasági, társadalmi és kulturális összeomlás következett. Imperatornak ehhez elég volt egy év. Persze ő ebből mit sem sejtett, hogy mint jó bulicsászár, minden szabad percét fergeteges partizással töltötte.
 
-El Presidente Rey Generalissimo Excelencia az első naptól kezdve a bosszúra készül. Hű bajtársaival, Kommander generálissal és Lengua Mierda kancellárral ellenállást szervezett az igaz hitűekből. Amikor a pengani pénzrendszer totálisan összeomlott a teljesen szabadjára engedett konzorciumi tevékenység hatására, lázadás tört ki. A zavargásokat és a felbőszült tömeg haragját kihasználva El Presidente Rey Generalissimo Excelencia egy rakétavetővel felvértezve betört az elnöki palota tróntermébe, hogy beteljesítse bosszúját és visszavegye az őt örökösen megillető trónt. Azonban ahogy Geoniboi jött, úgy Imperator Rex távozott. Egy turista űrhajó pöcegödrében.
+El Presidente Rey Generalissimo Excelencia az első naptól kezdve a bosszúra készül. Hű bajtársaival, Kommander Generálissal, Doktor Schmetterlinggel és Lengua Mierda kancellárral ellenállást szervezett az igaz hitűekből. Amikor a pengani pénzrendszer totálisan összeomlott a teljesen szabadjára engedett konzorciumi tevékenység hatására, lázadás tört ki. A zavargásokat és a felbőszült tömeg haragját kihasználva El Presidente Rey Generalissimo Excelencia egy rakétavetővel felvértezve betört az elnöki palota tróntermébe, hogy beteljesítse bosszúját és visszavegye az őt örökösen megillető trónt. Azonban ahogy Geoniboi jött, úgy Imperator Rex távozott. Egy turista űrhajó pöcegödrében.
 
-### Kultúrája 
+## Kultúrája 
 Egy karibi hangulatú banánköztársaságra emlékeztet, ahol folyamatosan szól a latin zene. Az Elnökkirály az élet minden területét leuralja
 
-### Fontos személyek
+## Fontos személyek
 
-## El Presidente Rey Generalissimo Excelencia
+### El Presidente Rey Generalissimo Excelencia
+
+### Kommander Generális
+
+### Lengua Mierda kancellár
+
+### Doktor Schmetterling
+Renegát tudós hernyó. Genetikus és sebész. Az Elnökkirály belső körének tagja és személyes jóbarátja. Több száz éve el kellett menekülnie a Tudományos Életközösségből, távollétében kényszermetamorfózisra ítélték. Penganon zavartalanul folytathatja máshol illegális genetikai kísérleteit. El Presidentével sokszor dolgoznak együtt, segítik egymást a kutatásaik során. Pengan népe sok pénzt keres a Szuperkatona program segítségével, amit az Elnökkirály gondosan megőriz számukra. A Szuperkatona program keretében különböző hadseregek "önkénteseket", általában büntetőalakulatokat küldenek Doktor Schmetterling kezei közé a Penganra, tuningolási céllal. Általában 3-4, néha 5-6 alakulat elhasználása után megvan a kidolgozott módszer az állomány feljavítására. Ez sok minden lehet, fajtól, a megrendelő igényeitől és pénztárcájától függően. Általában megnövekedett fizikai képességek, újfajta érzékszervek, immunitások, plusz végtagok, fejlesztett regeráció, természetes fegyverek, bioverek. 
