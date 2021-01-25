@@ -28,6 +28,8 @@ A játék a [Tejút](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C
 ### Fajok, társadalmak viszonya
 A legtöbb társadalom multikulturális, és keverednek a fajok. Az űrállomásokon is vannak külön területek a különféle életteret igénylő fajok számára, pl. vízalatti szárny a vízi fajok részére. Nincs fajok közti szaporodás. Vannak céhek (mesterségek, kereskedők stb. interplanetáris érdekvédelmi szervezete)
 
+Fontos! Az a szó, hogy EMBER azt jelenti, hogy "egy értelmes faj egyede". És mindig is ez volt a jelentése minden nyelvben, soha sem jelentette azt, hogy humán. Tehát: "A torf űrhajón 50 ember tartózkodik, 20 torf és 30 nekk."
+
 ### Civilizációk
 Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényezőnek számít. Van néhány erősebb közülük amely más szektorokban is kiépített már némi befolyást. A civilizációk sokszor nem fajhoz kötöttek, inkább kultúrális, gazdasági, érdekszövetségi alapon tömörülnek. Kivétel persze akad.
 
