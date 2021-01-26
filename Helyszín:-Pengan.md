@@ -30,7 +30,7 @@ Az események gyorsan történnek. Geoniboit megválasztják királynak, majd el
 El Presidente Rey Generalissimo Excelencia az első naptól kezdve a bosszúra készül. Hű bajtársaival, Kommander Generálissal, Doktor Schmetterlinggel és Lengua Mierda kancellárral ellenállást szervezett az igaz hitűekből. Amikor a pengani pénzrendszer totálisan összeomlott a teljesen szabadjára engedett konzorciumi tevékenység hatására, lázadás tört ki. A zavargásokat és a felbőszült tömeg haragját kihasználva El Presidente Rey Generalissimo Excelencia egy rakétavetővel felvértezve betört az elnöki palota tróntermébe, hogy beteljesítse bosszúját és visszavegye az őt örökösen megillető trónt. Azonban ahogy Geoniboi jött, úgy Imperator Rex távozott. Egy turista űrhajó pöcegödrében.
 
 ## Kultúrája 
-Egy karibi hangulatú banánköztársaságra emlékeztet, ahol folyamatosan szól a latin zene. Az Elnökkirály az élet minden területét leuralja
+Egy karibi hangulatú banánköztársaságra emlékeztet, ahol folyamatosan szól a latin zene. Az Elnökkirály az élet minden területét leuralja.
 
 ## Fontos személyek
 
