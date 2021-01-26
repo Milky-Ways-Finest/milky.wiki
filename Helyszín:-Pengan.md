@@ -36,6 +36,7 @@ Egy karibi hangulatú banánköztársaságra emlékeztet, ahol folyamatosan szó
 
 ### El Presidente Rey Generalissimo Excelencia
 A Pengan bolygó teljhatalmú ura. A napi ügyek intézésében akkor vesz részt, amikor a kedve éppen úgy tartja. Erre kevés ideje van, mert szinte minden nap ad legalább egy koncertet valahol a bolygón. Vagy épp valamilyen tudományos kutatást folytat. A legtöbbször Royon, vagy Doktor Schmetterling alanyain. Az élete fő szenvedélye továbbra is a zene. Máig ő a bolygó legjobb énekese, és ezt kivételesen tényleg ki is érdemelte. A lakosság jelentős többsége valóban legitimnek gondolja a hatalmát, pusztán emiatt (galateánok...)
+Rendkívül jóképű férfi, gyönyörű bongyor hajjal. Hivatalos eseményeken kitüntetésekkel rogyásig teleaggatott Generalissimo egyenruhát visel. A hétköznapokban és koncerteken ízléses, fénytechnikával telerakott bőrkabátot visel, amely ízléses fényjátékot játszik.
 
 ### Kommander Generális
 El Presidente legjobb barátja. Harcművész, kommandós, fegyverszakértő, specialista, katonai parancsnok, legenda. A Kontakt Kombat harcművészet alapítója és nagymestere, harcművészeti rangja Kombat Kommander. A közvetlen tanítványai a Kombat Maszterek. Rendkívül hatékony rendszer, éles küzdelemben is biztosan megállná a helyét. Tuti.
