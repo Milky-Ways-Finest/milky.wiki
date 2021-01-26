@@ -3,6 +3,7 @@ Tudós hernyókból álló, békés faj.
 A civilizáció neve Tudományos Életközösség. Békés civilizáció, államformája scientokrácia. A államigazgatási pozíciókat nem választással döntik el, hanem a releváns tudományokban elért eredmények alapján az objektíven legjobb jelentkező tölti be automatikusan.
 A polgáraik többségét a tudós hernyók adják. Ez a hivatalos nevük. Civilizációjuk hajnalán a többi faj hívta így őket, mert nehéz volt kiejteni a saját magukra használt szót, ráadásul túlságosan hosszú is volt. Megtetszett nekik, és magukra is elkezdték használni. Idővel jelentésmódosuláson esett át az eredeti szó, és mára egy nagyon-nagyon súlyos sértésnek számít. Körülbelül azt jelenti, hogy "műveletlen, tudománytagadó, ostoba, plagizáló, kontár szakbarbár".
 
+### Grkxx27 gondolatai a hernyókról
 A hernyók faja kivételesen erőszakmentes nép, [Grkxx27](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus) a méltán híres inszektoid vándorfilozófus mondta a [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) űrállomáson tartott "_Itt azt mondok, amit akarok_" című előadása utáni lerészegedős panelbeszélgetésen, hogy "_A Tudós Hernyók a szektor lelkiismerete és naív, kíváncsi énje_". Bővebb kifejtést sajnos nem nyert a gondolat, mert a panel elég gyorsan tömegverekedésbe fordult, Grkxx27 el is vesztett egyet számos csápja közül.
 
 ### Fajok
