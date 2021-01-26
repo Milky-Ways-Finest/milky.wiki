@@ -30,13 +30,20 @@ Az események gyorsan történnek. Geoniboit megválasztják királynak, majd el
 El Presidente Rey Generalissimo Excelencia az első naptól kezdve a bosszúra készül. Hű bajtársaival, Kommander Generálissal, Doktor Schmetterlinggel és Lengua Mierda kancellárral ellenállást szervezett az igaz hitűekből. Amikor a pengani pénzrendszer totálisan összeomlott a teljesen szabadjára engedett konzorciumi tevékenység hatására, lázadás tört ki. A zavargásokat és a felbőszült tömeg haragját kihasználva El Presidente Rey Generalissimo Excelencia egy rakétavetővel felvértezve betört az elnöki palota tróntermébe, hogy beteljesítse bosszúját és visszavegye az őt örökösen megillető trónt. Azonban ahogy Geoniboi jött, úgy Imperator Rex távozott. Egy turista űrhajó pöcegödrében.
 
 ## Kultúrája 
-Egy karibi hangulatú banánköztársaságra emlékeztet, ahol folyamatosan szól a latin zene. Az Elnökkirály az élet minden területét leuralja.
+Egy karibi hangulatú banánköztársaságra emlékeztet, ahol folyamatosan szól a latin zene. Az Elnökkirály az élet minden területét leuralja
 
 ## Fontos személyek
 
 ### El Presidente Rey Generalissimo Excelencia
 A Pengan bolygó teljhatalmú ura. A napi ügyek intézésében akkor vesz részt, amikor a kedve éppen úgy tartja. Erre kevés ideje van, mert szinte minden nap ad legalább egy koncertet valahol a bolygón. Vagy épp valamilyen tudományos kutatást folytat. A legtöbbször Royon, vagy Doktor Schmetterling alanyain. Az élete fő szenvedélye továbbra is a zene. Máig ő a bolygó legjobb énekese, és ezt kivételesen tényleg ki is érdemelte. A lakosság jelentős többsége valóban legitimnek gondolja a hatalmát, pusztán emiatt (galateánok...)
 Rendkívül jóképű férfi, gyönyörű bongyor hajjal. Hivatalos eseményeken kitüntetésekkel rogyásig teleaggatott Generalissimo egyenruhát visel. A hétköznapokban és koncerteken ízléses, fénytechnikával telerakott bőrkabátot visel, amely ízléses fényjátékot játszik.
+
+Különleges képesség (koncertkirály aspektus mellé):
+Ráfordulásos nézés (+2 Flashy stunt)
+
+https://youtu.be/TwC_ej9qS_k?t=105
+
+https://youtu.be/q40u82WSen8?t=80
 
 
 ### Kommander Generális
