@@ -39,7 +39,8 @@ A Pengan bolygó teljhatalmú ura. A napi ügyek intézésében akkor vesz rész
 Rendkívül jóképű férfi, gyönyörű bongyor hajjal. Hivatalos eseményeken kitüntetésekkel rogyásig teleaggatott Generalissimo egyenruhát visel. A hétköznapokban és koncerteken ízléses, fénytechnikával telerakott bőrkabátot visel, amely ízléses fényjátékot játszik.
 
 Különleges képesség (koncertkirály aspektus mellé):
-Ráfordulásos nézés (+2 Flashy stunt)
+
+**Ráfordulásos nézés** (+2 Flashy stunt)
 
 https://youtu.be/TwC_ej9qS_k?t=105
 
