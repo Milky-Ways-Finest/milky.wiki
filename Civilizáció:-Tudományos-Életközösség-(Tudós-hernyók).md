@@ -22,4 +22,4 @@ A tudós hernyók szeretik a szépet, a művészeteket. Úgy tartják (és kutat
 
 Az épületeik extravagánsak, szeretik a határokat feszegetni formatervezésben, szimbolika és anyaghasználatban. Divatja van az olyan hatalmas középületeknek, amelyek egy-egy hőseposzt mesélnek el (sorról-sorra!) különféle szimbólumok segítségével.
 
-A legsúlyosabb büntetés, amit ismer a civilizáció, az a kényszermetamorfózis. A legkegyetlenebb bűnözőkre és a tiltott emberkísérleteket végzőkre róják ki. Ezt egy olyan szerrel érik el, amit beadva azonnal elveszítik a tudatukat, és elkezdődik a bebábozódás. Teljesen fájdalommentes. Ugyanezt a szert használják hagyományosan öngyilkosságra és eutanáziára is.
+A legsúlyosabb büntetés, amit ismer a civilizáció, a kényszermetamorfózis. A legkegyetlenebb bűnözőkre és a tiltott emberkísérleteket végzőkre róják ki. Ezt egy olyan szerrel érik el, amit beadva azonnal elveszítik a tudatukat, és elkezdődik a bebábozódás. Teljesen fájdalommentes. Ugyanezt a szert használják hagyományosan öngyilkosságra és eutanáziára is.
