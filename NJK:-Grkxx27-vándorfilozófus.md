@@ -7,4 +7,4 @@ Nyughatatlan, társaságot kereső, a fajok közti dinamikát kutató vándorfil
 
 Rendszeresen tart előadásokat a szektor legváltozatosabb pontjain, mostanság leginkább a [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) környékén, mert a [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) területén "gyűlöletbeszéd" és "politikailag inkorrekt megszólalás" miatt jelentős pénzbírságra ítélték, amit eszében nem áll kifizetni - ezért inkább elhagyta a térséget.
 
-Híres gondolatai: lásd a [Tudományos Életközösség (Tudós hernyók) civilizáció](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) szócikket.
+Híres gondolatai: lásd a [Tudományos Életközösség (Tudós hernyók) civilizáció](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)#grkxx27-gondolatai-a-herny%C3%B3kr%C3%B3l) idevágó bekezdését.
