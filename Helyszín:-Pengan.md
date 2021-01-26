@@ -52,6 +52,10 @@ El Presidente legjobb barátja. Harcművész, kommandós, fegyverszakértő, spe
 
 Hatalmas termetét nagy étvágyának köszönheti. Ennél még hatalmasabb az önbizalma és az önmaga iránt tanúsított szeretete. Testét saját maga faragta ki, tökéletesre. Senki nem mert szólni neki, hogy ez bizony elég dagadtra sikerült. Ébenfekete, lófarokba kötött hosszú hajat és körszakállat visel. Az arcát úgy sikerült kifaragnia, hogy csak egyetlen arckifejezésre képes. A társaságában mindig lehet látni alacsony, karcsú, nagymellű lányokat. Minimum hármat. Ők a személyi asszisztensei.
 
+Kontakt Kombat ÉLES küzdelem:
+
+https://youtu.be/USUbB-kg6P4
+
 ### Lengua Mierda kancellár
 El Presidente Rey legfőbb bizalmasa. A bolygó kancellárja, ami hivatalosan nagyjából az elnök személyi asszisztensének, és miniszterelnök helyettesnek megfeleltethető pozíciót takar. A gyakorlatban ő irányítja a bolygót, még ha ezt magának sem ismerné be soha. Lengua Mierda az Elnökkirály legnagyobb rajongója. Imádata nem ismer határt. Örömmel átvállalja a hétköznapi teendőket az elfoglalt Államférfitől. A hízelgést, pont megfelelő mértékű seggnyalást a tökélyre fejlesztette az évszázadok során.
 A tudományosan kiszámolt lehető legátlagosabb humán férfi külsőre formázta magát, hogy még véletlenül se terelje el a figyelmet egy pillanatra sem El Presidente Rey Generalissimo Excelencia szépségének ragyogásától. Szerencsére így is sokkal vonzóbb, mint Kommander Generális.
