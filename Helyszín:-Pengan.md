@@ -38,13 +38,15 @@ Egy karibi hangulatú banánköztársaságra emlékeztet, ahol folyamatosan szó
 A Pengan bolygó teljhatalmú ura. A napi ügyek intézésében akkor vesz részt, amikor a kedve éppen úgy tartja. Erre kevés ideje van, mert szinte minden nap ad legalább egy koncertet valahol a bolygón. Vagy épp valamilyen tudományos kutatást folytat. A legtöbbször Royon, vagy Doktor Schmetterling alanyain. Az élete fő szenvedélye továbbra is a zene. Máig ő a bolygó legjobb énekese, és ezt kivételesen tényleg ki is érdemelte. A lakosság jelentős többsége valóban legitimnek gondolja a hatalmát, pusztán emiatt (galateánok...)
 Rendkívül jóképű férfi, gyönyörű bongyor hajjal. Hivatalos eseményeken kitüntetésekkel rogyásig teleaggatott Generalissimo egyenruhát visel. A hétköznapokban és koncerteken ízléses, fénytechnikával telerakott bőrkabátot visel, amely ízléses fényjátékot játszik.
 
+
 ### Kommander Generális
 El Presidente legjobb barátja. Harcművész, kommandós, fegyverszakértő, specialista, katonai parancsnok, legenda. A Kontakt Kombat harcművészet alapítója és nagymestere, harcművészeti rangja Kombat Kommander. A közvetlen tanítványai a Kombat Maszterek. Rendkívül hatékony rendszer, éles küzdelemben is biztosan megállná a helyét. Tuti.
 
 Hatalmas termetét nagy étvágyának köszönheti. Ennél még hatalmasabb az önbizalma és az önmaga iránt tanúsított szeretete. Testét saját maga faragta ki, tökéletesre. Senki nem mert szólni neki, hogy ez bizony elég dagadtra sikerült. Ébenfekete, lófarokba kötött hosszú hajat és körszakállat visel. Az arcát úgy sikerült kifaragnia, hogy csak egyetlen arckifejezésre képes. A társaságában mindig lehet látni alacsony, karcsú, nagymellű lányokat. Minimum hármat. Ők a személyi asszisztensei.
 
 ### Lengua Mierda kancellár
-
+El Presidente Rey legfőbb bizalmasa. A bolygó kancellárja, ami hivatalosan nagyjából az elnök személyi asszisztensének, és miniszterelnök helyettesnek megfeleltethető pozíciót takar. A gyakorlatban ő irányítja a bolygót, még ha ez magának sem ismerné be soha. Lengua Mierda az Elnökkirály legnagyobb rajongója. Imádata nem ismer határt. Örömmel átvállalja a hétköznapi teendőket az elfoglalt Államférfitől. A hízelgést, pont megfelelő mértékű seggnyalást a tökélyre fejlesztette az évszázadok során.
+A tudományosan kiszámolt lehető legátlagosabb humán férfi külsőre formázta magát, hogy még véletlenül se terelje el a figyelmet egy pillanatra sem El Presidente Rey Generalissimo Excelencia szépségének ragyogásától. Szerencsére így is sokkal vonzóbb, mint Kommander Generális.
 
 ### Doktor Schmetterling
 Renegát tudós hernyó. Genetikus és sebész. Az Elnökkirály belső körének tagja és személyes jóbarátja. Több száz éve el kellett menekülnie a Tudományos Életközösségből, távollétében kényszermetamorfózisra ítélték. Penganon zavartalanul folytathatja máshol illegális genetikai kísérleteit.
