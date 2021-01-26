@@ -2,7 +2,7 @@ A szuperüzemanyag szleng elnevezése. Hihetetlenül ritka, szivárványszínű,
 
 Már egy csepp is elég belőle, hogy nagy távolságokat sokszoros gyorsasággal megtegyenek a különleges, [élő, tudattal rendelkező hajtóművel](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) felszerelt űrhajók, amelyek képesek a megnövekedett sebességhez igazodva végezni a navigációs számításokat. Ezek a hajók jóval drágábbak az átlagosnál. 
 
-Ha valaki egy normál hajtómű meghajtására használja a különleges üzemanyagot, kockáztatja, hogy valami balul sül el: átkerülhet a tüköruniverzumba, vagy egyéb váratlan balszerencse éri.
+Ha valaki egy normál hajtómű meghajtására használja a különleges üzemanyagot, kockáztatja, hogy valami balul sül el: átkerülhet a tüköruniverzumba, vagy egyéb váratlan balszerencse érheti.
 
 A naftát lehet hamisítani. Ez egy semmire sem jó folyadék a "_pöceolaj_", de ránézésre pont olyan, mint az igazi, viszont megbetegíti évtizedekre az élő hajtóműveket. Az egyetlen ismert naftaszőkítő [Bifff](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bifff).
 
