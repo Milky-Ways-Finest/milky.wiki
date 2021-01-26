@@ -8,7 +8,7 @@ Az állomás igazgatónője: [Stekina Danmore](https://github.com/Milky-Ways-Fin
 * [Bifff](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bifff) az utolsó ismert naftaszőkítő (bővebben lásd: [Nafta](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Nafta))
 * [Grkxx27 vándorfilozófus](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus)
 
-**Árak**
+### Árak
 * Hajó napi díj dokkolás: 50 kredit
 * Hajó napi díj dokkolás, karbantartással: 200 kredit
 * VIP tagság: 500 kredit / hónap (?)
