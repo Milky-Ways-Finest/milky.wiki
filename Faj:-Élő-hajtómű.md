@@ -8,5 +8,7 @@ A hagyomány szerint a befogadó űrhajó átveszi a hajtómű nevét. Állító
 
 A fajuk valódi nevéről, származásukról, szaporodásukról(?) nem hajlandóak beszélni és eddig senkinek nem is sikerült kihúzni belőlük bármi információt erre vonatkozóan.
 
+Fontos, hogy az élő hajtóművek **nem számítógépek**, az "agyuk" sem ilyen alapú, így nincs tökéletes memóriájuk, sőt a vénségesen vén egyedeik már alig, vagy egyáltalán nem emlékeznek a régmúlt életükre. Az űrhajóval, amibe beépítésre kerülnek egy neurális interfészen keresztül kapcsolódnak. Így képesek annak számítógépéből adatokat kinyerni, vagy betáplálni, parancsokat adni, irányítani - akár bármely más élőlény.
+
 ### Ismert élő hajtóművek
 [Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md)
