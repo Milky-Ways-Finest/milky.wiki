@@ -12,3 +12,4 @@ Fontos, hogy az élő hajtóművek **nem számítógépek**, az "agyuk" sem ilye
 
 ### Ismert élő hajtóművek
 [Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md)
+[El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo)
