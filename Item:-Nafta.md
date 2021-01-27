@@ -4,6 +4,8 @@ Már egy csepp is elég belőle, hogy nagy távolságokat sokszoros gyorsaságga
 
 Ha valaki egy normál hajtómű meghajtására használja a különleges üzemanyagot, kockáztatja, hogy valami balul sül el: átkerülhet a tüköruniverzumba, vagy egyéb váratlan balszerencse érheti.
 
+A nafta drogként hat az élő hajtóművekre, testi gyönyört élnek át a hatására. A többségük számára egyáltalán nem addiktív, de örömmel veszik, ha használhatják. Viszont van egy kisebbség, amely súlyosan függővé tud válni tőle. Ezeknek az embereknek az egyetlen életcélja a szer használata. Egy idő után eljutnak arra a szinte, hogy már nem is utaznak, csak álló helyzetben égetik a naftát. Ez súlyos testi és szellemi leépüléshez vezet.
+
 A naftát lehet hamisítani. Ez egy semmire sem jó folyadék a "_pöceolaj_", de ránézésre pont olyan, mint az igazi, viszont megbetegíti évtizedekre az élő hajtóműveket. Az egyetlen ismert naftaszőkítő [Bifff](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bifff).
 
 Hivatalos jelölése: _**GK 77+ Enchanced Fuel Concentrate**_
