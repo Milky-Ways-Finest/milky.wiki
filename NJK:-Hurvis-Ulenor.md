@@ -2,4 +2,4 @@
 
 Jó modorú, elegáns, 4 részes öltönyt hord, nyakszalaggal.
 
-A parti megkímélte, ezért Ulfur birodalmának első új hajója lett.
+A parti megkímélte, hűséget esküdött, ő lett Elior Klosto hajójának új vezetője. Ez Ulfur birodalmának első új hajója lett.
