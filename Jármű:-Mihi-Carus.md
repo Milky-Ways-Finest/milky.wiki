@@ -1,1 +1,1 @@
-Elior Klosto syle maffiózó űrhajója.
+[Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto) syle maffiózó űrhajója.
