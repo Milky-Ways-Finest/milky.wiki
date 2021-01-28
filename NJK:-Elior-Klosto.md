@@ -2,6 +2,7 @@
 
 Syle fajú maffiózó.
 Kelin majdnem apósa, Kelin esküvői szökése után adósává tette annak apját. Műkincseket is gyűjt.
+Űrhajója a Mihi Carus.
 
 ### Események
 A [FŰRÉSZ Únió](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) Expójára elküldte Kelin apját, hogy szerezze meg a [Szépség Vége 3](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Sz%C3%A9ps%C3%A9g-V%C3%A9ge-2-%C3%A9s-3) műalkotást. Az Expón amúgy ő is részt vett, találkozott is a partival.
