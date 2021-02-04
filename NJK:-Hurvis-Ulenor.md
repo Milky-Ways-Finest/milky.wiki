@@ -2,5 +2,5 @@
 
 Jó modorú, elegáns, 4 részes öltönyt hord, nyakszalaggal. Mély, bársonyos hangja van.
 
-A parti megkímélte, hűséget esküdött, ő lett Elior Klosto hajójának ideiglenes vezetője. A Mihi Carus Ulfur birodalmának első új hajója lett.
-Végül ő lesz az uradalom új kormányzója.
+A parti megkímélte, hűséget esküdött, ő lett Elior Klosto uradalmának új kormányzója.
+A Mihi Carus Ulfur birodalmának első új hajója lett.
