@@ -55,7 +55,7 @@ Gazdasági erő szerint (termelés, kereskedelem)
 12. Trapézium
 
 Tudományos fejlettség alapján
-1. Lovagrend
+1. Lovagrend (Level-1 titok)
 2. Tudományos Életközösség
 3. Konzorcium
 4. Technoid Föderáció
