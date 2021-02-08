@@ -56,7 +56,7 @@ További fejfájást okoz a titokban megépített pensai kolónia, amelyet nemr�
 * **Shin-Leiko**: ókori, notórius, nőnemű nemes arisztokrata. 12 férjet fogyasztott el, volt akit szó szerint... Az egyikük 10.000 apró vágás után szenvedett ki. Az ősi papírusz ábrázolásokon megrendítő kegyetlenkedéseit örökítették meg.
 
 ### Események
-A parti üldözőbe vette [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto), a syle maffiózó hajóját, hogy végezzenek vele és megszerezzék műkincseit. A rajtaütés a Syle naprendszerbe érve történt meg.
+A parti üldözőbe vette [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto), a syle maffiózó hajóját, hogy végezzenek vele és megszerezzék műkincseit. A rajtaütés a Syle naprendszerbe érve történt meg. Klostót a Pensára száműzték, Pueren levő palazzóját elfoglalták.
 
 ### Kapcsolódó kalandok
 [Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/missions/issues/4)
