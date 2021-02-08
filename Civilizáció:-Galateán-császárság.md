@@ -15,6 +15,8 @@ Idejének nagy részében úton van, járja a Császárságot. Mindenhol bulizik
 
 A személyisége mintha a többi galateán prototípusa lenne. Hedonista, mindig vidámságot árasztó, optimista, szépségimádó. Szétvetik a kreatív energiák, állandóan kedveskedni akar másoknak. A Császárság legnagyobb táncosa. Azonban ha megtámadják a népét, nem fél személyesen is belevetni magát a küzdelembe, ahol vicces egysorosok kíséretében zúzza szét ellenségeit. Erre ritkán kerül sor, csak néha van egy-egy határvillongás többnyire a nagy civilizációkon kívülről érkező teljesen őrült hadurakkal. Az egész Orion-köd megtanulta már, hogy a galateánokkal szemben a totális háborún kívül mással nem érdemes próbálkozni.
 
+Invictus még soha nem hagyta el birodalmát. Ennek okát soha nem árulta el senkinek, rajta kívül csak néhány nagy tudású titkos mágikus rend sejti. A Galateán Császárság mágikusan igen aktív terület, amelyet keresztül-kasul szőnek az erővonalak. Az erejét ezekből meríti, és drasztikusan legyengülne, ha elhagyná a területet. Ezért is tart a császárság határa addig ameddig tart.
+
 
 ### Genius Perfectum, a társ-császár (posztumusz)
 Hivatalosan létezik a társ-császár cím is. Azonban ezt posztumusz adományozta Invictus a valaha élt legnagyobb hatású, legjelentősebb, legzseniálisabb művésznek, Genius Perfectumnak.
