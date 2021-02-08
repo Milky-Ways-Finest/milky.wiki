@@ -1,0 +1,35 @@
+## Világ-titkok és szintjeik
+
+Az egyes világleírás szócikkekben bevezetjük a _"Level-1 Secret"_ és _"Level-2 Secret"_ fogalmakat. A szócikkek legvégén, külön bekezdésekben térgyaljuk őket, hogy jól elkülöníthetőek legyenek a "közös tudástól".
+
+**Level-1**: amit az átlag szektorlakó nem tud, de közepesen nehéz nyomozással kiderülhet (Pl: a naftatermelő csillagállomás testetlen lényei valójában értelmesek és akaratuk ellenére dolgoznak).
+
+**Level-2**: ami világot meghatározó titok (pl. az Élő hajtóművek eredete, Invictus születésének körülményei, A "9-ek" drágakövek eredete)
+
+
+
+## Civilizációk adatlapja
+Minden civilizációnak kell egy adatlap, amiben az alábbi - részben számszerűsített, részben rövid szöveges - leírást kell megadni róla.
+1. Katonai erő (1-10): nem létszám függő, inkább az "érdekérvényesítő erő"
+2. Gazdasági erő (1-10): termelés, befolyás együtt
+3. Uralt naprendszerek száma (esetleg értelmes élettel rendelkező bolygók számát is)
+4. Értelmes lények száma
+5. Faji összetétel: full vegyes; vegyes de van(nak) domináns faj(ok), 1 faj uralja a többi max szolga
+6. Ellenséges civilizációk (aktuális állapot)
+7. Szövetséges civilizációk (aktuális állapot)
+8. Igazgatási modell, jogok
+
+
+## Civilizációk közti viszony
+Kell két keresztrácsos táblázat a civilizációk közötti viszony leírására.
+1. Hadi:
+- szövetséges
+- semleges
+- hidegháborús
+- nyíltan ellenséges
+- háborús
+2. Kereskedelmi:
+- teljes szabad
+- szabad, de vámszabályozott
+- korlátozott
+- tiltott
