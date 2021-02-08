@@ -24,3 +24,10 @@ A tudós hernyók szeretik a szépet, a művészeteket. Úgy tartják (és kutat
 Az épületeik extravagánsak, szeretik a határokat feszegetni formatervezésben, szimbolika és anyaghasználatban. Divatja van az olyan hatalmas középületeknek, amelyek egy-egy hőseposzt mesélnek el (sorról-sorra!) különféle szimbólumok segítségével.
 
 A legsúlyosabb büntetés, amit ismer a civilizáció, a kényszermetamorfózis. A legkegyetlenebb bűnözőkre és a tiltott emberkísérleteket végzőkre róják ki. Ezt egy olyan szerrel érik el, amit beadva azonnal elveszítik a tudatukat, és elkezdődik a bebábozódás. Teljesen fájdalommentes. Ugyanezt a szert használják hagyományosan öngyilkosságra és eutanáziára is.
+
+A hernyók kíváncsi és segítő szándékú nép, így sok fejlődő, vagy gondokkal küzdő civilizációban megfordulnak egyedeik, ahol technológiájuk, vagy gazdasági, de erkölcsi, morális, társadalomelméleti tanácsokkal is ellátnak más népeket.
+
+Működésük egyfajta "védőangyali" szerep, céljuk az erőszakmentes együttélés körülményeinek segítése, de mélyebben ritkán avatkoznak be, inkább csak egy pozitív "katalizátori" szerepet játszanak.
+
+**Vita Nova**: tudós hernyók által szektor szerte működtetett, igen elterjedt oktatási segélyszervezet, köziskola - sok-sok intézménnyel. Főleg a helyi szegényebb, vagy elmaradottabb népcsoportokat segítik általános képzésekkel. Ezekben a köziskolákban nem csak tudást, de empatikus képességeket, humánus gondolkodást is oktatnak, bárki tanulhat, aki elfogad pár egyszerű szabályt.
+Szimbólumát mindenhol azonnal felismerik: _**((TODO))**_.
