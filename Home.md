@@ -42,7 +42,7 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 7. [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium)
 8. [Lovagrend](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Lovagrend)
 9. [Technoid föderáció](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Technoid-f%C3%B6der%C3%A1ci%C3%B3)
-10. [Torfok](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Torfok)
+10. [Torf Kaganátus](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Torf-Kagan%C3%A1tus)
 11. [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium)
 12. [Tudományos Életközösség (Tudós hernyók)](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k))
 
