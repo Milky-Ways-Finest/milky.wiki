@@ -1,12 +1,10 @@
-Torf Kaganátus
+A Kaganátust egy uralkodó faj dominálja, a Torf, amely egy hódító fasiszta nép. Hüllőszerű humanoidok, de termetre magasabbak és erősebbek - egy tipikus torf 150-200 kg körül mozog.
 
-Hódító fasiszta nép. Hüllőszerű humanoidok, de termetre magasabbak és erősebbek. Egy tipikus torf 150-200 kg körül mozog. 
+Szolgafajokat tartanak, mint a nekkek, amelyek tenyésztett, satnya, humanoid, rusnya lények szerzetesi csuklyában.
 
-Szolgafajokat tartanak, mint amilyenek a nekkek. A nekkek tenyésztett, satnya, humanoid, rusnya lények szerzetesi csuklyában.
+A torfok családcentrikusak, nemzetségeik vannak, de nem egységes faj. Nincs egységkormány, minden nemzetség önálló, államnak megfelelő szervezet. 
 
-Családcentrikusak, nemzetségeik vannak. Nem egységes faj, nincs egységkormány, minden nemzetség önálló, államnak megfelelő szervezet. 
-
-A Torf Központi Bizottság az egyedüli ernyőszervezet, de korlátozott a hatalma. Külpolitikában, stb. van szerepük, haderejük is van, elit torf kommandósok.
+A Torf Központi Bizottság az egyedüli ernyőszervezet, de korlátozott a hatalommal - főleg külpolitikában van szerepe, de saját haderővel is rendelkezik elit torf kommandósok formájában.
 
 ### Államszervezet
 A Torf Kaganátus több Kaganátusból áll össze. A Kaganátusok nagyon kiterjedt nemzetségek. Kétféle Kaganátus létezik. A központi és a határvidéki. A központiaknak vannak stabilan kiépült országaik, az ő Kagánjaik a Torf Központi Bizottság tagjai. Az ő hadseregeik adják részben a közös haderőt, de nagyobbrészt a határvidékiekkel kötnek ideiglenes szövetségeket erőforrásokért cserébe. Nagyon nagy kulturális tabu egy központi kaganátust megtámadnia egy másik kaganátusnak! Persze politikai intrikák, orgyilkosságok előfordulnak szép számmal. Ennek a tabunak köszönheti a Torf civilizáció a fennmaradását! Azonban emiatt kényszerülnek állandó hódításra is. Ugyanis a határvidék kagánjai a hadurak, még ki nem épült országgal. Területeket kell hódítaniuk. Akár egymástól, akár más civilizációktól. Ezt a területet meg kell tartaniuk, és ki kell építeniük rajta egy stabil országot. Ha elérték a kellő méretet és gazdasági stabilitást, valamint megfelelnek még jó pár tradicionális és szakrális feltételnek, akkor a Központi Bizottság felveszi a kaganátust a központiak közé. Onnantól kezdve érinthetetlennek minősülnek a többi hadúr számára. Ez egy sok-sok generáción át tartó folyamat.
