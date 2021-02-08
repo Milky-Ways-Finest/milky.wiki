@@ -1,4 +1,55 @@
-Uralt naprendszerek alapján
+Uralt naprendszerek mennyisége alapján
 1. x
+2. x
+3. x
+4. x
+5. x
+6. x
+7. x
+8. x
+9. x
+10. x
+11. x
+12. x
+
+Uralt lakott/bányászott naprendszerek mennyisége alapján
 1. x
+2. x
+3. x
+4. x
+5. x
+6. x
+7. x
+8. x
+9. x
+10. x
+11. x
+12. x
+
+Hadi érdékérvényesítő erő szerint
 1. x
+2. x
+3. x
+4. x
+5. x
+6. x
+7. x
+8. x
+9. x
+10. x
+11. x
+12. x
+
+Gazdasági erő szerint (termelés, kereskedelem)
+1. x
+2. x
+3. x
+4. x
+5. x
+6. x
+7. x
+8. x
+9. x
+10. x
+11. x
+12. x
