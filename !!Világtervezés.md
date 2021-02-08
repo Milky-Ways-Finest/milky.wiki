@@ -33,4 +33,3 @@ Kell két keresztrácsos táblázat a civilizációk közötti viszony leírás�
 - szabad, de vámszabályozott
 - korlátozott
 - tiltott
-
