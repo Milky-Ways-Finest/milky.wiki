@@ -25,7 +25,7 @@ Vezető szerepet csakis a matriarchák tölthetnek be az élet minden területé
 
 Már nagyon régóta nem végeznek a torfok alantas munkákat, arra csakis szolgafajokat alkalmaznak. A torfok számát többszörösen meghaladja a szolgafajok egyedeinek a száma. Minden egyes férfi számára legalább két csicskát köteles biztosítania az anyjának. Ez szokta behatárolni a család kulturálisan elfogadott méretét is. Persze vannak kivételek, de nagyon nagy szégyen az "elhanyagolt" fiú!
 
-A torf civilizáció mélyen megveti a más civilizációban élő torf fajúakat. Árulóknak hívják őket, még a hivatalos megnevezésük is ez. Legjobban a Fűrész Únióban élőket utálják. Egyedül élő férfiak!!! Akik akár még takarításra is vetemednek!!! Undorító! Ezeknek a más állampolgárságú torfoknak illik nagyon messzire elkerülnie a kaganátushoz tartozó fajtársaikat, ha nem akarnak balhét. Vagy átvágott torkot. 
+A torf civilizáció mélyen megveti a más civilizációban élő torf fajúakat. Árulóknak hívják őket, még a hivatalos megnevezésük is ez. Legjobban a [FŰRÉSZ Unióban](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) élőket utálják. Egyedül élő férfiak!!! Akik akár még takarításra is vetemednek!!! Undorító! Ezeknek a más állampolgárságú torfoknak illik nagyon messzire elkerülnie a kaganátushoz tartozó fajtársaikat, ha nem akarnak balhét. Vagy átvágott torkot. 
 
 
 ### Bolygók, helyszínek
