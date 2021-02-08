@@ -1,5 +1,5 @@
 Uralt naprendszerek mennyisége alapján
-1. x
+1. Trapézium
 2. x
 3. x
 4. x
@@ -24,7 +24,7 @@ Uralt lakott/bányászott naprendszerek mennyisége alapján
 9. x
 10. x
 11. x
-12. x
+12. Trapézium
 
 Hadi érdékérvényesítő erő szerint
 1. x
@@ -38,10 +38,10 @@ Hadi érdékérvényesítő erő szerint
 9. x
 10. x
 11. x
-12. x
+12. Trapézium
 
 Gazdasági erő szerint (termelés, kereskedelem)
-1. x
+1. Fűrész Unió
 2. x
 3. x
 4. x
@@ -52,4 +52,4 @@ Gazdasági erő szerint (termelés, kereskedelem)
 9. x
 10. x
 11. x
-12. x
+12. Trapézium
