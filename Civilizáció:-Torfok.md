@@ -1,3 +1,5 @@
+Torf Kaganátus
+
 Hódító fasiszta nép. Hüllőszerű humanoidok, de termetre magasabbak és erősebbek. Egy tipikus torf 150-200 kg körül mozog. 
 
 Szolgafajokat tartanak, mint amilyenek a nekkek. A nekkek tenyésztett, satnya, humanoid, rusnya lények szerzetesi csuklyában.
@@ -7,7 +9,16 @@ Családcentrikusak, nemzetségeik vannak. Nem egységes faj, nincs egységkormá
 A Torf Központi Bizottság az egyedüli ernyőszervezet, de korlátozott a hatalma. Külpolitikában, stb. van szerepük, haderejük is van, elit torf kommandósok.
 
 ### Kultúra
-A torf kultúra matriarchális, biológiai okokból. 
+A torf kultúra euszociális, erősen matriarchális, biológiai okokból. A nők szigorú társadalmi hierarchiába rendeződnek, a férfiak az ő tartozékaik. Minden család egyfajta boly, aminek van egy "királynője" (nem így nevezik, csak simán Anyának). Nincs semmiféle bolytudatuk, a fiúk gyakran verekednek össze. A nők olyan feromonokat bocsátanak ki, ami a férfiakat engedelmességre készteti. Nem azonnal ható módon, nem varázsütésre, hanem az együttélés során. Emiatt igen erős az anya-fia viszony. A társadalom alapegysége nem az individuum, hanem a család. Azaz valójában a nők az állampolgárok. Viszont a fiúknak is van szava az anyák döntéseiben, legalábbis tanácsadói szinten. 
+Az egész torf család együtt él egy otthonban. Amint egy nő saját lábra tud állni, elköltözik, és elkezd tojásokat rakni. Azonban a férfiak nem mind ugyanazt a fogtalálkozást űzik, mint az anyjuk, még ha ez gyakran elő is fordul. Könnyedén lehet, hogy a családfő kereskedő, az egyik fiú tudós, a másik mérnök, a harmadik rendfenntartó. Ez alól a katonacsaládok a kivételek.
+
+A torfok nem ismerik a házasság vagy szexualitás fogalmát. A szaporodásuk aszexuális. A nők rengeteg tojást raknak, és a megtermékenyítetlen tojásokból mindig férfiak kelnek ki. A torfok más fajokhoz képest sok recesszív génnel rendelkeznek, és minden egyes tojásban mások aktiválódnak. Emiatt a fivérek között nagyon nagy külsőségbeli különbségek is lehetnek. Egy különösen "jól sikerült" fiúutód rendkívül értékes "árucikk", a politikai játszmák alapkellékei. Lány utód csakis akkor születik, ha egy férfi megtermékenyíti a frissen lerakott tojást. Erre csakis akkor képes, ha a nő kibocsájt egy bizonyos feromont, addig nem termel örökítő anyagot. Tehát tulajdonképpen két matriarcha szaporodik egymással, az egyikük férfi "klónja" segítségével.
+
+Vezető szerepet csakis a matriarchák tölthetnek be az élet minden területén. Hadúr, vagyis Kagán, is csak nő lehet. Ezt a szerepet többnyire dinasztikusan öröklik. Ezek a dinasztiák felelnek meg más kultúrákban a nemesi házaknak. A hadseregek felosztása is családi alapon történik, ragjaik a nőknek vannak. A legalacsonyabb rang az osztagvezető. Egy osztag egy család. Az elit torf kommandósok is elitkatona családokból állnak.
+
+Már nagyon régóta nem végeznek a torfok alantas munkákat, arra csakis szolgafajokat alkalmaznak. A torfok számát többszörösen meghaladja a szolgafajok egyedeinek a száma. Minden egyes férfi számára legalább két csicskát köteles biztosítania az anyjának. Ez szokta behatárolni a család kulturálisan elfogadott méretét is. Persze vannak kivételek, de nagyon nagy szégyen az "elhanyagolt" fiú!
+
+A torf civilizáció mélyen megveti a más civilizációban élő torf fajúakat. Árulóknak hívják őket, még a hivatalos megnevezésük is ez. Legjobban a Fűrész Únióban élőket utálják. Egyedül élő férfiak!!! Akik akár még takarításra is vetemednek!!! Undorító! Ezeknek a más állampolgárságú torfoknak illik nagyon messzire elkerülnie a kaganátushoz tartozó fajtársaikat, ha nem akarnak balhét. Vagy átvágott torkot. 
 
 
 ### Bolygók, helyszínek
