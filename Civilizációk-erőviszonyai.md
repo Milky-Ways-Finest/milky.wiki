@@ -26,18 +26,18 @@ Uralt lakott/bányászott naprendszerek mennyisége alapján
 11. x
 12. Trapézium
 
-Hadi érdékérvényesítő erő szerint
+Hadi érdekérvényesítő erő szerint
 1. Lovagrend
-2. x
-3. x
-4. x
-5. x
-6. x
-7. x
-8. x
-9. x
-10. x
-11. x
+2. Galateán Császárság (Humán Birodalommal való szoros szövetsége nagyon megerősíti)
+3. Humán Birodalom (Galateán Császársággal való szoros szövetsége nagyon megerősíti)
+4. Konzorcium
+5. Technoid Föderáció
+6. Fűrész Unió
+7. Torf Kaganátus
+8. Karaván
+9. Hydro szövetség
+10. Tudományos Életközösség
+11. Agra Verdant (kell neki erős szövetséges)
 12. Trapézium
 
 Gazdasági erő szerint (termelés, kereskedelem)
