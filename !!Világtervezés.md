@@ -13,12 +13,11 @@ Minden civilizációnak kell egy adatlap, amiben az alábbi - részben számszer
 1. Katonai erő (1-10): nem létszám függő, inkább az "érdekérvényesítő erő"
 2. Gazdasági erő (1-10): termelés, befolyás együtt
 3. Uralt naprendszerek száma (esetleg értelmes élettel rendelkező bolygók számát is)
-4. Kiterjedés (ez a civilizáció fizikai "nagysága", használhatnánk esetleg a "köb-[CsE](https://hu.wikipedia.org/wiki/Csillag%C3%A1szati_egys%C3%A9g)" értéket (köb-Csillagászati egység)??). Ez azért lenne jó, hogy össze tudjuk mérni az egyes civilizációk által uralt űr méretét.
-5. Értelmes lények száma
-6. Faji összetétel: full vegyes; vegyes de van(nak) domináns faj(ok), 1 faj uralja a többi max szolga
-7. Ellenséges civilizációk (aktuális állapot)
-8. Szövetséges civilizációk (aktuális állapot)
-9. Igazgatási modell, jogok
+4. Értelmes lények száma
+5. Faji összetétel: full vegyes; vegyes de van(nak) domináns faj(ok), 1 faj uralja a többi max szolga
+6. Ellenséges civilizációk (aktuális állapot)
+7. Szövetséges civilizációk (aktuális állapot)
+8. Igazgatási modell, jogok
 
 
 ## Civilizációk közti viszony
