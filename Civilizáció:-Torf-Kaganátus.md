@@ -26,8 +26,12 @@ Már nagyon régóta nem végeznek a torfok alantas munkákat, arra csakis szolg
 A torf civilizáció mélyen megveti a más civilizációban élő torf fajúakat. Árulóknak hívják őket, még a hivatalos megnevezésük is ez. Legjobban a [FŰRÉSZ Unióban](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) élőket utálják. Egyedül élő férfiak!!! Akik akár még takarításra is vetemednek!!! Undorító! Ezeknek a más állampolgárságú torfoknak illik nagyon messzire elkerülnie a kaganátushoz tartozó fajtársaikat, ha nem akarnak balhét. Vagy átvágott torkot.
 
 A torfok vallása más népeknek inkább etikai kódexnek tűnhet. A hitük szerint a halál után újjászületnek. A kellően szabályszerű életet élő férfiak akár nőként is. A nők számára a továbblépés a sárkányként való újjászületés. Ezek a kínaiak sárkányképéhez hasonlatos mitológiai lények. Hozzájuk imádkoznak a nők. A férfiaknak ez tilos, az ő szakrális gyakorlatuk az anyjuk felé tanúsított engedelmesség. A torfok istene az Aranytollú Ősanya. A bolygók a tojásai. A napok pedig a tollai, amiket azért hullajtott, hogy meleget és fényt adjanak a tojásainak. Emiatt nagy szerencsének tekintik, ha egy torf tollakkal születik. Úgy tartják, az nagy dolgokra hivatott. Az Aranytollú Ősanyához csak a Kagánok intézhetnek imát, csak ők áldozhatnak, mutathatnak be rítusokat neki. De ez a kötelességük is. Emiatt a Kagán egyben nagyon fontos vallási szerep is.
+
 A torfok rendkívül terjedelmes szent könyvét Amoxtli Kagán írta még a civilizáció hajnalán. A címe Coyolxauhqui. Ebben szigorúan meghatározza a helyes viselkedést, társadalmi berendezkedést, alá-fölé rendeltségi viszonyokat, de még a nyelvet is. Nyelvtani és kiejtési szabályokkal együtt. Pontosan leírja a rítusokat, a helyes párbajozás és vérontás menetét. Más népekről is ír. Leginkább elmagyarázza, miért nem bűn a megölésük. Amoxtli minden egyes szabályához rendkívül alapos magyarázatokat írt, így szinte lehetetlen többféleképpen értelmezni. Nagyon-nagyon ritkán így is előfordultak szekták, de az ilyen csoportok kiirtásának menetét is pontosan leírja a szent könyv. Emiatt a szektáknak muszáj úgy gondolkodniuk, hogy nekik kell kiirtani a többséget, hiszen "meg van írva!" Így automatikusan terroristákká válnak.
+
 A torfok legszentebb ereklyéi Amoxtli tollai, amit saját magából tépett ki, és azzal írta meg a Coyolxauhqui-t. Ezeket gondosan őrzik a Torf Kaganátus legnagyobb templomaiban. A torf templomok valójában Amoxtli számára épített emlékhelyek.
+
+A torf nyelv teljesen egységes az egész civilizációban és Amoxtli kora óta szinte változatlan. Erről a Coyolxauhqui gondoskodik. A legkisebb kiejtés- vagy hangsúlyozásbeli eltérés, nem megfelelő szóhasználat, vagy bárminemű rövidítés is súlyos büntetést von maga után. Az új kifejezések alkotására szigorú szabályokat dolgozott ki a Nyelvi Tanács és a szükséges új szavakat a Központi Bizottság hagyja jóvá. Ezek általában tudományokhoz vagy más népekhez kapcsolódnak. Emiatt az "áruló" torfokat azonnal kiszúrják az "igaziak", ha az öltözködés önmagában nem lenne elég. Vagy az a tény, hogy szinte egy generáció alatt elhagyják a saját nyelvüket az emigránsok, pusztán a torf nyelv sajátosságai miatt is. Nagyon kevesek tudják a torfot második nyelvként elsajátítani még a fajtársak is. A 12 tónust begyakorolni nyelvi környezetet igényel, arra viszont nemigen van lehetőség.
 
 
 
@@ -45,4 +49,4 @@ Minden más fajt és civilizációt lenéznek és megvetnek, azonban igazán csa
 
 ## Nevek
 
-Gyakori hangzók a nevekben: x, z. Inspiráció: azték istenek.
+Gyakori hangzók a nevekben: x, z. Ihletés: azték istenek.
