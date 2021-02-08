@@ -5,7 +5,7 @@ Diszfunkcionális Unió, hivatalos nevén FŰRÉSZ Unió.
 * **Sz**övetségek
 * **U**niója
 
-Megszámlálhatatlan számú faj nehézkes, lomhán működő szuper PC uniója.
+Megszámlálhatatlan számú faj nehézkes, lomhán működő szuper PC uniója. A bürokrácia szintje olyan magas, hogy emiatt (mellékhatásként) rendkívül alacsony a korrupció.
 
 [Pénzneme](https://github.com/Milky-Ways-Finest/missions/wiki/P%C3%A9nznemek) a FŰRÉSZÓ.
 
