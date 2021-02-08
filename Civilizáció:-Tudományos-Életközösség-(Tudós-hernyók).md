@@ -26,7 +26,7 @@ Az épületeik extravagánsak, szeretik a határokat feszegetni formatervezésbe
 A legsúlyosabb büntetés, amit ismer a civilizáció, a kényszermetamorfózis. A legkegyetlenebb bűnözőkre és a tiltott emberkísérleteket végzőkre róják ki. Ezt egy olyan szerrel érik el, amit beadva azonnal elveszítik a tudatukat, és elkezdődik a bebábozódás. Teljesen fájdalommentes. Ugyanezt a szert használják hagyományosan öngyilkosságra és eutanáziára is.
 
 ### Kapcsolat más népekkel
-A hernyók kíváncsi és segítő szándékú nép, így sok fejlődő, vagy gondokkal küzdő civilizációban megfordulnak egyedeik, ahol technológiájuk, vagy gazdasági, de erkölcsi, morális, társadalomelméleti tanácsokkal is ellátnak más népeket.
+A hernyók kíváncsi és segítő szándékú nép, így sok fejlődő, vagy gondokkal küzdő civilizációban megfordulnak egyedeik, ahol technológiájukkal segítenek, de sokszor gazdasági, erkölcsi, morális, társadalomelméleti tanácsokkal is ellátják a rászorulókat. Sokszor persze nem hallgatnak rájuk, amennyiben "menthetetlennek" ítélik a szituációt (például egy diktátor tanácsadónak akarja őket) akkor továbbállnak.
 
 Működésük egyfajta "védőangyali" szerep, céljuk az erőszakmentes együttélés körülményeinek segítése, de mélyebben ritkán avatkoznak be, inkább csak egy pozitív "katalizátori" szerepet játszanak.
 
