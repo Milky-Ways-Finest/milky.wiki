@@ -12,19 +12,19 @@ Uralt naprendszerek mennyisége alapján
 11. x
 12. x
 
-Uralt lakott/bányászott naprendszerek mennyisége alapján
-1. x
-2. x
-3. x
-4. x
-5. x
-6. x
-7. x
-8. x
-9. x
-10. x
-11. x
-12. Trapézium
+Uralt lakott/bányászott/hasznosított bolygók mennyisége alapján
+1. Fűrész Unió
+2. Humán Birodalom
+3. Konzorcium
+4. Technoid Föderáció
+5. Torf Kaganátus
+6. Galateán Császárság
+7. Hydro szövetség
+8. Tudományos Életközösség
+9. Agra Verdant
+10. Trapézium
+11. Karaván
+12. Lovagrend
 
 Hadi érdekérvényesítő erő szerint
 1. Lovagrend
