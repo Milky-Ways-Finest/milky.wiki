@@ -45,4 +45,4 @@ Minden más fajt és civilizációt lenéznek és megvetnek, azonban igazán csa
 
 ## Nevek
 
-Gyakori hangzók a nevekben: x, z. Ihletés: azték istenek.
+Gyakori hangzók a nevekben: x, z. Inspiráció: azték istenek.
