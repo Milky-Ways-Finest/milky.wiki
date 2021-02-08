@@ -58,12 +58,12 @@ Tudományos fejlettség alapján
 1. Lovagrend
 2. Tudományos Életközösség
 3. Konzorcium
-4. Fűrész Unió
-5. x
-6. x
-7. x
-8. x
-9. x
-10. x
+4. Technoid Föderáció
+5. Fűrész Unió
+6. Humán Birodalom
+7. Galateán Császárság (Humán Birodalommal egy szinten)
+8. Hydro szövetség
+9. Torf Kaganátus
+10. Karaván
 11. Trapézium
 12. Agra Verdant
