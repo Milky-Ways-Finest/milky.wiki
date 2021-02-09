@@ -18,4 +18,4 @@ Humán Birodalom: galateán mintára a Birodalomban is megjelentek az élő kert
 
 Level-2 titok, hogy a körülmények megfelelő együttállása esetén, ha egy bolygó mágikusan erősen aktív, és jelentős az Agra Verdant jelenlét is, akkor mágikus mutációk keletkezhetnek. Így jött létre például a gnómok alfaja. Erre a Galateán Császárság organikusai és a Tudományos Életközösség hernyói között  is van példa.
 
-Karaván:
+Karaván: gyümölcs- és zöldségtermő fák és bokrok képében jelen van a Karaván hajóin is. Ez egy gyümölcsöző együttműködés (dudu-dzsű). Külön személyzetet nem igénylő élelmiszerforrás, amiért cserébe ott szórja szét a magvait szektor szerte, ahol csak tudja. Ennek köszönhetően van jelen az Agra Verdant a szektor legeldugottabb pontjain is.
