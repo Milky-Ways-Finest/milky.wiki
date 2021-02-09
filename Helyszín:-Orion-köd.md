@@ -10,7 +10,7 @@ Az anyag jelenléte nem jelenti azt, hogy érzékelhetően nagyobb a hőmérsék
 
 * [Cirrus VII - A lebegő város](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Cirrus-VII---A-lebeg%C5%91-v%C3%A1ros)
 * Tarsus I
-* [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Szektor:-Trapezium) (civilizáció és térség is egyben)
+* [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) (civilizáció és térség is egyben)
 
 ### Civilizációk
 
