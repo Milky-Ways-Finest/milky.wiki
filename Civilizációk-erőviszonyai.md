@@ -2,8 +2,8 @@ Uralt naprendszerek mennyisége alapján
 1. Trapézium
 2. Humán Birodalom
 3. Fűrész Unió
-4. Torf Kaganátus
-5. Galateán Császárság 
+4. Galateán Császárság
+5. Torf Kaganátus
 6. Technoid Föderáció
 7. Tudományos Életközösség
 8. Hydro szövetség
