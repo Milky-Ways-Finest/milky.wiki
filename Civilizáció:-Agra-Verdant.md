@@ -5,3 +5,17 @@ Alapvetően békések, hangképzésre nem képesek, agyhullámokkal, vagy jelek 
 Már több bolygóra is szétterjedt az Agra Verdant diaszpóra. Más fajok segítségével magvakat küldenek planétákra.
 
 A tudós hernyó faj jelentős részben hozzájárul az Agra Verdant virágzásához. Sok tudós "kertészkedik" Agra Verdant bolygókon.
+
+### Szövetségesek, ellenségek
+
+Tudományos Életközösség: a legszorosabb szövetségesük.
+
+Galateán Császárság: Invictus komplett lakatlan bolygókat adott át benépesítésre az Agra Verdantnak a Császárság véletlenszerű pontjain. Ezek korlátlan idejű bérlemények, és korlátlanul burjánzhat rajtuk. Cserébe a lakott bolygókon is jelentős számban jelen kell lennie, és az a feladata, hogy "szép legyen". Így keletkeztek a Galateán "Élő Kertek", amelyek szektor szerte híresek. Sok galateán bolygó felszínének 99%-át valójában az Agra Verdant uralja, de a galateán esztétikumnak megfelelő kertek és parkok formájában. Tényleg gyönyörűek, a kőembereknek csak a zenében van kétes ízlése.
+
+Level-2 titok, hogy a teljesen átadott bolygók az erővonalak gondosan kiválasztott pontjain vannak. Az Agra Verdant megerősíti őket, ezáltal pedig magát Invictust is.
+
+Humán Birodalom: galateán mintára a Birodalomban is megjelentek az élő kertek. Ezért cserébe szintén kapott az Agra Verdant lakatlan bolygókat. A legnagyobb együttműködés azonban a terraformálás terén zajlik a két civilizáció között. Rájöttek ugyanis a humánok, hogy ezeknek a folyamatoknak a hosszát a töredékére csökkenti az intelligens növények jelenléte. Ezért cserébe azt a jogot kapja az Agra Verdant, hogy az adott bolygó növényzetének 10-90%-át ő adja, megegyezés szerint. Összességében 50%-ot kap.
+
+Level-2 titok, hogy a körülmények megfelelő együttállása esetén, ha egy bolygó mágikusan erősen aktív, és jelentős az Agra Verdant jelenlét is, akkor mágikus mutációk keletkezhetnek. Így jött létre például a gnómok alfaja. Erre a Galateán Császárság organikusai és a Tudományos Életközösség hernyói között  is van példa.
+
+Karaván:
