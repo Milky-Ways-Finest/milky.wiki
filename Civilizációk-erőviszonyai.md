@@ -1,30 +1,37 @@
-Uralt naprendszerek mennyisége alapján
-1. Trapézium
-2. Humán Birodalom
-3. Fűrész Unió
-4. Galateán Császárság (a Humán Birodalom egyharmada, Level-2 titok, hogy a mágikus erővonalak által körülhatárolt terület, emiatt nagy az uralt lakatlan területek aránya) 
-5. Torf Kaganátus
-6. Technoid Föderáció
-7. Tudományos Életközösség
-8. Hydro szövetség
-9. Agra Verdant
-10. Konzorcium
-11. Lovagrend
-12. Karaván
+### Uralt naprendszerek mennyisége alapján
 
-Uralt lakott/bányászott/hasznosított bolygók mennyisége alapján
-1. Fűrész Unió
-2. Humán Birodalom
-3. Konzorcium
-4. Technoid Föderáció
-5. Torf Kaganátus
-6. Galateán Császárság
-7. Hydro szövetség
-8. Tudományos Életközösség
-9. Agra Verdant
-10. Trapézium
-11. Karaván
-12. Lovagrend
+| #  | Civilizáció | Csillagok száma | Megjegyzés |
+| -- | ----------- | --------------- | ---------- |
+| 1. | Trapézium   | 1000            | a felük teljesen lakhatatlan, és a maradék is igen barátságtalan |
+| 2. | Humán Birodalom | 600 | (+300 galateán felségterület) |
+| 3. | Fűrész Unió | 480 |
+| 4. | Galateán Császárság | 300 | (a Humán Birodalom egyharmada, Level-2 titok, hogy a mágikus erővonalak által körülhatárolt terület, emiatt nagy az uralt lakatlan területek aránya)
+| 5. | Torf Kaganátus | 270 |
+| 6. | Konzorcium | 230 |
+| 7. | Technoid Föderáció | 190 |
+| 8. | Tudományos Életközösség | 110 |
+| 9. | Hydro szövetség | 90 |
+| 10. | Agra Verdant | 60 |
+| 11. | Lovagrend | 18 |
+| 12. | Karaván | 1-3 | elsősorban bányászat végett
+| XX. | Civilizációkon kívüli terület | Kb. 200 | Néhány önálló, kisebb, kevésbé fejlett civilizáció, illetve kisebb cégek területei |
+
+### Hasznos terület (uralt lakott/bányászott/hasznosított bolygók mennyisége) alapján
+
+| #  | Civilizáció | Csillagok száma | Kihasználtság | Megjegyzés |
+| -- | ----------- | --------------- | ------------- | ---------- |
+| 1. | Fűrész Unió | 290 | 60%
+| 2. | Humán Birodalom | 250 | 42%
+| 3. | Konzorcium | 230 | 100%
+| 4. | Technoid Föderáció | 150 | 78%
+| 5. | Torf Kaganátus | 130 | 48%
+| 6. | Galateán Császárság | 120 | 40%
+| 7. | Agra Verdant | 80 | 133%  |
+| 8. | Hydro szövetség | 75 | 83%
+| 9. | Tudományos Életközösség | 50 | 45%
+| 10. | Trapézium | 6 | 0,6% | Emellett számtalan űrállomás, nem feltétlenül csak csillagok körül, elvégre fény az van dögivel
+| 11. | Karaván | 1-3 | 100% |
+| 12. | Lovagrend | 3 | 100% |
 
 Hadi érdekérvényesítő erő szerint
 1. Lovagrend
