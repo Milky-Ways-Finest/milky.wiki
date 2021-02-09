@@ -3,7 +3,7 @@
 | #  | Civilizáció | Csillagok száma | Megjegyzés |
 | -- | ----------- | --------------- | ---------- |
 | 1. | Trapézium   | 1000            | a felük teljesen lakhatatlan, és a maradék is igen barátságtalan |
-| 2. | Humán Birodalom | 600 | (+300 galateán felségterület) |
+| 2. | Humán Birodalom | 600 | (+300 galateán felségterület, +20 Agra Verdantnak átadott territórium) |
 | 3. | Fűrész Unió | 480 |
 | 4. | Galateán Császárság | 300 | (a Humán Birodalom egyharmada, Level-2 titok, hogy a mágikus erővonalak által körülhatárolt terület, emiatt nagy az uralt lakatlan területek aránya)
 | 5. | Torf Kaganátus | 270 |
