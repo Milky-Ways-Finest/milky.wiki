@@ -32,7 +32,7 @@ Hadi érdekérvényesítő erő szerint
 3. Humán Birodalom (Galateán Császársággal való nagyon szoros szövetsége nagyon megerősíti)
 4. Konzorcium
 5. Technoid Föderáció
-6. Fűrész Unió
+6. Fűrész Unió (a 4. helyen állnának bürokrácia nélkül)
 7. Torf Kaganátus
 8. Karaván
 9. Hydro szövetség
