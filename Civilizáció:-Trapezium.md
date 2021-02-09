@@ -1,6 +1,6 @@
 ### Asztronómia
 
-Az Orion-köd közepén kialakult csillagbölcső. A nevét a határában található négy, "kék óriás" csillagból álló rendszerről kapta. Átmérője kb. tíz fényév, és ezer csillagnak ad otthont.
+Az Orion-köd közepén kialakult csillagbölcső. A nevét a határában található négy, "kék óriás" csillagból álló rendszerről kapta. Átmérője kb. tíz fényév, és ezer csillagnak ad otthont. A formáció alig egymillió éves.
 
 Az Orion-köd alapvetően is gázokkal és porral teli űrjét az itt születő csillagok hője és fénye elsöpri és ionizálja, ezért itt ritkább a vöröses-zöldes derengés, ami egyébként jellemzi a ködöt, és erősebb kék fény keveredik bele. A Trapezium névadó "kék óriás" csillagai közül a legfényesebb a földi Nap fényességének több mint kétszázezerszeresével ragyog. Ez akkora fényerő, ami szabad szemmel is látható a Trapezium teljes területén. Ez a négy csillag adja a Trapezium kékesvörös színvilágát.
 
