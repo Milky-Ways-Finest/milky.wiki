@@ -24,9 +24,9 @@
 | 2. | Humán Birodalom | 250 | 42%
 | 3. | Konzorcium | 230 | 100%
 | 4. | Technoid Föderáció | 150 | 78%
-| 5. | Torf Kaganátus | 130 | 48%
-| 6. | Galateán Császárság | 120 | 40%
-| 7. | Agra Verdant | 100 | 166%  | 60 saját felségterület + 20 Humán és +20 Galateán territórium |
+| 5. | Torf Kaganátus | 140 | 52%
+| 6. | Agra Verdant | 130 | 216%  | 60 saját felségterület +30 Tudós hernyó + 20 Humán és + 20 Galateán territórium |
+| 7. | Galateán Császárság | 120 | 40%
 | 8. | Hydro szövetség | 75 | 83%
 | 9. | Tudományos Életközösség | 50 | 45%
 | 10. | Karaván | 50 | 100% |
