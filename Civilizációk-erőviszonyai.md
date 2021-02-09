@@ -26,7 +26,7 @@
 | 4. | Technoid Föderáció | 150 | 78%
 | 5. | Torf Kaganátus | 130 | 48%
 | 6. | Galateán Császárság | 120 | 40%
-| 7. | Agra Verdant | 80 | 133%  | 60 saját felségterület + 20 Humán birodalmi territórium |
+| 7. | Agra Verdant | 80 | 133%  | 60 saját felségterület + 20 Humán és +20 Galateán territórium |
 | 8. | Hydro szövetség | 75 | 83%
 | 9. | Tudományos Életközösség | 50 | 45%
 | 10. | Trapézium | 6 | 0,6% | Emellett számtalan űrállomás, nem feltétlenül csak csillagok körül, elvégre fény az van dögivel
