@@ -12,8 +12,8 @@
 | 8. | Tudományos Életközösség | 110 |
 | 9. | Hydro szövetség | 90 |
 | 10. | Agra Verdant | 60 |
-| 11. | Lovagrend | 18 |
-| 12. | Karaván | 1-3 | elsősorban bányászat végett
+| 11. | Karaván | 50 | elsősorban bányászat végett
+| 12. | Lovagrend | 18 |
 | XX. | Civilizációkon kívüli terület | Kb. 200 | Néhány önálló, kisebb, kevésbé fejlett civilizáció, illetve kisebb cégek területei |
 
 ### Hasznos terület (uralt lakott/bányászott/hasznosított bolygók mennyisége) alapján
@@ -29,8 +29,8 @@
 | 7. | Agra Verdant | 80 | 133%  | 60 saját felségterület + 20 Humán és +20 Galateán territórium |
 | 8. | Hydro szövetség | 75 | 83%
 | 9. | Tudományos Életközösség | 50 | 45%
-| 10. | Trapézium | 6 | 0,6% | Emellett számtalan űrállomás, nem feltétlenül csak csillagok körül, elvégre fény az van dögivel
-| 11. | Karaván | 1-3 | 100% |
+| 10. | Karaván | 50 | 100% |
+| 11. | Trapézium | 6 | 0,6% | Emellett számtalan űrállomás, nem feltétlenül csak csillagok körül, elvégre fény az van dögivel
 | 12. | Lovagrend | 3 | 100% |
 
 Hadi érdekérvényesítő erő szerint
