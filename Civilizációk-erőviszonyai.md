@@ -2,7 +2,7 @@ Uralt naprendszerek mennyisége alapján
 1. Trapézium
 2. Humán Birodalom
 3. Fűrész Unió
-4. Galateán Császárság
+4. Galateán Császárság (a Humán Birodalom egyharmada, Level-2 titok, hogy a mágikus erővonalak által körülhatárolt terület) 
 5. Torf Kaganátus
 6. Technoid Föderáció
 7. Tudományos Életközösség
