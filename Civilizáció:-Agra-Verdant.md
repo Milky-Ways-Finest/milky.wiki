@@ -8,9 +8,9 @@ A tudós hernyó faj jelentős részben hozzájárul az Agra Verdant virágzás�
 
 ### Szövetségesek, ellenségek
 
-Tudományos Életközösség: a legszorosabb szövetségesük.
+[Tudományos Életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)): a legszorosabb szövetségesük.
 
-Galateán Császárság: Invictus komplett lakatlan bolygókat adott át benépesítésre az Agra Verdantnak a Császárság véletlenszerű pontjain. Ezek korlátlan idejű bérlemények, és korlátlanul burjánzhat rajtuk. Cserébe a lakott bolygókon is jelentős számban jelen kell lennie, és az a feladata, hogy "szép legyen". Így keletkeztek a Galateán "Élő Kertek", amelyek szektor szerte híresek. Sok galateán bolygó felszínének 99%-át valójában az Agra Verdant uralja, de a galateán esztétikumnak megfelelő kertek és parkok formájában. Tényleg gyönyörűek, a kőembereknek csak a zenében van kétes ízlése.
+[Galateán Császárság](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g): Invictus komplett lakatlan bolygókat adott át benépesítésre az Agra Verdantnak a Császárság véletlenszerű pontjain. Ezek korlátlan idejű bérlemények, és korlátlanul burjánzhat rajtuk. Cserébe a lakott bolygókon is jelentős számban jelen kell lennie, és az a feladata, hogy "szép legyen". Így keletkeztek a Galateán "Élő Kertek", amelyek szektor szerte híresek. Sok galateán bolygó felszínének 99%-át valójában az Agra Verdant uralja, de a galateán esztétikumnak megfelelő kertek és parkok formájában. Tényleg gyönyörűek, a kőembereknek csak a zenében van kétes ízlése.
 
 Level-2 titok, hogy a teljesen átadott bolygók az erővonalak gondosan kiválasztott pontjain vannak. Az Agra Verdant megerősíti őket, ezáltal pedig magát Invictust is.
 
@@ -18,6 +18,6 @@ Level-2 titok, hogy a teljesen átadott bolygók az erővonalak gondosan kivála
 
 Level-2 titok, hogy a körülmények megfelelő együttállása esetén, ha egy bolygó mágikusan erősen aktív, és jelentős az Agra Verdant jelenlét is, akkor mágikus mutációk keletkezhetnek. Így jött létre például a gnómok alfaja. Erre a Galateán Császárság organikusai és a Tudományos Életközösség hernyói között  is van példa.
 
-Karaván: gyümölcs- és zöldségtermő fák és bokrok képében jelen van a Karaván hajóin is. Ez egy gyümölcsöző együttműködés (dudu-dzsű). Külön személyzetet nem igénylő élelmiszerforrás, amiért cserébe ott szórja szét a magvait szektor szerte, ahol csak tudja. Ennek köszönhetően van jelen az Agra Verdant a szektor legeldugottabb pontjain is.
+[Karaván](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n): gyümölcs- és zöldségtermő fák és bokrok képében jelen van a Karaván hajóin is. Ez egy gyümölcsöző együttműködés (dudu-dzsű). Külön személyzetet nem igénylő élelmiszerforrás, amiért cserébe ott szórja szét a magvait szektor szerte, ahol csak tudja. Ennek köszönhetően van jelen az Agra Verdant a szektor legeldugottabb pontjain is.
 
-Konzorcium: a legádázabb ellensége. A Konzorcium komplett Agra Verdant bolygókat irtott már ki bányásztevékenysége során. Vagy az Agra Verdant által terraformált bolygókat sajátított ki, és épített oda bolygóméretű lakóparkokat. Ezeken a helyeken a növények akaratát semmibe véve igazítják a jómódú vásárlók igényeinek megfelelően a vegetációt, a kellemetlenkedő egyedeket egyszerűen kivágva vagy legyomirtózva.
+[Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium): a legádázabb ellensége. A Konzorcium komplett Agra Verdant bolygókat irtott már ki bányásztevékenysége során. Vagy az Agra Verdant által terraformált bolygókat sajátított ki, és épített oda bolygóméretű lakóparkokat. Ezeken a helyeken a növények akaratát semmibe véve igazítják a jómódú vásárlók igényeinek megfelelően a vegetációt, a kellemetlenkedő egyedeket egyszerűen kivágva vagy legyomirtózva.
