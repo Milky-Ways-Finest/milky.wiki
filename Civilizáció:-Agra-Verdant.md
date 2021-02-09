@@ -14,7 +14,7 @@ Galateán Császárság: Invictus komplett lakatlan bolygókat adott át benépe
 
 Level-2 titok, hogy a teljesen átadott bolygók az erővonalak gondosan kiválasztott pontjain vannak. Az Agra Verdant megerősíti őket, ezáltal pedig magát Invictust is.
 
-Humán Birodalom: galateán mintára a Birodalomban is megjelentek az élő kertek. Ezért cserébe szintén kapott az Agra Verdant lakatlan bolygókat. A legnagyobb együttműködés azonban a terraformálás terén zajlik a két civilizáció között. Rájöttek ugyanis a humánok, hogy ezeknek a folyamatoknak a hosszát a töredékére csökkenti az intelligens növények jelenléte. Ezért cserébe azt a jogot kapja az Agra Verdant, hogy az adott bolygó növényzetének 10-90%-át ő adja, megegyezés szerint. Összességében 50%-ot kap.
+[Humán Birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom): galateán mintára a Birodalomban is megjelentek az élő kertek. Ezért cserébe szintén kapott az Agra Verdant lakatlan bolygókat. A legnagyobb együttműködés azonban a terraformálás terén zajlik a két civilizáció között. Rájöttek ugyanis a humánok, hogy ezeknek a folyamatoknak a hosszát a töredékére csökkenti az intelligens növények jelenléte. Ezért cserébe azt a jogot kapja az Agra Verdant, hogy az adott bolygó növényzetének 10-90%-át ő adja, megegyezés szerint. Összességében 50%-ot kap.
 
 Level-2 titok, hogy a körülmények megfelelő együttállása esetén, ha egy bolygó mágikusan erősen aktív, és jelentős az Agra Verdant jelenlét is, akkor mágikus mutációk keletkezhetnek. Így jött létre például a gnómok alfaja. Erre a Galateán Császárság organikusai és a Tudományos Életközösség hernyói között  is van példa.
 
