@@ -1,6 +1,6 @@
 ### Asztronómia
 
-A Tejút Galaxisban található csillagköd. Átmérője húsz-harminc fényév. Egy több száz fényévet átölelő molekulaköd közepén helyezkedik el. A határain öt kapu biztosítja az átjárást más, lakott galaktikus régiókba (jellemzően más csillagködökbe és csillaghalmazokba).
+A Tejút Galaxisban található csillagköd. Átmérője húsz-harminc fényév, háromezerötszáz bolygónak ad otthont. Egy több száz fényévet átölelő molekulaköd szélén helyezkedik el. A határain öt kapu biztosítja az átjárást más, lakott galaktikus régiókba (jellemzően más csillagködökbe és csillaghalmazokba).
 
 Ebben a nagy molekulaködben szokatlanul sűrű az anyag az űrben. Az Orion-köd azért emelkedik ki belőle, mert a kellős közepén egy csillagbölcső ül, amelyben kozmikus robbanások gyújtanak lángra napokat, és ezek fénye és hője ionizálja ezt a por- és molekulasokaságot. Ez azt jelenti, hogy az Orion-ködben az űr nem töksötét, hanem szabad szemmel látható fénnyel dereng halványan. Az Orion-köd ezért vörös, illetve sötét türkizzöld színben tündököl.
 
