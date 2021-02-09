@@ -28,8 +28,8 @@ Uralt lakott/bányászott/hasznosított bolygók mennyisége alapján
 
 Hadi érdekérvényesítő erő szerint
 1. Lovagrend
-2. Galateán Császárság (Humán Birodalommal való szoros szövetsége nagyon megerősíti)
-3. Humán Birodalom (Galateán Császársággal való szoros szövetsége nagyon megerősíti)
+2. Galateán Császárság (Humán Birodalommal való nagyon szoros szövetsége nagyon megerősíti)
+3. Humán Birodalom (Galateán Császársággal való nagyon szoros szövetsége nagyon megerősíti)
 4. Konzorcium
 5. Technoid Föderáció
 6. Fűrész Unió
@@ -43,15 +43,15 @@ Hadi érdekérvényesítő erő szerint
 Gazdasági erő szerint (termelés, kereskedelem)
 1. Fűrész Unió
 2. Konzorcium
-3. x
-4. x
-5. x
-6. x
-7. x
-8. x
-9. x
-10. x
-11. x
+3. Humán Birodalom
+4. Tudományos Életközösség
+5. Karaván (kereskedelem)
+6. Technoid Föderáció
+7. Torf Kaganátus
+8. Galateán Császárság
+9. Hydro szövetség
+10. Lovagrend
+11. Agra Verdant
 12. Trapézium
 
 Tudományos fejlettség alapján
