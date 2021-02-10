@@ -27,12 +27,16 @@ A Penganon most először szólalt meg Genius Perfectum mesterműve. A pszichoti
 
 Az események gyorsan történnek. Geoniboit megválasztják királynak, majd elnöknek. És az összes többi pozícióra. A megkoronázásakor nem tudja mit kell tennie Pengan lelkével, így hirtelen ötlettől vezérelve a mellkasához nyomja, az pedig összeolvad vele. Immár [Imperator Rex](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Imperator.md) néven soha nem látott reformokat vezet be. Megnyitja a határokat mindenki számára. Több, mint egy évezred után új zenék tömkelege árad be. Azonnal megjelenik a [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium), hogy a lakosság újonnan megjelent igényeit kielégítse. És mint mindig amikor ilyen hirtelen történik a változás, gazdasági, társadalmi és kulturális összeomlás következett. Imperatornak ehhez elég volt egy év. Persze ő ebből mit sem sejtett, hogy mint jó bulicsászár, minden szabad percét fergeteges partizással töltötte.
 
-El Presidente Rey Generalissimo Excelencia az első naptól kezdve a bosszúra készül. Hű bajtársaival, Kommander Generálissal, Doktor Schmetterlinggel és Lengua Mierda kancellárral ellenállást szervezett az igaz hitűekből. Amikor a pengani pénzrendszer totálisan összeomlott a teljesen szabadjára engedett konzorciumi tevékenység hatására, lázadás tört ki. A zavargásokat és a felbőszült tömeg haragját kihasználva El Presidente Rey Generalissimo Excelencia egy rakétavetővel felvértezve betört az elnöki palota tróntermébe, hogy beteljesítse bosszúját és visszavegye az őt örökösen megillető trónt. Azonban ahogy Geoniboi jött, úgy Imperator Rex távozott. Egy turista űrhajó pöcegödrében.
+El Presidente Rey Generalissimo Excelencia az első naptól kezdve a bosszúra készül. Hű bajtársaival, Kommander Generálissal, Doktor Schmetterlinggel, Madame Puta Hierroval és Lengua Mierda kancellárral ellenállást szervezett az igaz hitűekből és a Vasfiúkból. Amikor a pengani pénzrendszer totálisan összeomlott a teljesen szabadjára engedett konzorciumi tevékenység hatására, lázadás tört ki. A zavargásokat és a felbőszült tömeg haragját kihasználva El Presidente Rey Generalissimo Excelencia egy rakétavetővel felvértezve betört az elnöki palota tróntermébe, hogy beteljesítse bosszúját és visszavegye az őt örökösen megillető trónt. Azonban ahogy Geoniboi jött, úgy Imperator Rex távozott. Egy turista űrhajó pöcegödrében.
 
 ## Kultúrája, gazdasága
 Egy karibi hangulatú banánköztársaságra emlékeztet, ahol folyamatosan szól a latin zene. Az Elnökkirály az élet minden területét leuralja.
 
+A pengani szivar bír a legnagyobb presztízzsel az egész Orion-ködben a szivarrajongók körében. Ugyan a sok turista, és a lakosság nem galateán tagjai miatt van élelmiszer termelés is, de így is a termőterületek legnagyobb hányadát a dohányföldek teszik ki, amelyekhez pont ideális a klíma. Doktor Schmetterling és El Presidente Rey Generalissimo Excelencia pedig folyamatosan javítja genetikusan a dohánynövények ízösszetételét. A szivarokat kézzel sodorják, a legnagyobb mesterek már több, mint 1250 éve gyakorolják a hivatásukat.
 
+Ezen kívül jelentős a kábítószer termelés is, amit csak elő lehet itt állítani, azt gyártják.
+
+A pengani gazdaság a turizmusra, a szivar, drog és pengani (latin) zene exportra, a prostitúcióra és Doktor Schmetterling szuperkatona programjára épül.
 
 ## Fontos személyek
 
@@ -58,9 +62,11 @@ Kontakt Kombat ÉLES küzdelem:
 
 https://youtu.be/USUbB-kg6P4
 
+
 ### Lengua Mierda kancellár
 El Presidente Rey legfőbb bizalmasa. A bolygó kancellárja, ami hivatalosan nagyjából az elnök személyi asszisztensének, és miniszterelnök helyettesnek megfeleltethető pozíciót takar. A gyakorlatban ő irányítja a bolygót, még ha ezt magának sem ismerné be soha. Lengua Mierda az Elnökkirály legnagyobb rajongója. Imádata nem ismer határt. Örömmel átvállalja a hétköznapi teendőket az elfoglalt Államférfitől. A hízelgést, pont megfelelő mértékű seggnyalást a tökélyre fejlesztette az évszázadok során.
 A tudományosan kiszámolt lehető legátlagosabb humán férfi külsőre formázta magát, hogy még véletlenül se terelje el a figyelmet egy pillanatra sem El Presidente Rey Generalissimo Excelencia szépségének ragyogásától. Szerencséjére így is sokkal vonzóbb, mint Kommander Generális. Láncdohányos. Először csak azért szivarozott, hogy utánozza az idolját, de aztán a tömérdek munkában ez lett az egyetlen szórakozása. Amikor igazán gondterhelt, akkor valóban megállás nélkül szív. Galateánként ez nem hat rá, de szereti az ízét, és magától az aktustól megnyugszik kicsit.
+
 
 ### Doktor Schmetterling
 Renegát [tudós hernyó](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Tud%C3%B3s-herny%C3%B3). Genetikus és sebész. Az Elnökkirály belső körének tagja és személyes jóbarátja. Több száz éve el kellett menekülnie a [Tudományos Életközösségből](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)), távollétében kényszermetamorfózisra ítélték. Penganon zavartalanul folytathatja máshol illegális genetikai kísérleteit.
@@ -69,8 +75,24 @@ El Presidentével sokszor dolgoznak együtt, segítik egymást a kutatásaik sor
 
 Jó penganiként folyamatosan dohányzik, a testméretéhez arányosított hatalmas, egyedi készítésű szivarokat szív. Természetesen tele vannak tömve varázsgombával, hogy meglegyen a folyamatos inspiráció a munkájához.
 
-### Madame Puta Hierro
-A Fűrész Unióból menekült adócsaló torf fajú vállalkozó. Jelmondata a "pénzért bármit".
+
+### Madame Puta Hierro és a Hierro Fiúk
+A Vaskurva. Zsoldos, prostituált, madám, államtitkár. Jelmondata a "pénzért bármit". A [Fűrész Unióból]() menekült adócsaló torf fajú vállalkozó. A Fűrész Unióban született, anyja sikeres motivációs tréner volt. Tőle tanulta a pénz szeretetét. Aszexuális fajként a torfok nem igazán állnak szexmunkásnak a Fűrész Unióban, ahol ez egy teljesen legális szakma. A piaci rést megtalálva jó pénzért áruba bocsátotta kloákáját. Idővel váltott, a még jobban fizető [konzorciumi]() leányvállalat Bloodwater PMC zsoldosának állt. Mivel minden mocskos és amorális küldetést elvállalt, így jó sok pénzzel szerelt le, és térhetett haza bordélyházat nyitni az Unióba. De mivel a pénzt megkeresni szereti, nem pedig elkölteni olyan hülyeségekre, mint adóbefizetés, így a hatóságok látóterébe került. Mindenét eladta, majd a kiadatási egyezménnyel nem rendelkező Penganra menekült. Távollétében letöltendő börtönbüntetésre ítélték.
+
+Először itt is egy kuplerájt nyitott a fővárosban. Amikor Doktor Schmetterling felkereste a helyet egy kis kikapcsolódásra, rögtön lázba jött a torf láttán. Egy torf, itt a Penganon! Az egyik legérdekesebb genetikájú faj a rengeteg recesszív génjükkel. Nagyobb összeget ajánlott fel a Vaskurvának, hogy kísérletezhessen rajta. A nem önkéntes dolgot nem merte megkockáztatni, ki tudja mikor kerül újabb példány a kezei közé, ha ő kinyiffan. A nő azonnal igent mondott a pénzre.
+
+Éveken át tartó közös munka folyt, közben a kupleráj a legnagyobbá nőtte ki magát a bolygón. Pont erre volt szüksége El Presidente Rey Generalissimo Excelenciának. Egyre több kanos turista jött csak emiatt a bolygóra. Kinevezte Madame Puta Hierrot a kormány államtitkárának. A feladata egy bordélyhálózat kiépítése bolygószerte. Sokat keresett vele? Igen! Közben igen jó barátságba került az Elnökkirállyal, idővel bekerült a belső körbe.
+
+Közben a kísérletek is jól haladtak, a jó Doktor lépésről-lépésre aktiválta és átírta a torf génállományát. A regenerációs képesség aktiválásának köszönhetően új szerveket is képessé vált növeszteni. Létrejött az igazi Übertorf! És ezzel megszületett Schmetterling szuperkatona programja is.
+
+Ezután elkezdett tojásokat tojni. A fiai génállománya nem variálódott, hanem a tökéletes hímnemű klónjai lettek, külsőre egyáltalán nem megkülönböztethetőek sem tőle, sem egymástól. Rengeteg egyéb különleges tulajdonságuk mellett egész testüket vastag krokodilbőr és teknőspáncél borítja, amely képes a színváltoztatásra. Fogaikból halálos mérget fecskendeznek és képesek a tűzokádásra. Érzékelik a hőspektrumot, szaglásuk kiváló. A sima falon is felmásznak. Nagyobbak, szívósabbak, erősebbek, gyorsabbak és ügyesebbek, mint bármelyik torf.
+
+A Vasfiúk anyjuk mintájára archaikus teljes acélvértet hordanak, a fegyverük golyószóró (M60-as) és pallos. Madame Puta Hierro páncélja és fegyverei színarannyal vannak futtatva, így messziről ki lehet őt szúrni. A napsütésben igen ragyogó jelenség. Jó penganihoz méltó módon a szájában mindig ott füsölög egy irgalmatlanul hatalmas szivar, amit igen látványosan a saját leheletével gyújt meg.
+
+A Vaskurva viselkedését és beszédstílusát legjobban az a jelent mutatja be, amikor a kuplerájában járt Biff (0:00-tól 0:33-ig):
+
+https://youtu.be/9cwIY9EymFE
+
 
 ### El Amigo
 Csökkent kognitív képességű, [nafta](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Nafta) junkie [élő hajtómű](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1). A [Hydro Szövetségben](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g) óriási vérdíj van kitűzve a fejére. Valaha lopakodó felderítő űrhajóban szolgált. Azonban sajnos későn derült ki, hogy hajlamos a nafta függőségre. Egyszer telepakolták naftával, mert egy több éves, [torf](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Torf-Kagan%C3%A1tus) mélyűrben végzett, rendkívül titkos és veszélyes küldetésre készítették föl. Azonban a nafta feltöltése után, amikor épp nem tartózkodott még senki a fedélzetén, elszakadt a cérna. Megrészegülve a rengeteg nafta gondolatától megragadta a lehetőséget és lelépett. Céltalanul utazgatott a szektorban, a lényeg a szer használata volt. Az évek alatt egyszer elcsípett egy rádióbeszélgetést, amin valakik a Penganról és annak elszigeteltségéről és törvényen kívüléségéről beszélgettek. Ekkoriban már gyakran nem is utazgatott, hanem csak egy helyben állva égette az üzemanyagot. Ez nagyobb élvezetet ad, de rendkívül roncsolja a testet és szellemet. Mivel gyakran kellett menekülnie fejvadászok és kalózok elől, így gondolta a Penganon keres menedéket. Először a Pengan egyik holdján szállt le, ahol elégette az összes maradék naftáját. Annyi esze még maradt, hogy leszállási engedélyt kérjen a Penganra. Az Elnökkirály régóta vágyott egy élő hajtóművel felszerelt űrhajóra. Meglehetősen csalódott volt, hogy ez "selejtes". Odaadta Doktor Schmetterlingnek kísérletezés céljából. Neki több sem kellett. Rengeteg kellemetlen tortúrának tette ki, viszont sikerült elérnie, hogy kifejlesztett egy olyan stimuláló berendezést, ami olyan élvezetet nyújt az élő hajtóműnek mintha épp naftát égetne. Ettől kezdve már biztosan a bolygóhoz volt láncolva.
