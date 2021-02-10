@@ -5,3 +5,5 @@ A Hydro szövetség tagjai között találunk medúzaszerű és polipszerű geri
 Egyik legnagyobb központja gyakorlatilag egy mesterséges kisbolygó, egy gömb alakú, vízzel teli űrállomás: **((név??))**
 
 Itt vízi lények, fajok hihetetlen kavalkádját találjuk.
+
+TODO: _[El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo) kőrözés alatt áll a H.Sz. területén. Kidolgozni, hogy miért._
