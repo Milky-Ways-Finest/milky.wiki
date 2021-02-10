@@ -29,14 +29,16 @@ Az események gyorsan történnek. Geoniboit megválasztják királynak, majd el
 
 El Presidente Rey Generalissimo Excelencia az első naptól kezdve a bosszúra készül. Hű bajtársaival, Kommander Generálissal, Doktor Schmetterlinggel és Lengua Mierda kancellárral ellenállást szervezett az igaz hitűekből. Amikor a pengani pénzrendszer totálisan összeomlott a teljesen szabadjára engedett konzorciumi tevékenység hatására, lázadás tört ki. A zavargásokat és a felbőszült tömeg haragját kihasználva El Presidente Rey Generalissimo Excelencia egy rakétavetővel felvértezve betört az elnöki palota tróntermébe, hogy beteljesítse bosszúját és visszavegye az őt örökösen megillető trónt. Azonban ahogy Geoniboi jött, úgy Imperator Rex távozott. Egy turista űrhajó pöcegödrében.
 
-## Kultúrája 
+## Kultúrája, gazdasága
 Egy karibi hangulatú banánköztársaságra emlékeztet, ahol folyamatosan szól a latin zene. Az Elnökkirály az élet minden területét leuralja.
+
+
 
 ## Fontos személyek
 
 ### El Presidente Rey Generalissimo Excelencia
 A Pengan bolygó teljhatalmú ura. A napi ügyek intézésében akkor vesz részt, amikor a kedve éppen úgy tartja. Erre kevés ideje van, mert szinte minden nap ad legalább egy koncertet valahol a bolygón. Vagy épp valamilyen tudományos kutatást folytat. A legtöbbször Royon, vagy Doktor Schmetterling alanyain. Az élete fő szenvedélye továbbra is a zene. Máig ő a bolygó legjobb énekese, és ezt kivételesen tényleg ki is érdemelte. A lakosság jelentős többsége valóban legitimnek gondolja a hatalmát, pusztán emiatt (galateánok...)
-Rendkívül jóképű férfi, gyönyörű bongyor hajjal. Hivatalos eseményeken kitüntetésekkel rogyásig teleaggatott Generalissimo egyenruhát visel. A hétköznapokban és koncerteken ízléses, fénytechnikával telerakott bőrkabátot visel, amely ízléses fényjátékot játszik.
+Rendkívül jóképű férfi, gyönyörű bongyor hajjal. Amikor nem énekel, a szájában mindig füstölög egy hatalmas szivar. Hivatalos eseményeken kitüntetésekkel rogyásig teleaggatott Generalissimo egyenruhát visel. A hétköznapokban és koncerteken szolid, fénytechnikával telerakott bőrkabátot visel, amely ízléses fényjátékot játszik.
 
 Különleges képesség (koncertkirály aspektus mellé):
 
@@ -58,12 +60,14 @@ https://youtu.be/USUbB-kg6P4
 
 ### Lengua Mierda kancellár
 El Presidente Rey legfőbb bizalmasa. A bolygó kancellárja, ami hivatalosan nagyjából az elnök személyi asszisztensének, és miniszterelnök helyettesnek megfeleltethető pozíciót takar. A gyakorlatban ő irányítja a bolygót, még ha ezt magának sem ismerné be soha. Lengua Mierda az Elnökkirály legnagyobb rajongója. Imádata nem ismer határt. Örömmel átvállalja a hétköznapi teendőket az elfoglalt Államférfitől. A hízelgést, pont megfelelő mértékű seggnyalást a tökélyre fejlesztette az évszázadok során.
-A tudományosan kiszámolt lehető legátlagosabb humán férfi külsőre formázta magát, hogy még véletlenül se terelje el a figyelmet egy pillanatra sem El Presidente Rey Generalissimo Excelencia szépségének ragyogásától. Szerencsére így is sokkal vonzóbb, mint Kommander Generális.
+A tudományosan kiszámolt lehető legátlagosabb humán férfi külsőre formázta magát, hogy még véletlenül se terelje el a figyelmet egy pillanatra sem El Presidente Rey Generalissimo Excelencia szépségének ragyogásától. Szerencséjére így is sokkal vonzóbb, mint Kommander Generális. Láncdohányos. Először csak azért szivarozott, hogy utánozza az idolját, de aztán a tömérdek munkában ez lett az egyetlen szórakozása. Amikor igazán gondterhelt, akkor valóban megállás nélkül szív. Galateánként ez nem hat rá, de szereti az ízét, és magától az aktustól megnyugszik kicsit.
 
 ### Doktor Schmetterling
 Renegát [tudós hernyó](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Tud%C3%B3s-herny%C3%B3). Genetikus és sebész. Az Elnökkirály belső körének tagja és személyes jóbarátja. Több száz éve el kellett menekülnie a [Tudományos Életközösségből](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)), távollétében kényszermetamorfózisra ítélték. Penganon zavartalanul folytathatja máshol illegális genetikai kísérleteit.
 
 El Presidentével sokszor dolgoznak együtt, segítik egymást a kutatásaik során. Pengan népe sok pénzt keres a Szuperkatona program segítségével, amit az Elnökkirály gondosan megőriz számukra. A Szuperkatona program keretében különböző hadseregek "önkénteseket", általában büntetőalakulatokat küldenek Doktor Schmetterling kezei közé a Penganra, tuningolási céllal. Általában 3-4, néha 5-6 alakulat elhasználása után megvan a kidolgozott módszer az állomány feljavítására. Ez sok minden lehet, fajtól, a megrendelő igényeitől és pénztárcájától függően. Általában megnövekedett fizikai képességek, újfajta érzékszervek, immunitások, plusz végtagok, fejlesztett regeráció, természetes fegyverek, bioverek.
+
+Jó penganiként folyamatosan dohányzik, a testméretéhez arányosított hatalmas, egyedi készítésű szivarokat szív. Természetesen tele vannak tömve varázsgombával, hogy meglegyen a folyamatos inspiráció a munkájához.
 
 ### Madame Puta Hierro
 A Fűrész Unióból menekült adócsaló torf fajú vállalkozó. Jelmondata a "pénzért bármit".
