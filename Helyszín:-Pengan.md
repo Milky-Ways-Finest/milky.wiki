@@ -73,7 +73,7 @@ Renegát [tudós hernyó](https://github.com/Milky-Ways-Finest/missions/wiki/Faj
 
 El Presidentével sokszor dolgoznak együtt, segítik egymást a kutatásaik során. Pengan népe sok pénzt keres a Szuperkatona program segítségével, amit az Elnökkirály gondosan megőriz számukra. A Szuperkatona program keretében különböző hadseregek "önkénteseket", általában büntetőalakulatokat küldenek Doktor Schmetterling kezei közé a Penganra, tuningolási céllal. Általában 3-4, néha 5-6 alakulat elhasználása után megvan a kidolgozott módszer az állomány feljavítására. Ez sok minden lehet, fajtól, a megrendelő igényeitől és pénztárcájától függően. Általában megnövekedett fizikai képességek, újfajta érzékszervek, immunitások, plusz végtagok, fejlesztett regeráció, természetes fegyverek, bioverek.
 
-Jó penganiként folyamatosan dohányzik, a testméretéhez arányosított hatalmas, egyedi készítésű szivarokat szív. Természetesen tele vannak tömve varázsgombával, hogy meglegyen a folyamatos inspiráció a munkájához.
+Jó penganiként folyamatosan dohányzik, a testméretéhez arányosított hatalmas, egyedi készítésű szivarokat szív. Természetesen tele vannak tömve varázsgombával, hogy meglegyen a folyamatos inspiráció a munkájához. Saját elmondása szerint bármikor le tudná tenni a szivart, ha akarná. Csak épp nem akarja.
 
 
 ### Madame Puta Hierro és a Hierro Fiúk
@@ -87,7 +87,7 @@ Közben a kísérletek is jól haladtak, a jó Doktor lépésről-lépésre akti
 
 Ezután elkezdett tojásokat tojni. A fiai génállománya nem variálódott, hanem a tökéletes hímnemű klónjai lettek, külsőre egyáltalán nem megkülönböztethetőek sem tőle, sem egymástól. Rengeteg egyéb különleges tulajdonságuk mellett egész testüket vastag krokodilbőr és teknőspáncél borítja, amely képes a színváltoztatásra. Fogaikból halálos mérget fecskendeznek és képesek a tűzokádásra. Érzékelik a hőspektrumot, szaglásuk kiváló. A sima falon is felmásznak. Nagyobbak, szívósabbak, erősebbek, gyorsabbak és ügyesebbek, mint bármelyik torf.
 
-A Vasfiúk anyjuk mintájára archaikus teljes acélvértet hordanak, a fegyverük golyószóró (M60-as) és pallos. Madame Puta Hierro páncélja és fegyverei színarannyal vannak futtatva, így messziről ki lehet őt szúrni. A napsütésben igen ragyogó jelenség. Jó penganihoz méltó módon a szájában mindig ott füsölög egy irgalmatlanul hatalmas szivar, amit igen látványosan a saját leheletével gyújt meg.
+A Vasfiúk anyjuk mintájára archaikus teljes acélvértet hordanak, a fegyverük golyószóró (M60-as) és pallos. Madame Puta Hierro páncélja és fegyverei színarannyal vannak futtatva, így messziről ki lehet őt szúrni. A napsütésben igen ragyogó jelenség. Jó penganihoz méltó módon az ő szájában is mindig ott füstölög egy irgalmatlanul hatalmas szivar, amit igen látványosan a saját leheletével gyújt meg. Fiatal kora óta láncdohányos volt, a megállás nélküli szivarozás gyógyította ki belőle.
 
 A Vaskurva viselkedését és beszédstílusát legjobban az a jelent mutatja be, amikor a kuplerájában járt Biff (0:00-tól 0:33-ig):
 
