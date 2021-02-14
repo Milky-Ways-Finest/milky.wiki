@@ -7,3 +7,5 @@ Egyik legnagyobb központja gyakorlatilag egy mesterséges kisbolygó, egy gömb
 Itt vízi lények, fajok hihetetlen kavalkádját találjuk.
 
 TODO: _[El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo) kőrözés alatt áll a H.Sz. területén. Kidolgozni, hogy miért._
+
+TODO: Dagadt, ronda, kalapos, hófehér delfin NJK (Marlon Brando a "Dr Moreau szigete" filmből)
