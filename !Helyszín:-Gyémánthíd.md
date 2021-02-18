@@ -12,6 +12,10 @@ Bányász űrállomás egy fehér törpe (?) összezsugorodott csillag körül.
 
 ### Személyek
 * [Geid Baul](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Geid-Baul)
+* Raz (Haenar medúza fajú ember)
+* Hen (pörölyfej halember)
+* Aleb (tudós ember)
+* Agrox (infobróker)
 
 ### Szervezetek
 * [Safe Space](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Safe-Space)
