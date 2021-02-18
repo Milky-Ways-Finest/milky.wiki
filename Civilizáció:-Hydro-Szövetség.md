@@ -14,7 +14,9 @@ Minden nagyon túlbürokratizált, ezért mindent okosba oldanak meg, rengeteg a
 
 ### Kultúra
 
-Materialista. 
+Alapvetően materialista, de nem tiltott a vallásgyakorlás.
+
+A legnagyobb egyház egy katolikushoz hasonló, anyagias egyház, vezetőjük egy megtermett, vörös páncélos ízeltlábú hatalmas szakállszerű lelógó csápokkal.
 
 ### Bolygók, helyszínek
 
