@@ -2,7 +2,7 @@ Nincs egy meghatározott csillagközi felségterületük, mert az Orion-köd kü
 
 A Hydro szövetség tagjai között találunk medúzaszerű és polipszerű gerinctelen életformákat, halembereket, rákembereket egyaránt.
 
-Egyik legnagyobb központja gyakorlatilag egy mesterséges kisbolygó, egy gömb alakú, vízzel teli űrállomás: **((név??))**
+Egyik legnagyobb központja gyakorlatilag egy mesterséges kisbolygó, egy gömb alakú, vízzel teli űrállomás: a **Buborékváros**
 
 Itt vízi lények, fajok hihetetlen kavalkádját találjuk.
 
