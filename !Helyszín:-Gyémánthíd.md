@@ -10,5 +10,8 @@ Bányász űrállomás egy fehér törpe (?) összezsugorodott csillag körül.
 
 ?? Bányász lények, akikről kiderült, hogy rabszolgák -> botrány ??
 
+### Személyek
+* [Geid Baul](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Geid-Baul)
+
 ### Szervezetek
 * [Safe Space](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Safe-Space)
