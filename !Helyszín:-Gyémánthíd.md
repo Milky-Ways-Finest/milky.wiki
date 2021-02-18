@@ -15,7 +15,7 @@ Bányász űrállomás egy fehér törpe (?) összezsugorodott csillag körül.
 * Raz (Haenar medúza fajú ember)
 * Hen (pörölyfej halember)
 * Aleb (tudós ember)
-* Agrox (infobróker)
+* [Agrox](https://github.com/Milky-Ways-Finest/missions/wiki/!NJK:-Agrox-(infobroker))(infobróker)
 
 ### Szervezetek
 * [Safe Space](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Safe-Space)
