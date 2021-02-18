@@ -19,3 +19,9 @@ Bányász űrállomás egy fehér törpe (?) összezsugorodott csillag körül.
 
 ### Szervezetek
 * [Safe Space](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Safe-Space)
+
+### Események
+xzy
+
+### Kapcsolódó kalandok
+xyz
