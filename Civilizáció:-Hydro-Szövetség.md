@@ -4,10 +4,6 @@ Vannak olyan intelligens vízi lények, amelyek más domináns, szárazföldi ku
 
 A Hydro szövetség tagjai között találunk medúzaszerű és polipszerű gerinctelen életformákat, halembereket, rákembereket egyaránt.
 
-Egyik legnagyobb központja gyakorlatilag egy mesterséges kisbolygó, egy gömb alakú, vízzel teli űrállomás: a **Buborékváros**
-
-Itt vízi lények, fajok hihetetlen kavalkádját találjuk.
-
 Gyakran egyszerűen betolakodnak más, lakott bolygókra, és beköltöznek az óceánokba. 
 
 ### Államszervezet
@@ -19,6 +15,14 @@ Minden nagyon túlbürokratizált, ezért mindent okosba oldanak meg, rengeteg a
 ### Kultúra
 
 Materialista. 
+
+### Bolygók, helyszínek
+
+Egyik legnagyobb központja gyakorlatilag egy mesterséges kisbolygó, egy gömb alakú, vízzel teli űrállomás: a **Buborékváros**
+
+Itt vízi lények, fajok hihetetlen kavalkádját találjuk.
+
+A **Csepp űrállomás** ad otthont azoknak, akik disszidáltak, de honvágyat éreznek. Szigorúan tiltott itt a korrupció.
 
 TODO: _[El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo) kőrözés alatt áll a H.Sz. területén. Kidolgozni, hogy miért._
 
