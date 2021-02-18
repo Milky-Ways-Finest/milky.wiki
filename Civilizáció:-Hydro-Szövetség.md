@@ -10,6 +10,16 @@ Itt vízi lények, fajok hihetetlen kavalkádját találjuk.
 
 Gyakran egyszerűen betolakodnak más, lakott bolygókra, és beköltöznek az óceánokba. 
 
+### Államszervezet
+
+Puha diktatúra. A pártvezér nagyon joviális, jóindulatú bálna.
+
+Minden nagyon túlbürokratizált, ezért mindent okosba oldanak meg, rengeteg a hálapénz, lefizetés.
+
+### Kultúra
+
+Materialista. 
+
 TODO: _[El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo) kőrözés alatt áll a H.Sz. területén. Kidolgozni, hogy miért._
 
 TODO: Dagadt, ronda, kalapos, hófehér delfin NJK (Marlon Brando a "Dr Moreau szigete" filmből)
