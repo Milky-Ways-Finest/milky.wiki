@@ -1,10 +1,14 @@
-Nincs egy meghatározott csillagközi felségterületük, mert az Orion-köd különböző eredetű vízi fajait egyesíti a szervezet. Vannak olyan intelligens vízi lények, amelyek más domináns, szárazföldi kultúrákkal egy bolygóról származnak, de politikailag mégis külön szervezet részét képezik.
+Az Orion-köd különböző eredetű vízi fajait egyesíti a szervezet. 
+
+Vannak olyan intelligens vízi lények, amelyek más domináns, szárazföldi kultúrákkal egy bolygóról származnak, de politikailag mégis külön szervezet részét képezik.
 
 A Hydro szövetség tagjai között találunk medúzaszerű és polipszerű gerinctelen életformákat, halembereket, rákembereket egyaránt.
 
 Egyik legnagyobb központja gyakorlatilag egy mesterséges kisbolygó, egy gömb alakú, vízzel teli űrállomás: a **Buborékváros**
 
 Itt vízi lények, fajok hihetetlen kavalkádját találjuk.
+
+Gyakran egyszerűen betolakodnak más, lakott bolygókra, és beköltöznek az óceánokba. 
 
 TODO: _[El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo) kőrözés alatt áll a H.Sz. területén. Kidolgozni, hogy miért._
 
