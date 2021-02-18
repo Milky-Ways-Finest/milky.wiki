@@ -16,7 +16,7 @@ Nagyjából az európai nemesi rangokból épül fel a nemesi hierarchia: vikomt
 * Illyria
 
 ## Uralkodó
-Jelenleg [XIII. Carvallo a Wyburn házból, Dunming őrlordja](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-XIII.-Carvallo-a-Wyburn-h%C3%A1zb%C3%B3l) a Humán birodalom uralkodója.
+Jelenleg [XIII. Carvallo a Wyburn házból, Dunming őrlordja](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-XIII.-Carvallo-a-Wyburn-h%C3%A1zb%C3%B3l) a Humán birodalom uralkodója. Lakhelye [Duncourt](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Duncourt-(Hum%C3%A1n-birodalom-f%C5%91v%C3%A1rosa))
 
 ## A kettészakadt birodalom
 A Humán Birodalom sok-sok ezer évvel ezelőtt nagyobb volt. Egy igen jelentős méretű, a mai Birodalom kiterjedésének majd egyharmadát kitevő terület sok fejfájást okozott a Császároknak. A jelentős kulturális örökséggel bíró Aewoqolis tartomány nem bővelkedett különleges nyersanyagkincsekben, és az akkoriban jelentős intersztelláris kereskedelmi útvonalak is messze húzódtak tőle.
