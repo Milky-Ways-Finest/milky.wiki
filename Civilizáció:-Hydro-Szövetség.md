@@ -10,7 +10,7 @@ Itt vízi lények, fajok hihetetlen kavalkádját találjuk.
 
 Gyakran egyszerűen betolakodnak más, lakott bolygókra, és beköltöznek az óceánokba. 
 
-### Államszervezet
+### Államszervezet
 
 Puha diktatúra. A pártvezér nagyon joviális, jóindulatú bálna.
 
