@@ -28,7 +28,7 @@ A legsúlyosabb büntetés, amit ismer a civilizáció, a kényszermetamorfózis
 ### Kapcsolat más népekkel
 A hernyók kíváncsi és segítő szándékú nép, így sok fejlődő, vagy gondokkal küzdő civilizációban megfordulnak egyedeik, ahol technológiájukkal segítenek, de sokszor gazdasági, erkölcsi, morális, társadalomelméleti tanácsokkal is ellátják a rászorulókat. Sokszor persze nem hallgatnak rájuk, amennyiben "menthetetlennek" ítélik a szituációt (például egy diktátor tanácsadónak akarja őket) akkor továbbállnak.
 
-A Hydro szövetséggel a közelmúltban megromlott a viszonyuk.
+A [Hydro szövetséggel](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g) a közelmúltban megromlott a viszonyuk.
 
 Működésük egyfajta "védőangyali" szerep, céljuk az erőszakmentes együttélés körülményeinek segítése, de mélyebben ritkán avatkoznak be, inkább csak egy pozitív "katalizátori" szerepet játszanak.
 
