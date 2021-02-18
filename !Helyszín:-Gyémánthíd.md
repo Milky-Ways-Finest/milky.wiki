@@ -5,3 +5,10 @@ Bányász űrállomás egy fehér törpe (?) összezsugorodott csillag körül.
 ??? LIFT 2 HETES ÚT A BELSŐ ÁLLOMÁSIG ???
 
 ??? MI A KÜLSŐ ÁLLOMÁS HELY? EGY HOLD, EGY BOLYGÓ? ???
+
+??? Fontos személyek ???
+
+?? Bányász lények, akikről kiderült, hogy rabszolgák -> botrány ??
+
+### Szervezetek
+* [Safe Space](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Safe-Space)
