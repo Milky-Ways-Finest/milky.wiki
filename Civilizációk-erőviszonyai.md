@@ -74,3 +74,17 @@ Tudományos fejlettség alapján
 10. Karaván
 11. Trapézium
 12. Agra Verdant
+
+A civilizáció fennállásának ideje alapján (onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerben)
+1. Lovagrend
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. 
+9. 
+10. 
+11. 
+12. 
