@@ -1,4 +1,4 @@
-A [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) szélén található szinte teljes egészében víz borította bolygó, melynek értelmes lakói [tecuesan](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Tecuesan) csigalények.
+A [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) területének legszélén, a [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) határához közel található szinte teljes egészében víz borította bolygó, melynek értelmes lakói [tecuesan](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Tecuesan) csigalények.
 
 
 ### Események
