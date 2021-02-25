@@ -1,6 +1,6 @@
 Szuperlenyűgöző élménypark űrállomás az egész család számára :)
 
-Lokáció: **???????**
+Lokáció: [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium)
 
 Menedzser: [Zrbiz](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Zrbiz,-herny%C3%B3), hernyó
 
