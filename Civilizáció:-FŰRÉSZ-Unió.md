@@ -11,4 +11,8 @@ Megszámlálhatatlan számú faj nehézkes, lomhán működő szuper PC uniója.
 
 ### Helyszínek
 * [Syle naprendszer](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer)
+  * Pensa bolygó
+  * Puer bolygó
+  * Fulgetta bolygó
 * [Triplicat brutalista bolygó](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Triplicat-bolyg%C3%B3)
+* [Humm bolygó](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Humm-bolyg%C3%B3)
