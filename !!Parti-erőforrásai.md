@@ -1,5 +1,6 @@
-### Készpénz
-* 12500 kredit (FŰRÉSZÓ) (ld. [Pénznemek](https://github.com/Milky-Ways-Finest/missions/wiki/P%C3%A9nznemek))
+### Csapat vagyon
+* Csapat Erőforrások: 7.szintű vagyon
+* Nagyságrend: 12500 kredit (FŰRÉSZÓ) (ld. [Pénznemek](https://github.com/Milky-Ways-Finest/missions/wiki/P%C3%A9nznemek)) - ez 6.szintnek felelt meg
 
 ### Vagyontárgyak
 * [Pengan Lelke ékkő](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Pengan-lelke)
