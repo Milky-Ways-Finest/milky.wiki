@@ -1,5 +1,11 @@
 [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto) syle maffiózó [Puer](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer#puer) bolygón található volt palazzója, amit a parti elfoglalt és kifosztott, majd Kelin apját Chedar Broslowskit tették meg kormányzónak.
 
+A palazzo a Puer központi kontinensén helyezkedik el, a tengerparti főváros közeli hegyekben nagyjából 100 km távolságban.
+
+Az építmény teraszos felépítésű, 3 fő épületegységgel, egy hegylánc sziklájának gerincére építve. Az épület saját mini űrkikötővel, légvédelmi rendszerrel és részben automatizált kiszolgáló személyzettel rendelkezik.
+
+Védelméről kb. 30 syle zsoldos gondoskodik.
+
 ### NJK
 * [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto), legyőzött és Pensára száműzött ex-maffiózó
 * [Hurvis Ulenor](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Hurvis-Ulenor), Klosto volt jobbkeze. A parti végzett vele mikor megpróbálta meggyilkolni őket a palazzo alatti rejtett kínzókamrás építményben.
