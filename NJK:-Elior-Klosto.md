@@ -9,5 +9,7 @@ A [FŰRÉSZ Únió](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C
 
 A műkincset végül hagyta a parti, hogy Kelin apja megszerezze Klostónak, különben veszélybe került volna az élete. A terv az, hogy a hazafelé tartó Klosto hajóját támadják meg és úgy szerzik meg a műtárgyat. Klostót végül elkapták a hídon, leborotválták a szőrét és egy mentőkapszulában kilőtték a Pensára egy kolostort célozva.
 
+A parti elfoglalta és kifosztotta Klosto palazzóját. Ez után derült ki, hogy Klosto Shin-Leiko szadista történelmi személy megszállott rajongója (és követője) volt.
+
 ### Kapcsolódó kaland
 [A Szépség vége III. megtalálása](https://github.com/Milky-Ways-Finest/missions/issues/1)
