@@ -48,15 +48,13 @@ A Puerhez hasonló méretű bolygó, melyet közepesen sűrű aszteroidamező ve
 * Arolos öv - a középső réteg, itt főleg a nagyobb, lomhább aszteroidák sodródnak
 * Conced öv - a legbelső, itt inkább apró aszteroida felhők keserítik meg a pilóták életét
 
-Alig fél évszázada tart a terraformálás, de számos váratlan nehézségbe ütközött eddig. A terraformáló berendezések meghibásodása extrém magas, melynek okaira eddig nem jöttek rá. A légkör még elég gyér, nagyjából 5x lassabb megfulladásra elég. A növenyzet is elég kezdetleges: bizonyos mohák, gombák, fűfélék már megjelentek.
+Alig fél évszázada tart a terraformálás, de számos váratlan nehézségbe ütközött eddig. A terraformáló berendezések meghibásodása extrém magas, melynek okaira eddig nem jöttek rá. A légkör még elég gyér, nagyjából 5x lassabb megfulladásra elég. A növenyzet is elég kezdetleges: bizonyos mohák, gombák, fűfélék már megjelentek. A gravitáció kb. fele a földinél megszokottnak, a légkör nagy része széndioxid, oxigéntartalma 8-10%, de lassan növekszik.
 
 Az aktív terraformálás igen látványos, rengeteg, felső atmoszférát is átszelő, hatalmas, mesterséges torony nő ki a bolygóból. Köztük villámok cikáznak.
 
-A bolygó felszínét hatalmas kanyonok szabdalják, melyeket sok helyen már beszőttek nagy gombatelepek, hatalmas virágszerű, házméretű kalappal. Egy-egy ilyen gombatelep egy ökoszisztémát alkot, kilométeres távolságra újabb egy ilyen, aztán megint és megint. A szél borzalmasan erős, viharos, a vöröses égen folyamatosan hullócsillagok száguldanak át, melyek a meteormezőből vállnak ki.
+A bolygó felszínét hatalmas kanyonok szabdalják, melyeket sok helyen már beszőttek nagy gombatelepek, hatalmas virágszerű, házméretű kalappal. Egy-egy ilyen gombatelep egy ökoszisztémát alkot, kilométeres távolságra egy újabb ilyen, aztán megint és megint. A szél borzalmasan erős, viharos, a vöröses égen folyamatosan hullócsillagok száguldanak át, melyek a meteormezőből vállnak ki.
 
-A gravitáció kb. fele a földinél megszokottnak, a légkör nagy része széndioxid, oxigéntartalma 8-10%.
-
-A bolygót kb. egy évtizede fedezte fel magának a pueri bűnözés. Illegális, rejtett lerakatok, bázisok épültek a nagyon gyengén felügyelt bolygón. A terraformálási folyamat miatt a bolygó felületén és légkörében a távolsági érzékelők, radarok lényegében használhatatlanok.
+A Fulgettát nagyjából egy évtizede fedezte fel magának a pueri bűnözés. Illegális, rejtett lerakatok, bázisok épültek a nagyon gyengén felügyelt bolygón. A terraformálási folyamat miatt a bolygó felületén és légkörében a távolsági érzékelők, radarok lényegében használhatatlanok.
 További fejfájást okoz a titokban megépített pensai kolónia, amelyet nemrég fedeztek fel.
 
 ### Történelmi, mitológiai személyek
