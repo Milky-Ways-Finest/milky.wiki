@@ -16,7 +16,7 @@ Alapvetően materialista, de nem tiltott a vallásgyakorlás.
 
 ### Bolygók, helyszínek
 
-Egyik legnagyobb központja gyakorlatilag egy mesterséges kisbolygó, egy gömb alakú, vízzel teli űrállomás: a **Buborékváros**
+Egyik legnagyobb központja gyakorlatilag egy mesterséges kisbolygó, egy gömb alakú, vízzel teli űrállomás: a **Buborékváros** (#CreateMe)
 
 Itt vízi lények, fajok hihetetlen kavalkádját találjuk.
 
