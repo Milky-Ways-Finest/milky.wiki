@@ -57,6 +57,13 @@ A bolygó felszínét hatalmas kanyonok szabdalják, melyeket sok helyen már be
 A Fulgettát nagyjából egy évtizede fedezte fel magának a pueri bűnözés. Illegális, rejtett lerakatok, bázisok épültek a nagyon gyengén felügyelt bolygón. A terraformálási folyamat miatt a bolygó felületén és légkörében a távolsági érzékelők, radarok lényegében használhatatlanok.
 További fejfájást okoz a titokban megépített pensai kolónia, amelyet nemrég fedeztek fel.
 
+* Fulgetta Level 3 titkok:
+  * miért hibásodnak meg ilyen extrém mennyiségben a terraformáló berendezések?
+  * biztos minden úgy történik a terraformálással, ahogy azt eltervezték...?
+  * hogy került oda a pensai kolónia és mit akarnak a vallásos erők?
+  * milyen más alvilági erők aktívak a bolygón?
+  * csak syle egyedek jártak eddig a Fulgettán..?
+
 ### Történelmi, mitológiai személyek
 * **Szent Arius a kutyák legyőzője**: a Pensán őshonos kutya és farkas fajokat a Tudós hernyók által létrehozott és értelmet nyert syle népek irtani kezdték - apró "malőr" a hernyóktól: a kutyáktól való irtózás "benn maradt" az alap macska faj génállományában. A nagy leszámolásban Szent Arius jeleskedett leginkább, szörnyű irtóhadjáratát romantikus "kalandozásokként" írják le az ősi tekercsek.
 
