@@ -1,4 +1,4 @@
-Legendás syle énekesnő a [Puerről](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer#puer).
+Legendás [syle](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Syle) énekesnő a [Puerről](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer#puer).
 
 [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto) syle maffiózó felesége volt, míg a parti el nem foglalta annak palazzóját.
 
