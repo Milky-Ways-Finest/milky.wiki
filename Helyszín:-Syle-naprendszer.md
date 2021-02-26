@@ -43,7 +43,7 @@ Mivel a Puer méretében kisebb a Pensánál - valamint számos létfontosságú
 Érdekesség: mivel a Tudós hernyók végezték a biomérnöki munkát a syle faj "kifejlesztésekor", ezért kiváló ismerői annak anatómiájának. Így számos hernyó dolgozik doktori, vagy orvosi oktatói minőségben kórházakban, egyetemeken.
 
 ### Fulgetta
-A Puerhez hasonló méretű bolygó, melyet közepesen sűrű aszteroidamező vesz körbe, amely valószínűleg elpusztult holdjának maradványaiból alakult ki. A leszállás, megközelítés a fenti okok miatt nem egyszerű feladat, illetve hasonló okokból a magasabb keringési pályájú műholdak telepítése szinte lehetetlen. Három, eltérő felépítéső aszteroida réteg van.
+A Puerhez hasonló méretű bolygó, melyet közepesen sűrű aszteroidamező vesz körbe, amely valószínűleg elpusztult holdjának maradványaiból alakult ki. A leszállás, megközelítés a fenti okok miatt nem egyszerű feladat, illetve hasonló okokból a magasabb keringési pályájú műholdak telepítése szinte lehetetlen. Három, eltérő felépítésű aszteroida réteg van.
 * Armis öv  - a külső réteg, ritkásabb, űrhajóknál is nagyobb méretű aszteroidák lakhelye
 * Arolos öv - a középső réteg, itt főleg a nagyobb, lomhább aszteroidák sodródnak
 * Conced öv - a legbelső, itt inkább apró aszteroida felhők keserítik meg a pilóták életét
