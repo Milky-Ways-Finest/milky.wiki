@@ -8,5 +8,13 @@ A vállalat vezetője a Menedzsment, egy ismeretlen felépítésű szervezet. A 
 Rossz nyelvek szerint valójában egy mesterséges intelligencia irányítja a háttérből.
 Valójában viszont nem AI, hanem egy öntudatra ébredt kapitalizmus démon. Ez úgy történt, hogy a civilizációban élő lények már vallásos hittel imádták a céget - ez adja az erejét. Ő maga a vállalati szervezetben él, befolyásolja az embereket. Aki menedzser lesz, arra rögtön kiterjed a hatása.
 
+### Kultúra
+
+A Konzorciumnak saját kultúrája, szokásai, ünnepei, babonái, rítusai, művészeti hagyományai vannak. Ezek már nem is a pénzkeresésről szólnak, de természetesen semmiben nem gátolják azt.
+
+### A Menedzsment
+
+13 tagja van, ők a Bölcsek. Ők az Orion-köd 13 leggazdagabb embere. Felfoghatatlanul nagy vagyon összpontosul a kezükben. A tagság a kezdetekben még cserélődött. Aztán az erőforrások koncentrációja miatt már csak öröklődött. Végül egy évezrede már csak halhatatlan vagy nagyon hosszú életű fajokba tartozó személyek a Bölcsek. Van köztük ugla, tudós hernyó, galateán, élő hajtómű és egy parazitaként viselkedő morphblade is.
+
 ### Térségek
 Űrjapánok térsége: alakváltó szexrobotokat fejlesztenek.
