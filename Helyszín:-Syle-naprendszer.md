@@ -52,7 +52,7 @@ Alig fél évszázada tart a terraformálás, de számos váratlan nehézségbe 
 
 Az aktív terraformálás igen látványos, rengeteg, felső atmoszférát is átszelő, hatalmas, mesterséges torony nő ki a bolygóból. Köztük villámok cikáznak.
 
-A bolygó felszínét hatalmas kanyonok szabdalják, melyeket sok helyen már beszőttek nagy gombatelepek, hatalmas virágszerű, házméretű kalappal. Egy-egy ilyen gombatelep egy ökoszisztémát alkot, kilométeres távolságra egy újabb ilyen, aztán megint és megint. A szél borzalmasan erős, viharos, a vöröses égen folyamatosan hullócsillagok száguldanak át, melyek a meteormezőből vállnak ki.
+A bolygó felszínét gigantikus kanyonok szabdalják, melyeket sok helyen már beszőttek virágszerű, házméretű kalapot viselő gombatelepek. Egy-egy ilyen gombatelep egy komplett ökoszisztémát alkot, kilométeres távolságra egy újabb ilyen, aztán megint és megint. A szél borzalmasan erős, viharos, a vöröses égen folyamatosan hullócsillagok száguldanak át, melyek a meteormezőből vállnak ki.
 
 A Fulgettát nagyjából egy évtizede fedezte fel magának a pueri bűnözés. Illegális, rejtett lerakatok, bázisok épültek a nagyon gyengén felügyelt bolygón. A terraformálási folyamat miatt a bolygó felületén és légkörében a távolsági érzékelők, radarok lényegében használhatatlanok.
 További fejfájást okoz a titokban megépített pensai kolónia, amelyet nemrég fedeztek fel.
