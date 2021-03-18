@@ -74,6 +74,10 @@ További fejfájást okoz a titokban megépített pensai kolónia, amelyet nemr�
 
 * **Shin-Leiko**: ókori, notórius, nőnemű nemes arisztokrata. 12 férjet fogyasztott el, volt akit szó szerint... Az egyikük 10.000 apró vágás után szenvedett ki. Az ősi papírusz ábrázolásokon megrendítő kegyetlenkedéseit örökítették meg, amiket az I. vallásháború alatt követett el vallásos syle egyedeket foglyul ejtve. Shin-Leiko megrögzött ateista volt, gyűlölte a vallásos népeket, megfelelő célpontot talált bennük szadizmusa kielégítésére.
 
+### Közös ünnepek
+Azon ünnepek, amelyek ha eltérő formában is, de mindegyik lakott bolygón megünneplésre kerülnek.
+  * A Vérkutya halálának ünnepe: Szent Arius legendás győzelme egy farkas, vagy vadkutya felett, amely (valószínűleg utólag kitalált) különleges, halálos képességekkel bírt.
+
 ### Helyszínek
 * [Klosto palazzo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Klosto-palazzo) (Puer)
 
