@@ -60,6 +60,8 @@ További fejfájást okoz a titokban megépített pensai kolónia, amelyet nemr�
 * Fulgetta Level 1 titkok:
   * Az ultraortodox syle vallásos erők kb. 4000-en vannak és azért jöttek el a Pensáról, mert véleményük szerint azok túlszaporodnak és nem tartják elég szigorúan a hittételeket.
   * Idősek áldozata ünnep: a Rubrum ünnep helyi, brutálisabb változata. A vörös üstökös felűnésekor a 86 évet elért syle lakosok nyilvánosan végeznek magukkal, hogy ne jelentsenek tehertételt a nép számára.
+  * A bolygón kezehetetlen mértékben elkezdett szaporodni néhány növény faj, melyek embereket is megtámadnak. Az oka: a terraformálás alatt álló Fulgettán rejtegeti [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto), imádott bálványa - Shin Leiko (lásd [Történelmi személyek](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer#t%C3%B6rt%C3%A9nelmi-mitol%C3%B3giai-szem%C3%A9lyek)) - tökéletesen mumifikált holttestét.
+A koporsóban növényi magvak is pihennek. Amit senki nem tud: ezek egy része egy szunnyadó Agra Verdant lény magvai. Klosto raktárában ezek életre keltek és elkezdtek növekedni, amit a terraformálás extrém módon fel is gyorsított. Shin Leiko holttestében az agy is szinte érintetlen volt és annak közelsége erőteljesen befolyásolta az ifjú Agra Verdant viselkedését. Shin Leiko beteges, szadista lénye megmérgezte a növénykolóniát, ami ettől agresszív és szadista vonásokat vett fel. Ezért vált kezelhetetlenné a bázis alatt és később bolygó szerte növekvő lény.
 
 
 * Fulgetta Level 3 titkok:
