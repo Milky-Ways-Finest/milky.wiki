@@ -10,6 +10,10 @@ A fajuk valódi nevéről, származásukról, szaporodásukról(?) nem hajlandó
 
 Fontos, hogy az élő hajtóművek **nem számítógépek**, az "agyuk" sem ilyen alapú, így nincs tökéletes memóriájuk, sőt a vénségesen vén egyedeik már alig, vagy egyáltalán nem emlékeznek a régmúlt életükre. Az űrhajóval, amibe beépítésre kerülnek egy neurális interfészen keresztül kapcsolódnak. Így képesek annak számítógépéből adatokat kinyerni, vagy betáplálni, parancsokat adni, irányítani - mint bármely más organikus élőlény, csak az interfész ez esetben nem kapcsolókból és gombokból áll.
 
+Olyan érzékszervekkel rendelkeznek, amelyek más lények számára értelmezhetetlenek: rádióhullámokat, mágneses hullámokat, sötét anyagot, mágikus erővonalakat képesek érzékelni. A mágikus erővonalak alapján képesek mindenféle egyéb érzékelő nélkül tájékozódni.
+
+Kb. minden tízezredik hajó van felszerelve élő hajtóművel.
+
 ### Ismert élő hajtóművek
 * [Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md)
 * [El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo)
