@@ -36,7 +36,7 @@ A két szomszédos császárság barátsága évezredek óta töretlen. A Humán
 
 ## A Caligo ház
 
-Bukott, szakadár ház, amely a [Trepezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) területén vetette meg a lábát és puccsot próbált véghezvinni a birodalomban. A kísérlet elbukott, a ház kihalt, maradék tagjai szétszóródtak. Armadájuk űrhajóinak roncsai még most is ott sodródnak a Trapezium területein. Erről bővebben [itt](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium#a-caligo-h%C3%A1z-%C3%A9s-a-magnus-megav%C3%A1llalat).
+Bukott, szakadár ház, amely a [Trepezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) területén vetette meg a lábát és puccsot próbált véghezvinni a birodalomban. A kísérlet elbukott, a ház kihalt, maradék tagjai szétszóródtak. Armadájuk roncsai még most is elhagyatottan sodródnak a Trapezium számos naprendszerében. Erről bővebben [itt](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium#a-caligo-h%C3%A1z-%C3%A9s-a-magnus-megav%C3%A1llalat).
 
 ## Az Arden ház bukása
 Mikor a birodalom területén levő Konzorcium tulajdonú bányászállomáson kitört a botrány, az az Arden házat sem kerülte el.
