@@ -40,7 +40,7 @@ A testetlen Tachinoida lények rabszolgaként való dolgoztatása nagy port vert
 
 A botrány utáni nyomozás végén az Arden házat jogfosztották, területeit elvesztette (na kik nyertek ezen..?) és vezetőikre börtön várt, de még időben elmenekültek - a közelgő [FŰRÉSZ Unio](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) által tartott Expóra készült generációs űrhajókat pakolták tele és távoztak a [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) rejtett területeire.
 
-Infobrókereik segítségével megszerezték a dicstelen [Magnus megavállalat](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Magnus-megav%C3%A1llalat) és a régi szakadár humán frakció elhagyott bázisainak koordinátáit. Ezek egy része megsemmisült, vagy lepusztult, de menedéknek pont megfelelt. 
+Infobrókereik segítségével megszerezték a dicstelen [Magnus megavállalat](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Magnus-megav%C3%A1llalat) és a régi [szakadár humán frakció](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium#t%C3%B6rt%C3%A9nelem) elhagyott bázisainak koordinátáit. Ezek egy része megsemmisült, vagy lepusztult, de menedéknek pont megfelelt. 
 
 ## TODO
 A Google doksiban levő szöveg beolvasztása: "_Vezetőjük a császár. Habsburgokat vesszük alapul, bárók, hercegek stb. Dűne feeling, uniformisokat hordanak az előkelőségek. Az emberi fajnak ők a fő képviselői. Dekadens kultúra, kicsit a szultánra is emlékeztet a császár. Több bolygóra kiterjedő hatalom, az egyes bolygókon egy vagy több főnemes uralkodik (kontinensenként egy ház vagy hasonló)._ "
