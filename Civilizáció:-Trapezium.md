@@ -20,9 +20,9 @@ A Trazepium az Orion-köd ellenőrizetlen vadvidéke. Tiltott rabszolgatartás, 
 
 A négy óriásicsillagból álló rendszer a szektor legnagyobb gengsztereinek ad otthont. Ezen a rendszeren keresztül szokás belépni a Trapezium csillagködébe, ahol már sokkal óvatosabban lehet csak a hipertérben közlekedni.
 
-### Történelem
+### A Caligo ház és a Magnus megavállalat
 
-A Trapeziumot korábban megpróbálta meghódítani a [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) egy szakadár frakciója. Egy oldalági örökös vezetésével megpróbálták megdönteni a császárságot, és a fegyverkezéshez ide vonultak vissza. Ebben a segítségükre volt a [Magnus megavállalat](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Magnus-megav%C3%A1llalat), akik szerették volna a Trapezium nyersanyagkincseire rátenni a kezüket. A Magnus pénzcsapjai egy idő után elapadtak, a szakadár frakció katonai törekvései pedig kudarcba fulladtak. A becsődölt megavállalat és a szakadárok hajóroncsai, elhagyatott építményei máig megtalálhatóak a Trapezium legrejtettebb zugaiban.
+A Trapeziumot korábban megpróbálta meghódítani a [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) egy szakadár frakciója, a Caligo ház. Egy oldalági örökös vezetésével megpróbálták megdönteni a császárságot, és a fegyverkezéshez ide vonultak vissza. Ebben a segítségükre volt a [Magnus megavállalat](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Magnus-megav%C3%A1llalat), akik szerették volna a Trapezium nyersanyagkincseire rátenni a kezüket. A Magnus pénzcsapjai egy idő után elapadtak, a szakadár frakció katonai törekvései pedig kudarcba fulladtak. A becsődölt megavállalat és a szakadárok hajóroncsai, elhagyatott építményei máig megtalálhatóak a Trapezium legrejtettebb zugaiban.
 
 ### Nyersanyagok
 
