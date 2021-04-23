@@ -34,13 +34,17 @@ Hamarosan megjelentek a ma is ismert galateánok. Élükön Invictussal évekig 
 
 A két szomszédos császárság barátsága évezredek óta töretlen. A Humán Birodalom egyedül a galateánok borzalmas zenéivel szemben kényszerül megvédenie magát. Legendák szólnak IX. Louie császárról, akinek maga Invictus írt dalt barátsága jeléül. A két legjobb zenészét küldette el előadni a művet. IX. Louie élete végéig szenvedett rémálmoktól, amelyben mindig a "Brother Louie" szólt.
 
+## A Caligo ház
+
+Bukott, szakadár ház, amely a [Trepezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) területén vetette meg a lábát és puccsot próbált véghezvinni a birodalomban. A kísérlet elbukott. Erről bővebben [itt](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium#t%C3%B6rt%C3%A9nelem).
+
 ## Az Arden ház bukása
 Mikor a birodalom területén levő Konzorcium tulajdonú bányászállomáson kitört a botrány, az az Arden házat sem kerülte el.
 A testetlen Tachinoida lények rabszolgaként való dolgoztatása nagy port vert fel. A Konzorcium CEO lemondott, a Humán Birodalomban pedig két lelkes oknyomozó újságíró (Harland Curnow és Blynde Iyer) kiderítette, hogy az Arden ház is tudott a mocskos titkokról, sőt részt vett a lények fogva tartásában és anyagi hasznot is hajtottak maguknak az ügyletből. Az újságírókat informálisan a többi nemesi ház fontos adatokkal segítette - nem teljesen önzetlenül.
 
 A botrány utáni nyomozás végén az Arden házat jogfosztották, területeit elvesztette (na kik nyertek ezen..?) és vezetőikre börtön várt, de még időben elmenekültek - a közelgő [FŰRÉSZ Unio](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) által tartott Expóra készült generációs űrhajókat pakolták tele és távoztak a [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) rejtett területeire.
 
-Infobrókereik segítségével megszerezték a dicstelen [Magnus megavállalat](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Magnus-megav%C3%A1llalat) és a régi [szakadár humán frakció](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium#t%C3%B6rt%C3%A9nelem) elhagyott bázisainak koordinátáit. Ezek egy része megsemmisült, vagy lepusztult, de menedéknek pont megfelelt. 
+Infobrókereik segítségével megszerezték a dicstelen [Magnus megavállalat](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Magnus-megav%C3%A1llalat) és a bukott [Caligo ház](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium#t%C3%B6rt%C3%A9nelem) elhagyott bázisainak koordinátáit. Ezek egy része megsemmisült, vagy lepusztult, de menedéknek pont megfelelt. 
 
 ## TODO
 A Google doksiban levő szöveg beolvasztása: "_Vezetőjük a császár. Habsburgokat vesszük alapul, bárók, hercegek stb. Dűne feeling, uniformisokat hordanak az előkelőségek. Az emberi fajnak ők a fő képviselői. Dekadens kultúra, kicsit a szultánra is emlékeztet a császár. Több bolygóra kiterjedő hatalom, az egyes bolygókon egy vagy több főnemes uralkodik (kontinensenként egy ház vagy hasonló)._ "
