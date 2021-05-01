@@ -37,18 +37,18 @@
 
 | #  | Agra | FŰRÉSZ | Gala | Humán | Hydro | Karaván | Konzor | Lovag | Techno | Torf | Trapéz | Hernyó |
 | ------------------   | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| Agra Verdant         | x | x | x | x | x | x | x | x | x | x | x | x |
-| FŰRÉSZ Unio          | x | x | x | x | x | x | x | x | x | x | x | x |
-| Galateán császárság  | x | x | x | x | x | x | x | x | x | x | x | x |
-| Humán birododalom    | x | x | x | x | x | x | x | x | x | x | x | x |
-| Hydro szövetség      | x | x | x | x | x | x | x | x | x | x | x | x |
-| Karaván              | x | x | x | x | x | x | x | x | x | x | x | x |
-| Konzorcium           | x | x | x | x | x | x | x | x | x | x | x | x |
-| Lovagrend            | x | x | x | x | x | x | x | x | x | x | x | x |
-| Techno               | x | x | x | x | x | x | x | x | x | x | x | x |
-| Torf kaganátus       | x | x | x | x | x | x | x | x | x | x | x | x |
-| Trapézium            | x | x | x | x | x | x | x | x | x | x | x | x |
-| Hernyók              | x | x | x | x | x | x | x | x | x | x | x | x |
+| Agra Verdant         | O | FŰ | GA | HU | x | x | x | x | x | x | x | x |
+| FŰRÉSZ Unio          | FŰ | O | x | x | x | x | x | x | x | x | x | x |
+| Galateán császárság  | GA | x | O | x | x | x | x | x | x | x | x | x |
+| Humán birododalom    | HU | x | x | O | x | x | x | x | x | x | x | x |
+| Hydro szövetség      | x | x | x | x | O | x | x | x | x | x | x | x |
+| Karaván              | x | x | x | x | x | O | x | x | x | x | x | x |
+| Konzorcium           | x | x | x | x | x | x | O | x | x | x | x | x |
+| Lovagrend            | x | x | x | x | x | x | x | O | x | x | x | x |
+| Techno               | x | x | x | x | x | x | x | x | O | x | x | x |
+| Torf kaganátus       | x | x | x | x | x | x | x | x | x | O | x | x |
+| Trapézium            | x | x | x | x | x | x | x | x | x | x | O | x |
+| Tudós Hernyók        | x | x | x | x | x | x | x | x | x | x | x | O |
 
 
 Hadi érdekérvényesítő erő szerint
