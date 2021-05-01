@@ -33,6 +33,24 @@
 | 11. | Trapézium | 6 | 0,6% | Emellett számtalan űrállomás, nem feltétlenül csak csillagok körül, elvégre fény az van dögivel
 | 12. | Lovagrend | 3 | 100% |
 
+### Hadi erőviszonyok
+
+| #  | Agra | FŰRÉSZ | Gala | Humán | Hydro | Karaván | Konzor | Lovag | Techno | Torf | Trapéz | Hernyó |
+| ------------------   | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
+| Agra Verdant         | x | x | x | x | x | x | x | x | x | x | x | x |
+| FŰRÉSZ Unio          | x | x | x | x | x | x | x | x | x | x | x | x |
+| Galateán császárság  | x | x | x | x | x | x | x | x | x | x | x | x |
+| Humán birododalom    | x | x | x | x | x | x | x | x | x | x | x | x |
+| Hydro szövetség      | x | x | x | x | x | x | x | x | x | x | x | x |
+| Karaván              | x | x | x | x | x | x | x | x | x | x | x | x |
+| Konzorcium           | x | x | x | x | x | x | x | x | x | x | x | x |
+| Lovagrend            | x | x | x | x | x | x | x | x | x | x | x | x |
+| Techno               | x | x | x | x | x | x | x | x | x | x | x | x |
+| Torf kaganátus       | x | x | x | x | x | x | x | x | x | x | x | x |
+| Trapézium            | x | x | x | x | x | x | x | x | x | x | x | x |
+| Hernyók              | x | x | x | x | x | x | x | x | x | x | x | x |
+
+
 Hadi érdekérvényesítő erő szerint
 1. Lovagrend  ((ezt már módosítottuk. Nagyon kevesen vannak. Full scale háborúban nem lenne esélyük))
 2. Galateán Császárság (Humán Birodalommal való nagyon szoros szövetsége nagyon megerősíti)
