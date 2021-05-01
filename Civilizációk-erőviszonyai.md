@@ -34,7 +34,7 @@
 | 12. | Lovagrend | 3 | 100% |
 
 Hadi érdekérvényesítő erő szerint
-1. Lovagrend
+1. Lovagrend  ((ezt már módosítottuk. Nagyon kevesen vannak. Full scale háborúban nem lenne esélyük))
 2. Galateán Császárság (Humán Birodalommal való nagyon szoros szövetsége nagyon megerősíti)
 3. Humán Birodalom (Galateán Császársággal való nagyon szoros szövetsége nagyon megerősíti)
 4. Konzorcium
