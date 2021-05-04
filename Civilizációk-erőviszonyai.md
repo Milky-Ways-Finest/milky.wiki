@@ -37,10 +37,10 @@
 
 | #  | Agra | FŰRÉSZ | Gala | Humán | Hydro | Karaván | Konzor | Lovag | Techno | Torf | Trapéz | Hernyó |
 | ------------------   | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| Agra Verdant         | O | FŰ | GA | HU | x | x | x | x | x | x | x | x |
-| FŰRÉSZ Unio          | FŰ | O | x | x | x | x | x | x | x | x | x | x |
-| Galateán császárság  | GA | x | O | x | x | x | x | x | x | x | x | x |
-| Humán birododalom    | HU | x | x | O | x | x | x | x | x | x | x | x |
+| Agra Verdant         | O | FŰ:10:1 | GA:9:1 | HU:9:1 | x | x | x | x | x | x | x | x |
+| FŰRÉSZ Unio          | FŰ:10:1 | O | x | x | x | x | x | x | x | x | x | x |
+| Galateán császárság  | GA:9:1 | x | O | x | x | x | x | x | x | x | x | x |
+| Humán birododalom    | HU:9:1 | x | x | O | x | x | x | x | x | x | x | x |
 | Hydro szövetség      | x | x | x | x | O | x | x | x | x | x | x | x |
 | Karaván              | x | x | x | x | x | O | x | x | x | x | x | x |
 | Konzorcium           | x | x | x | x | x | x | O | x | x | x | x | x |
