@@ -1,35 +1,90 @@
-Fizikai:
-Move: Athletics 
-Fight
-Pilot: Drive
-Physique
-Shoot/Perception: Notice
-Stealth: lopózás, rejtőzés
+# Szabályrendszer
 
-Mentális:
-Investigate: információgyűjtés, nyomozás
-Intellect: IQ/Knowledge/Academics/Empathy
-Streetwise: Burglary/alvilági ismeretek/hamisítás/megoldjuk okosba'
-Technology: Crafts
-Will
+[Fate Condensed](http://fate-srd.com/fate-condensed)
 
-Szociális:
-Resources: Resources + Contacts (alvilági is)
-Manipulation: Meggyőzés/Átverés (Deceive)
-Intimidation: megfélemlítés
-Charisma: Rapport (szimpátia kiváltása)
+# Alkalmazott opcionális szabályok
 
-Konfliktusok:
+[Armor and Weapon Aspects](http://fate-srd.com/fate-system-toolkit/weapons-and-armor-alternatives#armor-and-weapon-aspects)
 
-Attack: Fight,      Shoot/Perception
-Defend: Fight / Move, Move
+# Képzettségek
 
-Ellendobások:
+## Fizikai képzettségek
 
+*Move* (ld. Athletics)
+*Fight*
+*Pilot* (ld. Drive)
+*Physique*
+*Shoot/Perception* (ld. Shoot, Notice)
+*Stealth* (értsd: lopózás, rejtőzés)
+
+## Mentális képzettségek
+
+*Investigate* (értsd: információgyűjtés, nyomozás)
+*Intellect* (értsd: IQ/Knowledge/Academics/Empathy)
+*Streetwise* (értsd: Burglary/alvilági ismeretek/hamisítás/megoldjuk okosba')
+*Technology* (ld. Crafts)
+*Will*
+
+## Szociális képzettségek
+
+*Resources* (ld. Resources + Contacts - alvilági is)
+*Manipulation* (értsd: Meggyőzés/Átverés, Deceive)
+*Intimidation* (értsd: megfélemlítés)
+*Charisma* (ld. Rapport, értsd: szimpátia kiváltása))
+
+# Karakteralkotás
+
+Ld. Fate Condensed. 
+
+Eltérések:
+
+* Egy kezdő karakternek 8 db Skillt lehet felvenni
+* Piramis alakban kell elrendezni a skilleket, azaz n+1 skill levelből nem lehet több képzettség, mint n skill levelből
+
+# Konfliktusok
+
+## Kezdeményezés:
+
+Ld. [Elective Action Order](http://fate-srd.com/fate-condensed/challenges-conflicts-and-contests#turn-order)
+
+> At the start of a scene, the GM and players decide who goes first based on the situation, then the active player picks who goes next. The GM’s characters are selected in the turn order just like the PCs, with the GM deciding who goes next after the NPCs have acted. After everyone has taken a turn, the last player picks who goes next at the start of the next exchange.
+
+## Fizikai konfliktusok
+
+Ranged: Shoot/Perception vs. Move (kitérés)
+Close combat: Fight vs. Fight (hárítás) vagy Move (kitérés)
+
+## Szociális/Mentális konfliktusok
+
+Akárcsak a fizikai küzdelemben, itt is ártalmazás a cél, csak mentálisan. 
+Pl. alkudozás, vallatás, veszekedés, lovecraftiánus őrjítő pillantás. 
+
+Példák:
+
+Manipulation vs. Will (érzelmi fájdalom okozása, érzelmi zsarolás)
+Intimidation vs. Will (megfélemlítés vs. bátorság)
+Charisma vs. Will (befolyásolás vs. befolyásolhatóság)
+
+# Ellendobások (Opposition)
+
+Ld. [Fate Core: Opposition](https://fate-srd.com/fate-core/actions-outcomes#opposition)
+
+Példák:
+
+Resources vs. Will (lefizetni valakit)
+Manipulation vs. Intellect (hazugság észrevétele)
 Stealth vs. Shoot/Perception
 Pilot vs. Pilot
+Move vs. Move
+
+# Versengés (Contest)
+
+Ld. [Fate Condensed: Contests](https://fate-srd.com/fate-condensed/challenges-conflicts-and-contests#contests)
+
+Egy egyszerű ellendobás-próbánál hosszadalmasabb párbaj. Nem egymásnak ártalmazás az elsődleges cél. Pl. üldözés, autóverseny, szkander.
+
+Lehetséges passzív és aktív ellenállás is (pl. passzív, ha egymás mellett menekülünk a lávatenger elől, és aktív, ha egyik karakter üldözi a másikat).
+
+Pilot vs. Pilot (üldözés)
 Move vs. Move (üldözés)
-Manipulation vs. Intellect (hazugság észrevétele)
-Intimidation vs. Will
-Charisma vs. Will (befolyásolás vs befolyásolhatóság)
 
