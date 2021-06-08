@@ -5,6 +5,8 @@
 
 **Galaxis**: [Tejút](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tej%C3%BAt)
 
+**[Szabályok](https://github.com/Milky-Ways-Finest/missions/wiki/!!Szab%C3%A1lyok)**
+
 **Inspirációk**
 * Guardians of the Galaxy - weird shit, családias csapat, rengeteg bolygó, humor
 * Star Wars - változatos, grandiózus, western, köztársaságok
