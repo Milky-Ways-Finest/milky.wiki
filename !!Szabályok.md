@@ -10,27 +10,27 @@
 
 ## Fizikai képzettségek
 
-*Move* (ld. Athletics)
-*Fight*
-*Pilot* (ld. Drive)
-*Physique*
-*Shoot/Perception* (ld. Shoot, Notice)
-*Stealth* (értsd: lopózás, rejtőzés)
+- **Move** (ld. Athletics)
+- **Fight**
+- **Pilot** (ld. Drive)
+- **Physique**
+- **Shoot/Perception** (ld. Shoot, Notice)
+- **Stealth** (értsd: lopózás, rejtőzés)
 
 ## Mentális képzettségek
 
-*Investigate* (értsd: információgyűjtés, nyomozás)
-*Intellect* (értsd: IQ/Knowledge/Academics/Empathy)
-*Streetwise* (értsd: Burglary/alvilági ismeretek/hamisítás/megoldjuk okosba')
-*Technology* (ld. Crafts)
-*Will*
+- **Investigate** (értsd: információgyűjtés, nyomozás)
+- **Intellect** (értsd: IQ/Knowledge/Academics/Empathy)
+- **Streetwise** (értsd: Burglary/alvilági ismeretek/hamisítás/megoldjuk okosba')
+- **Technology** (ld. Crafts)
+- **Will**
 
 ## Szociális képzettségek
 
-*Resources* (ld. Resources + Contacts - alvilági is)
-*Manipulation* (értsd: Meggyőzés/Átverés, Deceive)
-*Intimidation* (értsd: megfélemlítés)
-*Charisma* (ld. Rapport, értsd: szimpátia kiváltása))
+- **Resources** (ld. Resources + Contacts - alvilági is)
+- **Manipulation** (értsd: Meggyőzés/Átverés, Deceive)
+- **Intimidation** (értsd: megfélemlítés)
+- **Charisma** (ld. Rapport, értsd: szimpátia kiváltása))
 
 # Karakteralkotás
 
