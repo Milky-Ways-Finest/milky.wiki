@@ -41,6 +41,10 @@ Eltérések:
 * Egy kezdő karakternek 8 db Skillt lehet felvenni
 * Piramis alakban kell elrendezni a skilleket, azaz n+1 skill levelből nem lehet több képzettség, mint n skill levelből
 
+# Stuntok
+
+Ld. [példa stuntok](https://github.com/Milky-Ways-Finest/missions/wiki/Stuntok)
+
 # Konfliktusok
 
 ## Kezdeményezés:
