@@ -5,4 +5,4 @@ Jó modorú, elegáns, 4 részes öltönyt hord, nyakszalaggal. Mély, bársonyo
 A parti megkímélte, hűséget esküdött, ő lett Elior Klosto uradalmának új kormányzója.
 A Mihi Carus Ulfur birodalmának első új hajója lett.
 
-A Klisto palazzó átvétele után látszólag együttműködött, később a pincébe rejetett kínzókamra felfedezése után (ahol Klostóval együtt vallásos syle foglyokkal kegyetlenkedtek) merényletet kísérelet meg a parti ellen. Ulfurt közelharcban végzett vele lánckardjával. Utolsó szava ez volt: “Gyönyör...!”
+A Klosto palazzo átvétele után látszólag együttműködött, később a pincébe rejetett kínzókamra felfedezése után (ahol Klostóval együtt vallásos syle foglyokkal kegyetlenkedtek) merényletet kísérelet meg a parti ellen. Ulfur közelharcban végzett vele (lánckardjával). Utolsó szava ez volt: “Gyönyör...!”
