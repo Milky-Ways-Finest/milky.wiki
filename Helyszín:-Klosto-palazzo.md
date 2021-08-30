@@ -7,7 +7,7 @@ Az építmény teraszos felépítésű, 3 fő épületegységgel, egy hegylánc 
 Védelméről kb. 30 syle zsoldos gondoskodik.
 
 ### NJK
-* [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto), legyőzött és Pensára száműzött ex-maffiózó
+* [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto), legyőzött és Pensára száműzött ex-maffiózó, a palazzo volt ura
 * [Hurvis Ulenor](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Hurvis-Ulenor), Klosto volt jobbkeze. A parti végzett vele mikor megpróbálta meggyilkolni őket a palazzo alatti rejtett kínzókamrás építményben.
 * [Venix Rivo](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Venix-Rivo), komornyik és intéző, már C. Broslowskinak dolgozik.
 * [Nexi](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Nexi), syle énekesnő
