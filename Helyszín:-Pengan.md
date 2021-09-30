@@ -69,6 +69,7 @@ A tudományosan kiszámolt lehető legátlagosabb humán férfi külsőre formá
 
 
 ### Doktor Schmetterling
+Teljes nevén Dr Helmut Schmetterling.
 Renegát [tudós hernyó](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Tud%C3%B3s-herny%C3%B3). Genetikus és sebész. Az Elnökkirály belső körének tagja és személyes jóbarátja. Több száz éve el kellett menekülnie a [Tudományos Életközösségből](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)), távollétében kényszermetamorfózisra ítélték. Penganon zavartalanul folytathatja máshol illegális genetikai kísérleteit.
 
 El Presidentével sokszor dolgoznak együtt, segítik egymást a kutatásaik során. Pengan népe sok pénzt keres a Szuperkatona program segítségével, amit az Elnökkirály gondosan megőriz számukra. A Szuperkatona program keretében különböző hadseregek "önkénteseket", általában büntetőalakulatokat küldenek Doktor Schmetterling kezei közé a Penganra, tuningolási céllal. Általában 3-4, néha 5-6 alakulat elhasználása után megvan a kidolgozott módszer az állomány feljavítására. Ez sok minden lehet, fajtól, a megrendelő igényeitől és pénztárcájától függően. Általában megnövekedett fizikai képességek, újfajta érzékszervek, immunitások, plusz végtagok, fejlesztett regeráció, természetes fegyverek, bioverek.
