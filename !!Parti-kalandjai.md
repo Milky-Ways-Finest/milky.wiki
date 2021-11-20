@@ -3,3 +3,4 @@
 * [Bifff megtalálása](https://github.com/Milky-Ways-Finest/missions/issues/2)
 * [Afrodité felszerelése a Hátsó szándékkal](https://github.com/Milky-Ways-Finest/missions/issues/3)
 * [Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/missions/issues/4)
+* [Bosszú Penganon](https://github.com/Milky-Ways-Finest/missions/issues/11)
