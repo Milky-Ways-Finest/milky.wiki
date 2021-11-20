@@ -7,9 +7,9 @@ Ebben a nagy molekulaködben szokatlanul sűrű az anyag az űrben. Az Orion-kö
 Az anyag jelenléte nem jelenti azt, hogy érzékelhetően nagyobb a hőmérséklet, vagy hogy számottevő súrlódás lenne a nyílt űrben. De arra épp elég, hogy némi látható színű fényt teremtsen. 
 
 ### Helyszínek az Orion-ködben
-
+**((TODO: ez csak 3 random felsorolt helyszín, besorolni őket egy civilizáció alá, aztán kitörölni innen))**
 * [Cirrus VII - A lebegő város](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Cirrus-VII---A-lebeg%C5%91-v%C3%A1ros)
-* Tarsus I
+* [Tarsus I](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tarsus-I)
 * [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) (civilizáció és térség is egyben)
 
 ### Civilizációk
