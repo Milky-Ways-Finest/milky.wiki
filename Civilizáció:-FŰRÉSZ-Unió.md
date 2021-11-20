@@ -2,7 +2,7 @@ Diszfunkcionális Unió, hivatalos nevén FŰRÉSZ Unió.
 * **F**üggetlen
 * **R**endszerek
 * **E**gyesült
-* **Sz**övetségek
+* **Sz**övetséges
 * **U**niója
 
 Megszámlálhatatlan számú faj nehézkes, lomhán működő szuper PC uniója. A bürokrácia szintje olyan magas, hogy emiatt (mellékhatásként) rendkívül alacsony a korrupció.
