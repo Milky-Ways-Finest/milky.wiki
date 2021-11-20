@@ -1,6 +1,6 @@
 Diszfunkcionális Unió, hivatalos nevén FŰRÉSZ Unió.
 * **F**üggetlen
-* **R**endszeres
+* **R**endszerek
 * **E**gyesült
 * **Sz**övetségek
 * **U**niója
