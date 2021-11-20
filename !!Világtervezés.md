@@ -14,7 +14,7 @@ Minden civilizációnak kell egy adatlap, amiben az alábbi - részben számszer
 2. Gazdasági erő (1-10): termelés, befolyás együtt
 3. Uralt naprendszerek száma (esetleg értelmes élettel rendelkező bolygók számát is)
 4. Értelmes lények száma
-5. Faji összetétel: full vegyes; vegyes de van(nak) domináns faj(ok), 1 faj uralja a többi max szolga
+5. Faji összetétel: full vegyes /// vegyes de van(nak) domináns faj(ok) /// 1 faj uralja a többi max szolga
 6. Ellenséges civilizációk (aktuális állapot)
 7. Szövetséges civilizációk (aktuális állapot)
 8. Igazgatási modell, jogok
