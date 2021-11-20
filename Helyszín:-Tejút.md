@@ -1,1 +1,1 @@
-Az [Orion-ködöt](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Orion-k%C3%B6d) is magába foglaló galaxis.
+Az [Orion-ködöt](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Orion-k%C3%B6d) is magába foglaló küllős spirálgalaxis. [Bővebben](https://hu.wikipedia.org/wiki/Tejútrendszer).
