@@ -1,6 +1,7 @@
 # Szabályrendszer
 
 [Fate Condensed](http://fate-srd.com/fate-condensed)
+[The Ladder](https://fate-srd.com/fate-core/taking-action-dice-ladder#the-ladder)
 
 # Alkalmazott opcionális szabályok
 
