@@ -14,7 +14,7 @@ Ha intelligens lényekkel kerülnek közelségbe, akkor azok mentális kisugárz
 
 Viszont például az olyan erőszakot kuliváló népek közelében, mint mondjuk a torfok, idővel komplett Agra Verdant orgyilkos klánok (!) alakultak ki, amelyek le-lecsapnak a torf városokra. Egy sima bokor, vagy fa, aztán megmozdul... A torfok erre felperzseléssel válaszolnak, amire még durvább, rafináltabb válasz jön.
 
-Legkevésbé a Konzorcium (LINK, TODO) érzelemmentes "darálója", zsoldosai ellen tudnak védekezni, mivel az ő kíméletlen pragmatizmusuk, parancsvégrehajtásuk nem ad sok kreatív eszközt, amiből építkezhetnének.
+Legkevésbé a [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium) érzelemmentes "darálója", zsoldosai ellen tudnak védekezni, mivel az ő kíméletlen pragmatizmusuk, parancsvégrehajtásuk nem ad sok kreatív eszközt, amiből építkezhetnének.
 
 Más, nem Agra Verdant növényeket nem bántanak. Próbálnak velük beszélgetni, de mivel azok nem válaszolnak, egy idő után feladják. "Biztos fogyatékosok...", “NÉMÁK”. - gondolják.
 
@@ -31,7 +31,7 @@ Azon kívül is lehetséges? **#TODO**
 
 ### Eredetük
 Ismeretlen.
-Lásd még a Titkok (TODO: link) bekezdést.
+Lásd még a [Titkok](#titkok) bekezdést.
 
 ### Eredetbolygó: Ríza
 Holdjai: 3 (#TODO)
