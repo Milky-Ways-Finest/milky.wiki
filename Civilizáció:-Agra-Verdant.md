@@ -81,7 +81,7 @@ Level-2 titok, hogy a körülmények megfelelő együttállása esetén, ha egy 
 
 ## Ismert Agra Verdant egyedek
 ### Kram Candyhill
-A Konzorcium igazgatótanácsából az évszázadok során szép lassan kikoptak először a rövidebb életű, majd a halandó fajok. Végül egy csapat kvázi-halhatalan pszichopata maradt. A konzorciumi gazdasági csillagállomásban irodadíszként indult Agra Verdant egyed lassan átvette a hatékonyság és kegyetlen versengés, kihasználás és profitmaximalizálás személyiségjegyeket. Pár célzott gyilkosság után felfedte magát és először csak megfigyelő tagként, majd pár évtized után teljes jogú tag lett az igazgatótanácsban. Nevét két meggyilkolt munkatárs névtábláiból kombinálta össze.
+A Konzorcium igazgatótanácsából az évszázadok során szép lassan kikoptak először a rövidebb életű, majd a halandó fajok. Végül egy csapat kvázi-halhatalan pszichopata maradt. A konzorciumi gazdasági csillagállomásán irodadíszként indult Agra Verdant egyed lassan átvette a hatékonyság és kegyetlen versengés, kihasználás és profitmaximalizálás személyiségjegyeket. Pár célzott gyilkosság után felfedte magát és először csak megfigyelő tagként, majd pár évtized után teljes jogú tag lett az igazgatótanácsban. Nevét két meggyilkolt munkatárs névtábláiból kombinálta össze.
 
 ### (TODO: influenszer név)
 A FŰRÉSZ Unió területén él egy unió szerte ismert Agra Verdant infulenszer, amely szinte már véglegesen humanoid alakot öltött, helyette tolmács beszél. Természetesen testének többi része gazdagon borítja be lakhelyét. Főleg Aloe Vera és számos más értékes növényt termeszt és értékesít, amelyeket videóiban ismertet. Igazi, pénzéhes "p.csa" személyisége van.
