@@ -7,7 +7,7 @@ Egy egyed különböző kiterjedtségű növényzetnek (pl. egy erdő) felel meg
 * 1 km2 (100 ha): 1 éves gyerek szintje
 * 10'000 km2: felnőtt ember szintje
 
-A fentiek egyfajta elosztott intelligenciát valósítanak meg egy egyeden belül. Ha valamilyen konkrét ügyre kell az okosság, akkor koncentrálódni tud például néhány bokorban, amik akár humanoid alakot is ölthetnek és mozgásra, futásra is képesek. A egyed többi része ilyenkor "lebutul".
+A fentiek egyfajta elosztott intelligenciát valósítanak meg egy egyeden belül. Ha valamilyen konkrét ügyre kell az okosság, akkor koncentrálódni tud például néhány bokorban, amik akár humanoid alakot is ölthetnek és mozgásra, futásra is képesek. Az egyed többi része ilyenkor "lebutul".
 
 ((**TODO**: Magukban élve milyen a gondolatviláguk?))
 
