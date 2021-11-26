@@ -2,7 +2,7 @@ Növényalapú intelligens társadalom, NEM humanoidok. Gondolkodásmódjuk is e
 
 Egy egyed különböző kiterjedtségű növényzetnek (pl. egy erdő) felel meg, melynek intelligenciája arányos annak nagyságával.
  
-### Intelligencia
+## Intelligencia
 * 0.01 km2 (1ha):  egy bogár intelligencia szintjén áll
 * 1 km2 (100 ha): 1 éves gyerek szintje
 * 10'000 km2: felnőtt ember szintje
@@ -19,11 +19,11 @@ Legkevésbé a [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/C
 
 Más, nem Agra Verdant növényeket nem bántanak. Próbálnak velük beszélgetni, de mivel azok nem válaszolnak, egy idő után feladják. "Biztos fogyatékosok...", “NÉMÁK”. - gondolják.
 
-### Metamorfózisuk
+## Metamorfózis
 Az Agra Verdant egyedek képesek más növényekhez képest akár százszoros sebességgel átalakulni, más jelleget, képességeket kialakítani. Például ha sok a bogár és kevés a tápanyag a talajban, akkor 1-2 nap alatt átváltanak húsevő növényekre.
 
 
-### Felépítésük
+## Felépítés
 Egy növény (például egy fa) úgy fogható fel, mint egy Agra Verdant egyed testének része, akár az izomsejtek a humanoid szervezetekben. Elvesztésük kellemetlen, de nem végzetes. Jelentős pusztulás hatására az Agra Verdant egyed "lebutul", ösztönösebb viselkedésre tér át. Ha fizikailag több részre szakad, egy ideig a közös tudatháló még egyben tartja, később fokozatosan két új egyedre válik szét.
 
 Az Agra Verdant egyedei között telepatikus kommunikáció áll fenn, amelynek hatékonysága a távolságtól is függ. Ez akár egy naprendszeren belül is működni képes, erős korlátokkal.
@@ -31,18 +31,18 @@ Az Agra Verdant egyedei között telepatikus kommunikáció áll fenn, amelynek 
 ((**#TODO**: Azon kívül is lehetséges? ))
 
 
-### Eredetük
+## Eredet
 Ismeretlen.
 Lásd még a [Titkok](#titkok) bekezdést.
 
-### Eredetbolygó: Ríza
+## Eredetbolygó: Ríza
 Holdjai: 3 ((**#TODO**: nevek))
 
 A bolygón már jelentős (ismeretlen) ideje élő Agra Verdant kolónia egy rendkívüli méretű növénykapcsolattal egy nap elérte bolygójuk legközelebbi holdját a ((#TODO: név))-t, és teljesen körbenőtte azt. Már elkezdtek nőni a második, szintén geoszinkron pályán keringő hold felé is, de még nem érték el.
 
 Ezen a planétán találkozott először más, bolygón kívüli lény Agra Verdant diaszpórával. Ezek a lények a [Tudományos Életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) tudós hernyói voltak. Mivel a hernyók békés nép, a kapcsolatfelvétel is harmonikusan végződött és megvetette az alapjait egy későbbi, hosszútávú együttműködésnek.
 
-### Életük a Szektorban
+## Életük a Szektorban
 Az Agra Verdant diaszpóra már rengeteg helyre, más bolygóra is szétterjedt. Ebben más fajok is segítségükre vannak (főleg a hernyók), akikkel magvakat küldenek távoli planétákra. 
 Előfordul, hogy ez a "segítség" nem tudatos vagy önkéntes. Sokszor spórákat, magokat lövöldöznek, rejtenek el látogató fajok zsebében. Vannak erre a célra rendszeresített "fordított zsebtolvajaik".
 
@@ -51,19 +51,19 @@ Idővel kiderült, bizonyos mutációkkal képesek az űrben is életképes növ
 A tudós hernyó faj jelentős részben hozzájárul az Agra Verdant virágzásához, sok tudós "kertészkedik" Agra Verdant által benépesített bolygókon, kölcsönös megbecsülés keretein belül.
 
 
-### Céljaik
+## Célok
 Ha nincs más faj a közelben, akkor az alaptermészetük az élet terjesztése, holtból élőt csinálni.
 
 
-### Jellegzetességek, szokások
-#### Egyetértés
+## Jellegzetességek, szokások
+### Egyetértés
 Így hívják, mikor több Agra Verdant egyed ideiglenesen összekapcsolódik, hogy valami nagyobb célt elérjenek. Ilyen volt a Ríza (**TODO**: név) bolygó holdjának elérése is.
 Előforul, hogy idővel ez megbomlik (összeveszés), de vannak Agra Verdant csoportokból felépült űrállomások ahol már több száz éve Egyetértés van.
 
-#### Agra Vedantba temetés
+### Agra Vedantba temetés
 Csak az Orion-ködben előfoduló temetkezési forma. Ha egy intelligens faj egy egyedét halálának pillanatában befonnak Agra Verdant kacsok, amelyek egy beleegyező növénylényhez tartoznak, akkor a haldokló tudatának lenyomata bekerülhet a növényi zsongásba. Ehhez a távozó lény hozzájárulása és az Agra Verdant pozitív szándéka is kell. Hogy az így beépült tudat pontosan milyen módon él tovább, arról még a Tudós hernyók között is megoszlik a vélekedés.
 
-### Szövetségesek, ellenségek
+## Szövetségesek, ellenségek
 
 [Tudományos Életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)): a legszorosabb szövetségesük.
 
@@ -79,15 +79,15 @@ Level-2 titok, hogy a körülmények megfelelő együttállása esetén, ha egy 
 
 [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium): a legádázabb ellensége. A Konzorcium komplett Agra Verdant bolygókat irtott már ki bányásztevékenysége során. Vagy az Agra Verdant által terraformált bolygókat sajátított ki, és épített oda bolygóméretű lakóparkokat. Ezeken a helyeken a növények akaratát semmibe véve igazítják a jómódú vásárlók igényeinek megfelelően a vegetációt, a kellemetlenkedő egyedeket egyszerűen kivágva vagy legyomirtózva.
 
-### Ismert Agra Verdant egyedek
-#### Kram Candyhill
+## Ismert Agra Verdant egyedek
+### Kram Candyhill
 A Konzorcium igazgatótanácsából az évszázadok során szép lassan kikoptak először a rövidebb életű, majd a halandó fajok. Végül egy csapat kvázi-halhatalan pszichopata maradt. A konzorciumi gazdasági csillagállomásban irodadíszként indult Agra Verdant egyed lassan átvette a hatékonyság és kegyetlen versengés, kihasználás és profitmaximalizálás személyiségjegyeket. Pár célzott gyilkosság után felfedte magát és először csak megfigyelő tagként, majd pár évtized után teljes jogú tag lett az igazgatótanácsban. Nevét két meggyilkolt munkatárs névtábláiból kombinálta össze.
 
-#### (TODO: influenszer név)
+### (TODO: influenszer név)
 A FŰRÉSZ Unió területén él egy unió szerte ismert Agra Verdant infulenszer, amely szinte már véglegesen humanoid alakot öltött, helyette tolmács beszél. Természetesen testének többi része gazdagon borítja be lakhelyét. Főleg Aloe Vera és számos más értékes növényt termeszt és értékesít, amelyeket videóiban ismertet. Igazi, pénzéhes "p.csa" személyisége van.
 
-
-### Titkok
+---
+## Titkok
  * Level-2 titok: bizonyos bolygók bizonyos állatfajai az Agra Verdant befolyása alá kerültek, vagy inkább a részévé váltak.
 * Level-2 titok:  Eredethez kapcsolódó titok: az Ősbolygót keresik, ahol létrejöttek.
 * Level-3 titok: van már pár intelligens lény, akik már valójában Agra Verdant törzs manifesztumok.
@@ -95,10 +95,10 @@ A FŰRÉSZ Unió területén él egy unió szerte ismert Agra Verdant infulensze
 * Level-3 titok: az Agra Verdantok mágikus lények, erdőik képesek mágikus csomópontokat létrehozni, áramlatokat befolyásolni. Invictus, a Glateán birodalom feje is ezért adott nekik sok bolygót a birodalom területén, mivel a galateánok titokban a mágia élteti, anélkül "leprát" kapnak, szoborrá válnak és szétporlanak.
 
 
-### Események
+## Események
 * Shin Leiko legendás syle tömeggyilkos múmiája mellett nőtt fel és fejlődött veszélyes szadistává egy Agra Verdant egyed a [Fulgetta](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer#fulgetta) bolygón. [Lásd a kapcsolódó kalandot](https://github.com/Milky-Ways-Finest/missions/issues/4#issuecomment-824003983).
 
-### Kérdések, TODO
+## Kérdések, TODO
 * Magukban élve milyen a gondolatviláguk?
 * Terjedés, Humusz???
 * hogy különböztethető meg egy sima növény és egy Agra Verdant tag?
