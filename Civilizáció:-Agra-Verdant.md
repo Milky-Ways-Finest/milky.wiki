@@ -38,19 +38,17 @@ Lásd még a [Titkok](#titkok) bekezdést.
 ### Eredetbolygó: Ríza
 Holdjai: 3 ((**#TODO**: nevek))
 
-Ezen a planétán találkozott először más, bolygón kívüli lény Agra Verdant diaszpórával. Ezek a lények a [Tudományos Életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) tudós hernyói voltak.
+A bolygón már jelentős (ismeretlen) ideje élő Agra Verdant kolónia egy rendkívüli méretű növénykapcsolattal egy nap elérte bolygójuk legközelebbi holdját a ((#TODO: név))-t, és teljesen körbenőtte azt. Már elkezdtek nőni a második, szintén geoszinkron pályán keringő hold felé is, de még nem érték el.
 
-Még az első kapcsolatfelvétel előtt egy rendkívüli méretű növénnyel elérték bolygójuk legközelebbi holdját, és teljesen körbenőtték azt. Már elkezdtek nőni a második, szintén geoszinkron pályán keringő hold felé.
-
+Ezen a planétán találkozott először más, bolygón kívüli lény Agra Verdant diaszpórával. Ezek a lények a [Tudományos Életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) tudós hernyói voltak. Mivel a hernyók békés nép, a kapcsolatfelvétel is harmonikusan végződött és megvetette az alapjait egy későbbi, hosszútávú együttműködésnek.
 
 ### Életük a Szektorban
-Először a hernyókkal találkoztak, így békés volt a kapcsolatfelvétel.
-Az Agra Verdant diaszpóra már rengeteg helyre, más bolygóra is szétterjedt. Ebben más fajok is segítségükre vannak, akikkel magvakat küldenek távoli planétákra. 
+Az Agra Verdant diaszpóra már rengeteg helyre, más bolygóra is szétterjedt. Ebben más fajok is segítségükre vannak (főleg a hernyók), akikkel magvakat küldenek távoli planétákra. 
 Előfordul, hogy ez a "segítség" nem tudatos vagy önkéntes. Sokszor spórákat, magokat lövöldöznek, rejtenek el látogató fajok zsebében. Vannak erre a célra rendszeresített "fordított zsebtolvajaik".
 
-Idővel kiderült, bizonyos mutációkkal képesek az űrben is életképes növényzetet növeszteni. Ennek egyik módja a **Vákuumkéreg** borítás alkalmazása.
+Idővel kiderült, bizonyos mutációkkal képesek az űrben is életképes növényzetet növeszteni. Ennek egyik módja a **Vákuumkéreg** borítás alkalmazása. Ez lehetőséget adott élő, biológiai alapú űrállomások létrehozására is. Lásd még: [egyetértés](#egyet%C3%A9rt%C3%A9s).
 
-A tudós hernyó faj jelentős részben hozzájárul az Agra Verdant virágzásához, sok tudós "kertészkedik" Agra Verdant bolygókon kölcsönös megbecsülés keretein belül.
+A tudós hernyó faj jelentős részben hozzájárul az Agra Verdant virágzásához, sok tudós "kertészkedik" Agra Verdant által benépesített bolygókon, kölcsönös megbecsülés keretein belül.
 
 
 ### Céljaik
