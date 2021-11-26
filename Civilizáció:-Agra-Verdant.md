@@ -1,10 +1,67 @@
-Növényalapú társadalom, NEM humanoidok. Egy rendkívüli méretű növénnyel elérték a bolygójuk legközelebbi holdját, és teljesen körbenőtték azt. Már elkezdtek nőni a második, szintén geoszinkron pályán keringő hold felé. 
+Növényalapú intelligens társadalom, NEM humanoidok. Gondolkodásmódjuk is erősen eltérő. Alapvetően békések, hangképzésre nem képesek, agyhullámokkal, vagy jelek segítségével tudnak kommunikálni. Arra is van példa, hogy a szél segítségével és a levelek, ágak alakításával hangok kiadására is képesek.
 
-Alapvetően békések, hangképzésre nem képesek, agyhullámokkal, vagy jelek segítségével tudnak kommunikálni. Arra is van példa, hogy a szél segítségével és a levelek, ágak alakításával hangok kiadására is képesek.
+Egy egyed különböző kiterjedtségű növényzetnek (pl. egy erdő) felel meg, melynek intelligenciája arányos annak nagyságával.
+ 
+### Intelligencia
+* 0.01 km2 (1ha):  egy bogár intelligencia szintjén áll
+* 1 km2 (100 ha): 1 éves gyerek szintje
+* 10'000 km2: felnőtt ember szintje
 
-Már több bolygóra is szétterjedt az Agra Verdant diaszpóra. Más fajok segítségével magvakat küldenek planétákra.
+A fentiek egyfajta elosztott intelligenciát valósítanak meg egy egyeden belül. Ha valamilyen konkrét ügyre kell az okosság, akkor koncentrálódni tud például néhány bokorban, amik akár humanoid alakot is ölthetnek és mozgásra, futásra is képesek. A egyed többi része ilyenkor "lebutul".
 
-A tudós hernyó faj jelentős részben hozzájárul az Agra Verdant virágzásához. Sok tudós "kertészkedik" Agra Verdant bolygókon.
+**TODO**: Magukban élve milyen a gondolatviláguk?
+Ha intelligens lényekkel kerülnek közelségbe, akkor azok mentális kisugárzásaiból tanulnak gondolatmintákat, hogy képessé váljanak a velük való kommunikióra. Ez viszont nem csak tudati, hanem ösztön, attitűd szinten is megmutatkozik. Ha a másik fél agresszív, akkor az Agra Verdantok is átveszik ezt a vonást. Ez valamilyen fajta empátiának is tűnhet, de valójában tényleg a tanulási folyamat "mellékhatása", illetve automatikus önvédelmi mechanizmusnak is felfogható. Ahol békés lények élnek, ott a harmónia magas fokát tudják megvalósítani és kisugározni.
+
+Viszont például az olyan erőszakot kuliváló népek közelében, mint mondjuk a torfok, idővel komplett Agra Verdant orgyilkos klánok (!) alakultak ki, amelyek le-lecsapnak a torf városokra. Egy sima bokor, vagy fa, aztán megmozdul... A torfok erre felperzseléssel válaszolnak, amire még durvább, rafináltabb válasz jön.
+
+Legkevésbé a Konzorcium (LINK, TODO) érzelemmentes "darálója", zsoldosai ellen tudnak védekezni, mivel az ő kíméletlen pragmatizmusuk, parancsvégrehajtásuk nem ad sok kreatív eszközt, amiből építkezhetnének.
+
+Más, nem Agra Verdant növényeket nem bántanak. Próbálnak velük beszélgetni, de mivel azok nem válaszolnak, egy idő után feladják. "Biztos fogyatékosok...", “NÉMÁK”. - gondolják.
+
+### Metamorfózisuk
+Az Agra Verdant egyedek képesek más növényekhez képest akár százszoros sebességgel átalakulni, más jelleget, képességeket kialakítani. Például ha sok a bogár és kevés a tápanyag a talajban, akkor 1-2 nap alatt átváltanak húsevő növényekre.
+
+
+### Felépítésük
+Egy növény (például egy fa) úgy fogható fel, mint egy Agra Verdant egyed testének része, akár az izomsejtek a humanoid szervezetekben. Elvesztésük kellemetlen, de nem végzetes. Jelentős pusztulás hatására az Agra Verdant egyed "lebutul", ösztönösebb viselkedésre tér át. Ha fizikailag több részre szakad, egy ideig a közös tudatháló még egyben tartja, később fokozatosan két új egyedre válik szét.
+
+Az Agra Verdant egyedei között telepatikus kommunikáció áll fenn, amelynek hatékonysága a távolságtól is függ. Ez akár egy naprendszeren belül is működni képes, erős korlátokkal.
+Azon kívül is lehetséges? **#TODO**
+
+
+### Eredetük
+Ismeretlen.
+Lásd még a Titkok (TODO: link) bekezdést.
+
+### Eredetbolygó: Ríza
+Holdjai: 3 (#TODO)
+
+Itt találkozott először más, bolygón kívüli lény Agra Verdant diaszpórával. Ezek a lények a Tudományos Életközösség (#link) tudós hernyói voltak.
+
+Még az első kapcsolatfelvétel előtt egy rendkívüli méretű növénnyel elérték bolygójuk legközelebbi holdját, és teljesen körbenőtték azt. Már elkezdtek nőni a második, szintén geoszinkron pályán keringő hold felé.
+
+
+### Életük a Szektorban
+Először a hernyókkal találkoztak, így békés volt a kapcsolatfelvétel.
+Az Agra Verdant diaszpóra már rengeteg helyre, más bolygóra is szétterjedt. Ebben más fajok is segítségükre vannak, akikkel magvakat küldenek távoli planétákra. 
+Előfordul, hogy ez a "segítség" nem tudatos vagy önkéntes. Sokszor spórákat, magokat lövöldöznek, rejtenek el látogató fajok zsebében. Vannak erre a célra rendszeresített "fordított zsebtolvajaik".
+
+Idővel kiderült, bizonyos mutációkkal képesek az űrben is életképes növényzetet növeszteni. Ennek egyik módja a **Vákuumkéreg** borítás alkalmazása.
+
+A tudós hernyó faj jelentős részben hozzájárul az Agra Verdant virágzásához, sok tudós "kertészkedik" Agra Verdant bolygókon kölcsönös megbecsülés keretein belül.
+
+
+### Céljaik
+Ha nincs más faj a közelben, akkor az alaptermészetük az élet terjesztése, holtból élőt csinálni.
+
+
+### Jellegzetességek, szokások
+#### Egyetértés
+Így hívják, mikor több Agra Verdant egyed ideiglenesen összekapcsolódik, hogy valami nagyobb célt elérjenek. Ilyen volt a Ríza bolygó holdjának elérése is.
+Előforul, hogy idővel ez megbomlik (összeveszés), de vannak Agra Verdant csoportokból felépült űrállomások ahol már több száz éve Egyetértés van.
+
+#### Agra Vedantba temetés
+Csak az Orion-ködben előfoduló temetkezési forma. Ha egy intelligens faj egy egyedét halálának pillanatában befonnak Agra Verdant kacsok, amelyek egy beleegyező növénylényhez tartoznak, akkor a haldokló tudatának lenyomata bekerülhet a növényi zsongásba. Ehhez a távozó lény hozzájárulása és az Agra Verdant pozitív szándéka is kell. Hogy az így beépült tudat pontosan milyen módon él tovább, arról még a Tudós hernyók között is megoszlik a vélekedés.
 
 ### Szövetségesek, ellenségek
 
@@ -21,3 +78,29 @@ Level-2 titok, hogy a körülmények megfelelő együttállása esetén, ha egy 
 [Karaván](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n): gyümölcs- és zöldségtermő fák és bokrok képében jelen van a Karaván hajóin is. Ez egy gyümölcsöző együttműködés (dudu-dzsű). Külön személyzetet nem igénylő élelmiszerforrás, amiért cserébe ott szórja szét a magvait szektor szerte, ahol csak tudja. Ennek köszönhetően van jelen az Agra Verdant a szektor legeldugottabb pontjain is.
 
 [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium): a legádázabb ellensége. A Konzorcium komplett Agra Verdant bolygókat irtott már ki bányásztevékenysége során. Vagy az Agra Verdant által terraformált bolygókat sajátított ki, és épített oda bolygóméretű lakóparkokat. Ezeken a helyeken a növények akaratát semmibe véve igazítják a jómódú vásárlók igényeinek megfelelően a vegetációt, a kellemetlenkedő egyedeket egyszerűen kivágva vagy legyomirtózva.
+
+### Ismert Agra Verdant egyedek
+#### (TODO: Konzorciumi AV név)
+A Konzorcium igazgatótanácsából az évszázadok során szép lassan kikoptak először a rövidebb életű, majd a halandó fajok. Végül egy csapat kvázi-halhatalan pszichopata maradt. A konzorciumi gazdasági csillagállomásban irodadíszként indult Agra Verdant egyed lassan átvette a hatékonyság és kegyetlen versengés, kihasználás és profitmaximalizálás személyiségjegyeket. Pár célzott gyilkosság után felfedte magát és először csak megfigyelő tagként, majd pár évtized után teljes jogú tag lett az igazgatótanácsban.
+
+#### (TODO: influenszer név)
+A FŰRÉSZ Unió területén él egy unió szerte ismert Agra Verdant infulenszer, amely szinte már véglegesen humanoid alakot öltött, helyette tolmács beszél. Természetesen testének többi része gazdagon borítja be lakhelyét. Főleg Aloe Vera és számos más értékes növényt termeszt és értékesít, amelyeket videóiban ismertet. Igazi, pénzéhes "p.csa" személyisége van.
+
+
+### Titkok
+ * Level-2 titok: bizonyos bolygók bizonyos állatfajai az Agra Verdant befolyása alá kerültek, vagy inkább a részévé váltak.
+* Level-2 titok:  Eredethez kapcsolódó titok: az Ősbolygót keresik, ahol létrejöttek.
+* Level-3 titok: van már pár intelligens lény, akik már valójában Agra Verdant törzs manifesztumok.
+* Level-3 titok: mágikus lények, létrejöttük sok közös forrásban egyezik az elő hajtóművekével
+* Level-3 titok: az Agra Verdantok mágikus lények, erdőik képesek mágikus csomópontokat létrehozni, áramlatokat befolyásolni. Invictus, a Glateán birodalom feje is ezért adott nekik sok bolygót a birodalom területén, mivel a galateánok titokban a mágia élteti, anélkül "leprát" kapnak, szoborrá válnak és szétporlanak.
+
+
+### Események
+* Shin Leiko múmiája mellett felnőtt szadistává fejlődött AV (link a ticket kommentre)
+
+
+### Kérdések, TODO
+* Magukban élve milyen a gondolatviláguk?
+* Terjedés, Humusz???
+* hogy különböztethető meg egy sima növény és egy Agra Verdant tag?
+* Ötlet NJK: Janus Pannonius
