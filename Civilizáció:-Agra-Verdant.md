@@ -96,7 +96,7 @@ A FŰRÉSZ Unió területén él egy unió szerte ismert Agra Verdant infulensze
 
 
 ### Események
-* Shin Leiko legendás syle tömeggyilkos múmiája mellett nőtt fel és fejlődött veszélyes szadistává egy Agra Verdant egyed. [Lásd a kalandot](https://github.com/Milky-Ways-Finest/missions/issues/4#issuecomment-824003983).
+* Shin Leiko legendás syle tömeggyilkos múmiája mellett nőtt fel és fejlődött veszélyes szadistává egy Agra Verdant egyed a [Fulgetta](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer#fulgetta) bolygón. [Lásd a kalandot](https://github.com/Milky-Ways-Finest/missions/issues/4#issuecomment-824003983).
 
 ### Kérdések, TODO
 * Magukban élve milyen a gondolatviláguk?
