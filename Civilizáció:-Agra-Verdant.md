@@ -9,7 +9,7 @@ Egy egyed különböző kiterjedtségű növényzetnek (pl. egy erdő) felel meg
 
 A fentiek egyfajta elosztott intelligenciát valósítanak meg egy egyeden belül. Ha valamilyen konkrét ügyre kell az okosság, akkor koncentrálódni tud például néhány bokorban, amik akár humanoid alakot is ölthetnek és mozgásra, futásra is képesek. Az egyed többi része ilyenkor "lebutul".
 
-((**TODO**: Magukban élve milyen a gondolatviláguk?))
+Alapvető "gondolkodásmódjuk" nagyon egyszerű: minél több holt területet organikus biotömeggel beteríteni, más Agra Verdant egyedekkel időnként összekapcsolódni, illetve lásd a [Titkok](#Titkok) bekezdést.
 
 Ha intelligens lényekkel kerülnek közelségbe, akkor azok mentális kisugárzásaiból tanulnak gondolatmintákat, hogy képessé váljanak a velük való kommunikációra. Ez viszont nem csak tudati, hanem ösztön, attitűd szinten is megmutatkozik. Ha a másik fél agresszív, akkor az Agra Verdantok is átveszik ezt a vonást. Ez valamilyen fajta empátiának is tűnhet, de valójában tényleg a tanulási folyamat "mellékhatása", illetve automatikus önvédelmi mechanizmusnak is felfogható. Ahol békés lények élnek, ott a harmónia magas fokát tudják megvalósítani és kisugározni.
 
@@ -36,9 +36,12 @@ Ismeretlen.
 Lásd még a [Titkok](#titkok) bekezdést.
 
 ## Eredetbolygó: Ríza
-Holdjai: 3 ((**#TODO**: nevek))
+Holdjai:
+* Cetraria
+* Aculeta
+* Pollinis
 
-A bolygón már jelentős (ismeretlen) ideje élő Agra Verdant kolónia egy rendkívüli méretű növénykapcsolattal egy nap elérte bolygójuk legközelebbi holdját a ((#TODO: név))-t, és teljesen körbenőtte azt. Már elkezdtek nőni a második, szintén geoszinkron pályán keringő hold felé is, de még nem érték el.
+A bolygón már jelentős (ismeretlen) ideje élő Agra Verdant kolónia egy rendkívüli méretű növénykapcsolattal egy nap elérte bolygójuk legközelebbi holdját a Cetrariat, és teljesen körbenőtte azt. Már elkezdtek nőni a második, szintén geoszinkron pályán keringő hold, az Aculeta felé is, de még nem érték el. A Pollinisen egyelőre csak egy apró űrállomást üzemeltet a [Tudományok életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k))
 
 Ezen a planétán találkozott először más, bolygón kívüli lény Agra Verdant diaszpórával. Ezek a lények a [Tudományos Életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) tudós hernyói voltak. Mivel a hernyók békés nép, a kapcsolatfelvétel is harmonikusan végződött és megvetette az alapjait egy későbbi, hosszútávú együttműködésnek.
 
@@ -57,7 +60,7 @@ Ha nincs más faj a közelben, akkor az alaptermészetük az élet terjesztése,
 
 ## Jellegzetességek, szokások
 ### Egyetértés
-Így hívják, mikor több Agra Verdant egyed ideiglenesen összekapcsolódik, hogy valami nagyobb célt elérjenek. Ilyen volt a Ríza (**TODO**: név) bolygó holdjának elérése is.
+Így hívják, mikor több Agra Verdant egyed ideiglenesen összekapcsolódik, hogy valami nagyobb célt elérjenek. Ilyen volt a Cetraria hold elérése is.
 Előforul, hogy idővel ez megbomlik (összeveszés), de vannak Agra Verdant csoportokból felépült űrállomások ahol már több száz éve Egyetértés van.
 
 ### Agra Vedantba temetés
