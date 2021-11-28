@@ -77,6 +77,10 @@ Level-2 titok, hogy a körülmények megfelelő együttállása esetén, ha egy 
 
 [Karaván](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n): gyümölcs- és zöldségtermő fák és bokrok képében jelen van a Karaván hajóin is. Ez egy gyümölcsöző együttműködés (dudu-dzsű). Külön személyzetet nem igénylő élelmiszerforrás, amiért cserébe ott szórja szét a magvait szektor szerte, ahol csak tudja. Ennek köszönhetően van jelen az Agra Verdant a szektor legeldugottabb pontjain is.
 
+A Karaván kertészeteiben az Agra Verdant egyedei által felajánlott gyümölcsöket leszüretelik. A rengetegféle nemesítés és keresztezés közül a legismertebb a dzsuri bogyó, amely különösen sok értelmes faj számára szolgál kellemes ízzel. A dzsuri szörp, a dzsuri párlat (=pálinka) a dzsuri dzsúsz és a hasonló termékek Orion-köd-szerte ismert finomságok, amelyeket a Karaván exportál. 
+
+Egyes gyümölcsnemesítések az Agra Verdant külünleges tulajdonságaiba is betekintést engednek a fogyasztóknak. Ezek közül a sucosa nevű apró, fonnyadt, földízű gyümölcs a legismertebb. Ezt a gyümölcsöt megfelelően erjesztve és lepárolva olyan italt lehet készíteni, amely a gerinces fajok számára tudatmódosító hatással bír, amit "egyetértés"-nek neveznek. Sajnos nem lehet túl sokat fogyasztani belőle, a visszaeső fogyasztóknál visszafordíthatatlan kognitív képességromlást jegyeztek fel, egyesek vegetatív állapotba kerültek tőle.
+
 [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium): a legádázabb ellensége. A Konzorcium komplett Agra Verdant bolygókat irtott már ki bányásztevékenysége során. Vagy az Agra Verdant által terraformált bolygókat sajátított ki, és épített oda bolygóméretű lakóparkokat. Ezeken a helyeken a növények akaratát semmibe véve igazítják a jómódú vásárlók igényeinek megfelelően a vegetációt, a kellemetlenkedő egyedeket egyszerűen kivágva vagy legyomirtózva.
 
 ## Ismert Agra Verdant egyedek
