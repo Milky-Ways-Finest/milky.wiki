@@ -13,7 +13,7 @@ A fentiek egyfajta elosztott intelligenciát valósítanak meg egy egyeden belü
 
 Ha intelligens lényekkel kerülnek közelségbe, akkor azok mentális kisugárzásaiból tanulnak gondolatmintákat, hogy képessé váljanak a velük való kommunikációra. Ez viszont nem csak tudati, hanem ösztön, attitűd szinten is megmutatkozik. Ha a másik fél agresszív, akkor az Agra Verdantok is átveszik ezt a vonást. Ez valamilyen fajta empátiának is tűnhet, de valójában tényleg a tanulási folyamat "mellékhatása", illetve automatikus önvédelmi mechanizmusnak is felfogható. Ahol békés lények élnek, ott a harmónia magas fokát tudják megvalósítani és kisugározni.
 
-Viszont például az olyan erőszakot kuliváló népek közelében, mint mondjuk a torfok, idővel komplett Agra Verdant orgyilkos klánok (!) alakultak ki, amelyek le-lecsapnak a torf városokra. Egy sima bokor, vagy fa, aztán megmozdul... A torfok erre felperzseléssel válaszolnak, amire még durvább, rafináltabb válasz jön.
+Viszont például az olyan erőszakot kultiváló népek közelében, mint mondjuk a torfok, idővel komplett Agra Verdant orgyilkos klánok (!) alakultak ki, amelyek le-lecsapnak a torf városokra. Egy sima bokor, vagy fa, aztán megmozdul... A torfok erre felperzseléssel válaszolnak, amire még durvább, rafináltabb válasz jön.
 
 Legkevésbé a [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium) érzelemmentes "darálója", zsoldosai ellen tudnak védekezni, mivel az ő kíméletlen pragmatizmusuk, parancsvégrehajtásuk nem ad sok kreatív eszközt, amiből építkezhetnének. Erről bővebben lásd a [Szövetségesek, ellenségek](#sz%C3%B6vets%C3%A9gesek-ellens%C3%A9gek) bekezdést.
 
