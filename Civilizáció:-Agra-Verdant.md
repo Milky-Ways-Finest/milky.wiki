@@ -87,12 +87,12 @@ Egyes gyümölcsnemesítések az Agra Verdant különleges tulajdonságaiba is b
 ### Kram Candyhill
 A [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium) igazgatótanácsából az évszázadok során szép lassan kikoptak először a rövidebb életű, majd a halandó fajok. Végül egy csapat kvázi-halhatalan pszichopata maradt. A Konzorcium gazdasági csillagállomásán irodadíszként indult Agra Verdant egyed lassan átvette a hatékonyság és kegyetlen versengés, kihasználás és profitmaximalizálás személyiségjegyeket. Pár célzott gyilkosság után felfedte magát és először csak megfigyelőként, majd pár évtized után teljes jogú tagként került be az igazgatótanácsba. Nevét két meggyilkolt munkatárs névtábláiból kombinálta össze.
 
-### (TODO: influenszer név)
-A FŰRÉSZ Unió területén él egy unió szerte ismert Agra Verdant influenszer, amely szinte már véglegesen humanoid alakot öltött. Természetesen testének többi része gazdagon borítja be lakhelyét. Főleg Aloe Vera és számos más értékes növényt termeszt és értékesít, amelyeket videóiban ismertet - tolmács alkalmazásával, akivel egy komplex agyi interfésszel kommunikál. Igazi pénzéhes "p.csa", rajongói és követői száma elképesztő.
+### Aloe Kacs
+A FŰRÉSZ Unió területén él egy unió szerte ismert Agra Verdant influenszer, **_Aloe Kacs_** amely szinte már véglegesen humanoid alakot öltött. Természetesen testének többi része gazdagon borítja be lakhelyét. Felvett nevéhez híven főleg Aloe Vera és számos más értékes növényt termeszt és értékesít, amelyeket "Spóra Percek" nevű videócsatornáján ismertet - tolmács alkalmazásával, akivel egy komplex agyi interfésszel kommunikál. Igazi pénzéhes "p.csa", rajongói, gyűlölői és követői száma elképesztő.
 
 ---
 ## Titkok
- * Level-2 titok: bizonyos bolygók bizonyos állatfajai az Agra Verdant befolyása alá kerültek, vagy inkább a részévé váltak.
+* Level-2 titok: bizonyos bolygók bizonyos állatfajai az Agra Verdant befolyása alá kerültek, vagy inkább a részévé váltak.
 * Level-2 titok:  Eredethez kapcsolódó titok: az Ősbolygót keresik, ahol létrejöttek.
 * Level-3 titok: van már pár intelligens lény, akik már valójában Agra Verdant törzs manifesztumok.
 * Level-3 titok: mágikus lények, létrejöttük sok közös forrásban egyezik az elő hajtóművekével
