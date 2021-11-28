@@ -46,7 +46,7 @@ Ezen a planétán találkozott először más, bolygón kívüli lény Agra Verd
 Az Agra Verdant diaszpóra már rengeteg helyre, más bolygóra is szétterjedt. Ebben más fajok is segítségükre vannak (főleg a hernyók), akikkel magvakat küldenek távoli planétákra. 
 Előfordul, hogy ez a "segítség" nem tudatos vagy önkéntes. Sokszor spórákat, magokat lövöldöznek, rejtenek el látogató fajok zsebében. Vannak erre a célra rendszeresített "fordított zsebtolvajaik".
 
-Idővel kiderült, bizonyos mutációkkal képesek az űrben is életképes növényzetet növeszteni. Ennek egyik módja a **Vákuumkéreg** borítás alkalmazása. Ez lehetőséget adott élő, biológiai alapú űrállomások létrehozására is. Lásd még: [egyetértés](#egyet%C3%A9rt%C3%A9s).
+Idővel kiderült, bizonyos mutációkkal képesek az űrben is életképes növényzetet növeszteni. Ennek egyik módja a **Vákuumkéreg** borítás alkalmazása. Ez lehetőséget adott élő, biológiai alapú űrállomások létrehozására is. Lásd még: [Egyetértés](#egyet%C3%A9rt%C3%A9s).
 
 A tudós hernyó faj jelentős részben hozzájárul az Agra Verdant virágzásához, sok tudós "kertészkedik" Agra Verdant által benépesített bolygókon, kölcsönös megbecsülés keretein belül.
 
@@ -73,7 +73,7 @@ Level-2 titok, hogy a teljesen átadott bolygók az erővonalak gondosan kivála
 
 [Humán Birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom): galateán mintára a Birodalomban is megjelentek az élő kertek. Ezért cserébe szintén kapott az Agra Verdant lakatlan bolygókat. A legnagyobb együttműködés azonban a terraformálás terén zajlik a két civilizáció között. Rájöttek ugyanis a humánok, hogy ezeknek a folyamatoknak a hosszát a töredékére csökkenti az intelligens növények jelenléte. Ezért cserébe azt a jogot kapja az Agra Verdant, hogy az adott bolygó növényzetének 10-90%-át ő adja, megegyezés szerint. Összességében 50%-ot kap.
 
-Level-2 titok, hogy a körülmények megfelelő együttállása esetén, ha egy bolygó mágikusan erősen aktív, és jelentős az Agra Verdant jelenlét is, akkor mágikus mutációk keletkezhetnek. Így jött létre például a gnómok alfaja. Erre a Galateán Császárság organikusai és a Tudományos Életközösség hernyói között  is van példa.
+Level-2 titok, hogy a körülmények megfelelő együttállása esetén, ha egy bolygó mágikusan erősen aktív, és jelentős az Agra Verdant jelenlét is, akkor mágikus mutációk keletkezhetnek. Így jött létre például a gnómok alfaja. Erre a Galateán Császárság organikusai és a Tudományos Életközösség hernyói között is van példa.
 
 [Karaván](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n): gyümölcs- és zöldségtermő fák és bokrok képében jelen van a Karaván hajóin is. Ez egy gyümölcsöző együttműködés (dudu-dzsű). Külön személyzetet nem igénylő élelmiszerforrás, amiért cserébe ott szórja szét a magvait szektor szerte, ahol csak tudja. Ennek köszönhetően van jelen az Agra Verdant a szektor legeldugottabb pontjain is.
 
@@ -85,7 +85,7 @@ Egyes gyümölcsnemesítések az Agra Verdant különleges tulajdonságaiba is b
 
 ## Ismert Agra Verdant egyedek
 ### Kram Candyhill
-A Konzorcium igazgatótanácsából az évszázadok során szép lassan kikoptak először a rövidebb életű, majd a halandó fajok. Végül egy csapat kvázi-halhatalan pszichopata maradt. A konzorciumi gazdasági csillagállomásán irodadíszként indult Agra Verdant egyed lassan átvette a hatékonyság és kegyetlen versengés, kihasználás és profitmaximalizálás személyiségjegyeket. Pár célzott gyilkosság után felfedte magát és először csak megfigyelő tagként, majd pár évtized után teljes jogú tag lett az igazgatótanácsban. Nevét két meggyilkolt munkatárs névtábláiból kombinálta össze.
+A [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium) igazgatótanácsából az évszázadok során szép lassan kikoptak először a rövidebb életű, majd a halandó fajok. Végül egy csapat kvázi-halhatalan pszichopata maradt. A Konzorcium gazdasági csillagállomásán irodadíszként indult Agra Verdant egyed lassan átvette a hatékonyság és kegyetlen versengés, kihasználás és profitmaximalizálás személyiségjegyeket. Pár célzott gyilkosság után felfedte magát és először csak megfigyelő tagként, majd pár évtized után teljes jogú tag lett az igazgatótanácsban. Nevét két meggyilkolt munkatárs névtábláiból kombinálta össze.
 
 ### (TODO: influenszer név)
 A FŰRÉSZ Unió területén él egy unió szerte ismert Agra Verdant infulenszer, amely szinte már véglegesen humanoid alakot öltött, helyette tolmács beszél. Természetesen testének többi része gazdagon borítja be lakhelyét. Főleg Aloe Vera és számos más értékes növényt termeszt és értékesít, amelyeket videóiban ismertet. Igazi, pénzéhes "p.csa" személyisége van.
