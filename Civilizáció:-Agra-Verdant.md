@@ -11,7 +11,7 @@ A fentiek egyfajta elosztott intelligenciát valósítanak meg egy egyeden belü
 
 ((**TODO**: Magukban élve milyen a gondolatviláguk?))
 
-Ha intelligens lényekkel kerülnek közelségbe, akkor azok mentális kisugárzásaiból tanulnak gondolatmintákat, hogy képessé váljanak a velük való kommunikióra. Ez viszont nem csak tudati, hanem ösztön, attitűd szinten is megmutatkozik. Ha a másik fél agresszív, akkor az Agra Verdantok is átveszik ezt a vonást. Ez valamilyen fajta empátiának is tűnhet, de valójában tényleg a tanulási folyamat "mellékhatása", illetve automatikus önvédelmi mechanizmusnak is felfogható. Ahol békés lények élnek, ott a harmónia magas fokát tudják megvalósítani és kisugározni.
+Ha intelligens lényekkel kerülnek közelségbe, akkor azok mentális kisugárzásaiból tanulnak gondolatmintákat, hogy képessé váljanak a velük való kommunikációra. Ez viszont nem csak tudati, hanem ösztön, attitűd szinten is megmutatkozik. Ha a másik fél agresszív, akkor az Agra Verdantok is átveszik ezt a vonást. Ez valamilyen fajta empátiának is tűnhet, de valójában tényleg a tanulási folyamat "mellékhatása", illetve automatikus önvédelmi mechanizmusnak is felfogható. Ahol békés lények élnek, ott a harmónia magas fokát tudják megvalósítani és kisugározni.
 
 Viszont például az olyan erőszakot kuliváló népek közelében, mint mondjuk a torfok, idővel komplett Agra Verdant orgyilkos klánok (!) alakultak ki, amelyek le-lecsapnak a torf városokra. Egy sima bokor, vagy fa, aztán megmozdul... A torfok erre felperzseléssel válaszolnak, amire még durvább, rafináltabb válasz jön.
 
