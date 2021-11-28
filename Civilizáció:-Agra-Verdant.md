@@ -92,7 +92,9 @@ A FŰRÉSZ Unió területén él egy unió szerte ismert Agra Verdant influensze
 
 ## Szervezetek
 ### Tenebris Spiculum
+A [Torf Kaganátus](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Torf-Kagan%C3%A1tus) közepén, már annak több bolygójára is eljutott rejtélyes szervezet, melynek tagjai Agra Verdant egyedek manifesztumai. Ezek az egyedek a torfok stratégiai logisztikai pontjait, tisztjeit célozzák precíz, meglepetésből intézett orvgyilkos támadásokkal. A kifejlődésük a torfok militáns, háborúzós, agresszív karakterének köszönthető, azzal szemben adott "immunválasz". A torfok valóságos hajtóvadászatot folytatnak ellenük, de a gerillahadviselés ezeddig igen hatákonynak bizonyult.
 
+Rebesgetnek pletykákat, hogy a kaganátus területén is láttak már ilyen manifesztumot, aki saját szakállra is végez "kényes" megbízásokat.
 
 
 ---
