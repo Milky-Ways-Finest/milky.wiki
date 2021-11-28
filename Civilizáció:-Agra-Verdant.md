@@ -26,10 +26,7 @@ Az Agra Verdant egyedek képesek más növényekhez képest akár százszoros se
 ## Felépítés
 Egy növény (például egy fa) úgy fogható fel, mint egy Agra Verdant egyed testének része, akár az izomsejtek a humanoid szervezetekben. Elvesztésük kellemetlen, de nem végzetes. Jelentős pusztulás hatására az Agra Verdant egyed "lebutul", ösztönösebb viselkedésre tér át. Ha fizikailag több részre szakad, egy ideig a közös tudatháló még egyben tartja, később fokozatosan két új egyedre válik szét.
 
-Az Agra Verdant egyedei között telepatikus kommunikáció áll fenn, amelynek hatékonysága a távolságtól is függ. Ez akár egy naprendszeren belül is működni képes, erős korlátokkal.
-
-((**#TODO**: Azon kívül is lehetséges? ))
-
+Az Agra Verdant egyedei között telepatikus kommunikáció áll fenn, amelynek hatékonysága a távolságtól és az egyedek nagyságától is függ. Ez akár egy naprendszeren belül is működhet, esetleg ennél nagyobb távolságra is, de ehhez űrben élő, hatalmas, "egyetértésben" levő Agra Verdant növénytömeg szükséges.
 
 ## Eredet
 Ismeretlen.
@@ -106,7 +103,5 @@ A FŰRÉSZ Unió területén él egy unió szerte ismert Agra Verdant influensze
 * [Shin Leiko](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer#t%C3%B6rt%C3%A9nelmi-mitol%C3%B3giai-szem%C3%A9lyek) legendás syle tömeggyilkos múmiája mellett nőtt fel és fejlődött veszélyes szadistává egy Agra Verdant egyed a [Fulgetta](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer#fulgetta) bolygón. [Lásd a kapcsolódó kalandot](https://github.com/Milky-Ways-Finest/missions/issues/4#issuecomment-824003983).
 
 ## Kérdések, TODO
-* Magukban élve milyen a gondolatviláguk?
-* Terjedés, Humusz???
-* hogy különböztethető meg egy sima növény és egy Agra Verdant tag?
+* Hogy különböztethető meg egy sima növény és egy Agra Verdant tag?
 * Ötlet NJK: Janus Pannonius
