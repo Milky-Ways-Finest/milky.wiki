@@ -96,7 +96,7 @@ A FŰRÉSZ Unió területén él egy unió szerte ismert Agra Verdant influensze
 * Level-2 titok:  Eredethez kapcsolódó titok: az Ősbolygót keresik, ahol létrejöttek.
 * Level-3 titok: van már pár intelligens lény, akik már valójában Agra Verdant törzs manifesztumok.
 * Level-3 titok: mágikus lények, létrejöttük sok közös forrásban egyezik az elő hajtóművekével
-* Level-3 titok: az Agra Verdantok mágikus lények, erdőik képesek mágikus csomópontokat létrehozni, áramlatokat befolyásolni. Invictus, a Glateán birodalom feje is ezért adott nekik sok bolygót a birodalom területén, mivel a galateánok titokban a mágia élteti, anélkül "leprát" kapnak, szoborrá válnak és szétporlanak.
+* Level-3 titok: az Agra Verdantok mágikus lények, erdőik képesek mágikus csomópontokat létrehozni, áramlatokat befolyásolni. Invictus, a Galateán birodalom feje is ezért adott nekik sok bolygót a birodalom területén, mivel a galateánokat titokban a mágia élteti, anélkül hosszútávon "leprát" kapnak, szoborrá válnak és szétporlanak.
 
 
 ## Események
