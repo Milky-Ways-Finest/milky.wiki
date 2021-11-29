@@ -7,7 +7,7 @@ Egy egyed különböző kiterjedtségű növényzetnek (pl. egy erdő) felel meg
 * 1 km2 (100 ha): 1 éves gyerek szintje
 * 10'000 km2: felnőtt ember szintje
 
-A fentiek egyfajta elosztott intelligenciát valósítanak meg egy egyeden belül. Ha valamilyen konkrét ügyre kell az okosság, akkor koncentrálódni tud például néhány bokorban, amik akár humanoid alakot is ölthetnek és mozgásra, futásra is képesek. Az egyed többi része ilyenkor "lebutul".
+A fentiek egyfajta elosztott intelligenciát valósítanak meg egy egyeden belül. Ha valamilyen konkrét ügyre kell az okosság, akkor koncentrálódni tud egy ún. manifesztumban, ami lehet például egy sűrű bokor, vagy a fejlettebb egyedek akár humanoid alakot is ölthetnek és mozgásra, futásra is képesek. Az egyed többi része ilyenkor "lebutul".
 
 Alapvető "gondolkodásmódjuk" nagyon egyszerű: minél több holt területet organikus biotömeggel beteríteni, más Agra Verdant egyedekkel időnként összekapcsolódni, illetve lásd a [Titkok](#Titkok) bekezdést.
 
@@ -21,7 +21,6 @@ Más, nem Agra Verdant növényeket nem bántanak. Próbálnak velük beszélget
 
 ## Metamorfózis
 Az Agra Verdant egyedek képesek más növényekhez képest akár százszoros sebességgel átalakulni, más jelleget, képességeket kialakítani. Például ha sok a bogár és kevés a tápanyag a talajban, akkor 1-2 nap alatt átváltanak húsevő növényekre.
-
 
 ## Felépítés
 Egy növény (például egy fa) úgy fogható fel, mint egy Agra Verdant egyed testének része, akár az izomsejtek a humanoid szervezetekben. Elvesztésük kellemetlen, de nem végzetes. Jelentős pusztulás hatására az Agra Verdant egyed "lebutul", ösztönösebb viselkedésre tér át. Ha fizikailag több részre szakad, egy ideig a közös tudatháló még egyben tartja, később fokozatosan két új egyedre válik szét.
@@ -50,15 +49,17 @@ Idővel kiderült, bizonyos mutációkkal képesek az űrben is életképes növ
 
 A tudós hernyó faj jelentős részben hozzájárul az Agra Verdant virágzásához, sok tudós "kertészkedik" Agra Verdant által benépesített bolygókon, kölcsönös megbecsülés keretein belül.
 
-
 ## Célok
 Ha nincs más faj a közelben, akkor az alaptermészetük az élet terjesztése, holtból élőt csinálni.
-
 
 ## Jellegzetességek, szokások
 ### Egyetértés
 Így hívják, mikor több Agra Verdant egyed ideiglenesen összekapcsolódik, hogy valami nagyobb célt elérjenek. Ilyen volt a Cetraria hold elérése is.
 Előforul, hogy idővel ez megbomlik (összeveszés), de vannak Agra Verdant csoportokból felépült űrállomások ahol már több száz éve Egyetértés van.
+
+### Mentális kontroll
+Erre csak a legfejlettebb egyedek képesek és nem is túl gyakori. A tudósok az Agra Verdant egyed erdejében már hosszabb ideje élő, vagy ott született állatok befolyásolását értik alatta. A valóságban ez inkább egyfajta kérés, amiben az egyed sugallatokkal "elmagyarázza" az állatnak, hogy kettejük közös célja (általában túlélés) érdekében szükség lenne az együttműködésre.
+Például ha már a sokadik fát vágod ki egy Agra Verdant erdejében, lehet, hogy megjelenik egy farkasfalka - csak úgy véletlenül...
 
 ### Agra Vedantba temetés
 Csak az Orion-ködben előfoduló temetkezési forma. Ha egy intelligens faj egy egyedét halálának pillanatában befonnak Agra Verdant kacsok, amelyek egy beleegyező növénylényhez tartoznak, akkor a haldokló tudatának lenyomata bekerülhet a növényi zsongásba. Ehhez a távozó lény hozzájárulása és az Agra Verdant pozitív szándéka is kell. Hogy az így beépült tudat pontosan milyen módon él tovább, arról még a Tudós hernyók között is megoszlik a vélekedés.
