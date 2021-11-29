@@ -29,7 +29,7 @@ Egy növény (például egy fa) úgy fogható fel, mint egy verdant testének r�
 
 Ha egy verdant fizikailag több részre szakad (például egy erdőtűz kettévágja, vagy a manifesztuma leválik róla), akkor egy ideig a közös tudatháló még egyben tartja.
 
-Ha a szeparáció jelentős ideig elhúzódik, a részek kieshetnek a szinkronból, szélsőséges esetben pedig leválnak egymásról. Ilyenkor két új egyed jön létre. Ekkor mindkét egyed az aktuális intelligencia szintjével rendelkezik a továbbiakban (az erdő jól lebutulva kezdheti a lassú fejlődést). Ez történik abban az esetben is, ha a manifesztum elpusztul.
+Ha a szeparáció jelentős ideig elhúzódik, a részek kieshetnek a szinkronból, szélsőséges esetben pedig leválnak egymásról. Ilyenkor két új egyed jön létre. Ekkor mindkét egyed az aktuális intelligencia szintjével rendelkezik a továbbiakban (a **bölcső** jól lebutulva kezdheti újra a lassú fejlődést). Ez történik abban az esetben is, ha a manifesztum elpusztul.
 
 A verdantok között telepatikus kommunikáció áll fenn, amelynek hatékonysága a távolságtól és az egyedek nagyságától is függ. Bolygón belül az átlagos és annál nagyobb egyedek közt jó hatékonysággal működik, de akár egy naprendszeren belülre is kiterjedhet - kellően fejlett egyedek esetén. Ennél nagyobb távolságra már űrben élő, hatalmas, "[Egyetértésben](#egyet%C3%A9rt%C3%A9s)" levő, összekapcsolódott verdantok növénytömege szükséges.
 
