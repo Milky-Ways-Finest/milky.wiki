@@ -1,5 +1,6 @@
 Növényalapú intelligens társadalom, NEM humanoidok. Gondolkodásmódjuk is erősen eltérő. Alapvetően békések, hangképzésre nem képesek, agyhullámokkal, vagy jelek segítségével tudnak kommunikálni. Arra is van példa, hogy a szél segítségével és a levelek, ágak alakításával hangok kiadására is képesek.
 
+A civilizáció neve Agra Verdant, az egyedeké simán "verdant".
 Egy egyed különböző kiterjedtségű növényzetnek (pl. egy erdő) felel meg, melynek intelligenciája arányos annak nagyságával.
  
 ## Intelligencia
@@ -7,25 +8,29 @@ Egy egyed különböző kiterjedtségű növényzetnek (pl. egy erdő) felel meg
 * 1 km2 (100 ha): 1 éves gyerek szintje
 * 10'000 km2: felnőtt ember szintje
 
-A fentiek egyfajta elosztott intelligenciát valósítanak meg egy egyeden belül. Ha valamilyen konkrét ügyre kell az okosság, akkor koncentrálódni tud egy ún. manifesztumban, ami lehet például egy sűrű bokor, vagy a fejlettebb egyedek akár humanoid alakot is ölthetnek és mozgásra, futásra is képesek. Az egyed többi része ilyenkor "lebutul".
+A fentiek egyfajta elosztott intelligenciát valósítanak meg egy verdanton belül. Ha valamilyen konkrét ügyre kell az okosság, akkor az esszencia koncentrálódni tud egy ún. **manifesztumban**, ami lehet például egy sűrű bokor, vagy a fejlettebb verdantoknál akár humanoid alakot is ölthetnek és mozgásra, futásra is képesek. Az egyed többi része ilyenkor "lebutul".
 
-Alapvető "gondolkodásmódjuk" nagyon egyszerű: minél több holt területet organikus biotömeggel beteríteni, más Agra Verdant egyedekkel időnként összekapcsolódni, illetve lásd a [Titkok](#Titkok) bekezdést.
+Alapvető "gondolkodásmódjuk" nagyon egyszerű: minél több holt területet organikus biotömeggel beteríteni, más verdantokkal időnként összekapcsolódni, illetve lásd a [Titkok](#Titkok) bekezdést.
 
-Ha intelligens lényekkel kerülnek közelségbe, akkor azok mentális kisugárzásaiból tanulnak gondolatmintákat, hogy képessé váljanak a velük való kommunikációra. Ez viszont nem csak tudati, hanem ösztön, attitűd szinten is megmutatkozik. Ha a másik fél agresszív, akkor az Agra Verdantok is átveszik ezt a vonást. Ez valamilyen fajta empátiának is tűnhet, de valójában tényleg a tanulási folyamat "mellékhatása", illetve automatikus önvédelmi mechanizmusnak is felfogható. Ahol békés lények élnek, ott a harmónia magas fokát tudják megvalósítani és kisugározni.
+Ha intelligens lényekkel kerülnek közelségbe, akkor azok mentális kisugárzásaiból tanulnak gondolatmintákat, hogy képessé váljanak a velük való kommunikációra. Ez viszont nem csak tudati, hanem ösztön, attitűd szinten is megmutatkozik. Ha a másik fél agresszív, akkor a verdantok is átveszik ezt a vonást. Ez valamilyen fajta empátiának is tűnhet, de valójában tényleg a tanulási folyamat "mellékhatása", illetve automatikus önvédelmi mechanizmusnak is felfogható. Ahol békés lények élnek, ott a harmónia magas fokát tudják megvalósítani és kisugározni.
 
-Viszont például az olyan erőszakot kultiváló népek közelében, mint mondjuk a torfok, idővel komplett Agra Verdant orgyilkos klánok (!) alakultak ki, amelyek le-lecsapnak a torf városokra. Egy sima bokor, vagy fa, aztán megmozdul... A torfok erre felperzseléssel válaszolnak, amire még durvább, rafináltabb válasz jön. A leghírhedtebb orgyilkos szervezet a [Tenebris Spiculum](#Tenebris-Spiculum).
+Viszont például az olyan erőszakot kultiváló népek közelében, mint mondjuk a torfok, idővel verdantok komplett orgyilkos klánjai (!) alakultak ki, amelyek le-lecsapnak a torf városokra. Egy sima bokor, vagy fa, aztán megmozdul... A torfok erre felperzseléssel válaszolnak, amire még durvább, rafináltabb válasz jön. A leghírhedtebb ilyen orgyilkos szervezet a [Tenebris Spiculum](#Tenebris-Spiculum).
 
 Legkevésbé a [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium) érzelemmentes "darálója", zsoldosai ellen tudnak védekezni, mivel az ő kíméletlen pragmatizmusuk, parancsvégrehajtásuk nem ad sok kreatív eszközt, amiből építkezhetnének. Erről bővebben lásd a [Szövetségesek, ellenségek](#sz%C3%B6vets%C3%A9gesek-ellens%C3%A9gek) bekezdést.
 
-Más, nem Agra Verdant növényeket nem bántanak. Próbálnak velük beszélgetni, de mivel azok nem válaszolnak, egy idő után feladják. "Biztos fogyatékosok...", “NÉMÁK”. - gondolják.
+Más, nem-verdant növényeket nem bántanak. Próbálnak velük beszélgetni, de mivel azok nem válaszolnak, egy idő után feladják. "Biztos fogyatékosok...", “NÉMÁK”. - gondolják.
 
 ## Metamorfózis
-Az Agra Verdant egyedek képesek más növényekhez képest akár százszoros sebességgel átalakulni, más jelleget, képességeket kialakítani. Például ha sok a bogár és kevés a tápanyag a talajban, akkor 1-2 nap alatt átváltanak húsevő növényekre.
+A verdantok képesek más növényekhez képest akár százszoros sebességgel átalakulni, más jelleget, képességeket kialakítani. Például ha sok a bogár és kevés a tápanyag a talajban, akkor 1-2 nap alatt átváltanak húsevő növényekre.
 
 ## Felépítés
-Egy növény (például egy fa) úgy fogható fel, mint egy Agra Verdant egyed testének része, akár az izomsejtek a humanoid szervezetekben. Elvesztésük kellemetlen, de nem végzetes. Jelentős pusztulás hatására az Agra Verdant egyed "lebutul", ösztönösebb viselkedésre tér át. Ha fizikailag több részre szakad, egy ideig a közös tudatháló még egyben tartja, később fokozatosan két új egyedre válik szét.
+Egy növény (például egy fa) úgy fogható fel, mint egy verdant testének része, akár az izomsejtek a humanoid szervezetekben. Elvesztésük kellemetlen, de nem végzetes. Jelentős pusztulás hatására az egyed "lebutul", ösztönösebb viselkedésre tér át.
 
-Az Agra Verdant egyedei között telepatikus kommunikáció áll fenn, amelynek hatékonysága a távolságtól és az egyedek nagyságától is függ. Ez akár egy naprendszeren belül is működhet, esetleg ennél nagyobb távolságra is, de ehhez űrben élő, hatalmas, "egyetértésben" levő Agra Verdant növénytömeg szükséges.
+Ha egy verdant fizikailag több részre szakad (például egy erdőtűz kettévágja, vagy a manifesztuma leválik róla), akkor egy ideig a közös tudatháló még egyben tartja.
+
+Ha a szeparáció jelentős ideig elhúzódik, a részek kieshetnek a szinkronból, szélsőséges esetben pedig leválnak egymásról. Ilyenkor két új egyed jön létre. Ekkor mindkét egyed az aktuális intelligencia szintjével rendelkezik a továbbiakban (az erdő jól lebutulva kezdheti a lassú fejlődést). Ez történik abban az esetben is, ha a manifesztum elpusztul.
+
+A verdantok között telepatikus kommunikáció áll fenn, amelynek hatékonysága a távolságtól és az egyedek nagyságától is függ. Bolygón belül az átlagos és annál nagyobb egyedek közt jó hatékonysággal működik, de akár egy naprendszeren belülre is kiterjedhet - kellően fejlett egyedek esetén. Ennél nagyobb távolságra már űrben élő, hatalmas, "[egyetértésben](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3%3A-Agra-Verdant#egyet%C3%A9rt%C3%A9s)" levő, összekapcsolódott verdantok növénytömege szükséges.
 
 ## Eredet
 Ismeretlen.
@@ -37,9 +42,9 @@ Holdjai:
 * Aculeta
 * Pollinis
 
-A bolygón már jelentős (ismeretlen) ideje élő Agra Verdant kolónia egy rendkívüli méretű növénykapcsolattal egy nap elérte bolygójuk legközelebbi holdját a Cetrariat, és teljesen körbenőtte azt. Már elkezdtek nőni a második, szintén geoszinkron pályán keringő hold, az Aculeta felé is, de még nem érték el. A Pollinisen egyelőre csak egy apró űrállomást üzemeltet a [Tudományok életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k))
+A bolygón már jelentős (ismeretlen) ideje élő Agra Verdant civilizáció egy rendkívüli méretű növénykapcsolattal egy nap elérte bolygójuk legközelebbi holdját a Cetrariát, és teljesen körbenőtte azt. Már elkezdtek nőni a második, szintén geoszinkron pályán keringő hold, az Aculeta felé is, de még nem érték el. A Pollinisen egyelőre csak egy apró űrállomást üzemeltet a [Tudományos életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)).
 
-Ezen a planétán találkozott először más, bolygón kívüli lény Agra Verdant diaszpórával. Ezek a lények a [Tudományos Életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) tudós hernyói voltak. Mivel a hernyók békés nép, a kapcsolatfelvétel is harmonikusan végződött és megvetette az alapjait egy későbbi, hosszútávú együttműködésnek.
+Ezen a Rízán találkozott először más, bolygón kívüli lény az Agra Verdant népével. Ezek a lények a [Tudományos Életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) tudós hernyói voltak. Mivel a hernyók békés nép, a kapcsolatfelvétel is harmonikusan végződött és megvetette az alapjait egy későbbi, hosszútávú együttműködésnek.
 
 ## Életük a Szektorban
 Az Agra Verdant diaszpóra már rengeteg helyre, más bolygóra is szétterjedt. Ebben más fajok is segítségükre vannak (főleg a hernyók), akikkel magvakat küldenek távoli planétákra. 
@@ -47,18 +52,18 @@ Előfordul, hogy ez a "segítség" nem tudatos vagy önkéntes. Sokszor spórák
 
 Idővel kiderült, bizonyos mutációkkal képesek az űrben is életképes növényzetet növeszteni. Ennek egyik módja a **Vákuumkéreg** borítás alkalmazása. Ez lehetőséget adott élő, biológiai alapú űrállomások létrehozására is. Lásd még: [Egyetértés](#egyet%C3%A9rt%C3%A9s).
 
-A tudós hernyó faj jelentős részben hozzájárul az Agra Verdant virágzásához, sok tudós "kertészkedik" Agra Verdant által benépesített bolygókon, kölcsönös megbecsülés keretein belül.
+A tudós hernyó faj jelentős részben hozzájárul az Agra Verdant virágzásához, sok tudós "kertészkedik" az intelligens növények által benépesített bolygókon, kölcsönös megbecsülés keretein belül.
 
 ## Célok
 Ha nincs más faj a közelben, akkor az alaptermészetük az élet terjesztése, holtból élőt csinálni.
 
 ## Jellegzetességek, szokások
 ### Egyetértés
-Így hívják, mikor több Agra Verdant egyed ideiglenesen összekapcsolódik, hogy valami nagyobb célt elérjenek. Ilyen volt a Cetraria hold elérése is.
-Előforul, hogy idővel ez megbomlik (összeveszés), de vannak Agra Verdant csoportokból felépült űrállomások ahol már több száz éve Egyetértés van.
+Így hívják, mikor több verdant ideiglenesen összekapcsolódik, hogy valami nagyobb célt elérjenek. Ilyen volt a Cetraria hold elérése is.
+Előforul, hogy idővel ez megbomlik (összeveszés), de vannak verdant csoportokból felépült űrállomások ahol már több száz éve Egyetértés van.
 
 ### Mentális kontroll
-Erre csak a legfejlettebb egyedek képesek és nem is túl gyakori. A tudósok az Agra Verdant egyed erdejében már hosszabb ideje élő, vagy ott született állatok befolyásolását értik alatta. A valóságban ez inkább egyfajta kérés, amiben az egyed sugallatokkal "elmagyarázza" az állatnak, hogy kettejük közös célja (általában túlélés) érdekében szükség lenne az együttműködésre.
+Erre csak a legfejlettebb egyedek képesek és nem is túl gyakori. A tudósok a verdant erdejében már hosszabb ideje élő, vagy ott született állatok befolyásolását értik alatta. A valóságban ez inkább egyfajta kérés, amiben az egyed sugallatokkal "elmagyarázza" az állatnak, hogy kettejük közös célja (általában túlélés) érdekében szükség lenne az együttműködésre.
 Például ha már a sokadik fát vágod ki egy Agra Verdant erdejében, lehet, hogy megjelenik egy farkasfalka - csak úgy véletlenül...
 
 ### Agra Vedantba temetés
