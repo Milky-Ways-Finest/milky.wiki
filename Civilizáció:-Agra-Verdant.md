@@ -8,9 +8,10 @@ Egy egyed különböző kiterjedtségű növényzetnek (pl. egy erdő) felel meg
 * 1 km2 (100 ha): 1 éves gyerek szintje
 * 10'000 km2: felnőtt ember szintje
 
-A fentiek egyfajta elosztott intelligenciát valósítanak meg egy verdanton belül. Ha valamilyen konkrét ügyre kell az okosság, akkor az egyed esszenciája koncentrálódni képes egy ún. **manifesztumban**, ami lehet például egy sűrű bokor, vagy a fejlettebb verdantoknál akár humanoid alakot is ölthetnek, melyek mozgásra, futásra is képesek. Az egyed többi része ilyenkor "lebutul".
+A fentiek egyfajta elosztott intelligenciát valósítanak meg egy verdanton belül. Ha valamilyen konkrét ügyre kell az okosság, akkor az egyed esszenciája koncentrálódni képes egy ún. **manifesztumban**, ami lehet például egy sűrű bokor, vagy a fejlettebb verdantoknál akár humanoid alakot is ölthetnek, melyek mozgásra, futásra is képesek. Az egyed többi része ilyenkor "lebutul", az ilyen hátramaradt rész neve "**Bölcső**".
 
-Alapvető "gondolkodásmódjuk" nagyon egyszerű: minél több holt területet organikus biotömeggel beteríteni, más verdantokkal időnként összekapcsolódni, illetve lásd a [Titkok](#Titkok) bekezdést.
+## Gondolkodásmód, célok
+Alapvetően nagyon egyszerű: minél több holt területet organikus biotömeggel beteríteni, más verdantokkal időnként összekapcsolódni, illetve lásd a [Titkok](#Titkok) bekezdést.
 
 Ha intelligens lényekkel kerülnek közelségbe, akkor azok mentális kisugárzásaiból tanulnak gondolatmintákat, hogy képessé váljanak a velük való kommunikációra. Ez viszont nem csak tudati, hanem ösztön, attitűd szinten is megmutatkozik. Ha a másik fél agresszív, akkor a verdantok is átveszik ezt a vonást. Ez valamilyen fajta empátiának is tűnhet, de valójában tényleg a tanulási folyamat "mellékhatása", illetve automatikus önvédelmi mechanizmusnak is felfogható. Ahol békés lények élnek, ott a harmónia magas fokát tudják megvalósítani és kisugározni.
 
@@ -30,7 +31,7 @@ Ha egy verdant fizikailag több részre szakad (például egy erdőtűz kettév�
 
 Ha a szeparáció jelentős ideig elhúzódik, a részek kieshetnek a szinkronból, szélsőséges esetben pedig leválnak egymásról. Ilyenkor két új egyed jön létre. Ekkor mindkét egyed az aktuális intelligencia szintjével rendelkezik a továbbiakban (az erdő jól lebutulva kezdheti a lassú fejlődést). Ez történik abban az esetben is, ha a manifesztum elpusztul.
 
-A verdantok között telepatikus kommunikáció áll fenn, amelynek hatékonysága a távolságtól és az egyedek nagyságától is függ. Bolygón belül az átlagos és annál nagyobb egyedek közt jó hatékonysággal működik, de akár egy naprendszeren belülre is kiterjedhet - kellően fejlett egyedek esetén. Ennél nagyobb távolságra már űrben élő, hatalmas, "[egyetértésben](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3%3A-Agra-Verdant#egyet%C3%A9rt%C3%A9s)" levő, összekapcsolódott verdantok növénytömege szükséges.
+A verdantok között telepatikus kommunikáció áll fenn, amelynek hatékonysága a távolságtól és az egyedek nagyságától is függ. Bolygón belül az átlagos és annál nagyobb egyedek közt jó hatékonysággal működik, de akár egy naprendszeren belülre is kiterjedhet - kellően fejlett egyedek esetén. Ennél nagyobb távolságra már űrben élő, hatalmas, "[egyetértésben](#egyet%C3%A9rt%C3%A9s)" levő, összekapcsolódott verdantok növénytömege szükséges.
 
 ## Eredet
 Ismeretlen.
@@ -53,9 +54,6 @@ Előfordul, hogy ez a "segítség" nem tudatos vagy önkéntes. Sokszor spórák
 Idővel kiderült, bizonyos mutációkkal képesek az űrben is életképes növényzetet növeszteni. Ennek egyik módja a **Vákuumkéreg** borítás alkalmazása. Ez lehetőséget adott élő, biológiai alapú űrállomások létrehozására is. Lásd még: [Egyetértés](#egyet%C3%A9rt%C3%A9s).
 
 A tudós hernyó faj jelentős részben hozzájárul az Agra Verdant virágzásához, sok tudós "kertészkedik" az intelligens növények által benépesített bolygókon, kölcsönös megbecsülés keretein belül.
-
-## Célok
-Ha nincs más faj a közelben, akkor az alaptermészetük az élet terjesztése, holtból élőt csinálni.
 
 ## Jellegzetességek, szokások
 ### Egyetértés
