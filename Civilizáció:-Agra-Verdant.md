@@ -100,6 +100,10 @@ A [Torf Kaganátus](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C
 
 Rebesgetnek pletykákat, hogy a kaganátus területén kívül, a szektor más területein is láttak már ilyen manifesztumot, aki saját szakállára végez "kényes" megbízásokat.
 
+## Űrállomások
+**TODO**
+* kevés számú legyen
+* a legtöbb helye nem publikus
 
 ---
 ## Titkok
