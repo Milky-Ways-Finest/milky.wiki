@@ -45,7 +45,7 @@ Holdjai:
 
 A bolygón már jelentős (ismeretlen) ideje élő Agra Verdant civilizáció egy rendkívüli méretű növénykapcsolattal egy nap elérte bolygójuk legközelebbi holdját a Cetrariát, és teljesen körbenőtte azt. Már elkezdtek nőni a második, szintén geoszinkron pályán keringő hold, az Aculeta felé is, de még nem érték el. A Pollinisen egyelőre csak egy apró űrállomást üzemeltet a [Tudományos életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)).
 
-Ezen a Rízán találkozott először más, bolygón kívüli lény az Agra Verdant népével. Ezek a lények a [Tudományos Életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) tudós hernyói voltak. Mivel a hernyók békés nép, a kapcsolatfelvétel is harmonikusan végződött és megvetette az alapjait egy későbbi, hosszútávú együttműködésnek.
+A Rízán találkozott először más, bolygón kívüli lény az Agra Verdant népével. Ezek a lények a [Tudományos Életközösség](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) tudós hernyói voltak. Mivel a hernyók békés nép, a kapcsolatfelvétel is harmonikusan végződött és megvetette az alapjait egy későbbi, hosszútávú együttműködésnek.
 
 ## Életük a Szektorban
 Az Agra Verdant diaszpóra már rengeteg helyre, más bolygóra is szétterjedt. Ebben más fajok is segítségükre vannak (főleg a hernyók), akikkel magvakat küldenek távoli planétákra. 
