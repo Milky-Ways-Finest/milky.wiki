@@ -11,5 +11,7 @@ A műkincset végül hagyta a parti, hogy Kelin apja megszerezze Klostónak, kü
 
 A parti elfoglalta és kifosztotta Klosto palazzóját. Ez után derült ki, hogy Klosto Shin-Leiko szadista történelmi személy megszállott rajongója (és követője) volt.
 
-### Kapcsolódó kaland
+### Kapcsolódó kalandok
 [A Szépség vége III. megtalálása](https://github.com/Milky-Ways-Finest/missions/issues/1)
+
+[Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/missions/issues/4)
