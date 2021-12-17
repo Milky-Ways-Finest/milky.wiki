@@ -14,6 +14,8 @@ Védelméről kb. 30 syle zsoldos gondoskodik.
 * Kintaro, tigris hibrid syle ninja. Fél karja maradt a partival való harc után, de már nekik, illetve C. Broslowskinak dolgozik.
 * Arlin, belsőépítész syle nő. A partival tartott [Afrodité](https://github.com/Milky-Ways-Finest/missions/wiki/J%C3%A1rm%C5%B1:-Afrodit%C3%A9) fedélzetén.
 
-
 ### Jármű
 * [Mihi Carus](https://github.com/Milky-Ways-Finest/missions/wiki/J%C3%A1rm%C5%B1:-Mihi-Carus)
+
+### Kapcsolódó kaland
+[A Szépség vége III. megtalálása](https://github.com/Milky-Ways-Finest/missions/issues/1)
