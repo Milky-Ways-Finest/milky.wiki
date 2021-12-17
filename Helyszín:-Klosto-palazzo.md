@@ -18,4 +18,4 @@ Védelméről kb. 30 syle zsoldos gondoskodik.
 * [Mihi Carus](https://github.com/Milky-Ways-Finest/missions/wiki/J%C3%A1rm%C5%B1:-Mihi-Carus)
 
 ### Kapcsolódó kaland
-[A Szépség vége III. megtalálása](https://github.com/Milky-Ways-Finest/missions/issues/1)
+[Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/missions/issues/4)
