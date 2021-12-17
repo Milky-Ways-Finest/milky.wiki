@@ -8,4 +8,4 @@ A Mihi Carus Ulfur birodalmának első új hajója lett.
 A Klosto palazzo átvétele után látszólag együttműködött, később a pincébe rejetett kínzókamra felfedezése után (ahol Klostóval együtt vallásos syle foglyokkal kegyetlenkedtek [Shin Leiko](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer#t%C3%B6rt%C3%A9nelmi-mitol%C3%B3giai-szem%C3%A9lyek) kultuszának hódolva) merényletet kísérelt meg a parti ellen embereivel. Ulfur közelharcban végzett vele (lánckardjával). Utolsó szava ez volt: “Gyönyör...!”
 
 ### Kapcsolódó kaland
-[A Szépség vége III. megtalálása](https://github.com/Milky-Ways-Finest/missions/issues/1)
+[Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/missions/issues/4))
