@@ -19,7 +19,7 @@
 ### Harcos klánok
 Elsődlegesen harci feladatok (portyázás, fosztogatás, zsákmányolás) elvégzése vág legjobban profiljukba. Pár nevesebb harcos klán:
 * Kievan Rus: az "Űrvikingek". Vezetőjük Galnur Skondarson.
-* Gazdaságos: ők gyártják a híres _Afterburner_ márkájú dzsunka űrhajókat űrszemétből. Lásd bővebben: [Mario, a gengszter delfin](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Mario,-a-gengszter-delfin)
+* Gazdaságos: ők gyártják a híres _Afterburner_ márkájú dzsunka űrhajókat űrszemétből. Bővebben lásd a klánfőnök leírását: [Mario, a gengszter delfin](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Mario,-a-gengszter-delfin)
 * Űrmagyarok
 * Assassin
 
