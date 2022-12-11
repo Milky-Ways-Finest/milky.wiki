@@ -5,7 +5,9 @@ A [hiperteret](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:
 Ugyan a [Lovagrend](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Lovagrend) legnagyobb titka a Terror faj elleni küzdelem, valójában még ez is egy totális tévedésen alapul.
 Az [Orion-köd](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Orion-k%C3%B6d) szektorba időnként véletlenül áttévedő lények teljesen békések, legtöbbször csapatjuktól elszakadt turistacsoportok, vagy hipertér átjáró-meghibásodás következtében átsodródott egyedek.
 
-A faj neve eredetileg XXXXXX. Tagjai elsőre valóban hatalmas, számunkra félelmetes külsejű lények. Az átkelés után a kábultsággal vegyes kétségbeeseés jellemzi őket, amit elkeseredeten próbálnak kommunikálni. Ez kívülről egy szörnyeteg velőtrázó üvöltésének tűnik.
+A faj neve eredetileg **Viator**. Tagjai elsőre valóban hatalmas, számunkra félelmetes külsejű lények. Az átkelés után a kábultsággal vegyes kétségbeeseés jellemzi őket, amit elkeseredeten próbálnak kommunikálni. Ez kívülről egy szörnyeteg velőtrázó üvöltésének tűnik.
 ilyenkor a Lovagrend "hős" harcosai általában gyorsan lemészárolják a veszélyesnek vélt, de valójában teljesen ártatlan egyedeket.
 
-A félreértés forrása az első ilyen eset volt, mikor 
+A félreértés forrása az első ilyen eset volt, mikor a Viatorok világában az első nagytávolságú tér-átjárót átadták és korrupciógyanús ügyek miatt a berendezés meghibásodott. Ekkor több mint 150 Viator lény jelent meg hirtelen a Lovagrend elődjének egyik bolygóján. Mindkét fél pánikba esett, a "fogadó" oldal fegyvert ragadott, a viatorok védekeztek és az egész eset szörnyű mészárlásba torkollott.
+
+Végül a Humán birodalom segítségével az utolsó szálig kipusztították a pórul járt viator vendégsereget. Ezt követően alakult meg a Lovagrend, felesküdve a szektor titkos védelmére.
