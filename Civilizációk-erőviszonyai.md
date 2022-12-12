@@ -54,18 +54,18 @@
 ### Hadi érdekérvényesítő erő szerint
 | # | Civilizáció  | Egység | Megjegyzés |
 | --- | :-----------   | ------- | ------------------------- |
-| 1. | Lovagrend | ?? | TODO: ezt már módosítottuk. Nagyon kevesen vannak. Full scale háborúban nem lenne esélyük |
-| 2. | Galateán Császárság | ?? | Humán Birodalommal való nagyon szoros szövetsége nagyon megerősíti. <br />🔴Ezt nem kéne figyelembe venni, csak megjegyzésként bennhagyni. Ennek megfelelően módosítani a sorrendet. 🔴 |
-| 3. | Humán Birodalom | ?? | Galateán Császársággal való nagyon szoros szövetsége nagyon megerősíti. <br />🔴Ezt nem kéne figyelembe venni, csak megjegyzésként bennhagyni. Ennek megfelelően módosítani a sorrendet. 🔴 |
-| 4. | Konzorcium | xx | xx |
-| 5. | Technoid Föderáció | xx | xx |
-| 6. | Fűrész Unió | xx | a 4. helyen állnának bürokrácia nélkül |
-| 7. | Torf Kaganátus | xx | xx |
-| 8. | Karaván | xx | xx |
-| 9. | Hydro szövetség | xx | xx |
-| 10. | Tudományos Életközösség | xx | xx |
-| 11. | Agra Verdant | xx | kell neki erős szövetséges |
-| 12. | Trapézium | xx | xx |
+| 1. | Humán Birodalom | 20 | Az egész kultúrájuk meritokratikus és a harcművészetekre alapul. Emiatt a lakosság nagy aránya szolgál fegyveres erőknél. Rendkívül fegyelmezett, jól képzett és hatékonyan irányított sereg  |
+| 2. | Galateán Császárság | 19 | Az Orion köd legütőképesebb gyalogságával rendelkeznek. Egy átlagos katona harci tapasztalata is évszázadokban mérhető. Az uralkodójukat istenként imádó fanatikusok. Ha a területüket érné támadás, Invictus is beszállna a csatába. Az övék a legvidámabb hadsereg, ahol a hawaii ing az egyenruha része, és ismert a "harci DJ" fogalma. |
+| 3. | Konzorcium | 16 | A legfejlettebb fegyverrendszerekkel rendelkeznek, amelyeket nem korlátoz az erkölcs vagy bármiféle egyezmény. A teljes hadereje PMC hadseregekből áll, amelyeket koordinátor cégek hangolnak össze szükség esetén. Ez a felépítés nem a leghatékonyabb, gyakran gyilkolják egymást is a megrendelésekért, zsákmányért, részvényopciókért és a nagyobb év végi bónuszért. Az Orion-köd legkegyetlenebb, legembertelenebb hadereje, ahol könnyen találni akár kannibál sorozatgyilkosokat is a katonák között. |
+| 4. | Technoid Föderáció | 15 | A leghatékonyabban irányított hadsereg, fejlett haditechnikával. Viszont a legtöbb katona önmagában nem túl okos, sokuk tartozik szinte félállati fajba. Ha elvágják az összeköttetést az "internettel", akkor nagy bajban vannak. |
+| 5. | Torf Kaganátus | 12 | Harcos kultúra, viszont a humánokkal ellentétben a fegyelem és a műveltség nem az erősségük. A technológiai fejlett(len)ségük a legnagyobb hátrányuk. |
+| 6. | Fűrész Unió | 11 | Akár a 3. helyen is állhatnának bürokrácia nélkül, illetve ha egységes haderővel rendelkeznének. Jelenleg minden tagállam önálló hadsereggel rendelkezik, amelyeknek a működését a Parlament, a Bizottság és a Tanács hangolná össze, ha tudná. Minden tagállam vétójoggal rendelkezik itt is. Aki a Fűrész Unióval háborúzik, az valójában több hadsereggel áll hadban. Közöttük vannak igen erősek is, akik külön-külön szoktak ütőképes szövetségeket kötni egymással. A W12-ek például jól elpicsáztak több torf kagánt is. |
+| 7. | Lovagrend | 10 | Nagyon-nagyon kevesek vannak. Háborút nehezen, de csatát nyerni rendkívül könnyen tudnak. |
+| 8. | Tudományos Életközösség | 8 | A legfejlettebb technológiával rendelkeznek, azonban mindenáron erőltetik a nem halálos megoldásokat. A flottában a sztenderd fegyverzet az EMP torpedó. Csak és kizárólag drónokból áll a haderejük, a parancsnokok távolról irányítják a seregeket, nincsenek katonáik.|
+| 9. | Karaván | 6 | Kevesen vannak, széttagoltak és technológiailag elmaradottabbak. A harcos klánok adják az erejük igen jelentős részét. Csatában megállják a helyüket, de háborút ritkán nyertek. |
+| 10. | Hydro szövetség | 2 | Az Orion-köd legnagyobb és legjobban felszerelt hadseregével rendelkeznek. Papíron... Ami haditechnika pedig valóban létezett, annak is nagy részét már elseftelték a parancsnokok karaváni kereskedőkkel. Az átlagos hydro katona pedig egy polgárőr harcértékével rendelkezik, mert kiképzést csak papíron kapott. Valójában az őrmester vállalkozásában fusizott. |
+| 11. | Agra Verdant | 1 | A haderejük szinte kizárólag hatalmas erdő-hadihajókból áll, és abból is kevés van. |
+| 12. | Trapézium | 0 | Bolygó léptékű hadsereggel senki sem rendelkezik jelenleg a Trapéziumban. |
 
 ### Gazdasági erő szerint (termelés, kereskedelem)
 | # | Civilizáció  | Egység | Megjegyzés |
@@ -105,7 +105,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | --- | :-----------   | ------- | ------------------------- |
 | 1. |  Lovagrend | xx | Nem az Orion-ködben jött létre |
 | 2. |  Karaván | xx | Nem az Orion-ködben jött létre |
-| 3. | xx | xx | xx |
+| 3. | Humán Birodalom | xx | xx |
 | 4. | xx | xx | xx |
 | 5. | xx | xx | xx |
 | 6. | xx | xx | xx |
