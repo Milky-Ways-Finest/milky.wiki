@@ -34,7 +34,7 @@
 | 12. | Lovagrend | 3 | 100% |
 
 ### Hadi erőviszonyok
-
+🔴 Ez meg fog szűnni, az alatta levő táblázatot használjuk majd az Erő "Egység" használatával. 🔴
 | #  | Agra | FŰRÉSZ | Gala | Humán | Hydro | Karaván | Konzor | Lovag | Techno | Torf | Trapéz | Hernyó |
 | ------------------   | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
 | Agra Verdant         | O | FŰ:10:1 | GA:9:1 | HU:9:1 | x | x | x | x | x | x | x | x |
