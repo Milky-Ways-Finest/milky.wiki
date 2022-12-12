@@ -94,8 +94,8 @@ Tudományos fejlettség alapján
 12. Agra Verdant
 
 A civilizáció fennállásának ideje alapján (onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerben)
-1. Lovagrend
-2. 
+1. Lovagrend (nem az Orion-ködben jött létre)
+2. Karaván (nem az Orion-ködben jött létre)
 3. 
 4. 
 5. 
