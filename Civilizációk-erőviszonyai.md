@@ -83,30 +83,35 @@
 | 11. | Agra Verdant | xx | xx |
 | 12. | Trapézium | xx | xx |
 
-Tudományos fejlettség alapján
-1. Lovagrend (Level-1 titok)
-2. Tudományos Életközösség
-3. Konzorcium
-4. Technoid Föderáció
-5. Fűrész Unió
-6. Humán Birodalom
-7. Galateán Császárság (Humán Birodalommal egy szinten)
-8. Hydro szövetség
-9. Torf Kaganátus
-10. Karaván
-11. Trapézium
-12. Agra Verdant
+### Tudományos fejlettség alapján
+| # | Civilizáció  | Egység | Megjegyzés |
+| --- | :-----------   | ------- | ------------------------- |
+| 1. | Lovagrend | xx | Level-1 titok |
+| 2. | Tudományos Életközösség | xx | xx |
+| 3. | Konzorcium | xx | xx |
+| 4. | Technoid Föderáció | xx | xx |
+| 5. | Fűrész Unió | xx | xx |
+| 6. | Humán Birodalom | xx | xx |
+| 7. | Galateán Császárság  | xx | Humán Birodalommal egy szinten |
+| 8. | Hydro szövetség | xx | xx |
+| 9. | Torf Kaganátus | xx | xx |
+| 10. | Karaván | xx | xx |
+| 11. | Trapézium | xx | xx |
+| 12. | Agra Verdant | xx | xx |
 
-A civilizáció fennállásának ideje alapján (onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerben)
-1. Lovagrend (nem az Orion-ködben jött létre)
-2. Karaván (nem az Orion-ködben jött létre)
-3. 
-4. 
-5. 
-6. 
-7. 
-8. 
-9. 
-10. 
-11. 
-12. 
+### A civilizáció fennállásának ideje alapján
+Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerben.
+| # | Civilizáció  | Idő | Megjegyzés |
+| --- | :-----------   | ------- | ------------------------- |
+| 1. |  Lovagrend | xx | Nem az Orion-ködben jött létre |
+| 2. |  Karaván | xx | Nem az Orion-ködben jött létre |
+| 3. | xx | xx | xx |
+| 4. | xx | xx | xx |
+| 5. | xx | xx | xx |
+| 6. | xx | xx | xx |
+| 7. | xx | xx | xx |
+| 8. | xx | xx | xx |
+| 9. | xx | xx | xx |
+| 10. | xx | xx | xx |
+| 11. | xx | xx | xx |
+| 12. | xx | xx | xx |
