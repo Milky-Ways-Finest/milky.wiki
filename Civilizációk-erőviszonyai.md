@@ -63,7 +63,7 @@
 | 7. | Lovagrend | 10 | Nagyon-nagyon kevesek vannak. Háborút nehezen, de csatát nyerni rendkívül könnyen tudnak. |
 | 8. | Tudományos Életközösség | 8 | A legfejlettebb technológiával rendelkeznek, azonban mindenáron erőltetik a nem halálos megoldásokat. A flottában a sztenderd fegyverzet az EMP torpedó. Csak és kizárólag drónokból áll a haderejük, a parancsnokok távolról irányítják a seregeket, nincsenek katonáik.|
 | 9. | Karaván | 6 | Kevesen vannak, széttagoltak és technológiailag elmaradottabbak. A harcos klánok adják az erejük igen jelentős részét. Csatában megállják a helyüket, de háborút ritkán nyertek. |
-| 10. | Hydro Szövetség | 2 | Az Orion-köd legnagyobb és legjobban felszerelt hadserege a Hydro Szövetségé... Papíron. Ami haditechnikával pedig valójában rendelkeztek, annak is a nagy részét már rég elseftelték a parancsnokaik mindenféle karaváni kereskedővel. Az átlagos hydro katona pedig egy polgárőr harcértékével rendelkezik, mert kiképzést csak papíron kapott. Valójában a kiképző őrmestere vállalkozásában fusizott helyette. |
+| 10. | Hydro Szövetség | 2 | Az Orion-köd legnagyobb és legjobban felszerelt hadserege a Hydro Szövetségé... Papíron. Ami haditechnikával pedig valójában rendelkeztek, annak is a nagy részét már rég elseftelték a parancsnokaik mindenféle karaváni kereskedővel. Az átlagos hydro katona pedig egy polgárőr harcértékét súrolja alulról, mert kiképzést csak papíron kapott. Valójában a kiképzőőrmestere vállalkozásában fusizott helyette. |
 | 11. | Agra Verdant | 1 | A haderejük szinte kizárólag hatalmas erdő-hadihajókból áll, és abból is kevés van. |
 | 12. | Trapézium | 0 | Bolygó léptékű hadsereggel senki sem rendelkezik jelenleg a Trapéziumban. |
 
