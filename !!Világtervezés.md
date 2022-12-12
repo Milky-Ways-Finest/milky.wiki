@@ -6,7 +6,7 @@ Az egyes világleírás szócikkekben bevezetjük a _"Level-1 titok"_ és _"Leve
 
 **Level-2**: ami világot meghatározó titok (pl. az Élő hajtóművek eredete, Invictus születésének körülményei, A "9-ek" drágakövek eredete)
 
-
+**Level-3**: Csak a mesélő tud róla 🙂
 
 ## Civilizációk adatlapja
 Minden civilizációnak kell egy adatlap, amiben az alábbi - részben számszerűsített, részben rövid szöveges - leírást kell megadni róla.
