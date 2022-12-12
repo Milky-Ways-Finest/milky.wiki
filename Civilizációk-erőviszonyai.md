@@ -1,7 +1,7 @@
 ### Uralt naprendszerek mennyisége alapján
 
 | #  | Civilizáció | Csillagok száma | Megjegyzés |
-| -- | ----------- | --------------- | ---------- |
+| -- | :----------- | --------------- | ---------- |
 | 1. | Trapézium   | 1000            | a felük teljesen lakhatatlan, és a maradék is igen barátságtalan |
 | 2. | Humán Birodalom | 600 | (+300 galateán felségterület, +20 Agra Verdantnak átadott territórium) |
 | 3. | Fűrész Unió | 480 |
@@ -19,7 +19,7 @@
 ### Hasznos terület (uralt lakott/bányászott/hasznosított bolygók mennyisége) alapján
 
 | #  | Civilizáció | Csillagok száma | Kihasználtság | Megjegyzés |
-| -- | ----------- | --------------- | ------------- | ---------- |
+| -- | :----------- | --------------- | ------------- | ---------- |
 | 1. | Fűrész Unió | 290 | 60%
 | 2. | Humán Birodalom | 250 | 42%
 | 3. | Konzorcium | 230 | 100%
@@ -53,7 +53,7 @@
 
 ### Hadi érdekérvényesítő erő szerint
 | # | Civilizáció  | Egység | Megjegyzés |
-| --- | -----------   | ------- | ------------------------- |
+| --- | :-----------   | ------- | ------------------------- |
 | 1. | Lovagrend | ?? | TODO: ezt már módosítottuk. Nagyon kevesen vannak. Full scale háborúban nem lenne esélyük |
 | 2. | Galateán Császárság | ?? | Humán Birodalommal való nagyon szoros szövetsége nagyon megerősíti. |
 | 3. | Humán Birodalom | ?? | Galateán Császársággal való nagyon szoros szövetsége nagyon megerősíti. |
@@ -69,7 +69,7 @@
 
 ### Gazdasági erő szerint (termelés, kereskedelem)
 | # | Civilizáció  | Egység | Megjegyzés |
-| --- | -----------   | ------- | ------------------------- |
+| --- | :-----------   | ------- | ------------------------- |
 | 1. | Fűrész Unió | xx | xx |
 | 2. | Konzorcium | xx | xx |
 | 3. | Humán Birodalom | xx | xx |
