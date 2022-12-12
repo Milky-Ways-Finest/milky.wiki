@@ -33,28 +33,10 @@
 | 11. | Trapézium | 6 | 0,6% | Emellett számtalan űrállomás, nem feltétlenül csak csillagok körül, elvégre fény az van dögivel
 | 12. | Lovagrend | 3 | 100% |
 
-### Hadi erőviszonyok
-🔴 Ez meg fog szűnni, az alatta levő táblázatot használjuk majd az Erő "Egység" használatával. 🔴
-| #  | Agra | FŰRÉSZ | Gala | Humán | Hydro | Karaván | Konzor | Lovag | Techno | Torf | Trapéz | Hernyó |
-| ------------------   | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- | ------- |
-| Agra Verdant         | O | FŰ:10:1 | GA:9:1 | HU:9:1 | x | x | x | x | x | x | x | x |
-| FŰRÉSZ Unio          | FŰ:10:1 | O | x | x | x | x | x | x | x | x | x | x |
-| Galateán császárság  | GA:9:1 | x | O | x | x | x | x | x | x | x | x | x |
-| Humán birododalom    | HU:9:1 | x | x | O | x | x | x | x | x | x | x | x |
-| Hydro szövetség      | x | x | x | x | O | x | x | x | x | x | x | x |
-| Karaván              | x | x | x | x | x | O | x | x | x | x | x | x |
-| Konzorcium           | x | x | x | x | x | x | O | x | x | x | x | x |
-| Lovagrend            | x | x | x | x | x | x | x | O | x | x | x | x |
-| Techno               | x | x | x | x | x | x | x | x | O | x | x | x |
-| Torf kaganátus       | x | x | x | x | x | x | x | x | x | O | x | x |
-| Trapézium            | x | x | x | x | x | x | x | x | x | x | O | x |
-| Tudós Hernyók        | x | x | x | x | x | x | x | x | x | x | x | O |
-
-
 ### Hadi érdekérvényesítő erő szerint
 | # | Civilizáció  | Egység | Megjegyzés |
 | --- | :-----------   | ------- | ------------------------- |
-| 1. | Humán Birodalom | 20 | Az egész kultúrájuk meritokratikus és a harcművészetekre alapul. Emiatt a lakosság nagy aránya szolgál fegyveres erőknél. Rendkívül fegyelmezett, jól képzett és hatékonyan irányított sereg  |
+| 1. | Humán Birodalom | 20 | Az egész kultúrájuk meritokratikus és a harcművészetekre alapul. Emiatt a lakosság nagy aránya szolgál fegyveres erőknél. Rendkívül fegyelmezett, jól képzett és hatékonyan irányított sereg.  |
 | 2. | Galateán Császárság | 19 | Az Orion köd legütőképesebb gyalogságával rendelkeznek. Egy átlagos katona harci tapasztalata is évszázadokban mérhető. Az uralkodójukat istenként imádó fanatikusok. Ha a területüket érné támadás, Invictus is beszállna a csatába. Az övék a legvidámabb hadsereg, ahol a hawaii ing az egyenruha része, és ismert a "harci DJ" fogalma. |
 | 3. | Konzorcium | 16 | A legfejlettebb fegyverrendszerekkel rendelkeznek, amelyeket nem korlátoz az erkölcs vagy bármiféle egyezmény. A teljes hadereje PMC hadseregekből áll, amelyeket koordinátor cégek hangolnak össze szükség esetén. Ez a felépítés nem a leghatékonyabb, gyakran gyilkolják egymást is a megrendelésekért, zsákmányért, részvényopciókért és a nagyobb év végi bónuszért. Az Orion-köd legkegyetlenebb, legembertelenebb hadereje, ahol könnyen találni akár kannibál sorozatgyilkosokat is a katonák között. |
 | 4. | Technoid Föderáció | 15 | A leghatékonyabban irányított hadsereg, fejlett haditechnikával. Viszont a legtöbb katona önmagában nem túl okos, sokuk tartozik szinte félállati fajba. Ha elvágják az összeköttetést az "internettel", akkor nagy bajban vannak. |
@@ -63,7 +45,7 @@
 | 7. | Lovagrend | 10 | Nagyon-nagyon kevesek vannak. Háborút nehezen, de csatát nyerni rendkívül könnyen tudnak. |
 | 8. | Tudományos Életközösség | 8 | A legfejlettebb technológiával rendelkeznek, azonban mindenáron erőltetik a nem halálos megoldásokat. A flottában a sztenderd fegyverzet az EMP torpedó. Csak és kizárólag drónokból áll a haderejük, a parancsnokok távolról irányítják a seregeket, nincsenek katonáik.|
 | 9. | Karaván | 6 | Kevesen vannak, széttagoltak és technológiailag elmaradottabbak. A harcos klánok adják az erejük igen jelentős részét. Csatában megállják a helyüket, de háborút ritkán nyertek. |
-| 10. | Hydro Szövetség | 2 | Az Orion-köd legnagyobb és legjobban felszerelt hadserege a Hydro Szövetségé... Papíron. Ami haditechnikával pedig valójában rendelkeztek, annak is a nagy részét már rég elseftelték a parancsnokaik mindenféle karaváni kereskedővel. Az átlagos hydro katona pedig egy polgárőr harcértékét súrolja alulról, mert kiképzést csak papíron kapott. Valójában a kiképzőőrmestere vállalkozásában fusizott helyette. |
+| 10. | Hydro Szövetség | 2 | Az Orion-köd legnagyobb és legjobban felszerelt hadserege a Hydro Szövetségé... papíron. Ami haditechnikával pedig valójában rendelkeztek, annak is a nagy részét már rég elseftelték a parancsnokaik mindenféle karaváni kereskedővel. Az átlagos hydro katona pedig egy polgárőr harcértékét súrolja alulról, mert kiképzést csak papíron kapott - valójában a kiképzőőrmestere vállalkozásában fusizott helyette. |
 | 11. | Agra Verdant | 1 | A haderejük szinte kizárólag hatalmas erdő-hadihajókból áll, és abból is kevés van. |
 | 12. | Trapézium | 0 | Bolygó léptékű hadsereggel senki sem rendelkezik jelenleg a Trapéziumban. |
 
