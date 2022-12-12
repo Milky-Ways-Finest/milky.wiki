@@ -51,33 +51,37 @@
 | Tudós Hernyók        | x | x | x | x | x | x | x | x | x | x | x | O |
 
 
-Hadi érdekérvényesítő erő szerint
-1. Lovagrend  ((ezt már módosítottuk. Nagyon kevesen vannak. Full scale háborúban nem lenne esélyük))
-2. Galateán Császárság (Humán Birodalommal való nagyon szoros szövetsége nagyon megerősíti)
-3. Humán Birodalom (Galateán Császársággal való nagyon szoros szövetsége nagyon megerősíti)
-4. Konzorcium
-5. Technoid Föderáció
-6. Fűrész Unió (a 4. helyen állnának bürokrácia nélkül)
-7. Torf Kaganátus
-8. Karaván
-9. Hydro szövetség
-10. Tudományos Életközösség
-11. Agra Verdant (kell neki erős szövetséges)
-12. Trapézium
+### Hadi érdekérvényesítő erő szerint
+| # | Civilizáció  | Egység | Megjegyzés |
+| --- | -----------   | ------- | ------------------------- |
+| 1. | Lovagrend | ?? | TODO: ezt már módosítottuk. Nagyon kevesen vannak. Full scale háborúban nem lenne esélyük |
+| 2. | Galateán Császárság | ?? | Humán Birodalommal való nagyon szoros szövetsége nagyon megerősíti. |
+| 3. | Humán Birodalom | ?? | Galateán Császársággal való nagyon szoros szövetsége nagyon megerősíti. |
+| 4. | Konzorcium | xx | xx |
+| 5. | Technoid Föderáció | xx | xx |
+| 6. | Fűrész Unió | xx | a 4. helyen állnának bürokrácia nélkül |
+| 7. | Torf Kaganátus | xx | xx |
+| 8. | Karaván | xx | xx |
+| 9. | Hydro szövetség | xx | xx |
+| 10. | Tudományos Életközösség | xx | xx |
+| 11. | Agra Verdant | xx | kell neki erős szövetséges |
+| 12. | Trapézium | xx | xx |
 
-Gazdasági erő szerint (termelés, kereskedelem)
-1. Fűrész Unió
-2. Konzorcium
-3. Humán Birodalom
-4. Tudományos Életközösség
-5. Karaván (kereskedelem)
-6. Technoid Föderáció
-7. Torf Kaganátus
-8. Galateán Császárság
-9. Hydro szövetség
-10. Lovagrend
-11. Agra Verdant
-12. Trapézium
+### Gazdasági erő szerint (termelés, kereskedelem)
+| # | Civilizáció  | Egység | Megjegyzés |
+| --- | -----------   | ------- | ------------------------- |
+| 1. | Fűrész Unió | xx | xx |
+| 2. | Konzorcium | xx | xx |
+| 3. | Humán Birodalom | xx | xx |
+| 4. | Tudományos Életközösség | xx | xx |
+| 5. | Karaván  | xx | kereskedelem |
+| 6. | Technoid Föderáció | xx | xx |
+| 7. | Torf Kaganátus | xx | xx |
+| 8. | Galateán Császárság | xx | xx |
+| 9. | Hydro szövetség | xx | xx |
+| 10. | Lovagrend | xx | xx |
+| 11. | Agra Verdant | xx | xx |
+| 12. | Trapézium | xx | xx |
 
 Tudományos fejlettség alapján
 1. Lovagrend (Level-1 titok)
