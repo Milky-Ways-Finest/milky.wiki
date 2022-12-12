@@ -55,8 +55,8 @@
 | # | Civilizáció  | Egység | Megjegyzés |
 | --- | :-----------   | ------- | ------------------------- |
 | 1. | Lovagrend | ?? | TODO: ezt már módosítottuk. Nagyon kevesen vannak. Full scale háborúban nem lenne esélyük |
-| 2. | Galateán Császárság | ?? | Humán Birodalommal való nagyon szoros szövetsége nagyon megerősíti. |
-| 3. | Humán Birodalom | ?? | Galateán Császársággal való nagyon szoros szövetsége nagyon megerősíti. |
+| 2. | Galateán Császárság | ?? | Humán Birodalommal való nagyon szoros szövetsége nagyon megerősíti. <br />🔴Ezt nem kéne figyelembe venni, csak megjegyzésként bennhagyni. Ennek megfelelően módosítani a sorrendet. 🔴 |
+| 3. | Humán Birodalom | ?? | Galateán Császársággal való nagyon szoros szövetsége nagyon megerősíti. <br />🔴Ezt nem kéne figyelembe venni, csak megjegyzésként bennhagyni. Ennek megfelelően módosítani a sorrendet. 🔴 |
 | 4. | Konzorcium | xx | xx |
 | 5. | Technoid Föderáció | xx | xx |
 | 6. | Fűrész Unió | xx | a 4. helyen állnának bürokrácia nélkül |
