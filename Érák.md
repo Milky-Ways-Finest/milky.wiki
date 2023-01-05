@@ -14,4 +14,10 @@ Mágiával tudtak gyorsítani az űrutazást.
 
 Humán magiokrácia előzte meg a mostani Humán birodalmat.
 
-# Azt megelőző kor
+# Téridőmágia korszaka
+
+Térutazás, időutazás. Ekkor alakultak ki a mágikus térhálók, mint ahol a galateán űr kialakult.
+
+# Technológia korszaka
+
+A "kis szürkék" korszaka. A térhajtómű feltalálása erre datálódik. Minimális mértékben volt jelen a mágia.
