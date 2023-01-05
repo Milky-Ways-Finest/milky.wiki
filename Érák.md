@@ -20,4 +20,4 @@ Térutazás, időutazás. Ekkor alakultak ki a mágikus térhálók, mint ahol a
 
 # Technológia korszaka
 
-A "kis szürkék" korszaka. A térhajtómű feltalálása erre datálódik. Minimális mértékben volt jelen a mágia.
+A "kis szürkék" korszaka. A most is használatos térhajtómű feltalálása erre datálódik. Minimális mértékben volt jelen a mágia.
