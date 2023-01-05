@@ -1,5 +1,7 @@
 # Matéria kora - 5000 évvel ezelőttől mostanáig
 
+A mágia átalakult, és _fókuszokba_ vonult vissza. Ezek a fókuszok lehetnek tárgyak, élő hajtóművek, személyek. Ezeknek a mágikus ereje megnövekedett, de a "szabad mágia" megszűnt. Vannak mágikus térhálózatok, mint amilyen a galateán űr, de ezek passzív mágiát jelentenek csupán.
+
 A jelenlegi kor. Nagyjából a közepén tartunk. 
 
 Az űrutazást a nafta megjelenése határozza meg. A sima térhajtóműveket is gyakorlatilag újra fel kellett találni, mert a mágikus korszakban azokat mágusok üzemeltették, és csak az azt megelőző korban használtak hasonló, hétköznapi hajtóműveket.
