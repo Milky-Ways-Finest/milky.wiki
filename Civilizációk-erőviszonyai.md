@@ -93,7 +93,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | 6. | Agra verdant | xx | xx |
 | 7. | Torf birodalom | xx | xx |
 | 8. | Technoid föderáció | xx | xx |
-| 9. | Galateánok | xx | xx |
-| 10. | FŰRÉSZ Unió | xx | xx |
-| 11. | Hydro szövetség | xx | xx |
+| 9. | Galateánok | 3000 | --- |
+| 10. | FŰRÉSZ Unió | 1999 | xx |
+| 11. | Hydro szövetség | 1100 | xx |
 | 12. | Konzorcium | xx | 500 |
