@@ -14,13 +14,20 @@ Sok aktív varázsló tevékenykedett.
 
 Mágiával tudtak gyorsítani az űrutazást.
 
+Ennek a kornak a végén keletkezett a karaván. 
+
 Humán magiokrácia előzte meg a mostani Humán birodalmat.
 
 # 3. Szinkronicitás korszaka
 
 Téridőmágia korszaka. A létező asztrológia korszaka.
+
 Térutazás, időutazás. Ekkor alakultak ki a mágikus térhálók, mint ahol a galateán űr kialakult. 
+
 A tüköruniverzum is ekkor jöhetett létre, ezzel együtt a lovagrend.
+
+Az élő hajtóművek is ebből a korból erednek. 
+
 Ez a kor valakinek még mindig tart, csak nem itt, hanem másKOR.
 
 # 4. Technológia korszaka
