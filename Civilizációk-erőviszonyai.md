@@ -96,4 +96,4 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | 9. | Hydro szövetség | xx | xx |
 | 10. | FŰRÉSZ Unió | xx | xx |
 | 11. | Konzorcium | xx | xx |
-| 12. | Trapezium | xx | xx |
+| 12. | Trapezium | xx | Nem értelmezhető az ideje |
