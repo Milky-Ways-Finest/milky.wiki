@@ -89,11 +89,11 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | 2. |  Karaván | xx | Nem az Orion-ködben jött létre. Az Orion-ködben a XXXXX után jelent meg |
 | 3. | Humán Birodalom | 5000 | xx |
 | 4. | Tudós hernyók | xx | xx |
-| 5. | Agra verdant | xx | xx |
-| 6. | Torf birodalom | xx | xx |
-| 7. | Technoid föderáció | xx | xx |
-| 8. | Galateánok | xx | xx |
-| 9. | Hydro szövetség | xx | xx |
+| 5. | Trapezium | xx | xx |
+| 6. | Agra verdant | xx | xx |
+| 7. | Torf birodalom | xx | xx |
+| 8. | Technoid föderáció | xx | xx |
+| 9. | Galateánok | xx | xx |
 | 10. | FŰRÉSZ Unió | xx | xx |
-| 11. | Konzorcium | xx | xx |
-| 12. | Trapezium | xx | Nem értelmezhető az ideje |
+| 11. | Hydro szövetség | xx | xx |
+| 12. | Konzorcium | xx | Nem értelmezhető az ideje |
