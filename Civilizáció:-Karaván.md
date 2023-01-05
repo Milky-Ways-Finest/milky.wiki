@@ -4,6 +4,8 @@
 
 33 klánjuk mindegyikének más fajú a vezetője, de a klánokon belül is hatalmas a diverzitás. Ezt úgy tartják fenn, hogy a pároknak örökbe kell adniuk az újszülöttjeiket, akik először dajkákhoz kerülnek, majd amint lehet, eltérő fajú nevelőszülőkhöz. Így érik el, hogy a klántagok identitása elsősorban a klánhoz, és ne a születési fajukhoz kötődjön. 
 
+Az éra során, ötezer év alatt ötször bukkantak már fel az Orion-ködben, a mostani az ötödik megjelenésük. 
+
 ## A Karaván Törvénye
 * minden tag szerves létforma
 * nincs testmódosítás
