@@ -85,15 +85,15 @@
 Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerben.
 | # | Civilizáció  | Idő | Megjegyzés |
 | --- | :-----------   | ------- | ------------------------- |
-| 1. |  Lovagrend | xx | Nem az Orion-ködben jött létre |
-| 2. |  Karaván | xx | Nem az Orion-ködben jött létre |
-| 3. | Humán Birodalom | xx | xx |
-| 4. | xx | xx | xx |
-| 5. | xx | xx | xx |
-| 6. | xx | xx | xx |
-| 7. | xx | xx | xx |
-| 8. | xx | xx | xx |
-| 9. | xx | xx | xx |
-| 10. | xx | xx | xx |
-| 11. | xx | xx | xx |
-| 12. | xx | xx | xx |
+| 1. |  Lovagrend | xx | Nem az Orion-ködben jött létre. Az Orion-ködben a XXXXX után jelent meg |
+| 2. |  Karaván | xx | Nem az Orion-ködben jött létre. Az Orion-ködben a XXXXX után jelent meg |
+| 3. | Humán Birodalom | 5000 | xx |
+| 4. | Tudós hernyók | xx | xx |
+| 5. | Agra verdant | xx | xx |
+| 6. | Torf birodalom | xx | xx |
+| 7. | Technoid föderáció | xx | xx |
+| 8. | Galateánok | xx | xx |
+| 9. | Hydro szövetség | xx | xx |
+| 10. | FŰRÉSZ Unió | xx | xx |
+| 11. | Konzorcium | xx | xx |
+| 12. | Trapezium | xx | xx |
