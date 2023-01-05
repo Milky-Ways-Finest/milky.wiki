@@ -8,7 +8,6 @@ Az éra során, ötezer év alatt ötször bukkantak már fel az Orion-ködben, 
 
 ## A Karaván Törvénye
 * minden tag szerves létforma
-* nincs testmódosítás
 * gyerekedet adoptáltasd azonnal
 * semmit nem dobunk ki
 * minden szervest újrahasznosítunk
