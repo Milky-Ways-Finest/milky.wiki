@@ -20,6 +20,8 @@ Humán magiokrácia előzte meg a mostani Humán birodalmat.
 
 Téridőmágia korszaka.
 Térutazás, időutazás. Ekkor alakultak ki a mágikus térhálók, mint ahol a galateán űr kialakult. 
+A tüköruniverzum is ekkor jöhetett létre, ezzel együtt a lovagrend.
+Ez a kor valakinek még mindig tart, csak nem itt, hanem másKOR.
 
 # 4. Technológia korszaka
 
