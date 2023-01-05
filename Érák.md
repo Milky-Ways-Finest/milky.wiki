@@ -1,3 +1,5 @@
+A galaxis forgása befolyásolja az érák alakulását. Ahogyan a csillagok keringenek, az kavarja fel az amúgy statikus manahálót.
+
 # Matéria kora - 5000 évvel ezelőttől mostanáig
 
 A mágia átalakult, és _fókuszokba_ vonult vissza. Ezek a fókuszok lehetnek tárgyak, élő hajtóművek, személyek. Ezeknek a mágikus ereje megnövekedett, de a "szabad mágia" megszűnt. Vannak mágikus térhálózatok, mint amilyen a galateán űr, de ezek passzív mágiát jelentenek csupán.
@@ -14,9 +16,10 @@ Mágiával tudtak gyorsítani az űrutazást.
 
 Humán magiokrácia előzte meg a mostani Humán birodalmat.
 
-# Téridőmágia korszaka
+# Szinkronicitás korszaka
 
-Térutazás, időutazás. Ekkor alakultak ki a mágikus térhálók, mint ahol a galateán űr kialakult.
+Téridőmágia korszaka.
+Térutazás, időutazás. Ekkor alakultak ki a mágikus térhálók, mint ahol a galateán űr kialakult. 
 
 # Technológia korszaka
 
