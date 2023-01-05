@@ -86,7 +86,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | # | Civilizáció  | Idő | Megjegyzés |
 | --- | :-----------   | ------- | ------------------------- |
 | 1. |  Lovagrend | xx | Nem az Orion-ködben jött létre. Az Orion-ködben a XXXXX után jelent meg |
-| 2. |  Karaván | xx | Nem az Orion-ködben jött létre. Az Orion-ködben a XXXXX után jelent meg |
+| 2. |  Karaván | xx | Nem az Orion-ködben jött létre. Az Orion-ködben 300 éve jelent meg |
 | 3. | Humán Birodalom | 5000 | xx |
 | 4. | Tudós hernyók | xx | xx |
 | 5. | Trapezium | xx | xx |
@@ -96,4 +96,4 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | 9. | Galateánok | xx | xx |
 | 10. | FŰRÉSZ Unió | xx | xx |
 | 11. | Hydro szövetség | xx | xx |
-| 12. | Konzorcium | xx | Nem értelmezhető az ideje |
+| 12. | Konzorcium | xx | 500 |
