@@ -16,8 +16,12 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Krr'takh parancsnok](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Krr'takh-parancsnok) (Őrült sáskaember parancsnok) ✝️
 - [Lian Bastul](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Lian-Bastul) (ex-uniós hírszerző, magánnyomozó)
 - [Lord Gremulon](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Lord-Gremulon) (A [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) mesterdiplomatája)
-- []() ()
-- []() ()
+- [Mario](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Mario,-a-gengszter-delfin) (gengszter delfin az Expóról)
+- [Művésznő](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-M%C5%B1v%C3%A9szn%C5%91) (alakváltó beszivárgó) ⭐
+- [Nexi](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Nexi) (syle popsztár) ⭐
+- [Overkill](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Overkill) (cuki mesterlövész csaj) ⭐
+- [Phin](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Phin) (humán birodalmi kémnő)
+- [Rho'Nin](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Rho'Nin) (libertárius kibersáska harcos) ⭐
 - []() ()
 - []() ()
 
