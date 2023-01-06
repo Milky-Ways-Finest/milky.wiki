@@ -20,11 +20,21 @@ A hagyomány szerint a befogadó űrhajó átveszi a hajtómű nevét. Állító
 
 A fajuk valódi nevéről, származásukról, szaporodásukról(?) nem hajlandóak beszélni és eddig senkinek nem is sikerült kihúzni belőlük bármi információt erre vonatkozóan.
 
+### LEVEL-2 titok
+
+**TODO**: beírni a Microscope-os részeket a Karaván előzmény-történetből.
+
 ## Kognitív tulajdonságok, érzékek
 
 Fontos, hogy az élő hajtóművek **nem számítógépek**, az "agyuk" sem ilyen alapú, így nincs tökéletes memóriájuk, sőt a vénségesen vén egyedeik már alig, vagy egyáltalán nem emlékeznek a régmúlt életükre. Az űrhajóval, amibe beépítésre kerülnek egy neurális interfészen keresztül kapcsolódnak. Így képesek annak számítógépéből adatokat kinyerni, vagy betáplálni, parancsokat adni, irányítani - mint bármely más organikus élőlény, csak az interfész ez esetben nem kapcsolókból és gombokból áll.
 
 Olyan érzékszervekkel rendelkeznek, amelyek más lények számára értelmezhetetlenek: rádióhullámokat, mágneses hullámokat, sötét anyagot, mágikus erővonalakat képesek érzékelni. A mágikus erővonalak alapján képesek mindenféle egyéb érzékelő nélkül tájékozódni.
+
+## Társadalmi helyzetük
+
+Az élő hajtóművek szinte mindenhol megbecsült tagjai az adott [civilizációnak](https://github.com/Milky-Ways-Finest/missions/wiki#civiliz%C3%A1ci%C3%B3k), ahol élnek. A legtöbb helyen állampolgárságot, vagy valamilyen speciális társadalmi státuszt kapnak. Nem kényszeríthetőek akaratuk ellenére hogy szolgáljanak, legfeljebb olyan kötelezettségek érvényesíthetőek rájuk, mint egy átlagos állampolgárra (pl. hadkötelezettség). Mivel rendkívül hosszú életűek, ezért sokszor bölcs tanácsadó, vagy tanító szerepben is feltűnnek - már ha személyiségük ezzel harmonizál.
+
+Vannak magányosan járó egyedeik is. Sokak helye ismeretlen, van hogy egy-egy eltűntnek hitt példány évtizedek, századok után egyszer csak felbukkan.
 
 ## Gyakoriság
 
