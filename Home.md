@@ -78,6 +78,9 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 ---
 
 ## META oldalak
+
 - [Nem Játékos Karakterek (NJK)](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-NJK)
 - [Helyszínek](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Helysz%C3%ADn)
-- [Fajok](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Faj)
+- [Fajok](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Fajok)
+- [Szervezetek](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Szervezetek)
+- [Tárgyak](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Items)
