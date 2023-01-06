@@ -1,4 +1,4 @@
-A galaxis forgása befolyásolja az érák alakulását. Ahogyan a csillagok keringenek, az kavarja fel az amúgy statikus manahálót.
+Az Orion köd szektorban számos, egymást váltó **éra** zajlott le. Ezek közül 4 olyan kor van, amiről még bármilyen emlék fennmaradt. Az érák alakulását a galaxis forgása befolyásolja: a csillagok keringése kavarja fel az amúgy statikus manahálót, így gyakoratilag az egyes érák a mágia _jellegének_ megváltozásával írhatóak le. Ez a változás mindig földmozgásszerű társadalmi, kulturális, katonai mozgásokat indít be, hiszen sokszor ami addig működött, többé már nem - és viszont.
 
 # 1. Matéria kora - 5000 évvel ezelőttől mostanáig
 
