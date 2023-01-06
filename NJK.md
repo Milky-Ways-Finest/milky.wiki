@@ -25,11 +25,11 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Rox](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Rox-(producer)) (valóságshow (ex)producer)
 - [Stekina Danmore](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Stekina-Danmore) (A [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) igazgatónője)
 - [Ulsatron](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Ulsatron) (A [Fuzzballs](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Fuzzballs-zenekar) zenekar testőrrobotja)  ✝️??
-- []() ()
-- []() ()
-- []() ()
-- []() ()
-- []() ()
+- [Venix Rivo](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Venix-Rivo) (Elior Klosto komornyikja és intézője)
+- [Visszhang](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Visszhang-(infobr%C3%B3ker)) (infobróker)
+- [XIII. Carvallo](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-XIII.-Carvallo-a-Wyburn-h%C3%A1zb%C3%B3l) (a [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) jelenlegi uralkodója)
+- [Ygro Muta](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Ygro-Muta-(infobr%C3%B3ker)) (infobróker)
+- [Zrbiz](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Zrbiz,-herny%C3%B3) (a [Csillagpor Élménypark űrállomás](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Csillagpor-%C3%89lm%C3%A9nypark-%C5%B1r%C3%A1llom%C3%A1s) menedzsere)
 
 ✝️: elhunyt\
 ⭐: parti segítője
