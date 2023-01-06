@@ -22,6 +22,12 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Overkill](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Overkill) (cuki mesterlövész csaj) ⭐
 - [Phin](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Phin) (humán birodalmi kémnő)
 - [Rho'Nin](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Rho'Nin) (libertárius kibersáska harcos) ⭐
+- [Rox](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Rox-(producer)) (valóságshow (ex)producer)
+- [Stekina Danmore](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Stekina-Danmore) (A [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) igazgatónője)
+- [Ulsatron](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Ulsatron) (A [Fuzzballs](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Fuzzballs-zenekar) zenekar testőrrobotja)  ✝️??
+- []() ()
+- []() ()
+- []() ()
 - []() ()
 - []() ()
 
