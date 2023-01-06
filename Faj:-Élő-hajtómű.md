@@ -20,7 +20,7 @@ A hagyomány szerint a befogadó űrhajó átveszi a hajtómű nevét. Állító
 
 A fajuk valódi nevéről, származásukról, szaporodásukról(?) nem hajlandóak beszélni és eddig senkinek nem is sikerült kihúzni belőlük bármi információt erre vonatkozóan.
 
-### LEVEL-2 titok
+### Level-2 titok
 
 **TODO**: beírni a Microscope-os részeket a Karaván előzmény-történetből.
 
