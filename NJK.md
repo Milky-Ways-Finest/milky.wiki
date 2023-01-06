@@ -12,6 +12,10 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Grkxx27](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus) (inszektoid vándorfilozófus)
 - [Hurvis Ulenor](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Hurvis-Ulenor) (syle maffiózó, Elior Klosto utódja) ✝️
 - [Kilégzés](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Kil%C3%A9gz%C3%A9s) (Értelmes gombatelep, hacker) ⭐
+- [Korall báró](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Korall-B%C3%A1r%C3%B3) (Tengeri-csillag űrhajó kapitány)
+- [Krr'takh parancsnok](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Krr'takh-parancsnok) (Őrült sáskaember parancsnok) ✝️
+- [Lian Bastul](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Lian-Bastul) (ex-uniós hírszerző, magánnyomozó)
+- [Lord Gremulon](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Lord-Gremulon) (A [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) mesterdiplomatája)
 - []() ()
 - []() ()
 - []() ()
