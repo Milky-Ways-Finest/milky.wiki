@@ -34,7 +34,7 @@ Fontos! Az a szó, hogy EMBER azt jelenti, hogy "egy értelmes faj egyede". És 
 
 ### Érák
 Az Orion köd szektorban számos, egymást váltó éra zajlott le.\
-→ [A szektor érái/korszakai](https://github.com/Milky-Ways-Finest/missions/wiki/!%C3%89r%C3%A1k)
+→ [A szektor érái/korszakai](https://github.com/Milky-Ways-Finest/missions/wiki/!!%C3%89r%C3%A1k)
 
 
 ### Civilizációk
@@ -72,5 +72,6 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 * Hhur, aki különféle frissen elhalt lények testébe képes költözni, majd tovább egy másikba
 * libertárius sáskalény (név?)
 
+### [Nem Játékos Karakterek](https://github.com/Milky-Ways-Finest/missions/wiki/!!NJK)
 ### [Parti eddigi kalandjai](https://github.com/Milky-Ways-Finest/missions/wiki/!!Parti-kalandjai)
 ### [Parti erőforrásai](https://github.com/Milky-Ways-Finest/missions/wiki/!!Parti-er%C5%91forr%C3%A1sai)
