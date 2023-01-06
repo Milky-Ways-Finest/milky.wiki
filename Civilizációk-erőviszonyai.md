@@ -20,17 +20,17 @@
 
 | #  | Civilizáció | Csillagok száma | Kihasználtság | Megjegyzés |
 | -- | :----------- | --------------- | ------------- | ---------- |
-| 1. | Fűrész Unió | 290 | 60%
-| 2. | Humán Birodalom | 250 | 42%
-| 3. | Konzorcium | 230 | 100%
-| 4. | Technoid Föderáció | 150 | 78%
-| 5. | Torf Kaganátus | 140 | 52%
+| 1. | Fűrész Unió | 290 | 60% | |
+| 2. | Humán Birodalom | 250 | 42% | |
+| 3. | Konzorcium | 230 | 100% | |
+| 4. | Technoid Föderáció | 150 | 78% | |
+| 5. | Torf Kaganátus | 140 | 52% | |
 | 6. | Agra Verdant | 130 | 216%  | 60 saját felségterület +30 Tudós hernyó + 20 Humán és + 20 Galateán territórium |
-| 7. | Galateán Császárság | 120 | 40%
-| 8. | Hydro szövetség | 75 | 83%
-| 9. | Tudományos Életközösség | 50 | 45%
-| 10. | Karaván | 50 | 100% |
-| 11. | Trapézium | 6 | 0,6% | Emellett számtalan űrállomás, nem feltétlenül csak csillagok körül, elvégre fény az van dögivel
+| 7. | Galateán Császárság | 120 | 40% | |
+| 8. | Hydro szövetség | 75 | 83% | Nagyjából még egyszer ennyi csillagrendszer (~70) , ahol illegálisan, vagy titokban betelepedtek az adott csillagrendszer egyes bolygóinak tengereibe, ahol nehezen megközelíthetőek. Ha emiatt bárki tiltakozna, akkor áldozatként állítják be magukat és sokat panaszkodnak. |
+| 9. | Tudományos Életközösség | 50 | 45% | |
+| 10. | Karaván | 50 | 100% | |
+| 11. | Trapézium | 6 | 0,6% | Emellett számtalan űrállomás, nem feltétlenül csak csillagok körül, elvégre fény az van dögivel |
 | 12. | Lovagrend | 3 | 100% |
 
 ### Hadi érdekérvényesítő erő szerint
