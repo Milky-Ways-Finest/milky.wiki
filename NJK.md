@@ -5,12 +5,12 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Astaala](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Astaala-az-%C5%B1rcsiga) (az űrcsiga kereskedő)
 - [Astorius](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Astorius) (Építész az Expón)
 - [Bexter Pandora](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bexter-Pandora) (mestertolvaj)
-- []() ()
-- []() ()
-- []() ()
-- []() ()
-- []() ()
-- []() ()
+- [Bifff](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bifff) (űrfuvaros és naftaszőkítő)
+- [Chivi](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Chivi) (a Sneeper szövetség elnökének unokaöccse)
+- [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto) (syle maffiafőnök) ✝️
+- [Geid Baul](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Geid-Baul) (Csillagközi maffiózó, ex-szekus, a parti nemezise)
+- [Grkxx27](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus) (inszektoid vándorfilozófus)
+- [Hurvis Ulenor](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Hurvis-Ulenor) (syle maffiózó, Elior Klosto utódja) ✝️
 - []() ()
 - []() ()
 - []() ()
