@@ -55,7 +55,7 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 
 → [Civilizációk erőviszonyai](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3k-er%C5%91viszonyai)
 
-***
+---
 
 ### Játékos karakterek
 * [Ulfur](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Ulfur.md) az űrviking
@@ -72,6 +72,9 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 * Hhur, aki különféle frissen elhalt lények testébe képes költözni, majd tovább egy másikba
 * libertárius sáskalény (név?)
 
-### [Nem Játékos Karakterek](https://github.com/Milky-Ways-Finest/missions/wiki/!!NJK)
 ### [Parti eddigi kalandjai](https://github.com/Milky-Ways-Finest/missions/wiki/!!Parti-kalandjai)
 ### [Parti erőforrásai](https://github.com/Milky-Ways-Finest/missions/wiki/!!Parti-er%C5%91forr%C3%A1sai)
+
+---
+
+### [Nem Játékos Karakterek](https://github.com/Milky-Ways-Finest/missions/wiki/!!NJK)
