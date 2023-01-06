@@ -1,3 +1,3 @@
-Tárgyak gyűjtő- és metaoldala.
+Tárgyak, objektumok gyűjtő- és metaoldala.
 
 TODO
