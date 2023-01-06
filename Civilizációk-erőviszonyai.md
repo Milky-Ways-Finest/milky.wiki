@@ -27,7 +27,7 @@
 | 5. | Torf Kaganátus | 140 | 52% | |
 | 6. | Agra Verdant | 130 | 216%  | 60 saját felségterület +30 Tudós hernyó + 20 Humán és + 20 Galateán territórium |
 | 7. | Galateán Császárság | 120 | 40% | |
-| 8. | Hydro szövetség | 75 | 83% | Nagyjából még egyszer ennyi bolygó(~70), ahova illegálisan, vagy titokban betelepedtek azok tengereibe, lehetőség szerint nehezen megközelíthető helyekre. Ha emiatt bárki tiltakozna, akkor áldozatként állítják be magukat és sokat panaszkodnak. |
+| 8. | Hydro szövetség | 75 | 83% | Nagyjából még egyszer ennyi bolygó (~70), ahova illegálisan, vagy titokban betelepedtek azok tengereibe, lehetőség szerint nehezen megközelíthető helyekre. Ha emiatt bárki tiltakozna, akkor áldozatként állítják be magukat és sokat panaszkodnak. |
 | 9. | Tudományos Életközösség | 50 | 45% | |
 | 10. | Karaván | 50 | 100% | |
 | 11. | Trapézium | 6 | 0,6% | Emellett számtalan űrállomás, nem feltétlenül csak csillagok körül, elvégre fény az van dögivel |
