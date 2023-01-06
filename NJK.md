@@ -11,8 +11,11 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Geid Baul](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Geid-Baul) (Csillagközi maffiózó, ex-szekus, a parti nemezise)
 - [Grkxx27](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus) (inszektoid vándorfilozófus)
 - [Hurvis Ulenor](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Hurvis-Ulenor) (syle maffiózó, Elior Klosto utódja) ✝️
+- [Kilégzés](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Kil%C3%A9gz%C3%A9s) (Értelmes gombatelep, hacker) ⭐
 - []() ()
 - []() ()
 - []() ()
 - []() ()
-- []() ()
+
+✝️: elhunyt\
+⭐: parti segítője
