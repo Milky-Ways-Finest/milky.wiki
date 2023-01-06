@@ -19,7 +19,9 @@ Ez a hatás, amely a hipertér görbítését okozza, a navigációt is megnehez
 
 Ezen kívül a csillagközi utazáshoz speciális navigációs számítógépek is szükségesek, amelyek képesek a valós tér és a hipertér gravitációs viszonyát belekalkulálni az útvonaltervbe. Még a legpontosabb **navigációs számítógépek** sem képesek tűpontosan meghatározni az érkezés koordinátáit. A fizikai törvényei lehetetlenné teszik, hogy néhány tíz vagy százezer kilométernél pontosabban lehessen navigálni a hipertérben. Emiatt a pontatlanság miatt a navigátorok soha nem kalkulálják a célkoordinátákat égitestek közvetlen közelébe, mert mindig fennáll az ütközés veszélye.
 
-Ezek rendelkezésre állása esetén a hipertérben gyakorlatilag robotpilótával lehet közlekedni. 
+Ezek rendelkezésre állása esetén a hipertérben gyakorlatilag robotpilótával lehet közlekedni.
+
+A hipertérben való közlekedés mesterei az [Élő hajtóművek](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1).
  
 ### Kommunikáció
 A különböző telekommunikációs megavállalatok által felépített reléhálózat lehetővé teszi, hogy hatalmas távolságok között is gyakorlatilag valós időben lehessen kommunikálni. Ameddig olyan, feltérképezett űrben tartózkodunk, ahol ki vannak építve átjátszóállomások a hipertér és a valós tér között, addig lehetséges azonnali képi és hanghívást indítani az ismert űr bármely részére. Ez gyakorlatilag azt jelenti, hogy lefedettséggel kell rendelkeznie a rádióberendezéseknek.
