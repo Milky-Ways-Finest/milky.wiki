@@ -2,7 +2,7 @@ A szuperüzemanyag szleng elnevezése. Hihetetlenül ritka, szivárványszínű,
 
 Már egy csepp is elég belőle, hogy nagy távolságokat sokszoros gyorsasággal megtegyenek a különleges, [élő, tudattal rendelkező hajtóművel](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) felszerelt űrhajók, amelyek képesek a megnövekedett sebességhez igazodva végezni a navigációs számításokat. Ezek a hajók jóval drágábbak az átlagosnál. 
 
-Ha valaki egy normál hajtómű meghajtására használja a különleges üzemanyagot, kockáztatja, hogy valami balul sül el: átkerülhet a tüköruniverzumba, vagy egyéb váratlan balszerencse érheti.
+Ha valaki egy normál hajtómű meghajtására használja a különleges üzemanyagot, kockáztatja, hogy valami balul sül el: átkerülhet a [tüköruniverzumba](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum), vagy egyéb váratlan balszerencse érheti.
 
 A nafta drogként hat az élő hajtóművekre, testi gyönyört élnek át a hatására. A többségük számára egyáltalán nem addiktív, de örömmel veszik, ha használhatják. Viszont van egy kisebbség, amely súlyosan függővé tud válni tőle. Ezeknek az embereknek az egyetlen életcélja a szer használata. Egy idő után eljutnak arra a szinte, hogy már nem is utaznak, csak álló helyzetben égetik a naftát. Ez súlyos testi és szellemi leépüléshez vezet.
 
