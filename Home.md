@@ -48,7 +48,8 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 11. [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium)
 12. [Tudományos Életközösség (Tudós hernyók)](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k))
 
-→ [Civilizációk erőviszonyai](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3k-er%C5%91viszonyai)
+→ [Civilizációk erőviszonyai](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3k-er%C5%91viszonyai)\
+→ [A szektor érái/korszakai](https://github.com/Milky-Ways-Finest/missions/wiki/!%C3%89r%C3%A1k)
 
 ***
 
