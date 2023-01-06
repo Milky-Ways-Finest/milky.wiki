@@ -1,4 +1,4 @@
-Neves inszektoid vándorfilozófus, szakadár, független gondolkodó a [Technoid föderációból](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Technoid-f%C3%B6der%C3%A1ci%C3%B3).\
+Neves inszektoid vándorfilozófus, szakadár, független gondolkodó a [Technoid föderációból](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Technoid-f%C3%B6der%C3%A1ci%C3%B3).
 
 ## Előélete
 Génhibával született, így nem volt képes kommunikálni fajának bolytudattával. Szerencsére népe szentként tiszteli a rendellenességgel született egyedeket, így nem bántották.
