@@ -1,6 +1,6 @@
 A szuperüzemanyag szleng elnevezése. Hihetetlenül ritka, szivárványszínű, világító folyadék, az [élő hajtóművek](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) üzemanyaga, amely térközi utazást tesz lehetővé. Iszonyú drága kis mennyiségben is, pár deciből is komplett birtokokat vagy egy jól felszerelt űrhajót lehet venni.
 
-Már egy csepp is elég belőle, hogy nagy távolságokat sokszoros gyorsasággal megtegyenek a különleges, élő, tudattal rendelkező hajtóművel felszerelt űrhajók, amelyek képesek a megnövekedett sebességhez igazodva végezni a navigációs számításokat. Ezek a hajók jóval drágábbak az átlagosnál. 
+Már egy csepp is elég belőle, hogy [nagy távolságokat](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Orion-k%C3%B6d#k%C3%B6zleked%C3%A9s) sokszoros gyorsasággal megtegyenek a különleges, élő, tudattal rendelkező hajtóművel felszerelt űrhajók, amelyek képesek a megnövekedett sebességhez igazodva végezni a navigációs számításokat. Ezek a hajók jóval drágábbak az átlagosnál. 
 
 Ha valaki egy normál hajtómű meghajtására használja a különleges üzemanyagot, kockáztatja, hogy valami balul sül el: átkerülhet a [tüköruniverzumba](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum), vagy egyéb váratlan balszerencse érheti.
 
