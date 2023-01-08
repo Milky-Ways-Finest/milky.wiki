@@ -1,4 +1,4 @@
-A Humán birodalom fővárosa a **Tarsus I** bolygón.
+A Humán birodalom fővárosa a [Tarsus I](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tarsus-I) bolygón.
 
 **Demográfia**: a főváros lakossága gyakorlatilag főként előkelőségekből áll. A lakossága és a város mérete mesterségesen van alacsonyan tartva.
 
