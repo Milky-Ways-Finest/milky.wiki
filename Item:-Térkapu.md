@@ -2,5 +2,4 @@ Egyes szektorok között ezek az ősi kapuk biztosítják a gyors utazást, amel
 
 Szektorokon belül hipertérbuborékokon belül lehet csak fénynél gyorsabban közlekedni. Ezek a buborékok jelenlegi tudás szerint nincsenek jelen a szektorok közti térben.
 
-**TODO**: ((hány kapu van és hol))
-
+🔴**TODO**🔴: hány kapu van és hol
