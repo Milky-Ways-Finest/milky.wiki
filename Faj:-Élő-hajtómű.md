@@ -22,7 +22,7 @@ A fajuk valódi nevéről, származásukról, szaporodásukról(?) nem hajlandó
 
 ### Level-2 titok
 
-**TODO**: beírni a Microscope-os részeket a Karaván előzmény-történetből.
+🔴**TODO**🔴: beírni a Microscope-os részeket a Karaván előzmény-történetből.
 
 ## Kognitív tulajdonságok, érzékek
 
