@@ -13,12 +13,6 @@ Az űrjáró civilizációk térhajtóműveik segítségével az alábbi idők a
 - [Élő hajtóművel](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1): 6 hónap
 - Élő hajtómű [naftával](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Nafta): ~1 hónap
 
-## Helyszínek az Orion-ködben
-**((TODO: ez csak 3 random felsorolt helyszín, besorolni őket egy civilizáció alá, aztán kitörölni innen))**
-* [Cirrus VII - A lebegő város](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Cirrus-VII---A-lebeg%C5%91-v%C3%A1ros)
-* [Tarsus I](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tarsus-I)
-* [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) (civilizáció és térség is egyben)
-
 ## Civilizációk
 
 Az Orion-köd népsűrűsége annak köszönhető, hogy csillagászatilag igen eseménydús térségnek számít. A csillagbölcsőben létrejövő, majd szinte azonnal összeomló óriáscsillagok iszonyatos mennyiségű anyagot terítenek szét az egyébként is porban és molekulákban gazdag nyílt űrben. 
