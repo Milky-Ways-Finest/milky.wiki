@@ -1,4 +1,4 @@
-**TODO!**
+🔴**TODO**🔴
 
 Bányász űrállomás egy fehér törpe (?) összezsugorodott csillag körül.
 
