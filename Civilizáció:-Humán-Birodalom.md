@@ -47,7 +47,7 @@ A botrány utáni nyomozás végén az Arden házat jogfosztották, területeit 
 
 Infobrókereik segítségével megszerezték a dicstelen [Magnus megavállalat](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Magnus-megav%C3%A1llalat) és a bukott Caligo ház elhagyott bázisainak koordinátáit. Ezek egy része megsemmisült, vagy lepusztult, de menedéknek pont megfelelt. 
 
-## TODO
+## TODO🔴
 A Google doksiban levő szöveg beolvasztása: "_Vezetőjük a császár. Habsburgokat vesszük alapul, bárók, hercegek stb. Dűne feeling, uniformisokat hordanak az előkelőségek. Az emberi fajnak ők a fő képviselői. Dekadens kultúra, kicsit a szultánra is emlékeztet a császár. Több bolygóra kiterjedő hatalom, az egyes bolygókon egy vagy több főnemes uralkodik (kontinensenként egy ház vagy hasonló)._ "
 
 Futurisztikus barokk stílus
