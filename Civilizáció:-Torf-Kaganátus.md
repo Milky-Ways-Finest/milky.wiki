@@ -38,7 +38,7 @@ A torf nyelv, a Quetzalli teljesen egységes az egész civilizációban és Amox
 
 
 ## Bolygók, helyszínek
-**TODO**
+🔴**TODO**🔴
 
 ## Szövetségesek, ellenségek
 Szinte minden más néppel rossz viszonyt ápolnak. Nincs olyan civilizáció amelyikkel ne háborúztak volna a közelmúltban legalább proxi háború szintjén.
