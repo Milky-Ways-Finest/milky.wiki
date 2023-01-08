@@ -101,7 +101,7 @@ A [Torf Kaganátus](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C
 Rebesgetnek pletykákat, hogy a kaganátus területén kívül, a szektor más területein is láttak már ilyen manifesztumot, aki saját szakállára végez "kényes" megbízásokat.
 
 ## Űrállomások
-**TODO**
+🔴**TODO**🔴
 * kevés számú legyen
 * a legtöbb helye nem publikus
 
@@ -116,6 +116,6 @@ Rebesgetnek pletykákat, hogy a kaganátus területén kívül, a szektor más t
 ## Események
 * [Shin Leiko](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer#t%C3%B6rt%C3%A9nelmi-mitol%C3%B3giai-szem%C3%A9lyek) legendás syle tömeggyilkos múmiája mellett nőtt fel és fejlődött veszélyes szadistává egy verdant a [Fulgetta](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer#fulgetta) bolygón. [Lásd a kapcsolódó kalandot](https://github.com/Milky-Ways-Finest/missions/issues/4#issuecomment-824003983).
 
-## Kérdések, TODO
+## Kérdések, TODO🔴
 * Hogy különböztethető meg egy sima növény és egy verdant?
 * Ötlet NJK: Janus Pannonius
