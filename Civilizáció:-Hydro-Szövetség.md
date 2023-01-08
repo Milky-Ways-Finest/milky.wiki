@@ -16,7 +16,7 @@ Alapvetően materialista, de nem tiltott a vallásgyakorlás.
 
 ### Bolygók, helyszínek
 
-Egyik legnagyobb központja gyakorlatilag egy mesterséges kisbolygó, egy gömb alakú, vízzel teli űrállomás: a **Buborékváros** (#TODO)
+Egyik legnagyobb központja gyakorlatilag egy mesterséges kisbolygó, egy gömb alakú, vízzel teli űrállomás: a **Buborékváros** (🔴**TODO**🔴)
 
 Itt vízi lények, fajok hihetetlen kavalkádját találjuk.
 
@@ -30,7 +30,7 @@ A [Tudományos életközösséggel](https://github.com/Milky-Ways-Finest/mission
 
 Előfordult, hogy az [Agrant Verdant](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Agra-Verdant) megjelent az ő életterükön, illetve ugyanez fordítva is. Ez kisebb helyszíni villongásokhoz vezetett.
 
-TODO: _[El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo) kőrözés alatt áll a H.Sz. területén. Kidolgozni, hogy miért._
+****TODO****: _[El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo) kőrözés alatt áll a H.Sz. területén. Kidolgozni, hogy miért._
 
 ### Személyek
 * Barlon a Fehér: dagadt, ronda, kalapos, hófehér delfin. Hydro diplomata a FŰRÉSZ Unióban. (Marlon Brando a "Dr Moreau szigete" filmből)
