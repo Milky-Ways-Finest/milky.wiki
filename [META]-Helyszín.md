@@ -4,7 +4,7 @@ Helyszínek gyűjtő- és metaoldala.
 - [Csillagpor élménypark](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Csillagpor-%C3%89lm%C3%A9nypark-%C5%B1r%C3%A1llom%C3%A1s) (űrállomás, Trapezium)
 - [Duncourt](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Duncourt-(Hum%C3%A1n-birodalom-f%C5%91v%C3%A1rosa)) (A [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) fővárosa)
 - [Galatea](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Galatea-bolyg%C3%B3) (A [Galateán császárság](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) központja)
-- []() ()
+- [Hipertér](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Hipert%C3%A9r)
 - []() ()
 - []() ()
 
