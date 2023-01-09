@@ -7,6 +7,9 @@ Helyszínek gyűjtő- és metaoldala.
 - [Humm bolygó](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Humm-bolyg%C3%B3) (vízborította, FŰRÉSZ Unió)
 - [Pensa, Puer, Fulgetta](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer) (A Syle naprendszer bolygói, FŰRÉSZ Unió)
 
+## Űrállomások
+- [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) (Trapézium)
+
 ## Épületek
 - [Klosto palazzo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Klosto-palazzo) ([Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto) syle maffiózó palazzója)
 - [Csillagpor élménypark](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Csillagpor-%C3%89lm%C3%A9nypark-%C5%B1r%C3%A1llom%C3%A1s) (űrállomás, Trapezium)
