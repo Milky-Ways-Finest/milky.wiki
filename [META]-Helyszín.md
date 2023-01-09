@@ -21,7 +21,7 @@ Helyszínek gyűjtő- és metaoldala.
 
 ## Űrállomások
 - [Csillagpor élménypark](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Csillagpor-%C3%89lm%C3%A9nypark-%C5%B1r%C3%A1llom%C3%A1s) (Trapezium)
-- [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) (Trapézium)
+- [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) (Trapezium)
 
 ## Csillagászati képződmények
 - [Hipertér](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Hipert%C3%A9r)
