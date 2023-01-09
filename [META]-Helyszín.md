@@ -20,10 +20,8 @@ Helyszínek gyűjtő- és metaoldala.
   - [Duncourt](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Duncourt-(Hum%C3%A1n-birodalom-f%C5%91v%C3%A1rosa)) (A Humán birodalom fővárosa)
 
 ## Űrállomások
-- [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) (Trapézium)
-
-## Épületek
 - [Csillagpor élménypark](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Csillagpor-%C3%89lm%C3%A9nypark-%C5%B1r%C3%A1llom%C3%A1s) (űrállomás, Trapezium)
+- [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) (Trapézium)
 
 ## Csillagászati képződmények
 - [Hipertér](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Hipert%C3%A9r)
