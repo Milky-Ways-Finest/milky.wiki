@@ -11,8 +11,6 @@ Helyszínek gyűjtő- és metaoldala.
   - [Duncourt](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Duncourt-(Hum%C3%A1n-birodalom-f%C5%91v%C3%A1rosa)) (A Humán birodalom fővárosa)
 - [Torrens Igneus](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Torrens-Igneus-bolyg%C3%B3) (A [Galateán császárság](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) ősbolygója)
 - [Triplicat](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Triplicat-bolyg%C3%B3) (brutalista stílusú bolygó, FŰRÉSZ Unió)
-- []() ()
-
 
 ## Űrállomások
 - [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) (Trapézium)
@@ -25,3 +23,5 @@ Helyszínek gyűjtő- és metaoldala.
 - [Hipertér](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Hipert%C3%A9r)
 - [Orion köd](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Orion-k%C3%B6d)
 - [Tejút](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tej%C3%BAt)
+- [Tüköruniverzum](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum)
+- [Űr](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-%C5%B0r)
