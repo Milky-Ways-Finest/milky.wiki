@@ -5,6 +5,7 @@ Helyszínek gyűjtő- és metaoldala.
 - [Duncourt](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Duncourt-(Hum%C3%A1n-birodalom-f%C5%91v%C3%A1rosa)) (A [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) fővárosa)
 - [Galatea](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Galatea-bolyg%C3%B3) (A [Galateán császárság](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) központja)
 - [Humm bolygó](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Humm-bolyg%C3%B3) (vízborította, FŰRÉSZ Unió)
+- [Pengan](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan) (galateán banánköztársaság a [Humán Birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) határában)
 - [Pensa, Puer, Fulgetta](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer) (A Syle naprendszer bolygói, FŰRÉSZ Unió)
 
 ## Űrállomások
