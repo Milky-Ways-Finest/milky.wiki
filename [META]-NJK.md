@@ -23,6 +23,7 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Lord Gremulon](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Lord-Gremulon) (A [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) mesterdiplomatája)
 - [Madame Puta Hierro](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#madame-puta-hierro-%C3%A9s-a-hierro-fi%C3%BAk) (Zsoldos, prostituált, madám, államtitkár Penganon)
 - [Mario](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Mario,-a-gengszter-delfin) (gengszter delfin az Expóról)
+- [Mr Teufel](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Mr-Teufel) (bérgyilkos alvezér, [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto) első embere) ✝️
 - [Művésznő](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-M%C5%B1v%C3%A9szn%C5%91) (alakváltó beszivárgó) ⭐
 - [Nexi](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Nexi) (syle popsztár) ⭐
 - [Overkill](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Overkill) (cuki mesterlövész csaj) ⭐
