@@ -114,3 +114,24 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | Torf Kaganátus | x | x | x | x | x |
 | Trapezium | x | x | x | x | x |
 | Tudományos Életközösség | x | x | x | x | x |
+
+### Civilizációk közti kereskedelmi viszony
+
+teljes szabad
+szabad, de vámszabályozott
+korlátozott
+tiltott
+| Civilizáció  | szövetséges| semleges | hidegháborús | nyíltan ellenséges | háborús
+| :----------- | ------- | ------- | ------- | ------- | ------- |
+| Agra Verdant | x | x | x | x | x |
+| FŰRÉSZ Unió | x | x | x | x | x |
+| Galateán császárság | Humán birodalom | x | x | x | Torf Kaganátus |
+| Humán birodalom  | Galateán császárság | x | x | x | x |
+| Hydro szövetség | x | x | x | x | x |
+| Karaván | x | x | x | x | x |
+| Konzorcium | x | x | x | x | x |
+| Lovagrend | x | x | x | x | x |
+| Technoid föderáció | x | x | x | x | x |
+| Torf Kaganátus | x | x | x | x | x |
+| Trapezium | x | x | x | x | x |
+| Tudományos Életközösség | x | x | x | x | x |
