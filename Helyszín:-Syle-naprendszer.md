@@ -12,16 +12,16 @@ A naprendszerben ragadt egy üstökös, a **Rubrum** is, amely a Pensa és a Pue
 Az első syle-ok által lakott bolygó. A syle fajnak három különböző, egymással néhol furcsán harmonizáló, néhol szöges ellentétben álló eredettörténete van. A vallásos verzió szerint a Pensa állatai közt élő macskákat egy másik világból menekülő istenség, Apedemak ruházta fel magasabb szintű értelemmel és lénye egy részének átadásával fizikailag is átformálta őket. Így született meg a syle faj, akik védelmezői és hű szolgálói lettek az istenségnek. Apedemak az Erényes Lustaság, a Rövid Játékok és a Kényszerű Egység istene.
 
 A korábbi tudományos verzió szerint egyszerű evolúció vezetett az intelligens faj kifejlődéséhez, bár a régészeti leletekben volt pár nem teljesen megmagyarázható biológiai ugrás.
-A másik - forradalmian új - tudományos verzió a technikai robbanás időszakára tehető és tudatos külső beavatkozást sejtett a háttérben. Ez az elmélet nagy felbolydulást keltett, főleg vallásos körökben. Nem kellett sokat várni, kb. 15 évvel az elmélet első felbukkanása után jött el a Kapcsolat Napja (pontosan 498 évvel ezelőtt).
+A másik - forradalmian új - tudományos verzió a technikai robbanás időszakára tehető és tudatos külső beavatkozást sejtett a háttérben. Ez az elmélet nagy felbolydulást keltett, főleg vallásos körökben. Nem kellett sokat várni, kb. 15 évvel az elmélet első felbukkanása után jött el a **Kapcsolat Napja** (pontosan 498 évvel ezelőtt).
 
 Ekkor egy [Tudós Hernyó](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) űrhajó érkezett egy küldöttséggel, amelynek tagjai beszámoltak róla, hogy az ő fajuk génmérnökei állnak a syle faj megteremtése/átalakítása mögött.
 
 Már egy idegen faj megjelenése (illetve léte) is döbbenetet váltott ki, de maga a bejelentés óriási káoszt okozott - a delegátus elhagyta a bolygót, csak 5 évvel később tértek vissza. Ez idő alatt lezajlott egy vallási vs világi háború, nemzetek szakadtak szét, szekták alakultak. Végül az államok összefogtak és megfékezték az erőszakot. A vallásos szárny egy külön kontinenst kapott, ahol izolációba vonultak és ahonnan a szekuláris meggyőződésű syle-ok kivonultak (vagy kitelepítették őket).
 Hogy még jobban megbolondítsa a helyzetet, ekkortájt kezdtek megszaporodni a vallásos rituálék során történt csodás, dokumentált események. Úgy tűnt, hogy a fanatizálódó vallásos tömegek között a papi kaszt kezdett valamilyen korlátozott szintű, de valós misztikus hatalomra szert tenni.
 
-**K.U == Kapcsolat után**
-
+**K.U == Kapcsolat után**\
 **P.sz == Puer szerint**
+
 * K.U 5: a Hernyó küldöttség visszatér a Pensa-ra. Társadalmi és kereskedelmi élet indul meg a két faj között.
 * K.U 44: első expedíciók a Puerre.
 * K.U 52: a Hernyóktól kapott terraformáló berendezésekkel kolonizáló csapatok indulása a Puerre.
