@@ -21,19 +21,21 @@ Csak a mesélő tud róla 🙂
 
 Minden civilizáció leírható az alábbi - részben számszerűsített, részben rövid szöveges - adatokkal. A lentiek több, szétbontott táblázatban megtalálhatóak a fenti "Civilizációk erőviszonyai" link alatti oldalon.
 
-1. Katonai erő (1-10): nem létszám függő, inkább az "érdekérvényesítő erő"
-2. Gazdasági erő (1-10): termelés, befolyás együtt
-3. Uralt naprendszerek száma (esetleg értelmes élettel rendelkező bolygók számát is)
-4. Értelmes lények száma
-5. Faji összetétel: full vegyes /// vegyes de van(nak) domináns faj(ok) /// 1 faj uralja a többi max szolga
-6. Ellenséges civilizációk (aktuális állapot)
-7. Szövetséges civilizációk (aktuális állapot)
-8. Igazgatási modell, jogok
+### Általános adatok
+1. Értelmes lények száma
+2. Faji összetétel: full vegyes /// vegyes de van(nak) domináns faj(ok) /// 1 faj uralja a többi max szolga
+3. Igazgatási modell, jogok
 
+### Rangsort meghatározó adatok
+- Uralt naprendszerek száma
+- Hasznos terület (uralt lakott/bányászott/hasznosított bolygók mennyisége)
+- Hadi érdekérvényesítő erő
+- Gazdasági erő (termelés, kereskedelem)
+- Tudományos fejlettség
+- A civilizáció fennállásának ideje
 
 ## Civilizációk közti viszony
-Kell két keresztrácsos táblázat a civilizációk közötti viszony leírására.
-1. Hadi:
+1. Diplomáciai:
 - szövetséges
 - semleges
 - hidegháborús
