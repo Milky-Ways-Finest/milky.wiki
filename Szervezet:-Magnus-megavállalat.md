@@ -1,1 +1,1 @@
-A [Trapezeum](https://github.com/Milky-Ways-Finest/missions/wiki/Civilizáció:-Trapezium) egyik megavállalata volt, csődje után felszerelései, űrhajói, ipari gépei a szektorban széthagyva ebek harmincadjára jutottak.
+A [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civilizáció:-Trapezium) egyik megavállalata volt, csődje után felszerelései, űrhajói, ipari gépei a szektorban széthagyva ebek harmincadjára jutottak.
