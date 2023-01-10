@@ -8,7 +8,7 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Bifff](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bifff) (űrfuvaros és naftaszőkítő)
 - [Chedar Broslowski](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Chedar-Broslowski) (Kelin apja) ⭐
 - [Chivi](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Chivi) (a Sneeper szövetség elnökének unokaöccse)
-- [Doktor Schmetterling](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#doktor-schmetterling) (emberiségellenes bűnökkel vádolt kutató és doktor Pengan bolygóján) ✝️
+- [Doktor Schmetterling](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#doktor-schmetterling) (emberiségellenes bűnökkel vádolt kutató és doktor - Pengan bolygóján) ✝️
 - [El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo) (nafta junkie élő hajtómű)
 - [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto) (syle maffiafőnök)
 - [El Presidente Rey Generalissimo Excelencia](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-presidente-rey-generalissimo-excelencia) ✝️
