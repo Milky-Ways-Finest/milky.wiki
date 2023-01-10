@@ -4,7 +4,7 @@ A világ egyes részeit, civilizációit részben saját kútfőből, részben a
 
 ## Világ-titkok és szintjeik
 
-Az egyes világleírás szócikkekben bevezetjük a _"Level-1 titok"_ és _"Level-2 titok"_ fogalmakat. A szócikkek legvégén, külön bekezdésekben tárgyaljuk őket, hogy jól elkülöníthetőek legyenek a "közös tudástól".
+Az egyes világleírás szócikkekben bevezetjük a _"Level-1 titok"_, _"Level-2 titok"_ és _"Level-3 titok"_ fogalmakat. A szócikkek legvégén, külön bekezdésekben tárgyaljuk őket, hogy jól elkülöníthetőek legyenek a "közös tudástól".
 
 ### Level-1 titok
 Amit az átlag szektorlakó nem tud, de közepesen nehéz nyomozással kiderülhet (Pl: a naftatermelő csillagállomás testetlen lényei valójában értelmesek és akaratuk ellenére dolgoznak).
