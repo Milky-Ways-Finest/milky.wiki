@@ -10,14 +10,18 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Doktor Schmetterling](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#doktor-schmetterling) (emberiségellenes bűnökkel vádolt kutató és doktor Pengan bolygóján)
 - [El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo) (nafta junkie élő hajtómű)
 - [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto) (syle maffiafőnök) ✝️
+- [El Presidente Rey Generalissimo Excelencia](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-presidente-rey-generalissimo-excelencia)
 - [Geid Baul](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Geid-Baul) (Csillagközi maffiózó, ex-szekus, a parti nemezise)
 - [Grkxx27](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus) (inszektoid vándorfilozófus)
 - [Hurvis Ulenor](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Hurvis-Ulenor) (syle maffiózó, Elior Klosto utódja) ✝️
 - [Kilégzés](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Kil%C3%A9gz%C3%A9s) (Értelmes gombatelep, hacker) ⭐
+- [Kommander Generális](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#kommander-gener%C3%A1lis) (Harcművész, specialista, katonai parancsnok Penganon)
 - [Korall báró](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Korall-B%C3%A1r%C3%B3) (Tengeri-csillag űrhajó kapitány)
 - [Krr'takh parancsnok](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Krr'takh-parancsnok) (Őrült sáskaember parancsnok) ✝️
+- [Lengua Mierda](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#lengua-mierda-kancell%C3%A1r) (Pengan bolygó kancellárja)
 - [Lian Bastul](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Lian-Bastul) (ex-uniós hírszerző, magánnyomozó) ℹ️
 - [Lord Gremulon](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Lord-Gremulon) (A [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) mesterdiplomatája)
+- [Madame Puta Hierro](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#madame-puta-hierro-%C3%A9s-a-hierro-fi%C3%BAk) (Zsoldos, prostituált, madám, államtitkár Penganon)
 - [Mario](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Mario,-a-gengszter-delfin) (gengszter delfin az Expóról)
 - [Művésznő](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-M%C5%B1v%C3%A9szn%C5%91) (alakváltó beszivárgó) ⭐
 - [Nexi](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Nexi) (syle popsztár) ⭐
