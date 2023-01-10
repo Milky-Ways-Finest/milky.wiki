@@ -32,7 +32,7 @@ Olyan érzékszervekkel rendelkeznek, amelyek más lények számára értelmezhe
 
 ## Társadalmi helyzetük
 
-Az élő hajtóművek szinte mindenhol megbecsült tagjai az adott [civilizációnak](https://github.com/Milky-Ways-Finest/missions/wiki#civiliz%C3%A1ci%C3%B3k), ahol élnek. A legtöbb helyen állampolgárságot, vagy valamilyen speciális társadalmi státuszt kapnak. Nem kényszeríthetőek akaratuk ellenére hogy szolgáljanak, legfeljebb olyan kötelezettségek érvényesíthetőek rájuk, mint egy átlagos állampolgárra (pl. hadkötelezettség). Mivel rendkívül hosszú életűek, ezért sokszor bölcs tanácsadó, vagy tanító szerepben is feltűnnek - már ha személyiségük ezzel harmonizál.
+Az élő hajtóművek szinte mindenhol megbecsült tagjai az adott [civilizációnak](./Home#civiliz%C3%A1ci%C3%B3k), ahol élnek. A legtöbb helyen állampolgárságot, vagy valamilyen speciális társadalmi státuszt kapnak. Nem kényszeríthetőek akaratuk ellenére hogy szolgáljanak, legfeljebb olyan kötelezettségek érvényesíthetőek rájuk, mint egy átlagos állampolgárra (pl. hadkötelezettség). Mivel rendkívül hosszú életűek, ezért sokszor bölcs tanácsadó, vagy tanító szerepben is feltűnnek - már ha személyiségük ezzel harmonizál.
 
 Vannak magányosan járó egyedeik is. Sokak helye ismeretlen, van hogy egy-egy eltűntnek hitt példány évtizedek, századok után egyszer csak felbukkan.
 
