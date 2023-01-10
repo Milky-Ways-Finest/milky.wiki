@@ -6,11 +6,11 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Astorius](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Astorius) (Építész az Expón)
 - [Bexter Pandora](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bexter-Pandora) (mestertolvaj)
 - [Bifff](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bifff) (űrfuvaros és naftaszőkítő)
-- [Chedar Broslowski](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Chedar-Broslowski) (Kelin apja)
+- [Chedar Broslowski](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Chedar-Broslowski) (Kelin apja) ⭐
 - [Chivi](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Chivi) (a Sneeper szövetség elnökének unokaöccse)
 - [Doktor Schmetterling](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#doktor-schmetterling) (emberiségellenes bűnökkel vádolt kutató és doktor Pengan bolygóján) ✝️
 - [El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo) (nafta junkie élő hajtómű)
-- [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto) (syle maffiafőnök) ✝️
+- [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto) (syle maffiafőnök)
 - [El Presidente Rey Generalissimo Excelencia](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-presidente-rey-generalissimo-excelencia) ✝️
 - [Geid Baul](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Geid-Baul) (Csillagközi maffiózó, ex-szekus, a parti nemezise)
 - [Grkxx27](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus) (inszektoid vándorfilozófus)
