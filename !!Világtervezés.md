@@ -1,6 +1,6 @@
 ## Microscope
 
-A világ egyes részeit, civilizációit részben saját kútfőből, részben a [Microscope](https://www.lamemage.com/microscope/) nevű világépítő szerepjáték rendszer segítségével készítjük el. Ennek gyűjtő, [metaoldala itt található](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Microscope).
+A világ egyes részeit, civilizációit részben saját kútfőből, részben a [Microscope](https://www.lamemage.com/microscope/) nevű világépítő szerepjáték rendszer segítségével készítjük el. Ennek gyűjtő, [metaoldala itt található](./%5BMETA%5D-Microscope).
 
 ## Világ-titkok és szintjeik
 
@@ -10,14 +10,14 @@ Az egyes világleírás szócikkekben bevezetjük a _"Level-1 titok"_, _"Level-2
 Amit az átlag szektorlakó nem tud, de közepesen nehéz nyomozással kiderülhet (Pl: a naftatermelő csillagállomás testetlen lényei valójában értelmesek és akaratuk ellenére dolgoznak).
 
 ### Level-2 titok
-A világot meghatározó titok, például az [Élő hajtóművek](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) eredete, Invictus születésének körülményei, A "9-ek" drágakövek eredete)
+A világot meghatározó titok, például az [Élő hajtóművek](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) eredete, Invictus születésének körülményei, A "9-ek" drágakövek eredete)
 
 ### Level-3 titok
 Csak a mesélő tud róla 🙂
 
 ## Civilizációk adatlapja
 
-→ [Civilizációk erőviszonyai](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3k-er%C5%91viszonyai)
+→ [Civilizációk erőviszonyai](./Civiliz%C3%A1ci%C3%B3k-er%C5%91viszonyai)
 
 Minden civilizáció leírható az alábbi - részben számszerűsített, részben rövid szöveges - adatokkal. A lentiek több, szétbontott táblázatban megtalálhatóak a fenti "Civilizációk erőviszonyai" link alatti oldalon.
 

@@ -45,7 +45,7 @@ Eltérések:
 
 # Stuntok
 
-Ld. [példa stuntok](https://github.com/Milky-Ways-Finest/missions/wiki/Stuntok)
+Ld. [példa stuntok](./Stuntok)
 
 # Konfliktusok
 

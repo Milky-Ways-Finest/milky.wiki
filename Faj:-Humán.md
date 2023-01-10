@@ -2,7 +2,7 @@ Az emberi faj a galaxis egyik legelterjedtebb, legszaporább népsége. Bár meg
 
 _* az emberek kivétel nélkül mind két lábbal, két karral és egy fejjel rendelkeznek, míg sok kultúra és faj tagjai ennél sokkal vegyesebb külső jellemzőket mutatnak._
 
-Az [Orion-köd](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Orion-k%C3%B6d) is a legnépesebb fajok egyike az emberi, az egyik domináns kultúrát, az egyszerűen csak [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium) néven emlegetett társadalmat is ők uralják. De emberek nemcsak a birodalom alattvalói közül kerülnek ki. Kalózok, kereskedők, vállalkozók között mindenhol gyakoriak az emberek, a [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium) is közismerten diverzitásproblémákkal küzd amiatt, hogy a magas beosztású pozíciókat a cégben túlnyomórészt emberek töltik be.
+Az [Orion-köd](./Helysz%C3%ADn:-Orion-k%C3%B6d) is a legnépesebb fajok egyike az emberi, az egyik domináns kultúrát, az egyszerűen csak [Humán birodalom](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) néven emlegetett társadalmat is ők uralják. De emberek nemcsak a birodalom alattvalói közül kerülnek ki. Kalózok, kereskedők, vállalkozók között mindenhol gyakoriak az emberek, a [Konzorcium](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) is közismerten diverzitásproblémákkal küzd amiatt, hogy a magas beosztású pozíciókat a cégben túlnyomórészt emberek töltik be.
 
 Az emberek több százféle nyelven beszélnek, tízezres nagyságrendű a dialektusaik száma, nem csoda, hogy az alacsony kategóriás tolmácsrobotok sokszor meg sem tudnak birkózni az emberi diplomáciai kapcsolatokkal. Ebből kifolyólag a neveik is változatosak, amelyek a beszélt nyelvtől és kultúrától függően egészen eltérő hangzásúak lehetnek.
 
@@ -32,7 +32,7 @@ A helységnevek gyakran a múlt homályába vesző történelmi, kulturális uta
 
 ### Civilizációk
 
-A [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) és a [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium) az emberi faj által leginkább meghatározott civilizációk.
+A [Humán birodalom](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) és a [Konzorcium](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) az emberi faj által leginkább meghatározott civilizációk.
 
 ### Ideálisnak tartott párkapcsolati modell
 Kultúrától függően az emberek monogám vagy poligám kapcsolatokra törekszenek. A dekadens Humán birodalom közismerten legálisan monogám, gyakorlatban poligám.

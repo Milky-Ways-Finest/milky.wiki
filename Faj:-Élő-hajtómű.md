@@ -6,9 +6,9 @@ Képesek hagyományos (propulziós) meghajtásra és hiperűrugrásra is, szembe
 
 Egy élő hajtómű **alapállapotban kb. kétszer akkora átlagsebességre képes hipertérben**, mint a normál térhajtóművek.
 
-A GK 77+ szuperüzemanyag, hétköznapi nevén [nafta](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Nafta) használatával viszont az Élő hajtóművek a hagyományos sebesség **tízszeresével** is képesek a hipertérben való haladásra. Erre hagyományos hajtóművel felszerelt hajók nem képesek, mivel az exponenciálisan megnövekedett számításokat csak élő társaik képesek elvégezni - leginkább ráérzéses alapon, hiszen nem számítógépekről, hanem élőlényekről beszélünk.
+A GK 77+ szuperüzemanyag, hétköznapi nevén [nafta](./Item:-Nafta) használatával viszont az Élő hajtóművek a hagyományos sebesség **tízszeresével** is képesek a hipertérben való haladásra. Erre hagyományos hajtóművel felszerelt hajók nem képesek, mivel az exponenciálisan megnövekedett számításokat csak élő társaik képesek elvégezni - leginkább ráérzéses alapon, hiszen nem számítógépekről, hanem élőlényekről beszélünk.
 
-A nafta használatának kockázatait lásd annak [szóccikkében](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Nafta) .
+A nafta használatának kockázatait lásd annak [szóccikkében](./Item:-Nafta) .
 
 ## Felépítésük
 
@@ -42,4 +42,4 @@ Kb. minden tízezredik hajó van felszerelve élő hajtóművel.
 
 ## Ismert élő hajtóművek
 * [Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md)
-* [El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo)
+* [El Amigo](./Helysz%C3%ADn:-Pengan#el-amigo)

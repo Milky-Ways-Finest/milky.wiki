@@ -1,1 +1,1 @@
-A **Tarsus rendszer** legbelső bolygója a Tarsus I, a birodalom fővárosa, ahol a [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) császára székel.
+A **Tarsus rendszer** legbelső bolygója a Tarsus I, a birodalom fővárosa, ahol a [Humán birodalom](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) császára székel.

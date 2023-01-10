@@ -1,5 +1,5 @@
-A [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) területeinek közepén található naprendszer.
-Lakói [syle](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Syle) fajú humanoid macskalények.
+A [FŰRÉSZ Unió](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) területeinek közepén található naprendszer.
+Lakói [syle](./Faj:-Syle) fajú humanoid macskalények.
 
 A naprendszer 11 bolygóból áll, ezek közül 1 már lakott volt, 1 terraformált, egy harmadik pedig korai szakaszában jár ez utóbbi folyamatnak.
 
@@ -14,7 +14,7 @@ Az első syle-ok által lakott bolygó. A syle fajnak három különböző, egym
 A korábbi tudományos verzió szerint egyszerű evolúció vezetett az intelligens faj kifejlődéséhez, bár a régészeti leletekben volt pár nem teljesen megmagyarázható biológiai ugrás.
 A másik - forradalmian új - tudományos verzió a technikai robbanás időszakára tehető és tudatos külső beavatkozást sejtett a háttérben. Ez az elmélet nagy felbolydulást keltett, főleg vallásos körökben. Nem kellett sokat várni, kb. 15 évvel az elmélet első felbukkanása után jött el a **Kapcsolat Napja** (pontosan 498 évvel ezelőtt).
 
-Ekkor egy [Tudós Hernyó](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) űrhajó érkezett egy küldöttséggel, amelynek tagjai beszámoltak róla, hogy az ő fajuk génmérnökei állnak a syle faj megteremtése/átalakítása mögött.
+Ekkor egy [Tudós Hernyó](./Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) űrhajó érkezett egy küldöttséggel, amelynek tagjai beszámoltak róla, hogy az ő fajuk génmérnökei állnak a syle faj megteremtése/átalakítása mögött.
 
 Már egy idegen faj megjelenése (illetve léte) is döbbenetet váltott ki, de maga a bejelentés óriási káoszt okozott - a delegátus elhagyta a bolygót, csak 5 évvel később tértek vissza. Ez idő alatt lezajlott egy vallási vs világi háború, nemzetek szakadtak szét, szekták alakultak. Végül az államok összefogtak és megfékezték az erőszakot. A vallásos szárny egy külön kontinenst kapott, ahol izolációba vonultak és ahonnan a szekuláris meggyőződésű syle-ok kivonultak (vagy kitelepítették őket).
 Hogy még jobban megbolondítsa a helyzetet, ekkortájt kezdtek megszaporodni a vallásos rituálék során történt csodás, dokumentált események. Úgy tűnt, hogy a fanatizálódó vallásos tömegek között a papi kaszt kezdett valamilyen korlátozott szintű, de valós misztikus hatalomra szert tenni.
@@ -36,7 +36,7 @@ Hogy még jobban megbolondítsa a helyzetet, ekkortájt kezdtek megszaporodni a 
 * K.U 498 / P.sz 321: Jelen
 
 ### Puer
-A gigantikus költözési projekt komoly próbatétel volt. Az új lakhely jelentős, pár évtizedes átmeneti komfort csökkenéssel járt, ami sok feszültséget okozott a kényelmet az első prioritások között tartó syle népességben. Kiderül: a terraformálásban még kezdő syle-ok amatőr hibát vétettek - a telepített növényeket és organizmusokat nem kontrollálták, így a felgyorsult evolúció ment amerre fejlődni tudott. Ennek következtében számos kellemetlen faj fejlődött ki, amelyek eddig a Pensán nem voltak megtalálhatóak. A legnagyobb gyakorlati és etikai problémát a [cornu](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Cornu) nevű szárnyas faj jelenti, amely mentális fejlettségben egy 10 éves gyerek szintjére is képes elérni, valamint beszélni is tud már.
+A gigantikus költözési projekt komoly próbatétel volt. Az új lakhely jelentős, pár évtizedes átmeneti komfort csökkenéssel járt, ami sok feszültséget okozott a kényelmet az első prioritások között tartó syle népességben. Kiderül: a terraformálásban még kezdő syle-ok amatőr hibát vétettek - a telepített növényeket és organizmusokat nem kontrollálták, így a felgyorsult evolúció ment amerre fejlődni tudott. Ennek következtében számos kellemetlen faj fejlődött ki, amelyek eddig a Pensán nem voltak megtalálhatóak. A legnagyobb gyakorlati és etikai problémát a [cornu](./Faj:-Cornu) nevű szárnyas faj jelenti, amely mentális fejlettségben egy 10 éves gyerek szintjére is képes elérni, valamint beszélni is tud már.
 
 Mivel a Puer méretében kisebb a Pensánál - valamint számos létfontosságú ércben hiányt szenved - a Tudós hernyók segítségével - P.sz 264-ben megkezdték a Fulgetta terraformálását.
 
@@ -60,7 +60,7 @@ További fejfájást okoz a titokban megépített pensai kolónia, amelyet nemr�
 * Fulgetta Level 1 titkok:
   * Az ultraortodox syle vallásos erők kb. 4000-en vannak és azért jöttek el a Pensáról, mert véleményük szerint azok túlszaporodnak és nem tartják elég szigorúan a hittételeket.
   * Idősek áldozata ünnep: a Rubrum ünnep helyi, brutálisabb változata. A vörös üstökös felűnésekor a 86 évet elért syle lakosok nyilvánosan végeznek magukkal, hogy ne jelentsenek tehertételt a nép számára.
-  * A bolygón kezehetetlen mértékben elkezdett szaporodni néhány növényi faj, melyek embereket is megtámadnak. Az oka: a terraformálás alatt álló Fulgettán rejtegeti [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto), imádott bálványa - Shin Leiko (lásd [Történelmi személyek](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Syle-naprendszer#t%C3%B6rt%C3%A9nelmi-mitol%C3%B3giai-szem%C3%A9lyek)) - tökéletesen mumifikált holttestét.
+  * A bolygón kezehetetlen mértékben elkezdett szaporodni néhány növényi faj, melyek embereket is megtámadnak. Az oka: a terraformálás alatt álló Fulgettán rejtegeti [Elior Klosto](./NJK:-Elior-Klosto), imádott bálványa - Shin Leiko (lásd [Történelmi személyek](./Helysz%C3%ADn:-Syle-naprendszer#t%C3%B6rt%C3%A9nelmi-mitol%C3%B3giai-szem%C3%A9lyek)) - tökéletesen mumifikált holttestét.
 A koporsóban növényi magvak is pihennek. Amit senki nem tud: ezek egy része egy szunnyadó Agra Verdant lény magvai. Klosto raktárában ezek életre keltek és elkezdtek növekedni, amit a terraformálás extrém módon fel is gyorsított. Shin Leiko holttestében az agy is szinte érintetlen volt és annak közelsége erőteljesen befolyásolta az ifjú Agra Verdant viselkedését. Shin Leiko beteges, szadista lénye megmérgezte a növénykolóniát, ami ettől agresszív és szadista vonásokat vett fel. A lény Klosto bázisa alatt és egyelőre annak közelében növekszik, de rohamtempóban kezdi meghódítani a bolygót.
 
 
@@ -83,10 +83,10 @@ Azon ünnepek, amelyek ha eltérő formában is, de mindegyik lakott bolygón me
   * A Vérkutya halálának ünnepe: Szent Arius legendás győzelme egy farkas, vagy vadkutya felett, amely (valószínűleg utólag kitalált) különleges, halálos képességekkel bírt.
 
 ### Helyszínek
-* [Klosto palazzo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Klosto-palazzo) (Puer)
+* [Klosto palazzo](./Helysz%C3%ADn:-Klosto-palazzo) (Puer)
 
 ### Események
-A parti üldözőbe vette [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Elior-Klosto), a syle maffiózó hajóját, hogy végezzenek vele és megszerezzék műkincseit. A rajtaütés a Syle naprendszerbe érve történt meg. Klostót a Pensára száműzték, Pueren levő palazzóját elfoglalták.
+A parti üldözőbe vette [Elior Klosto](./NJK:-Elior-Klosto), a syle maffiózó hajóját, hogy végezzenek vele és megszerezzék műkincseit. A rajtaütés a Syle naprendszerbe érve történt meg. Klostót a Pensára száműzték, Pueren levő palazzóját elfoglalták.
 
 ### Kapcsolódó kalandok
 [Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/missions/issues/4)

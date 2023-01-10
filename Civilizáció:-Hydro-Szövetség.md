@@ -28,11 +28,11 @@ Ez a komplexum ad otthont azoknak, akik disszidáltak, de honvágyat éreznek. S
 
 Gyakran egyszerűen betolakodnak más, lakott bolygókra, és beköltöznek az óceánokba. 
 
-A [Tudományos életközösséggel](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) ezért nem olyan régen össze is különböztek. 
+A [Tudományos életközösséggel](./Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) ezért nem olyan régen össze is különböztek. 
 
-Előfordult, hogy az [Agrant Verdant](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Agra-Verdant) megjelent az ő életterükön, illetve ugyanez fordítva is. Ez kisebb helyszíni villongásokhoz vezetett.
+Előfordult, hogy az [Agrant Verdant](./Civiliz%C3%A1ci%C3%B3:-Agra-Verdant) megjelent az ő életterükön, illetve ugyanez fordítva is. Ez kisebb helyszíni villongásokhoz vezetett.
 
-🔴**TODO**🔴: _[El Amigo](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#el-amigo) kőrözés alatt áll a H.Sz. területén. Kidolgozni, hogy miért._
+🔴**TODO**🔴: _[El Amigo](./Helysz%C3%ADn:-Pengan#el-amigo) kőrözés alatt áll a H.Sz. területén. Kidolgozni, hogy miért._
 
 ### Személyek
 * Barlon a Fehér: dagadt, ronda, kalapos, hófehér delfin. Hydro diplomata a FŰRÉSZ Unióban. (Marlon Brando a "Dr Moreau szigete" filmből)

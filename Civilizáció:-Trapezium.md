@@ -22,10 +22,10 @@ A négy óriásicsillagból álló rendszer a szektor legnagyobb gengsztereinek 
 
 ### A Caligo ház és a Magnus megavállalat
 
-A Trapeziumot korábban megpróbálta meghódítani a [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) egy szakadár frakciója, a Caligo ház. Egy oldalági örökös vezetésével megpróbálták megdönteni a császárságot, és a fegyverkezéshez ide vonultak vissza. Ebben a segítségükre volt a [Magnus megavállalat](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Magnus-megav%C3%A1llalat), akik szerették volna a Trapezium nyersanyagkincseire rátenni a kezüket. A Magnus pénzcsapjai egy idő után elapadtak, a szakadár frakció katonai törekvései pedig kudarcba fulladtak. A becsődölt megavállalat és a szakadárok hajóroncsai, elhagyatott építményei máig megtalálhatóak a Trapezium legrejtettebb zugaiban.
+A Trapeziumot korábban megpróbálta meghódítani a [Humán birodalom](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) egy szakadár frakciója, a Caligo ház. Egy oldalági örökös vezetésével megpróbálták megdönteni a császárságot, és a fegyverkezéshez ide vonultak vissza. Ebben a segítségükre volt a [Magnus megavállalat](./Szervezet:-Magnus-megav%C3%A1llalat), akik szerették volna a Trapezium nyersanyagkincseire rátenni a kezüket. A Magnus pénzcsapjai egy idő után elapadtak, a szakadár frakció katonai törekvései pedig kudarcba fulladtak. A becsődölt megavállalat és a szakadárok hajóroncsai, elhagyatott építményei máig megtalálhatóak a Trapezium legrejtettebb zugaiban.
 
 ### Arden ház
-A Caligo ház és a Magnus megavállalat holt területeire beköltöző bukott ház. Bővebben [itt](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom#az-arden-h%C3%A1z-buk%C3%A1sa).
+A Caligo ház és a Magnus megavállalat holt területeire beköltöző bukott ház. Bővebben [itt](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom#az-arden-h%C3%A1z-buk%C3%A1sa).
 
 ### Nyersanyagok
 
@@ -33,4 +33,4 @@ Hidrogénizotópok, illetve számtalan nehezen bányászható nyersanyag, amelye
 
 ### Helyszínek
 
-* [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station)
+* [Tenebra Station](./Helysz%C3%ADn:-Tenebra-Station)

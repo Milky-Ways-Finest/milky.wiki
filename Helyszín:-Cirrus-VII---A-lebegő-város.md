@@ -6,4 +6,4 @@ A Cirrus nevű csillag körül keringő gázóriáson, a sűrű légkörben lebe
 
 A gázóriás viszonylag fiatal bolygónak számít. Csillagközi értelemben nem régen zúzta össze a gravitációjával a legközelebb keringő holdját, amelynek a törmelékei így még nem rendeződtek a bolygó körül gyűrű formájába. A hold nagy méretű darabjain űrállomásokat alakítottak ki a különböző fajok és szervezetek, amelyeken csillagközi kereskedelmi forgalmat bonyolítanak. A gázóriás légköri mélységeiben arra alkalmas fajok elképesztő nagy nyomáson termelik a ritka izotópokat.
 
-**Elhelyezkedése**: [Orion-köd](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Orion-k%C3%B6d)
+**Elhelyezkedése**: [Orion-köd](./Helysz%C3%ADn:-Orion-k%C3%B6d)

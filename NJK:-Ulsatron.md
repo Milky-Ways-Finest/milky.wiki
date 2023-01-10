@@ -1,4 +1,4 @@
-A [Fuzzballs](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Fuzzballs-zenekar) zenekar terminator szerű testőrrobotja.
+A [Fuzzballs](./Szervezet:-Fuzzballs-zenekar) zenekar terminator szerű testőrrobotja.
 
 ### Események
 ???? Mi történt Ulsatronnal a koncert után ???

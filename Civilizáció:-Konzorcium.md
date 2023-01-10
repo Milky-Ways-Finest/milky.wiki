@@ -13,7 +13,7 @@ A Konzorciumnak saját kultúrája, szokásai, ünnepei, babonái, rítusai, mű
 
 ### A Menedzsment
 
-13 tagja van, ők a Bölcsek. Ők az Orion-köd 13 leggazdagabb embere. Felfoghatatlanul nagy vagyon összpontosul a kezükben. A tagság a kezdetekben még cserélődött. Aztán az erőforrások koncentrációja miatt már csak öröklődött. Végül egy évezrede már csak halhatatlan vagy nagyon hosszú életű fajokba tartozó személyek a Bölcsek. Van köztük ugla, tudós hernyó, galateán, élő hajtómű, egy [agra verdant egyed](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Agra-Verdant#kram-candyhill) és egy parazitaként viselkedő morphblade is.
+13 tagja van, ők a Bölcsek. Ők az Orion-köd 13 leggazdagabb embere. Felfoghatatlanul nagy vagyon összpontosul a kezükben. A tagság a kezdetekben még cserélődött. Aztán az erőforrások koncentrációja miatt már csak öröklődött. Végül egy évezrede már csak halhatatlan vagy nagyon hosszú életű fajokba tartozó személyek a Bölcsek. Van köztük ugla, tudós hernyó, galateán, élő hajtómű, egy [agra verdant egyed](./Civiliz%C3%A1ci%C3%B3:-Agra-Verdant#kram-candyhill) és egy parazitaként viselkedő morphblade is.
 
 ### Térségek
 * Űrjapánok térsége: alakváltó szexrobotokat fejlesztenek.

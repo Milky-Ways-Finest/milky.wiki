@@ -14,9 +14,9 @@ Sok aktív varázsló tevékenykedett.
 
 Mágiával tudták gyorsítani az űrutazást.
 
-Ennek a kornak a végén keletkezett a [Karaván](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n). 
+Ennek a kornak a végén keletkezett a [Karaván](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n). 
 
-Humán magiokrácia előzte meg a mostani [Humán birodalmat](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom).
+Humán magiokrácia előzte meg a mostani [Humán birodalmat](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom).
 
 # 3. Szinkronicitás korszaka
 
@@ -24,9 +24,9 @@ Téridőmágia korszaka. A létező asztrológia korszaka.
 
 Térutazás, időutazás. Ekkor alakultak ki a mágikus térhálók, mint ahol a galateán űr kialakult. 
 
-A [tüköruniverzum](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum) is ekkor jöhetett létre, ezzel együtt a [Lovagrend](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Lovagrend).
+A [tüköruniverzum](./Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum) is ekkor jöhetett létre, ezzel együtt a [Lovagrend](./Civiliz%C3%A1ci%C3%B3:-Lovagrend).
 
-Az [Élő hajtóművek](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) is ebből a korból erednek. 
+Az [Élő hajtóművek](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) is ebből a korból erednek. 
 
 Ez a kor valakinek még mindig tart, csak nem itt, hanem másKOR 🙂
 

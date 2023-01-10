@@ -1,5 +1,5 @@
 ## Felépítés
-[Domináns faja a humán.](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Hum%C3%A1n)
+[Domináns faja a humán.](./Faj:-Hum%C3%A1n)
 Nagyjából az európai nemesi rangokból épül fel a nemesi hierarchia: vikomtok, bárók, grófok, márkik vezetik a bolygókat, városokat, rendszereket. Az uralkodói család tagjai és a vezető politiusok különálló titulusokkal rendelkeznek, lásd a brit királyi család elnevezéseit. Például:  
 * Lordkancellár (Lord chancellor)
 * Lordfőkincstárnok
@@ -7,7 +7,7 @@ Nagyjából az európai nemesi rangokból épül fel a nemesi hierarchia: vikomt
 ...
 
 ## Fennhatósága (rendszerek)
-* [Tarsus](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tarsus-I)
+* [Tarsus](./Helysz%C3%ADn:-Tarsus-I)
 * Dunsinane
 * Canmore
 * Navarra
@@ -17,7 +17,7 @@ Nagyjából az európai nemesi rangokból épül fel a nemesi hierarchia: vikomt
 * Illyria
 
 ## Uralkodó
-Jelenleg [XIII. Carvallo a Wyburn házból, Dunming őrlordja](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-XIII.-Carvallo-a-Wyburn-h%C3%A1zb%C3%B3l) a Humán birodalom uralkodója. Lakhelye [Duncourt](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Duncourt-(Hum%C3%A1n-birodalom-f%C5%91v%C3%A1rosa))
+Jelenleg [XIII. Carvallo a Wyburn házból, Dunming őrlordja](./NJK:-XIII.-Carvallo-a-Wyburn-h%C3%A1zb%C3%B3l) a Humán birodalom uralkodója. Lakhelye [Duncourt](./Helysz%C3%ADn:-Duncourt-(Hum%C3%A1n-birodalom-f%C5%91v%C3%A1rosa))
 
 ## A kettészakadt birodalom
 A Humán Birodalom sok-sok ezer évvel ezelőtt nagyobb volt. Egy igen jelentős méretű, a mai Birodalom kiterjedésének majd egyharmadát kitevő terület sok fejfájást okozott a Császároknak. A jelentős kulturális örökséggel bíró Aewoqolis tartomány nem bővelkedett különleges nyersanyagkincsekben, és az akkoriban jelentős intersztelláris kereskedelmi útvonalak is messze húzódtak tőle.
@@ -37,15 +37,15 @@ A két szomszédos császárság barátsága évezredek óta töretlen. A Humán
 
 ## A Caligo ház
 
-Bukott, szakadár ház, amely a [Trepezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) területén vetette meg a lábát és puccsot próbált véghezvinni a birodalomban. A kísérlet elbukott, a ház kihalt, maradék tagjai szétszóródtak. Armadájuk roncsai még most is elhagyatottan sodródnak a Trapezium számos naprendszerében. Erről bővebben [itt](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium#a-caligo-h%C3%A1z-%C3%A9s-a-magnus-megav%C3%A1llalat).
+Bukott, szakadár ház, amely a [Trepezium](./Civiliz%C3%A1ci%C3%B3:-Trapezium) területén vetette meg a lábát és puccsot próbált véghezvinni a birodalomban. A kísérlet elbukott, a ház kihalt, maradék tagjai szétszóródtak. Armadájuk roncsai még most is elhagyatottan sodródnak a Trapezium számos naprendszerében. Erről bővebben [itt](./Civiliz%C3%A1ci%C3%B3:-Trapezium#a-caligo-h%C3%A1z-%C3%A9s-a-magnus-megav%C3%A1llalat).
 
 ## Az Arden ház bukása
-Mikor a birodalom területén levő [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium) tulajdonú bányászállomáson, a [Gyémánthídon](https://github.com/Milky-Ways-Finest/missions/wiki/Helyszín:-Gyémánthíd) kitört a botrány, az az Arden házat sem kerülte el.
+Mikor a birodalom területén levő [Konzorcium](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) tulajdonú bányászállomáson, a [Gyémánthídon](./Helyszín:-Gyémánthíd) kitört a botrány, az az Arden házat sem kerülte el.
 A testetlen Tachinoida lények rabszolgaként való dolgoztatása nagy port vert fel. A Konzorcium CEO lemondott, a Humán Birodalomban pedig két lelkes oknyomozó újságíró (Harland Curnow és Blynde Iyer) kiderítette, hogy az Arden ház is tudott a mocskos titkokról, sőt részt vett a lények fogva tartásában és anyagi hasznot is hajtottak maguknak az ügyletből. Az újságírókat informálisan a többi nemesi ház fontos adatokkal segítette - nem teljesen önzetlenül.
 
-A botrány utáni nyomozás végén az Arden házat jogfosztották, területeit elvesztette (na kik nyertek ezen..?) és vezetőikre börtön várt, de még időben elmenekültek - a közelgő [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) által tartott Expóra készült generációs űrhajókat pakolták tele és távoztak a [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium) rejtett területeire.
+A botrány utáni nyomozás végén az Arden házat jogfosztották, területeit elvesztette (na kik nyertek ezen..?) és vezetőikre börtön várt, de még időben elmenekültek - a közelgő [FŰRÉSZ Unió](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) által tartott Expóra készült generációs űrhajókat pakolták tele és távoztak a [Trapezium](./Civiliz%C3%A1ci%C3%B3:-Trapezium) rejtett területeire.
 
-Infobrókereik segítségével megszerezték a dicstelen [Magnus megavállalat](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Magnus-megav%C3%A1llalat) és a bukott Caligo ház elhagyott bázisainak koordinátáit. Ezek egy része megsemmisült, vagy lepusztult, de menedéknek pont megfelelt. 
+Infobrókereik segítségével megszerezték a dicstelen [Magnus megavállalat](./Szervezet:-Magnus-megav%C3%A1llalat) és a bukott Caligo ház elhagyott bázisainak koordinátáit. Ezek egy része megsemmisült, vagy lepusztult, de menedéknek pont megfelelt. 
 
 ## TODO🔴
 A Google doksiban levő szöveg beolvasztása: "_Vezetőjük a császár. Habsburgokat vesszük alapul, bárók, hercegek stb. Dűne feeling, uniformisokat hordanak az előkelőségek. Az emberi fajnak ők a fő képviselői. Dekadens kultúra, kicsit a szultánra is emlékeztet a császár. Több bolygóra kiterjedő hatalom, az egyes bolygókon egy vagy több főnemes uralkodik (kontinensenként egy ház vagy hasonló)._ "

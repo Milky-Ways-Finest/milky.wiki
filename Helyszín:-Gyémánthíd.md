@@ -11,14 +11,14 @@ Bányász űrállomás egy fehér törpe (?) összezsugorodott csillag körül.
 ?? Bányász lények, akikről kiderült, hogy rabszolgák -> botrány ??
 
 ### Személyek
-* [Geid Baul](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Geid-Baul)
+* [Geid Baul](./NJK:-Geid-Baul)
 * Raz (Haenar medúza fajú ember)
 * Hen (pörölyfej halember)
 * Aleb (tudós ember)
-* [Agrox](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Agrox-(infobr%C3%B3ker)) (infobróker)
+* [Agrox](./NJK:-Agrox-(infobr%C3%B3ker)) (infobróker)
 
 ### Szervezetek
-* [Safe Space](https://github.com/Milky-Ways-Finest/missions/wiki/Szervezet:-Safe-Space)
+* [Safe Space](./Szervezet:-Safe-Space)
 
 ### Események
 xzy

@@ -4,4 +4,4 @@ A rituálé során a jelölt megőrül - ezt az őrületet irányítja és form�
 
 3x300 űrgárdista van, a létszámuk nagyjából állandó, de ez nem annyira szigorúan vett.
 
-A gárdisták elsődleges feladata nemcsak a szektor, de az egész Galaxis védelme a [Terror](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Terror) fajjal szemben, melynek tagjai a [hiperteret](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Hipert%C3%A9r) pusztítják.
+A gárdisták elsődleges feladata nemcsak a szektor, de az egész Galaxis védelme a [Terror](./Faj:-Terror) fajjal szemben, melynek tagjai a [hiperteret](./Helysz%C3%ADn:-Hipert%C3%A9r) pusztítják.

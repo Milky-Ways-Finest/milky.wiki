@@ -1,4 +1,4 @@
-→ [Microscope világépítés - Karaván](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMicroscope%5D-Karaván)\
+→ [Microscope világépítés - Karaván](./%5BMicroscope%5D-Karaván)\
 → [Microscope project - Karaván](https://github.com/orgs/Milky-Ways-Finest/projects/1)
 
 Űrcigányok, vegyes faji összetétellel. Nincs egy alapfajuk, hanem a szektor/galaxis lényeinek szedett-vedett csoportja.
@@ -23,7 +23,7 @@ Az éra során, ötezer év alatt ötször bukkantak már fel az Orion-ködben, 
 ### Harcos klánok
 Elsődlegesen harci feladatok (portyázás, fosztogatás, zsákmányolás) elvégzése vág legjobban profiljukba. Pár nevesebb harcos klán:
 * Kievan Rus: az "Űrvikingek". Vezetőjük Galnur Skondarson.
-* Gazdaságos: ők gyártják a híres _Afterburner_ márkájú dzsunka űrhajókat űrszemétből. Bővebben lásd a klánfőnök leírását: [Mario, a gengszter delfin](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Mario,-a-gengszter-delfin)
+* Gazdaságos: ők gyártják a híres _Afterburner_ márkájú dzsunka űrhajókat űrszemétből. Bővebben lásd a klánfőnök leírását: [Mario, a gengszter delfin](./NJK:-Mario,-a-gengszter-delfin)
 * Űrmagyarok
 * Assassin
 

@@ -1,4 +1,4 @@
-Egy harci delfin klánfőnök a [Karavánból](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n), vizicsikóval a vállán.
+Egy harci delfin klánfőnök a [Karavánból](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n), vizicsikóval a vállán.
 Fő profilja, hogy _Afterburner_ márkájú dzsunka űrhajókat gyártanak űrszemétből, amiket mind arany színűre fújnak, hogy menőbbnek tűnjenek. Az Afterburner a hírhedt "Tesco gazdaságos, alsópolcos" űrhajó a szektorban. Nagyjából 1 útra jó.
 
 Első feltűnése a híres [pengáni fegyver expón](https://github.com/Milky-Ways-Finest/missions/issues/11#issuecomment-829955852) történt, ahol 3 kiber-galateánt vásárolt.

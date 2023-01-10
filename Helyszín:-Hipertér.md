@@ -1,9 +1,9 @@
 ### Elhelyezkedés
-a hipertér és a háromdimenziós valóság ([Űr](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-%C5%B0r) egymással párhuzamosan léteznek. Egyes feltételezések szerint a teljes ismert univerzumra kiterjed a hipertér nagysága. Minden bizonnyal az ősrobbanás során, az univerzumunkkal együtt keletkezett, ám a pontos mibenlétét még nem tudták meghatározni a kutatók. Egyesek szerint a léte összefüggésben van a sötét anyaggal illetve a sötét energiával, mások szerint a fény furcsa kettős (hullám és anyag) természetére nyújt magyarázatot a hipertér létezése.
+a hipertér és a háromdimenziós valóság ([Űr](./Helysz%C3%ADn:-%C5%B0r) egymással párhuzamosan léteznek. Egyes feltételezések szerint a teljes ismert univerzumra kiterjed a hipertér nagysága. Minden bizonnyal az ősrobbanás során, az univerzumunkkal együtt keletkezett, ám a pontos mibenlétét még nem tudták meghatározni a kutatók. Egyesek szerint a léte összefüggésben van a sötét anyaggal illetve a sötét energiával, mások szerint a fény furcsa kettős (hullám és anyag) természetére nyújt magyarázatot a hipertér létezése.
 
 Galaxisunkban a hipertér szövete nem összefüggő. Arról még nem készültek kutatások, hogy vajon a Tejúton kívül is hasonló-e a helyzet, de az biztos, hogy egyelőre ismeretlen okból a hipertérben hasadékok keletkeztek a galaxisban. Ezekben a hasadékokban nem lehetséges a hiperűrutazás.
 
-A fentiek okairól egy Level-2 titok részleteiben találhatunk magyarázatot: [itt](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Terror#level-2-titok).
+A fentiek okairól egy Level-2 titok részleteiben találhatunk magyarázatot: [itt](./Faj:-Terror#level-2-titok).
 
 ### Törvények
 A hipertérben a fizika törvényei máshogyan működnek. A fény, amely az idővel és a tömeggel összefüggésben meghatározza a haladás sebességének felső korlátját, a hipertérben máshogyan működik. Mintha a fizika konstansait megváltoztatták volna. A hipertérben a tömegvonzás jóval gyengébb, az idő pedig lassabban telik. **Ez lehetővé teszi, hogy a fizikai térben fénysebesség alatt működő hajtóműveink hatalmas sebességeket érjenek el.**
@@ -21,7 +21,7 @@ Ezen kívül a csillagközi utazáshoz speciális navigációs számítógépek 
 
 Ezek rendelkezésre állása esetén a hipertérben gyakorlatilag robotpilótával lehet közlekedni.
 
-A hipertérben való közlekedés mesterei az [Élő hajtóművek](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1).
+A hipertérben való közlekedés mesterei az [Élő hajtóművek](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1).
  
 ### Kommunikáció
 A különböző telekommunikációs megavállalatok által felépített reléhálózat lehetővé teszi, hogy hatalmas távolságok között is gyakorlatilag valós időben lehessen kommunikálni. Ameddig olyan, feltérképezett űrben tartózkodunk, ahol ki vannak építve átjátszóállomások a hipertér és a valós tér között, addig lehetséges azonnali képi és hanghívást indítani az ismert űr bármely részére. Ez gyakorlatilag azt jelenti, hogy lefedettséggel kell rendelkeznie a rádióberendezéseknek.
@@ -36,4 +36,4 @@ A navigációs számítógépek és az ugróhajtómű teljesítménye együttese
 Eddig még senkinek sem sikerült koncentrált energiát közvetítenie a hipertéren keresztül. A hipertérbe való ki- és belépéshez nélkülözhetetlennek látszik valamilyen közvetítőberendezés használata. Ezért nem léteznek hipertérfegyverek sem, és ez az oka annak is, hogy a kommunikáció lebonyolításához szükség van reléállomásokra.
 
 ### A hipertéren túl
-Lásd [Tüköruniverzum](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum).
+Lásd [Tüköruniverzum](./Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum).

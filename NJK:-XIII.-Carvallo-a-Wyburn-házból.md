@@ -1,4 +1,4 @@
-XIII. Carvallo a Wyburn házból, Dunming őrlordja, a [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) jelenlegi uralkodója. 
+XIII. Carvallo a Wyburn házból, Dunming őrlordja, a [Humán birodalom](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) jelenlegi uralkodója. 
 
 **Faj**: Humán
 
