@@ -19,7 +19,7 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Kommander Generális](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#kommander-gener%C3%A1lis) (Harcművész, specialista, katonai parancsnok Penganon) ✝️
 - [Korall báró](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Korall-B%C3%A1r%C3%B3) (Tengeri-csillag űrhajó kapitány)
 - [Krr'takh parancsnok](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Krr'takh-parancsnok) (Őrült sáskaember parancsnok) ✝️
-- [Lengua Mierda](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#lengua-mierda-kancell%C3%A1r) (Pengan bolygó kancellárja) ✝️
+- [Lengua Mierda](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#lengua-mierda-kancell%C3%A1r) (Pengan bolygó kancellárja)
 - [Lian Bastul](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Lian-Bastul) (ex-uniós hírszerző, magánnyomozó) ℹ️
 - [Lord Gremulon](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Lord-Gremulon) (A [Humán birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) mesterdiplomatája)
 - [Madame Puta Hierro](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Pengan#madame-puta-hierro-%C3%A9s-a-hierro-fi%C3%BAk) (Zsoldos, prostituált, madám, államtitkár Penganon)
