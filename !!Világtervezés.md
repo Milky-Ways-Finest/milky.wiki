@@ -6,11 +6,14 @@ A világ egyes részeit, civilizációit részben saját kútfőből, részben a
 
 Az egyes világleírás szócikkekben bevezetjük a _"Level-1 titok"_ és _"Level-2 titok"_ fogalmakat. A szócikkek legvégén, külön bekezdésekben tárgyaljuk őket, hogy jól elkülöníthetőek legyenek a "közös tudástól".
 
-**Level-1**: amit az átlag szektorlakó nem tud, de közepesen nehéz nyomozással kiderülhet (Pl: a naftatermelő csillagállomás testetlen lényei valójában értelmesek és akaratuk ellenére dolgoznak).
+### Level-1 titok
+Amit az átlag szektorlakó nem tud, de közepesen nehéz nyomozással kiderülhet (Pl: a naftatermelő csillagállomás testetlen lényei valójában értelmesek és akaratuk ellenére dolgoznak).
 
-**Level-2**: ami világot meghatározó titok (pl. az Élő hajtóművek eredete, Invictus születésének körülményei, A "9-ek" drágakövek eredete)
+### Level-2 titok
+A világot meghatározó titok, például az [Élő hajtóművek](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) eredete, Invictus születésének körülményei, A "9-ek" drágakövek eredete)
 
-**Level-3**: Csak a mesélő tud róla 🙂
+### Level-3 titok
+Csak a mesélő tud róla 🙂
 
 ## Civilizációk adatlapja
 
