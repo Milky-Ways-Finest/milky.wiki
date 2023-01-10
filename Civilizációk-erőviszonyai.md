@@ -125,9 +125,9 @@ tiltott
 | Civilizáció  | szabad | szabad, de vámszabályozott| korlátozott | tiltott |
 | :----------- | ------- | ------- | ------- | ------- | 
 | Agra Verdant | x | x | x | x | 
-| FŰRÉSZ Unió | x | x | x | x |
+| FŰRÉSZ Unió | Humán birodalom | x | x | x |
 | Galateán császárság | x | x | x | x |
-| Humán birodalom  | x | x | x | x |
+| Humán birodalom  | FŰRÉSZ Unió | x | x | x |
 | Hydro szövetség | x | x | x | x |
 | Karaván | x | x | x | x |
 | Konzorcium | x | x | x | x |
