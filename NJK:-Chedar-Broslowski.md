@@ -1,1 +1,1 @@
-.
+[Kelin Broslowski](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Kelin.md) apja, jelenleg a 
