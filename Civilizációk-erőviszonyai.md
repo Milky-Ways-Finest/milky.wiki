@@ -1,3 +1,25 @@
+### Civilizációk általános jellemzői
+
+ℹ️ Faji összetétel lehet
+- full vegyes
+- vegyes de van(nak) domináns faj(ok)
+- 1 faj uralja a többi max szolga
+
+| Civilizáció  | Értelmes lények száma | Faji összetétele | Igazgatási modell, jogok |
+| :----------- | :-------: | :-------: | ------- | 
+| Agra Verdant | x | full vegyes (csak növényi)* | x |
+| FŰRÉSZ Unió | x | x | x |
+| Galateán császárság | x | x | x |
+| Humán birodalom  | x | x | x |
+| Hydro szövetség | x | x | x |
+| Karaván | x | full vegyes | x |
+| Konzorcium | x | x | x |
+| Lovagrend | x | x | x |
+| Technoid föderáció | x | x | x |
+| Torf Kaganátus | x | 1 faj | x |
+| Trapezium | x | x | x |
+| Tudományos Életközösség | x | x | x |
+
 ### Uralt naprendszerek mennyisége alapján
 
 | #  | Civilizáció | Csillagok száma | Megjegyzés |
@@ -117,12 +139,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 
 ### Civilizációk közti kereskedelmi viszony
 
-teljes szabad
-szabad, de vámszabályozott
-korlátozott
-tiltott
-
-| Civilizáció  | szabad | szabad, de vámszabályozott| korlátozott | tiltott |
+| Civilizáció  | szabad | szabad, de vámszabályozott | korlátozott | tiltott |
 | :----------- | ------- | ------- | ------- | ------- | 
 | Agra Verdant | x | x | x | x | 
 | FŰRÉSZ Unió | Humán birodalom | x | x | x |
