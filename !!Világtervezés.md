@@ -16,7 +16,8 @@ Az egyes világleírás szócikkekben bevezetjük a _"Level-1 titok"_ és _"Leve
 
 → [Civilizációk erőviszonyai](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3k-er%C5%91viszonyai)
 
-Minden civilizációnak kell egy adatlap, amiben az alábbi - részben számszerűsített, részben rövid szöveges - leírást kell megadni róla.
+Minden civilizáción leírható az alábbi - részben számszerűsített, részben rövid szöveges - adatokkal. A lentiek több, szétbontott táblázatban megtalálhatóak a fenti "Civilizációk erőviszonyai" link alatti oldalon.
+
 1. Katonai erő (1-10): nem létszám függő, inkább az "érdekérvényesítő erő"
 2. Gazdasági erő (1-10): termelés, befolyás együtt
 3. Uralt naprendszerek száma (esetleg értelmes élettel rendelkező bolygók számát is)
