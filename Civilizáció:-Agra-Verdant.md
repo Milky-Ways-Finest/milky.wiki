@@ -107,11 +107,15 @@ Rebesgetnek pletykákat, hogy a kaganátus területén kívül, a szektor más t
 
 ---
 ## Titkok
-* Level-2 titok: bizonyos bolygók bizonyos állatfajai az Agra Verdant befolyása alá kerültek, vagy inkább a részévé váltak.
-* Level-2 titok: eredethez kapcsolódó titok: az Ősbolygót keresik, ahol létrejöttek.
-* Level-2 titok: van már pár, szektort járó, intelligens lény, akik valójában verdant manifesztumok.
-* Level-3 titok: mágikus lények, létrejöttük sok közös forrásban egyezik az élő hajtóművekével.
-* Level-3 titok: a verdantok mágikus lények, erdőik képesek mágikus csomópontokat létrehozni, áramlatokat befolyásolni. Invictus, a Galateán birodalom feje is ezért adott nekik sok bolygót a birodalom területén, mivel a galateánokat titokban a mágia élteti, anélkül hosszútávon "leprát" kapnak, szoborrá válnak és szétporladnak.
+
+### Level-1 titkok
+- Bizonyos bolygók bizonyos állatfajai az Agra Verdant befolyása alá kerültek, vagy inkább a részévé váltak
+- Eredethez kapcsolódó titok: az Ősbolygót keresik, ahol létrejöttek
+- Van már pár, szektort járó, intelligens lény, akik valójában verdant manifesztumok
+
+### Level-2 titkok
+- Mágikus lények, létrejöttük sok közös forrásban egyezik az élő hajtóművekével.
+- A verdantok mágikus lények, erdőik képesek mágikus csomópontokat létrehozni, áramlatokat befolyásolni. Invictus, a Galateán birodalom feje is ezért adott nekik sok bolygót a birodalom területén, mivel a galateánokat titokban a mágia élteti, anélkül hosszútávon "leprát" kapnak, szoborrá válnak és szétporladnak.
 
 ## Események
 * [Shin Leiko](./Helysz%C3%ADn:-Syle-naprendszer#t%C3%B6rt%C3%A9nelmi-mitol%C3%B3giai-szem%C3%A9lyek) legendás syle tömeggyilkos múmiája mellett nőtt fel és fejlődött veszélyes szadistává egy verdant a [Fulgetta](./Helysz%C3%ADn:-Syle-naprendszer#fulgetta) bolygón. [Lásd a kapcsolódó kalandot](https://github.com/Milky-Ways-Finest/missions/issues/4#issuecomment-824003983).
