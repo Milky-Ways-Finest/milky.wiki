@@ -35,13 +35,15 @@ Minden civilizáció leírható az alábbi - részben számszerűsített, részb
 - A civilizáció fennállásának ideje
 
 ## Civilizációk közti viszony
-1. Diplomáciai:
+
+### Diplomáciai
 - szövetséges
 - semleges
 - hidegháborús
 - nyíltan ellenséges
 - háborús
-2. Kereskedelmi:
+
+### Kereskedelmi
 - teljes szabad
 - szabad, de vámszabályozott
 - korlátozott
