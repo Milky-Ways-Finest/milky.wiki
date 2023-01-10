@@ -1,4 +1,4 @@
-→ [Microscope világépítés - Karaván](https://github.com/Milky-Ways-Finest/missions/wiki/Karav%C3%A1n-Microscope)\
+→ [Microscope világépítés - Karaván](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMicroscope%5D-Karaván)\
 → [Microscope project - Karaván](https://github.com/orgs/Milky-Ways-Finest/projects/1)
 
 Űrcigányok, vegyes faji összetétellel. Nincs egy alapfajuk, hanem a szektor/galaxis lényeinek szedett-vedett csoportja.
