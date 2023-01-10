@@ -61,6 +61,17 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 
 ---
 
+## META oldalak
+
+- [Nem Játékos Karakterek (NJK)](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-NJK)
+- [Helyszínek](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Helysz%C3%ADn)
+- [Fajok](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Fajok)
+- [Szervezetek](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Szervezetek)
+- [Tárgyak](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Items)
+- [Microscope](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Microscope)
+
+---
+
 ### Játékos karakterek
 * [Ulfur](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Ulfur.md) az űrviking
 * [Imperator Rex](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Imperator.md) a bulicsászár
@@ -78,14 +89,3 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 
 ### [Parti eddigi kalandjai](https://github.com/Milky-Ways-Finest/missions/wiki/!!Parti-kalandjai)
 ### [Parti erőforrásai](https://github.com/Milky-Ways-Finest/missions/wiki/!!Parti-er%C5%91forr%C3%A1sai)
-
----
-
-## META oldalak
-
-- [Nem Játékos Karakterek (NJK)](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-NJK)
-- [Helyszínek](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Helysz%C3%ADn)
-- [Fajok](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Fajok)
-- [Szervezetek](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Szervezetek)
-- [Tárgyak](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Items)
-- [Microscope](https://github.com/Milky-Ways-Finest/missions/wiki/%5BMETA%5D-Microscope)
