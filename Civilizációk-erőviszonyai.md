@@ -8,16 +8,16 @@
 | Civilizáció  | Értelmes lények száma | Faji összetétele | Igazgatási modell, jogok |
 | :----------- | :-------: | :-------: | ------- | 
 | Agra Verdant | x | full vegyes (csak növényi)* | x |
-| FŰRÉSZ Unió | x | x | x |
+| FŰRÉSZ Unió | x | full vegyes | Demokratikus, erős jogállamiság, erősen bürokratikus |
 | Galateán császárság | x | x | x |
 | Humán birodalom  | x | x | x |
 | Hydro szövetség | x | x | x |
 | Karaván | x | full vegyes | x |
-| Konzorcium | x | x | x |
+| Konzorcium | x | full vegyes | x |
 | Lovagrend | x | x | x |
 | Technoid föderáció | x | x | x |
 | Torf Kaganátus | x | 1 faj | Fasisztoid kaganátus |
-| Trapezium | x | x | x |
+| Trapezium | x | full vegyes | x |
 | Tudományos Életközösség | x | x | x |
 
 ### Uralt naprendszerek mennyisége alapján
