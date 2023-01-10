@@ -121,6 +121,7 @@ teljes szabad
 szabad, de vámszabályozott
 korlátozott
 tiltott
+
 | Civilizáció  | szövetséges| semleges | hidegháborús | nyíltan ellenséges | háborús
 | :----------- | ------- | ------- | ------- | ------- | ------- |
 | Agra Verdant | x | x | x | x | x |
