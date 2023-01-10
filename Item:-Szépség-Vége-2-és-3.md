@@ -5,7 +5,7 @@ Legendás műkincs páros, 1. része nincs, mert ez magasművészet 🙂
 A "Szépség Vége 2" az Űrviking főnök tulajdonában van.
 
 ### Események
-A "Szépség Vége 3"-at végül liciten megvette [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/Elior-Klosto) megbízásából Kelin apja.
+A "Szépség Vége 3"-at végül liciten megvette [Elior Klosto](https://github.com/Milky-Ways-Finest/missions/wiki/Elior-Klosto) megbízásából [Kelin](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Kelin.md) apja.
 
 ### Kapcsolódó kaland
 [A Szépség vége III. megtalálása](https://github.com/Milky-Ways-Finest/missions/issues/1)
