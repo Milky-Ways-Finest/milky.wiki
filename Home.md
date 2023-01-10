@@ -7,6 +7,8 @@
 
 **[Szabályok](https://github.com/Milky-Ways-Finest/missions/wiki/!!Szab%C3%A1lyok)**
 
+**[Világtervezés](https://github.com/Milky-Ways-Finest/missions/wiki/!!Vil%C3%A1gtervez%C3%A9s)**
+
 **Inspirációk**
 * Guardians of the Galaxy - weird shit, családias csapat, rengeteg bolygó, humor
 * Star Wars - változatos, grandiózus, western, köztársaságok
