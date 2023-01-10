@@ -6,7 +6,7 @@ A Hydro szövetség tagjai között találunk medúzaszerű és polipszerű geri
 
 ### Államszervezet
 
-Puha diktatúra. A pártvezér nagyon joviális, jóindulatú bálna.
+Puha diktatúra. A pártvezér nagyon joviális, jóindulatú, bálna.
 
 Minden nagyon túlbürokratizált, ezért mindent okosba oldanak meg, rengeteg a hálapénz, lefizetés.
 
@@ -16,11 +16,13 @@ Alapvetően materialista, de nem tiltott a vallásgyakorlás.
 
 ### Bolygók, helyszínek
 
-Egyik legnagyobb központja gyakorlatilag egy mesterséges kisbolygó, egy gömb alakú, vízzel teli űrállomás: a **Buborékváros** (🔴**TODO**🔴)
+#### Buborékváros
 
-Itt vízi lények, fajok hihetetlen kavalkádját találjuk.
+A Szövetség egyik legnagyobb központja, gyakorlatilag egy mesterséges kisbolygó, egy gömb alakú, vízzel teli űrállomás, ahol vízi lények, fajok hihetetlen kavalkádját találjuk. 🔴**TODO**🔴
 
-A **Csepp űrállomás** ad otthont azoknak, akik disszidáltak, de honvágyat éreznek. Szigorúan tiltott itt a korrupció. Az űrállomást fenntartó szervezet vallásos, direkt felvettek egy vallást a Humán birodalom államvallása mintájára. Egy katolikushoz hasonló, anyagias egyház, vezetőjük egy megtermett, vörös páncélos ízeltlábú hatalmas szakállszerű lelógó csápokkal.
+#### Csepp űrállomás
+
+Ez a komplexum ad otthont azoknak, akik disszidáltak, de honvágyat éreznek. Szigorúan tiltott itt a korrupció. Az űrállomást fenntartó szervezet vallásos, direkt felvettek egy vallást a Humán birodalom államvallása mintájára. Egy katolikushoz hasonló, anyagias egyház, vezetőjük egy megtermett, vörös páncélos ízeltlábú hatalmas szakállszerű lelógó csápokkal.
 
 ### Szövetségesek, ellenségek
 
