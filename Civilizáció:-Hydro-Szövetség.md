@@ -6,7 +6,7 @@ A Hydro szövetség tagjai között találunk medúzaszerű és polipszerű geri
 
 ### Államszervezet
 
-Puha diktatúra. A pártvezér nagyon joviális, jóindulatú, bálna.
+Puha diktatúra. A pártvezér nagyon joviális, jóindulatú, autoriter bálna.
 
 Minden nagyon túlbürokratizált, ezért mindent okosba oldanak meg, rengeteg a hálapénz, lefizetés.
 
