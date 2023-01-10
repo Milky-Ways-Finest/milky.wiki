@@ -1,3 +1,21 @@
 Fajok gyűjtő- és metaoldala.
 
-TODO
+- [Borth](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Borth)
+- [Cornu](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Cornu)
+- [Exolusk](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Exolusk-(%C5%B1rcsiga))
+- [Élő hajtómű](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1)
+- [Fungoid](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Fungoid)
+- [Haenar](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Haenar)
+- [Humán](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Hum%C3%A1n)
+- [Orvo](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Orvo)
+- [Sneeper](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Sneeper)
+- [Syle](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Syle)
+- [Sáskaember](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-S%C3%A1skaember)
+- [Tachinoida](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Tachinoida)
+- [Tecuesan](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Tecuesan)
+- [Terror](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Terror) (viator)
+- [Torf](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Torf)
+- [Traxán](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Trax%C3%A1n)
+- [Tudós hernyó](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Tud%C3%B3s-herny%C3%B3)
+- [Ugla](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Ugla)
+- [Ursall](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Ursall)
