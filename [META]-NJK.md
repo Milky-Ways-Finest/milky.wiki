@@ -2,7 +2,7 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 
 - [Agrox](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Agrox-(infobr%C3%B3ker)) (infobróker) ℹ️
 - [Argruk](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Argruk) (tőzsdemágnás, újgazdag balfék az Expón)
-- [Astaala](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Astaala-az-%C5%B1rcsiga) (az űrcsiga kereskedő)
+- [Astaala](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Astaala-az-%C5%B1rcsiga) (űrcsiga kereskedő)
 - [Astorius](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Astorius) (Építész az Expón)
 - [Bexter Pandora](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bexter-Pandora) (mestertolvaj)
 - [Bifff](https://github.com/Milky-Ways-Finest/missions/wiki/NJK:-Bifff) (űrfuvaros és naftaszőkítő)
