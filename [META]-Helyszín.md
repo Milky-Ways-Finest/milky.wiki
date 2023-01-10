@@ -19,7 +19,11 @@ Helyszínek gyűjtő- és metaoldala.
 - [Tarsus I](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tarsus-I) (a birodalom központi bolygója)
   - [Duncourt](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Duncourt-(Hum%C3%A1n-birodalom-f%C5%91v%C3%A1rosa)) (A birodalom fővárosa)
 
+### [Hydro szövetség](https://github.com/Milky-Ways-Finest/missions/wiki/Civilizáció:-Hydro-Szövetség)
+- [Buborékváros](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g#bolyg%C3%B3k-helysz%C3%ADnek)
+
 ## Űrállomások
+- [Csepp űrállomás](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g#bolyg%C3%B3k-helysz%C3%ADnek) (Hydro szövetség)
 - [Csillagpor élménypark](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Csillagpor-%C3%89lm%C3%A9nypark-%C5%B1r%C3%A1llom%C3%A1s) (Trapezium)
 - [Tenebra Station](https://github.com/Milky-Ways-Finest/missions/wiki/Helysz%C3%ADn:-Tenebra-Station) (Trapezium)
 
