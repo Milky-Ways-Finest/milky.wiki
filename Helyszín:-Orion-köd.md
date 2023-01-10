@@ -21,7 +21,7 @@ A nyersanyagok - galaktikus léptékben - iszonyatos sebességgel bolygókká fo
 
 A ma ismert civilizációk többsége már második, sőt harmadik generációs, és megelőzték őket kihalt űrjáró fajok.
 
-* Lásd: [Civilizációk](./Home#civilizációk)
+* Lásd: [Civilizációk](#civilizációk)
 
 
 ## Linkek
