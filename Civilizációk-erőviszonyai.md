@@ -16,7 +16,7 @@
 | Konzorcium | x | x | x |
 | Lovagrend | x | x | x |
 | Technoid föderáció | x | x | x |
-| Torf Kaganátus | x | 1 faj | x |
+| Torf Kaganátus | x | 1 faj | Fasisztoid kaganátus |
 | Trapezium | x | x | x |
 | Tudományos Életközösség | x | x | x |
 
