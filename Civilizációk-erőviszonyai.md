@@ -120,7 +120,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | 11. | Hydro szövetség | 1100 | xx |
 | 12. | Konzorcium | xx | 500 |
 
-### Civilizációk közti hadi viszony
+### Civilizációk közötti diplomáciai viszony
 
 | Civilizáció  | szövetséges| semleges | hidegháborús | nyíltan ellenséges | háborús |
 | :----------- | ------- | ------- | ------- | ------- | ------- |
@@ -137,7 +137,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | Trapezium | x | x | x | x | x |
 | Tudományos Életközösség | x | x | x | x | x |
 
-### Civilizációk közti kereskedelmi viszony
+### Civilizációk közötti kereskedelmi viszony
 
 | Civilizáció  | szabad | szabad, de vámszabályozott | korlátozott | tiltott |
 | :----------- | ------- | ------- | ------- | ------- | 
