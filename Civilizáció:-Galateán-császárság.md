@@ -1,9 +1,9 @@
 Egy konkrét kő alapú faj alkotta civilizáció.
 Tagjai ókori kőszoborszerű, gyönyörű lények. Élvhajhász, szépségimádó faj.
 
-Eredetileg lávából kivált alaktalan lények voltak, csak pár ezer éve, Invictus feltűnése után, az egykori Aewoqolis kulturális hatásának következtében kezdték magukat véséssel humán formára hozni. Ennek nagy divatja van, a minél tökéletesebb, szoborszerű test kifaragása nem egyszerű munka, de az eredmény mindent megér. Tabu a festetlen test, a humánra festés az elfogadott, de végszükség esetén bármilyen színezés megteszi. Vagy ha még ez sem lehetséges, akkor az eredeti, rendkívül ocsmánynak tartott rücskös, göcsörtös szürke "bőr" is megteszi. Azonban a csiszolás, polírozás után elnyert fehér színt csak Invictus császár viselheti.
+Eredetileg lávából kivált alaktalan lények voltak, csak pár ezer éve, Invictus feltűnése után, az egykori **Aewoqolis** kulturális hatásának következtében kezdték magukat véséssel humán formára hozni. Ennek nagy divatja van, a minél tökéletesebb, szoborszerű test kifaragása nem egyszerű munka, de az eredmény mindent megér. Tabu a festetlen test, a humánra festés az elfogadott, de végszükség esetén bármilyen színezés megteszi. Vagy ha még ez sem lehetséges, akkor az eredeti, rendkívül ocsmánynak tartott rücskös, göcsörtös szürke "bőr" is megteszi. Azonban a csiszolás, polírozás után elnyert fehér színt csak Invictus császár viselheti.
 
-A Galateán Császárság a [Humán Birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) területéből vált ki. Hivatalosan a humán császár adományozta Invictusnak Aewoqolis tartományt. A gyakorlatban azonban már nem volt a Birodalom fennhatósága alatt, és épp pusztító háborúra készült vele szemben Invictus színre lépése előtt. A Galateán Császárság mérete a Humán Birodaloménak körülbelül egyharmada. 
+A Galateán Császárság a [Humán Birodalom](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) területéből vált ki. Hivatalosan a humán császár adományozta Invictusnak **Aewoqolis** tartományt. A gyakorlatban azonban már nem volt a Birodalom fennhatósága alatt, és épp pusztító háborúra készült vele szemben Invictus színre lépése előtt. A Galateán Császárság mérete a Humán Birodaloménak körülbelül egyharmada. 
 
 A civilizáció alapítója és uralkodója Invictus császár.
 
