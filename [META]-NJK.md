@@ -15,6 +15,7 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Geid Baul](./NJK:-Geid-Baul) (Csillagközi maffiózó, ex-szekus, a parti nemezise)
 - [Grkxx27](./NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus) (inszektoid vándorfilozófus)
 - [Hurvis Ulenor](./NJK:-Hurvis-Ulenor) (syle maffiózó, Elior Klosto utódja) ✝️
+- [Kadhira](./NJK:-Kadhira) (Torf kagán)
 - [Kilégzés](./NJK:-Kil%C3%A9gz%C3%A9s) (Értelmes gombatelep, hacker) ⭐
 - [Kommander Generális](./Helysz%C3%ADn:-Pengan#kommander-gener%C3%A1lis) (Harcművész, specialista, katonai parancsnok Penganon) ✝️
 - [Korall báró](./NJK:-Korall-B%C3%A1r%C3%B3) (Tengeri-csillag űrhajó kapitány)
