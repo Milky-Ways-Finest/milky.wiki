@@ -111,7 +111,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | 2. |  Karaván | xx | Nem az Orion-ködben jött létre. Az Orion-ködben 300 éve jelent meg |
 | 3. | Humán Birodalom | 5000 | xx |
 | 4. | Tudós hernyók | 4800 | Ekkor kezdték a térhajtóműveket terjeszteni a Humán birodalmon belül is. |
-| 5. | Trapezium | xx | xx |
+| 5. | Trapezium | 4750 | Amint elterjedt a térhajómű, a törvényen kívüliek is kirajzottak a peremvidékre. |
 | 6. | Agra verdant | xx | xx |
 | 7. | Torf birodalom | xx | xx |
 | 8. | Technoid föderáció | xx | xx |
