@@ -129,7 +129,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | Galateán császárság | Humán birodalom | x | x | Torf Kaganátus | x |
 | Humán birodalom  | Galateán császárság | x | x | x | x |
 | Hydro szövetség | x | x | Karaván | x | x |
-| Karaván | x | x | x | Hydro szövetség | x |
+| Karaván | x | x | Hydro szövetség | x | x |
 | Konzorcium | x | x | x | x | x |
 | Lovagrend | x | x | x | x | x |
 | Technoid föderáció | x | x | x | x | x |
