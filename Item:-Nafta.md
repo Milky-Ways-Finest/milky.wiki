@@ -1,6 +1,6 @@
 A szuperüzemanyag szleng elnevezése. Hihetetlenül ritka, szivárványszínű, világító folyadék, az [élő hajtóművek](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) üzemanyaga, amely térközi utazást tesz lehetővé. Iszonyú drága kis mennyiségben is, pár deciből is komplett birtokokat vagy egy jól felszerelt űrhajót lehet venni.
 
-Már egy csepp is elég belőle, hogy [nagy távolságokat](./Helysz%C3%ADn:-Orion-k%C3%B6d#k%C3%B6zleked%C3%A9s) sokszoros gyorsasággal megtegyenek a különleges, élő, tudattal rendelkező hajtóművel felszerelt űrhajók, amelyek képesek a megnövekedett sebességhez igazodva végezni a navigációs számításokat. Ezek a hajók jóval ritkábbak, drágábbak az átlagosnál, nem is beszélve róla, hogy hajtóművük saját személyiséggel is bír. 
+Már egy csepp is elég belőle, hogy [nagy távolságokat](./Helysz%C3%ADn:-Orion-k%C3%B6d#k%C3%B6zleked%C3%A9s) sokszoros gyorsasággal megtegyenek a különleges, élő, tudattal rendelkező hajtóművel felszerelt űrhajók, amelyek képesek a megnövekedett sebességhez igazodva végezni a navigációs számításokat. Ezek a hajók jóval ritkábbak, drágábbak az átlagosnál, nem is beszélve róla, hogy hajtóművük saját személyiséggel is bír.
 
 Ha valaki egy normál hajtómű meghajtására használja a különleges üzemanyagot, kockáztatja, hogy valami balul sül el: átkerülhet a [tüköruniverzumba](./Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum), vagy egyéb váratlan balszerencse érheti.
 
@@ -13,4 +13,4 @@ A naftát lehet hamisítani. Ez egy semmire sem jó folyadék a "_pöceolaj_", d
 _**GK 77+ Enchanced Fuel Concentrate**_
 
 ## Előállítása
-Egy kvazár(??) 🔴**TODO**🔴 körül keringő bányászállomáson, a [Gyémánthídon](./Helyszín:-Gyémánthíd) végzik a nyersanyag kitermelést és annak feldolgozását a [Konzorcium](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) megbízásából - a volt csillag felszínéről XXX 🔴**TODO**🔴 öntudatlan lények segítségével. Ez utóbbi tény megdőlt nemrég, kiderült, hogy a lények valójában rendelkeznek tudattal, így a rabszolgatartás tilalma miatt a termelés azonnal leállt, a nafta amúgy is magas ára az egekbe szökött. A Konzorcium aktuális vezérigazgatóját menesztette az igazgatótanács.
+Egy kvarkcsillag 🔴**TODO**🔴 körül keringő bányászállomáson, a [Gyémánthídon](./Helyszín:-Gyémánthíd) végzik a nyersanyag kitermelést és annak feldolgozását a [Konzorcium](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) megbízásából - a volt csillag felszínéről [tachnionoida](./Faj:-Tachnionoida) öntudatlan lények segítségével. Ez utóbbi tény megdőlt nemrég, kiderült, hogy a lények valójában rendelkeznek tudattal, így a rabszolgatartás tilalma miatt a termelés azonnal leállt, a nafta amúgy is magas ára az egekbe szökött. A Konzorcium aktuális vezérigazgatóját menesztette az igazgatótanács.
