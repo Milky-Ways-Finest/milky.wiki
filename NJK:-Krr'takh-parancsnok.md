@@ -2,7 +2,7 @@
 
 **Karakter típus**: Az "Egy bogár életének" főgonosz sáskája egy elmebeteg Gene Hackmannel keresztezve. 
 
-**Halál dátuma**: 6235 
+**Halál dátuma**: 🔴6235🔴  (Az idővonalat újraalkottuk)
 
 **Fizikai állapot**: csúcsformában van, már amennyire kibernetikus beültetésekkel ezt lehetséges elérni egy sáskaember számára. A fél arca szétroncsolódott, ezt kibernetikus beültetésekkel pótolták.
 
