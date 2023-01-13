@@ -6,7 +6,7 @@ A mágia átalakult, és _fókuszokba_ vonult vissza. Ezek a fókuszok lehetnek 
 
 A jelenlegi kor. Nagyjából a közepén tartunk. 
 
-Az űrutazást a [nafta](https://github.com/Milky-Ways-Finest/missions/wiki/Item:-Nafta) megjelenése erősen befolyásolta. A sima térhajtóműveket is gyakorlatilag újra fel kellett találni, mert a mágikus korszakban azokat mágusok üzemeltették, és csak az azt megelőző korban használtak hasonló, hétköznapi hajtóműveket.
+Az űrutazást a [nafta](./Item:-Nafta) megjelenése erősen befolyásolta. A sima térhajtóműveket is gyakorlatilag újra fel kellett találni, mert a mágikus korszakban azokat mágusok üzemeltették, és csak az azt megelőző korban használtak hasonló, hétköznapi hajtóműveket.
 
 # 2. Mágusok kora XXXX-től 5000 évvel ezelőttig
 
