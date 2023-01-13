@@ -43,7 +43,7 @@ Bukott, szakadár ház, amely a [Trepezium](./Civiliz%C3%A1ci%C3%B3:-Trapezium) 
 
 ## Az Arden ház bukása
 Mikor a birodalom területén levő [Konzorcium](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) tulajdonú bányászállomáson, a [Gyémánthídon](./Helyszín:-Gyémánthíd) kitört a botrány, az az Arden házat sem kerülte el.
-A testetlen Tachinoida lények rabszolgaként való dolgoztatása nagy port vert fel. A Konzorcium CEO lemondott, a Humán Birodalomban pedig két lelkes oknyomozó újságíró (Harland Curnow és Blynde Iyer) kiderítette, hogy az Arden ház is tudott a mocskos titkokról, sőt részt vett a lények fogva tartásában és anyagi hasznot is hajtottak maguknak az ügyletből. Az újságírókat informálisan a többi nemesi ház fontos adatokkal segítette - nem teljesen önzetlenül.
+A testetlen Tachionida lények rabszolgaként való dolgoztatása nagy port vert fel. A Konzorcium CEO lemondott, a Humán Birodalomban pedig két lelkes oknyomozó újságíró (Harland Curnow és Blynde Iyer) kiderítette, hogy az Arden ház is tudott a mocskos titkokról, sőt részt vett a lények fogva tartásában és anyagi hasznot is hajtottak maguknak az ügyletből. Az újságírókat informálisan a többi nemesi ház fontos adatokkal segítette - nem teljesen önzetlenül.
 
 A botrány utáni nyomozás végén az Arden házat jogfosztották, területeit elvesztette (na kik nyertek ezen..?) és vezetőikre börtön várt, de még időben elmenekültek - a közelgő [FŰRÉSZ Unió](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) által tartott Expóra készült generációs űrhajókat pakolták tele és távoztak a [Trapezium](./Civiliz%C3%A1ci%C3%B3:-Trapezium) rejtett területeire.
 

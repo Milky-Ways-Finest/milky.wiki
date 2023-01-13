@@ -11,7 +11,7 @@ Fajok gyűjtő- és metaoldala.
 - [Sneeper](./Faj:-Sneeper)
 - [Syle](./Faj:-Syle)
 - [Sáskaember](./Faj:-S%C3%A1skaember)
-- [Tachinoida](./Faj:-Tachinoida)
+- [Tachionida](./Faj:-Tachionida)
 - [Tecuesan](./Faj:-Tecuesan)
 - [Terror](./Faj:-Terror) (viator)
 - [Torf](./Faj:-Torf)

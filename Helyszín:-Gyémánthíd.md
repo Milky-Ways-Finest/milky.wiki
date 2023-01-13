@@ -25,7 +25,7 @@ Lokáció: [Konzorcium](./Civiliz%C3%A1ci%C3%B3:-Konzorcium)
 * [Safe Space](./Szervezet:-Safe-Space)
 
 ### Események
-Egy napvilágra került titkos információ felfedte, hogy [tachinoidák](./Faj:-Tachinoida) - fejlett, érző, intelligens, testetlen lények - végzik a kitermelést, mivel nem hat rájuk a gravitáció, ezért különösen alkalmasak a feladatra. A [Konzorcium](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) akaratuk ellenére, rabszolgaként(!) dolgoztatta őket, ami az egész szektorban szigorúan tiltott.
+Egy napvilágra került titkos információ felfedte, hogy [tachionidák](./Faj:-Tachionida) - fejlett, érző, intelligens, testetlen lények - végzik a kitermelést, mivel nem hat rájuk a gravitáció, ezért különösen alkalmasak a feladatra. A [Konzorcium](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) akaratuk ellenére, rabszolgaként(!) dolgoztatta őket, ami az egész szektorban szigorúan tiltott.
 
 A botrányba beleremegett a Konzorcium, lemondatták az igazgatótanács vezérigazgatóját (CEO), valamint az [Arden ház bukása](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom#az-arden-h%C3%A1z-buk%C3%A1sa) is ennek volt köszönhető.
 
