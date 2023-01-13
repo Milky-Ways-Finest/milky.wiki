@@ -1,4 +1,4 @@
-Szuperlenyűgöző élménypark űrállomás az egész család számára :)
+Szuperlenyűgöző élménypark űrállomás az egész család számára 🙂
 
 Lokáció: [Trapezium](./Civiliz%C3%A1ci%C3%B3:-Trapezium)
 
