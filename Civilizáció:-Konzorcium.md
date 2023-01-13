@@ -5,6 +5,7 @@ A névadó "Konzorcium" csak egyike a számos nagyvállalatnak. Akkora a hatalmu
 ### Felépítése
 A vállalat vezetője a Menedzsment, egy ismeretlen felépítésű szervezet. A Konzorcium rengeteg részlegét igazgatók irányítják. Részvényesek osztoznak a hasznon és vesznek részt a döntéshozatalban közvetett módokon. Rengeteg alvállalkozó, külső beszállító áll kapcsolatban a Konzorciummal.
 
+#### Level-2 titok
 Rossz nyelvek szerint valójában egy mesterséges intelligencia irányítja a háttérből, valójában viszont egy öntudatra ébredt kapitalizmus démon uralja. Ez úgy alakult ki, hogy a civilizációban élő lények már vallásos hittel imádták a céget - amely ettől öntudatra ébredt és kiterjesztette hatását az alkalmazottakra. Ő maga a vállalati szervezetben él, befolyásolja, saját princípiumához rontja az embereket. Aki menedzser lesz, arra rögtön kiterjed a hatása.
 
 ### Kultúra
