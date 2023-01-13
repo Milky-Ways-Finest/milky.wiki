@@ -2,11 +2,17 @@
 
 Bányász űrállomás egy összezsugorodott csillag (kvarkcsillag) körül kering. Az itt kitermelt anyagból készül a [Nafta](./Item:-Nafta) néven emlegetett szuperüzemanyag.
 
+Lokáció: [Konzorcium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium)
+
+🔴
+
 ??? LIFT 2 HETES ÚT A BELSŐ ÁLLOMÁSIG ???
 
 ??? MI A KÜLSŐ ÁLLOMÁS HELY? EGY HOLD, EGY BOLYGÓ? ???
 
 ??? Fontos személyek ???
+
+🔴
 
 ### Személyek
 * [Geid Baul](./NJK:-Geid-Baul)
