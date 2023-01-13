@@ -5,16 +5,21 @@ Segédlet: [Microscope Cheatsheet](https://github.com/Milky-Ways-Finest/missions
 - [világépítés](./%5BMicroscope%5D-Karav%C3%A1n)
 - [project](https://github.com/orgs/Milky-Ways-Finest/projects/1)
 
-## 1. alkalom
+## 1. alkalom - A Karaván megjelenése
 
 Microscope kártyákon, illetve a [projectbe](https://github.com/orgs/Milky-Ways-Finest/projects/1) beírva.\
 Majd onnan összemazsolázva le kéne írni egyben.
 
-## 2. alkalom - ömleszett
+## 2. alkalom - A Hydro-szövetség kiválása a Karavánból
+
+Microscope kártyákon, illetve a [projectbe](https://github.com/orgs/Milky-Ways-Finest/projects/1) beírva.\
+Majd onnan összemazsolázva le kéne írni egyben.
+
+## 3. alkalom - ömleszett
 
 A karaván keletkezésekor hét hajtóművet építettek. Ezek iszonyatosan nagy méretű hajtóművek, mint a Démonlord. 
 
-A generációs hajó annak idején a Technológia korszakában indult el. Le voltak hibernálva a teljes korszakváltás alatt. A Szinkronicitás korszaka alatt épp egy olyan területen haladt át a generációs hajó ahol egy mágikus fókuszpont lobbant fel a korszakhatár idején. Egy testetlen, a tachyonoidákhoz hasonló lény is a mágia hatására megerősödött, vagy tán üntudatra is ébredt. Érzékelte a Bárkát. Érzékelte, hogy az utasai veszélyben vannak, mert a hajó hajtóműve megsérül. Szimbiózisba lépett a Bárka hajtóművével, és létrejött az egyik első élő hajtómű. A Szinkronicitás korszaka alatt, a megnövekedett mágia hatására több hasonló élő hajtómű keletkezett.
+A generációs hajó annak idején a Technológia korszakában indult el. Le voltak hibernálva a teljes korszakváltás alatt. A Szinkronicitás korszaka alatt épp egy olyan területen haladt át a generációs hajó ahol egy mágikus fókuszpont lobbant fel a korszakhatár idején. Egy testetlen, a tachyonoidákhoz hasonló lény is a mágia hatására megerősödött, vagy tán üntudatra is ébredt. Érzékelte a Bárkát. Érzékelte, hogy az utasai veszélyben vannak, mert a hajó hajtóműve megsérül. Szimbiózisba lépett a Bárka hajtóművével, és létrejött az egyik első élő hajtómű. A Szinkronicitás korszaka alatt, a megnövekedett mágia hatására több hasonló élő hajtómű keletkezett. 🔴Ezt majd kifejteni kicsit (nem kizárólag Karaván-specifikusak) 🔴
 
 Később a Bárka találkozott a karaván alapító fajaival. A hajtómű, amely nemsokára felvette az Ihlet nevet, adta az ötletet a fajok szövetségének, hogy építsenek élő hajtóműveket. Ekkor a fajoknak csak mágikus hajtóműveik voltak, a mágia azonban elkezdett csökkenni. Ezért volt szükség az élő hajtóművek "feltalálására". A fajok szövetsége hét eposzi hatalmas élő hajtóművet épített. Vontatókötelekkel húzták maguk után a teljes flottát.
 
@@ -61,8 +66,8 @@ LEGACYK
 - Az Élelmesség nevű élő hajtómű kereskedésből, ügyeskedésből elvolt.
   - 300 éve ő lett a Konzorcium Székháza, azaz egy nagy űrállomás, amely úgy néz ki, mint egy fekete üvegpiramis. Ő az űrállomás hajtóműve. Bármikor el tudna indulni az egész űrállomás. Saját maga is tagja a Konzorcium boardjának.
 - Gondoskodás holléte ismeretlen pillanatnyilag. Afrodité szerint meg tudná gyógyítani El Amigót.
-- Bátorságot meggyőzte a Humán császár, hogy egyen a zászlóshajója hajtóműve. Elment a Humánokhoz csíharcot tanulni
+- 🔴Bátorságot meggyőzte a Humán császár, hogy egyen a zászlóshajója hajtóműve. Elment a Humánokhoz csíharcot tanulni🔴
 - Takarékosság: elment remetének. Vannak normál élőhajtómű követői, nem akarnak üzemanyagot pazarolni. Gyakorlatilag hiberálnták magukat.
-- Igazságosság: megszállott lett és a Lovagrend zászlóshajója.
+- 🔴Igazságosság: megszállott lett és a Lovagrend zászlóshajója.🔴
 - Szívósság: előkészíti az Alapítványt a következő katakliza (éraváltás) idejére. Level 3 titok, hogy valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre készülnek. A teljes kihalásra is fel van készülve, van nála magbank meg minden élő fajból örökítőanyag. Saját szekta/titkosszolgálat áll a rendelkezésére.
 Igazából ezen a ponton kijelenthető, hogy valszeg az összes de az összes élő hajtómű valamennyire bogaras 😄
