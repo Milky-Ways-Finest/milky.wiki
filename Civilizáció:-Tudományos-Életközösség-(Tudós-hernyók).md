@@ -32,5 +32,6 @@ A [Hydro szövetséggel](./Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g) a k
 
 Működésük egyfajta "védőangyali" szerep, céljuk az erőszakmentes együttélés körülményeinek segítése, de mélyebben ritkán avatkoznak be, inkább csak egy pozitív "katalizátori" szerepet játszanak.
 
-**Vita Nova**: tudós hernyók által szektor szerte működtetett, igen elterjedt oktatási segélyszervezet, köziskola - sok-sok intézménnyel. Főleg a helyi szegényebb, vagy elmaradottabb népcsoportokat segítik általános képzésekkel. Ezekben a köziskolákban nem csak tudást, de empatikus képességeket, humánus gondolkodást is oktatnak, bárki tanulhat, aki elfogad pár egyszerű szabályt.
+### Vita Nova
+Tudós hernyók által szektor szerte működtetett, igen elterjedt oktatási segélyszervezet, köziskola - sok-sok intézménnyel. Főleg a helyi szegényebb, vagy elmaradottabb népcsoportokat segítik általános képzésekkel. Ezekben a köziskolákban nem csak tudást, de empatikus képességeket, humánus gondolkodást is oktatnak, bárki tanulhat, aki elfogad pár egyszerű szabályt.
 Szimbólumát mindenhol azonnal felismerik: 🔴**TODO**🔴.
