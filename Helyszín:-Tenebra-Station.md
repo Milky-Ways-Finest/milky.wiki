@@ -6,7 +6,7 @@ Lokáció: [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civili
 Állomás igazgatónője: [Stekina Danmore](./NJK:-Stekina-Danmore).
 
 ### Az állomáson megfordult ismertebb személyek
-* [Bifff](./NJK:-Bifff) az utolsó ismert naftaszőkítő (bővebben lásd: [Nafta](./Item:-Nafta))
+* [Bifff](./NJK:-Bifff) az utolsó ismert naftaszőkítő (bővebben lásd: [Nafta](./Item:-Nafta#hamis%C3%ADt%C3%A1sa))
 * [Grkxx27 vándorfilozófus](./NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus)
 
 ### Árak
