@@ -17,7 +17,7 @@ Majd onnan összemazsolázva le kéne írni egyben.
 
 ## 3. alkalom - ömlesztett
 
-A karaván keletkezésekor hét hajtóművet építettek. Ezek iszonyatosan nagy méretű hajtóművek, mint a Démonlord. 
+A karaván keletkezésekor hét hajtóművet építettek. Ezek iszonyatosan nagy méretű hajtóművek, mint amilyen később a [Démonlord](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom#a-d%C3%A9monlord) lett. 
 
 A generációs hajó annak idején a Technológia korszakában indult el. Le voltak hibernálva a teljes korszakváltás alatt. A Szinkronicitás korszaka alatt épp egy olyan területen haladt át a generációs hajó ahol egy mágikus fókuszpont lobbant fel a korszakhatár idején. Egy testetlen, a tachyonoidákhoz hasonló lény is a mágia hatására megerősödött, vagy tán üntudatra is ébredt. Érzékelte a Bárkát. Érzékelte, hogy az utasai veszélyben vannak, mert a hajó hajtóműve megsérül. Szimbiózisba lépett a Bárka hajtóművével, és létrejött az egyik első élő hajtómű. A Szinkronicitás korszaka alatt, a megnövekedett mágia hatására több hasonló élő hajtómű keletkezett. 🔴Ezt majd kifejteni kicsit (nem kizárólag Karaván-specifikusak) 🔴
 
