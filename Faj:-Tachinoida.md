@@ -2,7 +2,7 @@ Testetlen, értelmes lények.\
 Szinte kizárólag nagy sűrűségű összeroskadt csillagokon, vagy azokon belül élnek.
 
 ### Felbukkanásuk
-A [Gyémánthíd](./Helyszín:-Gyémánthíd) bányaállomás egy összezsugorodott csillag, egy kvarkcsillag körül kering. A kitermelt anyagból készül a [Nafta](./Item:-Nafta) néven emlegetett szuperüzemanyag.\
+A [Gyémánthíd](./Helyszín:-Gyémánthíd) bányaállomás egy összezsugorodott csillag, egy kvarkcsillag körül kering. A kitermelt anyagból készül a [Nafta](./Item:-Nafta) néven emlegetett szuperüzemanyag.
 
 ### Események
 Egy napvilágra került titkos információ felfedte, hogy ezen testetlen lények végzik a kitermelést, mivel nem hat rájuk a gravitáció, sőt az is kiderült, hogy fejlett, intelligens, érző lények és a [Konzorcium](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) akaratuk ellenére, **rabszolgaként**(!) dolgoztatta őket, ami az egész szektorban szigorúan tiltott.
