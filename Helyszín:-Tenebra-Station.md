@@ -2,7 +2,7 @@
 
 Dokkmester: **Sly**, [sneeper](./Faj:-Sneeper) fajú, hegyes, csúnya fogakkal. Testhezálló overállt visel, 150 cm magas. [Bifff](./NJK:-Bifff) összeszűrte a levet a feleségével és lányával is - ez nemrég derült ki számára is, mikor Bifff elhencegett vele.
 
-Lokáció: [Trapezium](https://github.com/Milky-Ways-Finest/missions/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium)\
+Lokáció: [Trapezium](./Civiliz%C3%A1ci%C3%B3:-Trapezium)\
 Állomás igazgatónője: [Stekina Danmore](./NJK:-Stekina-Danmore).
 
 ### Az állomáson megfordult ismertebb személyek
