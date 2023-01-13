@@ -15,7 +15,7 @@ Majd onnan összemazsolázva le kéne írni egyben.
 Microscope kártyákon, illetve a [projectbe](https://github.com/orgs/Milky-Ways-Finest/projects/1) beírva.\
 Majd onnan összemazsolázva le kéne írni egyben.
 
-## 3. alkalom - ömleszett
+## 3. alkalom - ömlesztett
 
 A karaván keletkezésekor hét hajtóművet építettek. Ezek iszonyatosan nagy méretű hajtóművek, mint a Démonlord. 
 
