@@ -1,6 +1,6 @@
 🔴**TODO**🔴
 
-Bányász űrállomás egy összezsugorodott csillag (kvarkcsillag) körül.
+Bányász űrállomás egy összezsugorodott csillag (kvarkcsillag) körül. A kitermelt anyagból készül a [Nafta](./Item:-Nafta) néven emlegetett szuperüzemanyag.
 
 ??? LIFT 2 HETES ÚT A BELSŐ ÁLLOMÁSIG ???
 
