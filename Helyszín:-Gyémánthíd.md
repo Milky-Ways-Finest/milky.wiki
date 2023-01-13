@@ -10,9 +10,9 @@ Bányász űrállomás egy összezsugorodott csillag (kvarkcsillag) körül keri
 
 ### Személyek
 * [Geid Baul](./NJK:-Geid-Baul)
-* Raz (Haenar medúza fajú ember)
+* Raz (Haenar (medúza) fajú)
 * Hen (pörölyfej halember)
-* Aleb (tudós ember)
+* Aleb (tudós humán)
 * [Agrox](./NJK:-Agrox-(infobr%C3%B3ker)) (infobróker)
 
 ### Szervezetek
