@@ -25,6 +25,7 @@ Helyszínek gyűjtő- és metaoldala.
 ## Űrállomások
 - [Csepp űrállomás](./Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g#csepp-%C5%B1r%C3%A1llom%C3%A1s) (Hydro szövetség)
 - [Csillagpor élménypark](./Helysz%C3%ADn:-Csillagpor-%C3%89lm%C3%A9nypark-%C5%B1r%C3%A1llom%C3%A1s) (Trapezium)
+- [Gyémánthíd bányászállomás](https://github.com/Milky-Ways-Finest/missions/wiki/Helyszín:-Gyémánthíd)
 - [Tenebra Station](./Helysz%C3%ADn:-Tenebra-Station) (Trapezium)
 
 ## Csillagászati képződmények
