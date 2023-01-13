@@ -8,8 +8,6 @@ Bányász űrállomás egy összezsugorodott csillag (kvarkcsillag) körül.
 
 ??? Fontos személyek ???
 
-?? Bányász lények, akikről kiderült, hogy rabszolgák -> botrány ??
-
 ### Személyek
 * [Geid Baul](./NJK:-Geid-Baul)
 * Raz (Haenar medúza fajú ember)
@@ -21,7 +19,7 @@ Bányász űrállomás egy összezsugorodott csillag (kvarkcsillag) körül.
 * [Safe Space](./Szervezet:-Safe-Space)
 
 ### Események
-xzy
+Egy napvilágra került titkos információ felfedte, hogy [tachinoidák](https://github.com/Milky-Ways-Finest/missions/wiki/Faj:-Tachinoida) - testetlen lények - végzik a kitermelést és hogy érző, intelligens lények.
 
 ### Kapcsolódó kalandok
 xyz
