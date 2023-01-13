@@ -56,7 +56,7 @@ Ne vegyünk:
 
 LEGACYK
 
-- Ihlet elhanyagolta a karavánt
+- Ihletet elhanyagolta a Karaván. Megtűrt, kicsit talán lesajnált tag lett, érezte, hogy eltávolodnak.
   - Beáll a tudós hernyók közé, miután megismeri az eredendően jó civilizációjukat. Ő inspirálja őket arra, hogy nyissanak szabadegyetemeket, stb. A tudós hernyók erkölcsi alapjait ő adja meg.
 - Az Élelmesség nevű élő hajtómű kereskedésből, ügyeskedésből elvolt.
   - 300 éve ő lett a Konzorcium Székháza, azaz egy nagy űrállomás, amely úgy néz ki, mint egy fekete üvegpiramis. Ő az űrállomás hajtóműve. Bármikor el tudna indulni az egész űrállomás. Saját maga is tagja a Konzorcium boardjának.
