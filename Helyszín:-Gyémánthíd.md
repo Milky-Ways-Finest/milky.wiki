@@ -1,6 +1,6 @@
 🔴**TODO**🔴
 
-Bányász űrállomás egy fehér törpe (?) összezsugorodott csillag körül.
+Bányász űrállomás egy összezsugorodott csillag (kvarkcsillag) körül.
 
 ??? LIFT 2 HETES ÚT A BELSŐ ÁLLOMÁSIG ???
 
