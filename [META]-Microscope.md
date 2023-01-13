@@ -5,6 +5,10 @@ Segédlet: [Microscope Cheatsheet](https://github.com/Milky-Ways-Finest/missions
 - [világépítés](./%5BMicroscope%5D-Karav%C3%A1n)
 - [project](https://github.com/orgs/Milky-Ways-Finest/projects/1)
 
+## 1. alkalom
+
+Microscope kártyákon, illetve a [projectbe](https://github.com/orgs/Milky-Ways-Finest/projects/1) beírva.\
+Majd onnan összemazsolázva le kéne írni egyben.
 
 ## 2. alkalom - ömleszett
 
