@@ -2,7 +2,7 @@ Faj: [syle](./Faj:-Syle)
 
 [Kelin Broslowski](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Kelin.md) apja.
 
-Sokáig nem voltak kapcsolatban miután Kelin meglépett az oltár elől, ezzel felbőszítve leendő apósát Elior Klosto syle maffiafőnököt.
+Sokáig nem voltak kapcsolatban miután Kelin meglépett az oltár elől, ezzel felbőszítve leendő apósát [Elior Klosto](./NJK:-Elior-Klosto) syle maffiafőnököt.
 
 ### Események
 
