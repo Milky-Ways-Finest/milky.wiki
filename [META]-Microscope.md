@@ -56,7 +56,7 @@ Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a haj
 ### A Sikolykirály tisztátalan mágiája
 A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé során cselvetéssel beleköltözött az egyik születő hajtóműbe. A vérmágus faj elvileg kiválasztott egy feddhetetlen jellemű önkéntest, hogy a hajtómű megteremtéséhez a tudatot szolgáltassa. A Sikolykirály azonban átvette a hatalmat az önkéntes teste fölött, és mágiájával elérte, hogy titokban az ő tudata kerüljön át a hajtóműbe. Azt hitte, a machináció révén meg tudja őrizni az emlékeit is, de ebben kudarcot vallott. Viszont a megszületett hajtómű személyisége tényleg labilis lett, aminek meg is lett az eredménye ([lásd később](./%5BMETA%5D-Microscope#a-sikolykir%C3%A1ly-hajt%C3%B3m%C5%B1-meg%C5%91r%C3%BCl)).
 
-### A szektor elhagyása, út az ismeretlenben
+### A szektor elhagyása, út az ismeretlenbe
 Miután a hajtóművek megépültek, a korábban háborúzó fajok, immár laza klánokat alkotva megépítették a Karavánt: vontatókötelekkel a hét hajtómű mögé kötötték az egész flottájukat, ahova bolygóikról átköltöztek, minden kulturális és civilizációs emléket magukkal vittek, amit csak tudtak.
 
 🔴Itt nagy time-gap van, kidolgozatlan🔴
