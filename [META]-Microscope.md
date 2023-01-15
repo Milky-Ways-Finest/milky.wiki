@@ -64,7 +64,7 @@ A fenti patthelyzet adta az utolsó, megrendítő csapást a Karaván klánjai �
 
 ### LEGACIES
 
-- Ihletet elhanyagolta a Karaván. A hatok távozása után megtűrt, kicsit talán lesajnált tagja lett a Karavánnak, érezte, hogy eltávolodnak a közösségtől. Végül ő is továbbállt. Felfedezte a Tudós hernyók társadalmát azok magányos bolygóján. Hamar úgy érezte, új patronáltakat talált, miután megismerte eredendően jóindulatú civilizációjukat. Ő volt hernyó társadalom inspirációjának forrása, hogy szabadegyetemeket nyissanak, tudományos kutatásaikat a közjó érdekében terjesszék. Gyakorlatilag a tudós hernyók erkölcsi alapjait ő teremtette meg.
+- Ihletet elhanyagolta a Karaván. A hatok távozása után megtűrt, kicsit talán lesajnált tagja lett a közösségnek, érezte, hogy eltávolodnak. Végül ő is továbbállt. Felfedezte a Tudós hernyók társadalmát azok magányos bolygóján. Hamar úgy érezte, új patronáltakat talált, miután megismerte eredendően jóindulatú civilizációjukat. Ő volt hernyó társadalom inspirációjának forrása, hogy szabadegyetemeket nyissanak, tudományos kutatásaikat a közjó érdekében terjesszék. Gyakorlatilag a tudós hernyók erkölcsi alapjait ő teremtette meg.
 - Élelmesség kereskedésből, ügyeskedésből jól elvolt sokáig, majd  300 éve - már bőven a Matéria korában - ő lett a Konzorcium Székháza, azaz egy nagy űrállomás, amely úgy néz ki, mint egy fekete üvegpiramis. Ő maga az űrállomás hajtóműve, így bármikor el tudna indulni az egész építménnyel együtt. Élelmesség tagja a Konzorcium igazgatótanácsának is.
 - Gondoskodás holléte ismeretlen pillanatnyilag. Afrodité szerint meg tudná gyógyítani El Amigót.
 - 🔴Bátorságot meggyőzte a Humán császár, hogy egyen a zászlóshajója hajtóműve. Elment a Humánokhoz csíharcot tanulni🔴
