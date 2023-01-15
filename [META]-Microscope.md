@@ -71,7 +71,9 @@ Mikor a Karaván az Orion-ködbe ért, annak is egy Szinkronicitás-éra korabel
 
 ### Megbomló egység
 🔴Tisztázni ezt is hogy melyik érában járunk. A materiális hajtómávek a Matéria korában jelentek meg (újra)!🔴\
-A Bölcsesség (vagyis a Sikolykirály-hajtómű) távozása után a Karaván maradék, hat élő hajtóműje között zavar támadt. Eredetileg ők voltak azok, akikhez a hús-vér karavántagok kérdéseikkel folyamodtak és a hajtóművek konszenzusa hozta meg a nagy döntéseket, mint például, hogy merre tartson a klán. A Karaván tagjait eközben az Orion-köd humán kereskedői megkörnyékezték és időközben a szektorban már kifejlesztett materiális térhajtóműveket akartak számukra eladni. Ez mindent borított, hiszen a karavántagok így nem voltak többé ráutalva az élő hajtóművekre, akikben ennek hatására megrendült az eddigi feltétlen hitük. A Karaván klánjai a gyermeki létből az önnállóság felé törtek és a gigantikus élő hajtóművek bábáskodása inkább már bilincset jelentett számukra.
+Bölcsesség (vagyis a Sikolykirály-hajtómű) távozása után a Karaván maradék, hat élő hajtóműje között zavar támadt. Eredetileg ők voltak azok, akikhez a hús-vér karavántagok kérdéseikkel folyamodtak és az ő konszenzusuk hozta meg a nagy döntéseket, mint például, hogy épp merre tartson a klánok szövetsége.
+
+A Karaván klánjainak tagjait eközben az Orion-köd humán kereskedői környékezték meg és az időközben a szektorban már kifejlesztett, materiális térhajtóműveket akartak számukra eladni. Ez mindent borított, hiszen a karavántagok így nem voltak többé ráutalva az élő hajtóműveikre, és ennek hatására megrendült azokban eddigi feltétlen hitük. A Karaván klánjai a gyermeki létből az önnállóság felé törtek és a gigantikus élő hajtóművek bábáskodása inkább már csak bilincset jelentett számukra.
 
 A fentiek ellenére a kérdésben még szavazott a hajtóművek tanácsa, de Bölcsesség eltűnése után már csak hatan maradtak, így felmerült a döntetlen szavazások veszélye, ami rögtön be is következett:\
 A kérdés az alábbi volt: "Vegyen -e térhajtóműveket a Karaván a humánoktól?"
@@ -99,7 +101,7 @@ Kereskedésből, ügyeskedésből jól elvolt sokáig, majd 300 éve - már bőv
 Holléte pillanatnyilag ismeretlen. 🟢Afrodité szerint meg tudná gyógyítani El Amigót.
 
 #### Bátorság
-Meggyőzte a Humán császár, hogy egyen a zászlóshajója hajtóműve. Elment a Humánokhoz csíharcot tanulni
+Meggyőzte a Humán császár, hogy legyen a zászlóshajója hajtóműve. Elment a Humánokhoz csíharcot tanulni
 
 🔴TODO: ez sima feltápolás. E helyett kitalálni valami kreatívat.🔴
 
@@ -114,7 +116,8 @@ Megszállott lett és a Lovagrend zászlóshajója.
 #### Szívósság
 Előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére.
 
-**Level 3 titok**\
+**Level 2 titok**\
 Valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre készülnek. A teljes kihalásra is felkészült: van nála magbank és minden élő fajból örökítőanyag. Saját szekta/titkosszolgálat áll a rendelkezésére.
 
+### Konklúzió
 Igazából ezen a ponton kijelenthető, hogy valószínűleg az összes élő hajtómű valamennyire bogaras 😄
