@@ -33,7 +33,7 @@ A karaván alapító fajai a hat háborúzó fajból, plusz a generációs hajó
 - Űrdelfinek
 - Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény.
 
-A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé során cselvetéssel beleköltözött az egyik születő hajtóműbe. A vérmágus faj elvileg kiválasztott egy feddhetetlen jellemű önkéntest, hogy az egyik élő hajtómű megteremtéséhez a tudatot szolgáltassa. A Sikolykirály azonban átvette a hatalmat az áldozat teste fölött, és elérte, hogy titokban az ő tudata kerüljön át a hajtóműbe. Azt hitte, a machináció révén meg tudja őrizni az emlékeit is, de ez nem sikerült neki. Viszont a megszületett hajtómű személyisége tényleg labilis lett - ezer évvel később meg is őrült.
+A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé során cselvetéssel beleköltözött az egyik születő hajtóműbe. A vérmágus faj elvileg kiválasztott egy feddhetetlen jellemű önkéntest, hogy a hajtómű megteremtéséhez a tudatot szolgáltassa. A Sikolykirály azonban átvette a hatalmat az önkéntes teste fölött, és mágiájával elérte, hogy titokban az ő tudata kerüljön át a hajtóműbe. Azt hitte, a machináció révén meg tudja őrizni az emlékeit is, de ebben kudarcot vallott. Viszont a megszületett hajtómű személyisége tényleg labilis lett - ezer évvel később meg is őrült.
 
 A hét hajtómű neve, amelyek a hét faj fő erényeit reprezentálják:
 
