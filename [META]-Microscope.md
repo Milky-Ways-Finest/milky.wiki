@@ -62,12 +62,16 @@ Miután a hajtóművek megépültek, a korábban háborúzó fajok, immár laza 
 🔴Itt nagy time-gap van, kidolgozatlan🔴
 
 ### Első látogatás az Orion ködbe
-🔴TODO🔴
 
-### A sikolykirály-hajtómű megőrül
-Az Orion-ködbe érnek egy Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központjába, amely a leendő Matéria korában a Galateán űr területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódik az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nincs köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrül.
+A Karaván a Szinkronicitás korszakában ért először az Orion ködbe.\
+🔴Ez baromira nem stimmel, mert a Matéria kora miatt húzódott vissza a mágia. Most akkor végül is melyik korszakban születtek a hajtóművek és melyik korszakban érkezett a Karaván először az Orion ködbe??🔴
 
-A Bölcsesség (vagyis a Sikolykirály-hajtómű) távozása után a maradék hat élő hajtómű között zavar támad. Eredetileg ők voltak azok, akikhez a hús-vér karavántagok kérdéseikkel folyamodtak, de a hajtóművek konszenzusa hozta meg a nagy döntéseket, mint például, hogy merre tartson a klán. A Karaván tagjait eközben az Orion-köd humán kereskedői meggyőzték róla, hogy szerezzenek be materiális térhajtóműveket. A karavántagoknak kapóra jött, hogy nem voltak többé ráutalva az élő hajtóművekre, akikben megrendült eddigi feltétlen hitük. A klántagok a gyermeki létből az önnállóság felé törtek és a gigantikus élő hajtóművek bábáskodása inkább már bilincset jelentett számukra.
+### A Sikolykirály-hajtómű megőrül
+Mikor a Karaván az Orion-ködbe ért, annak is egy Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központjába, amely a leendő [Matéria korában](./wiki/!!%C3%89r%C3%A1k) a [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
+
+### Megbomló egység
+🔴Tisztázni ezt is hogy melyik érában járunk. A materiális hajtómávek a Matéria korában jelentek meg (újra)!🔴\
+A Bölcsesség (vagyis a Sikolykirály-hajtómű) távozása után a Karaván maradék, hat élő hajtóműje között zavar támadt. Eredetileg ők voltak azok, akikhez a hús-vér karavántagok kérdéseikkel folyamodtak és a hajtóművek konszenzusa hozta meg a nagy döntéseket, mint például, hogy merre tartson a klán. A Karaván tagjait eközben az Orion-köd humán kereskedői megkörnyékezték és időközben a szektorban már kifejlesztett materiális térhajtóműveket akartak számukra eladni. Ez mindent borított, hiszen a karavántagok így nem voltak többé ráutalva az élő hajtóművekre, akikben ennek hatására megrendült az eddigi feltétlen hitük. A Karaván klánjai a gyermeki létből az önnállóság felé törtek és a gigantikus élő hajtóművek bábáskodása inkább már bilincset jelentett számukra.
 
 A fentiek ellenére a kérdésben még szavazott a hajtóművek tanácsa, de Bölcsesség eltűnése után már csak hatan maradtak, így felmerült a döntetlen szavazások veszélye, ami rögtön be is következett:\
 A kérdés az alábbi volt: "Vegyen -e térhajtóműveket a Karaván a humánoktól?"
@@ -95,13 +99,17 @@ Kereskedésből, ügyeskedésből jól elvolt sokáig, majd 300 éve - már bőv
 Holléte pillanatnyilag ismeretlen. 🟢Afrodité szerint meg tudná gyógyítani El Amigót.
 
 #### Bátorság
-🔴Meggyőzte a Humán császár, hogy egyen a zászlóshajója hajtóműve. Elment a Humánokhoz csíharcot tanulni🔴
+Meggyőzte a Humán császár, hogy egyen a zászlóshajója hajtóműve. Elment a Humánokhoz csíharcot tanulni
+
+🔴TODO: ez sima feltápolás. E helyett kitalálni valami kreatívat.🔴
 
 #### Takarékosság
 Elment remetének. Vannak normál élő hajtómű követői, akik nem akarnak üzemanyagot pazarolni, így gyakorlatilag hibernálták magukat.
 
 #### Igazságosság
-🔴megszállott lett és a Lovagrend zászlóshajója.🔴
+Megszállott lett és a Lovagrend zászlóshajója.
+
+🔴TODO: ez sima feltápolás. E helyett kitalálni valami kreatívat.🔴
 
 #### Szívósság
 Előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére.
