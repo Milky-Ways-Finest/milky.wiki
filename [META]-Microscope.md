@@ -22,10 +22,10 @@ Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel m
 🔴Ezt majd kifejteni kicsit (nem kizárólag Karaván-specifikusak vannak)🔴
 
 ### A Karaván megalakulása, döntés a szektor elhagyásáról
-A 🔵Leviatán legyőzése után a korábban háborúzó fajok - immár békében élve - próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. Megszületett a döntés: el kell hagyni a szektort (🔴mi a szektor neve?🔴). Igen ám, de az aktuális korszak (Mágusok kora) épp lezárult és a szabad mágia rohamosan csökkenni kezdtett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok egyesültek, klánokká szerveződtek: **megszületett a Karaván**, amelynek közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak megoldás után, de a megoldás váratott magára.
+A 🔵Leviatán legyőzése után a korábban háborúzó fajok - immár békében élve - próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. Megszületett a döntés: el kell hagyni a szektort (🔴mi a szektor neve?🔴). Igen ám, de az aktuális korszak ([Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora-xxxx-t%C5%91l-5000-%C3%A9vvel-ezel%C5%91ttig)) épp lezárult és a szabad mágia rohamosan csökkenni kezdtett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok egyesültek, klánokká szerveződtek: **megszületett a Karaván**, amelynek közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak alternatíva után, de a megoldás még váratott magára.
 
 ### A Bárka és a Karaván találkozása
-Hosszú évszázadok (🔴évezredek?) sodródása után a Bárka találkozott a Karavánnal, mikor annak félig holt szektorába ért. Megtörtént a kapcsolatfelvétel és a Bárka utasainak felélesztése után megismerkedtek az élő hajtóművel is. A wouk fajt befogadták a Karavánba, egyejogú tagságot kaptak.
+Hosszú évszázadok (🔴évezredek?) sodródása után a Bárka találkozott a Karavánnal, mikor annak félig-holt szektorába ért. Megtörtént a kapcsolatfelvétel és a Bárka utasainak felélesztése után megismerkedtek az élő hajtóművel is. A wouk fajt befogadták a Karavánba, egyejogú tagságot kaptak.
 
 Így a Karaván alapító fajai a hat, korábban háborúzó fajból, plusz immár a Bárka generációs hajó által szállított wouk fajból tevődtek össze:
 
@@ -38,10 +38,12 @@ Hosszú évszázadok (🔴évezredek?) sodródása után a Bárka találkozott a
 - Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény.
 
 ### Élő hajtóművek építése
-A Bárka hajtóműve megdöbbentette a Karaván mágiatudóit és adta magát az ötlet, hogy építsenek ők is élő hajtóműveket - ekkor kapta tőlük az "**Ihlet**" nevet. Mágikus kutatásra és önkéntesekre viszont még szükség volt, hogy a megfelelő rituálékkal élőlények lelkeit költöztessék át a gépezetekbe. A mágiatudókkal párhuzamosan a mérnökök hét eposzi méretű hajtóművet építettek, amelyek - a terv szerint - vontatókötelekkel képesek lesznek maguk után húzni a teljes flottát, amint életre kelnek.
+A Bárka hajtóműve megdöbbentette a Karaván mágiatudóit és adta magát az ötlet, hogy építsenek ők is élő hajtóműveket - ekkor kapta tőlük az "**Ihlet**" nevet. Mágikus kutatásra és önkéntesekre viszont még szükség volt, hogy a megfelelő rituálékkal élőlények lelkeit költöztessék át a gépezetekbe. A mágiatudókkal párhuzamosan a mérnökök hét eposzi méretű hajtóművet építettek, amelyek - a terv szerint - vontatókötelekkel képesek lesznek maguk után húzni a teljes flottát, amint életre kelnek. A rituáléhoz szükséges elképesztő mennyiségű energiát a Dyson-gömbök szolgáltatták, amik még a Leviatán szolgálatában próbáltak minél több energiát kisajtolni a szektor napjaiból. A Karaván bölcsei tudták: ez lesz az utolsó próbálkozás, a rituálé a maradék energiát is elszívja majd a csillagokból, a szektor halála végleges lesz.
 
 ### A Karaván hét élő hajtóműve
-A Karaván bölcsei és filozófusai megállapodtak, hogy minden faj kiállít egy egyedet, aki társadalmuk legjobbik énjét reprezentálja. Minden faj egy fő erényt testesített meg, így ezek után kapták a hajtóművek a neveiket is.
+A Karaván bölcsei és filozófusai megállapodtak, hogy minden faj kiállít egy egyedet, aki társadalmuk legjobbik énjét reprezentálja. A rituálé egy teljes héten keresztül tartott, amelynek során az önkéntesek lelke egyesült a gigászi gépekkel, átnemesítve, életre keltve azokat, szerves fémmé formálva őket. A hősök emlékei nagyjából elvesztek, de attitűdjük, karakterük megmaradt, az életre kelt gépek így újszülött, de a Karavánhoz hű lényekké váltak.
+
+Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a hajtóművek a neveiket is.
 
 - Bölcsesség - Macik által adott hajtómű (valójában nem a legbölcsebb maci lelke van benne, hanem a Sikolykirályé (lásd lenn))
 - Bátorság - Szamuráj narancsok által adott hajtómű
