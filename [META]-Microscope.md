@@ -55,22 +55,21 @@ A fentiek ellenére a kérdésben még szavazott a hajtóművek tanácsa, de Bö
 A kérdés az alábbi volt: "Vegyen -e térhajtóműveket a Karaván a humánoktól?"
 
 Mellette szavazott:
-- Élelmesség, Gondoskodás, Igazságosság\
+- Élelmesség, Gondoskodás, Igazságosság
+
 Ellene szavazott:
 - Bátorság, Szívósság, Takarékosság
 
 A fenti patthelyzet adta az utolsó, megrendítő csapást a Karaván klánjai és a hajtóművek tanácsa közti bizalmi köteléknek. A tanács felbomlott, a hat gigász szétszéledt és végleg elhagyták a Karavánt!
 
-### LEGACYK
+### LEGACIES
 
-- Ihletet elhanyagolta a Karaván. Megtűrt, kicsit talán lesajnált tag lett, érezte, hogy eltávolodnak.
-  - Beállt a tudós hernyók közé, miután megismerte az eredendően jóindulatú civilizációjukat. Ő volt az inspiráció forrása, hogy azok szabadegyetemeket nyissanak, tudományos kutatásaikat a közjó érdekében terjesszék. Gyakorlatilh a tudós hernyók erkölcsi alapjait ő teremtette meg.
-- Az Élelmesség nevű élő hajtómű kereskedésből, ügyeskedésből jól elvolt sokáig.
-  - 300 éve - már bőven a Matéria korában - ő lett a Konzorcium Székháza, azaz egy nagy űrállomás, amely úgy néz ki, mint egy fekete üvegpiramis. Ő maga az űrállomás hajtóműve, így bármikor el tudna indulni az egész építménnyel együtt. Élelmesség tagja a Konzorcium igazgatótanácsának is.
+- Ihletet elhanyagolta a Karaván. A hatok távozása után megtűrt, kicsit talán lesajnált tagja lett a Karavánnak, érezte, hogy eltávolodnak a közösségtől. Végül ő is továbbállt. Felfedezte a Tudós hernyók társadalmát azok magányos bolygóján. Hamar úgy érezte, új patronáltakat talált, miután megismerte eredendően jóindulatú civilizációjukat. Ő volt hernyó társadalom inspirációjának forrása, hogy szabadegyetemeket nyissanak, tudományos kutatásaikat a közjó érdekében terjesszék. Gyakorlatilag a tudós hernyók erkölcsi alapjait ő teremtette meg.
+- Élelmesség kereskedésből, ügyeskedésből jól elvolt sokáig, majd  300 éve - már bőven a Matéria korában - ő lett a Konzorcium Székháza, azaz egy nagy űrállomás, amely úgy néz ki, mint egy fekete üvegpiramis. Ő maga az űrállomás hajtóműve, így bármikor el tudna indulni az egész építménnyel együtt. Élelmesség tagja a Konzorcium igazgatótanácsának is.
 - Gondoskodás holléte ismeretlen pillanatnyilag. Afrodité szerint meg tudná gyógyítani El Amigót.
 - 🔴Bátorságot meggyőzte a Humán császár, hogy egyen a zászlóshajója hajtóműve. Elment a Humánokhoz csíharcot tanulni🔴
-- Takarékosság: elment remetének. Vannak normál élő hajtómű követői, akik nem akarnak üzemanyagot pazarolni, így gyakorlatilag hibernálták magukat.
-- 🔴Igazságosság: megszállott lett és a Lovagrend zászlóshajója.🔴
-- Szívósság: előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére. **Level 3 titok**, hogy valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre készülnek. A teljes kihalásra is felkészült: van nála magbank és minden élő fajból örökítőanyag. Saját szekta/titkosszolgálat áll a rendelkezésére.
+- Takarékosság elment remetének. Vannak normál élő hajtómű követői, akik nem akarnak üzemanyagot pazarolni, így gyakorlatilag hibernálták magukat.
+- 🔴Igazságosság megszállott lett és a Lovagrend zászlóshajója.🔴
+- Szívósság előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére. **Level 3 titok**, hogy valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre készülnek. A teljes kihalásra is felkészült: van nála magbank és minden élő fajból örökítőanyag. Saját szekta/titkosszolgálat áll a rendelkezésére.
 
 Igazából ezen a ponton kijelenthető, hogy valószínűleg az összes élő hajtómű valamennyire bogaras 😄
