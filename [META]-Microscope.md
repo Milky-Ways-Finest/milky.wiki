@@ -37,11 +37,11 @@ Hosszú évszázadok (🔴évezredek?) sodródása után a Bárka találkozott a
 - Űrdelfinek
 - Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény.
 
-### Élő hajtóművek építése
-A Bárka hajtóműve megdöbbentette a Karaván mágiatudóit és adta magát az ötlet, hogy építsenek ők is élő hajtóműveket - ekkor kapta tőlük az "**Ihlet**" nevet. Mágikus kutatásra és önkéntesekre viszont még szükség volt, hogy a megfelelő rituálékkal élőlények lelkeit költöztessék át a gépezetekbe. A mágiatudókkal párhuzamosan a mérnökök hét eposzi méretű hajtóművet építettek, amelyek - a terv szerint - vontatókötelekkel képesek lesznek maguk után húzni a teljes flottát, amint életre kelnek. A rituáléhoz szükséges elképesztő mennyiségű energiát a Dyson-gömbök szolgáltatták, amik még a Leviatán szolgálatában próbáltak minél több energiát kisajtolni a szektor napjaiból. A Karaván bölcsei tudták: ez lesz az utolsó próbálkozás, a rituálé a maradék energiát is elszívja majd a csillagokból, a szektor halála végleges lesz.
+### Terv az élő hajtóművek megalkotására
+A Bárka hajtóműve megdöbbentette a Karaván mágiatudóit és adta magát az ötlet, hogy építsenek ők is élő hajtóműveket - ekkor kapta tőlük az "**Ihlet**" nevet. Mágikus kutatásra és önkéntesekre viszont még szükség volt, hogy a megfelelő rituálékkal élőlények lelkeit költöztessék át a gépezetekbe. A mágiatudókkal párhuzamosan a mérnökök hét eposzi méretű hajtóművet építettek, amelyek - a terv szerint - vontatókötelekkel képesek lesznek maguk után húzni a teljes flottát, amint majd életre kelnek. A rituáléhoz szükséges elképesztő mennyiségű energiát a Dyson-gömbök szolgáltatták, amik még a Leviatán szolgálatában próbáltak minél több energiát kisajtolni a szektor napjaiból. A Karaván bölcsei tudták: ez lesz az utolsó próbálkozás, a rituálé a maradék energiát is elszívja majd a csillagokból, a szektor halála végleges lesz.
 
-### A Karaván hét élő hajtóműve
-A Karaván bölcsei és filozófusai megállapodtak, hogy minden faj kiállít egy egyedet, aki társadalmuk legjobbik énjét reprezentálja. A rituálé egy teljes héten keresztül tartott, amelynek során az önkéntesek lelke egyesült a gigászi gépekkel, átnemesítve, életre keltve azokat, szerves fémmé formálva őket. A hősök emlékei nagyjából elvesztek, de attitűdjük, karakterük megmaradt, az életre kelt gépek így újszülött, de a Karavánhoz hű lényekké váltak.
+### A hét hajtómű megszületése
+A Karaván bölcsei és filozófusai megállapodtak, hogy minden faj kiállít egy egyedet, aki társadalmuk legjobbik énjét reprezentálja és aki méltó, hogy lelkét adja, hogy a gigászi gépekkel egyesülve, átnemesítse, életre keltse, szerves fémmé formálja azokat. A rituálé egy teljes héten keresztül tartott, amelynek során az önkéntesek lelke egyesült a gépekkel. A hősök emlékei nagyjából elvesztek, de attitűdjük, karakterük megmaradt, az életre kelt gépek így újszülött, de a Karavánhoz hű lényekként nyertek öntudatot.
 
 Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a hajtóművek a neveiket is.
 
