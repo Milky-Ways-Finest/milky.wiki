@@ -82,12 +82,31 @@ A fenti patthelyzet adta az utolsó, megrendítő csapást a Karaván klánjai �
 
 ### LEGACIES
 
-- Ihletet elhanyagolta a Karaván. A hatok távozása után megtűrt, kicsit talán lesajnált tagja lett a közösségnek, érezte, hogy eltávolodnak. Végül ő is továbbállt. Felfedezte a Tudós hernyók társadalmát azok magányos bolygóján. Hamar úgy érezte, új patronáltakat talált, miután megismerte eredendően jóindulatú civilizációjukat. Ő volt hernyó társadalom inspirációjának forrása, hogy szabadegyetemeket nyissanak, tudományos kutatásaikat a közjó érdekében terjesszék. Gyakorlatilag a tudós hernyók erkölcsi alapjait ő teremtette meg.
-- Élelmesség kereskedésből, ügyeskedésből jól elvolt sokáig, majd  300 éve - már bőven a Matéria korában - ő lett a Konzorcium Székháza, azaz egy nagy űrállomás, amely úgy néz ki, mint egy fekete üvegpiramis. Ő maga az űrállomás hajtóműve, így bármikor el tudna indulni az egész építménnyel együtt. Élelmesség tagja a Konzorcium igazgatótanácsának is.
-- Gondoskodás holléte ismeretlen pillanatnyilag. Afrodité szerint meg tudná gyógyítani El Amigót.
-- 🔴Bátorságot meggyőzte a Humán császár, hogy egyen a zászlóshajója hajtóműve. Elment a Humánokhoz csíharcot tanulni🔴
-- Takarékosság elment remetének. Vannak normál élő hajtómű követői, akik nem akarnak üzemanyagot pazarolni, így gyakorlatilag hibernálták magukat.
-- 🔴Igazságosság megszállott lett és a Lovagrend zászlóshajója.🔴
-- Szívósság előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére. **Level 3 titok**, hogy valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre készülnek. A teljes kihalásra is felkészült: van nála magbank és minden élő fajból örökítőanyag. Saját szekta/titkosszolgálat áll a rendelkezésére.
+### Ihlet távozása és a Tudós hernyók
+
+A hatok távozása után Ihlet még egy ideig a Karavánnal tartott, de egyre inkább már csak megtűrt,lesajnált tagja lett a közösségnek, érezte, hogy eltávolodnak, így végül ő is továbbállt. Felfedezte a Tudós hernyók társadalmát azok magányos bolygóján. Hamar úgy érezte, új patronáltakat talált, miután megismerte eredendően jóindulatú civilizációjukat. Ő volt hernyó társadalom inspirációjának forrása, hogy szabadegyetemeket nyissanak, tudományos kutatásaikat a közjó érdekében terjesszék. Gyakorlatilag a tudós hernyók erkölcsi alapjait ő teremtette meg. Megszületett a [Tudományos életközösség](./Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)).
+
+### A hat hajtómű további sorsa
+
+#### Élelmesség
+Kereskedésből, ügyeskedésből jól elvolt sokáig, majd 300 éve - már bőven a Matéria korában - ő lett a Konzorcium Székháza, azaz egy nagy űrállomás, amely úgy néz ki, mint egy fekete üvegpiramis. Ő maga az űrállomás hajtóműve, így bármikor el tudna indulni az egész építménnyel együtt. Élelmesség tagja a Konzorcium igazgatótanácsának is.
+
+#### Gondoskodás
+Holléte pillanatnyilag ismeretlen. 🟢Afrodité szerint meg tudná gyógyítani El Amigót.
+
+#### Bátorság
+🔴Meggyőzte a Humán császár, hogy egyen a zászlóshajója hajtóműve. Elment a Humánokhoz csíharcot tanulni🔴
+
+#### Takarékosság
+Elment remetének. Vannak normál élő hajtómű követői, akik nem akarnak üzemanyagot pazarolni, így gyakorlatilag hibernálták magukat.
+
+#### Igazságosság
+🔴megszállott lett és a Lovagrend zászlóshajója.🔴
+
+#### Szívósság
+Előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére.
+
+**Level 3 titok**\
+Valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre készülnek. A teljes kihalásra is felkészült: van nála magbank és minden élő fajból örökítőanyag. Saját szekta/titkosszolgálat áll a rendelkezésére.
 
 Igazából ezen a ponton kijelenthető, hogy valószínűleg az összes élő hajtómű valamennyire bogaras 😄
