@@ -17,13 +17,17 @@ Majd onnan összemazsolázva le kéne írni egyben.
 
 ## 3. alkalom - ömlesztett
 
-Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel még a Technológia korszakában indult útnak egy generációs hajó - a Bárka. Ennek utasai a teljes korszakváltás alatt hibernált állapotban voltak, a Szinkronicitás korszaka alatt viszont a hajó épp egy olyan területen haladt át a korszakhatár idején, ahol egy mágikus fókuszpont lobbant fel - a mágia változásának következtében. Egy űrben élő, testetlen, a tachionidákhoz hasonló lény a mágia hatására megerősödött, vagy tán öntudatra is ébredt. Érzékelte a Bárkát és hogy az utasai veszélyben vannak, mert annak hajtóműve megsérült. Az erős mágikus mező segítségével egyesült a Bárka hajtóművével, és létrejött az egyik első élő hajtómű, amely a mágia hatására átnemesedett, immáron szerves, élő fémből épült fel. A Szinkronicitás korszaka alatt, a megnövekedett mágia hatására több, más, hasonló élő hajtómű keletkezett. 🔴Ezt majd kifejteni kicsit (nem kizárólag Karaván-specifikusak)🔴
+### A wouk faj és a Bárka
+Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) indult útnak egy generációs hajó - a Bárka. Ennek utasai a teljes korszakváltás alatt hibernált állapotban voltak, a Szinkronicitás korszaka alatt viszont a hajó épp egy olyan területen haladt át a korszakhatár idején, ahol egy mágikus fókuszpont lobbant fel - a mágia változásának következtében. Egy űrben élő, testetlen, a [tachionidákhoz](./Faj:-Tachionida) hasonló lény a mágia hatására megerősödött, vagy tán öntudatra is ébredt. Érzékelte a Bárkát és hogy az utasai veszélyben vannak, mert annak hajtóműve megsérült. Az erős mágikus mező segítségével egyesült a Bárka hajtóművével, és létrejött az egyik első [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1), amely a mágia hatására átnemesedett, immáron szerves, élő fémből épült fel. A [Szinkronicitás korszaka](./!!%C3%89r%C3%A1k#3-szinkronicit%C3%A1s-korszaka) alatt, a megnövekedett mágia hatására több, más, hasonló élő hajtómű keletkezett. 🔴Ezt majd kifejteni kicsit (nem kizárólag Karaván-specifikusak)🔴
 
-Hosszú évszázadok után a Bárka találkozott a Karaván alapító fajaival a holt szektorban, ahol azok a Leviatánnal való csatájuk után, immár békét kötve, próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. A kapcsolatfelvétel és a Bárka utasainak felélesztése után megismerkedtek a hajtóművel is.
 
-Az ő léte adta az ötletet a fajok szövetségének, hogy építsenek ők is élő hajtóműveket - ekkor kapta tőlük az "Ihlet" nevet. Ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, a szabad mágia azonban elkezdett csökkenni és fókuszokba visszahúzódni (tárgyak, helyek, személyek).  Főként emiatt volt szükség az élő hajtóművek "feltalálására". A fajok szövetsége végül hét eposzi méretű élő hajtóművet épített, amelyek vontatókötelekkel voltak képesek maguk után húzni a teljes flottát.
+### A Karaván megalakulása, döntés a szektor elhagyásáról
+A 🔵Leviatán legyőzése után a korábban háborúzó fajok - immár békében élve - próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. Megszületett a döntés: el kell hagyni a szektort (🔴mi a szektor neve?🔴). Igen ám, de az aktuális korszak (Mágusok kora) épp lezárult és a szabad mágia rohamosan csökkenni kezdtett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok egyesültek, klánokká szerveződtek: **megszületett a Karaván**, amelynek közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak megoldás után, de a megoldás váratott magára.
 
-A karaván alapító fajai a hat háborúzó fajból, plusz a generációs hajó fajából tevődtek össze:
+### A Bárka és a Karaván találkozása
+Hosszú évszázadok (🔴évezredek?) sodródása után a Bárka találkozott a Karavánnal, mikor annak félig holt szektorába ért. Megtörtént a kapcsolatfelvétel és a Bárka utasainak felélesztése után megismerkedtek az élő hajtóművel is. A wouk fajt befogadták a Karavánba, egyejogú tagságot kaptak.
+
+Így a Karaván alapító fajai a hat, korábban háborúzó fajból, plusz immár a Bárka generációs hajó által szállított wouk fajból tevődtek össze:
 
 - Szamuráj narancsok
 - A hajnal farkasai
@@ -33,11 +37,13 @@ A karaván alapító fajai a hat háborúzó fajból, plusz a generációs hajó
 - Űrdelfinek
 - Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény.
 
-A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé során cselvetéssel beleköltözött az egyik születő hajtóműbe. A vérmágus faj elvileg kiválasztott egy feddhetetlen jellemű önkéntest, hogy a hajtómű megteremtéséhez a tudatot szolgáltassa. A Sikolykirály azonban átvette a hatalmat az önkéntes teste fölött, és mágiájával elérte, hogy titokban az ő tudata kerüljön át a hajtóműbe. Azt hitte, a machináció révén meg tudja őrizni az emlékeit is, de ebben kudarcot vallott. Viszont a megszületett hajtómű személyisége tényleg labilis lett - ezer évvel később meg is őrült.
+### Élő hajtóművek építése
+A Bárka hajtóműve megdöbbentette a Karaván mágiatudóit és adta magát az ötlet, hogy építsenek ők is élő hajtóműveket - ekkor kapta tőlük az "**Ihlet**" nevet. Mágikus kutatásra és önkéntesekre viszont még szükség volt, hogy a megfelelő rituálékkal élőlények lelkeit költöztessék át a gépezetekbe. A mágiatudókkal párhuzamosan a mérnökök hét eposzi méretű hajtóművet építettek, amelyek - a terv szerint - vontatókötelekkel képesek lesznek maguk után húzni a teljes flottát, amint életre kelnek.
 
-A hét hajtómű neve, amelyek a hét faj fő erényeit reprezentálják:
+### A Karaván hét élő hajtóműve
+A Karaván bölcsei és filozófusai megállapodtak, hogy minden faj kiállít egy egyedet, aki társadalmuk legjobbik énjét reprezentálja. Minden faj egy fő erényt testesített meg, így ezek után kapták a hajtóművek a neveiket is.
 
-- Bölcsesség - Macik által adott hajtómű (valójában nem a legbölcsebb maci lelke van benne, hanem a Sikolykirályé)
+- Bölcsesség - Macik által adott hajtómű (valójában nem a legbölcsebb maci lelke van benne, hanem a Sikolykirályé (lásd lenn))
 - Bátorság - Szamuráj narancsok által adott hajtómű
 - Élelmesség - Éjrókák
 - Igazságosság - Hajnal farkasai
@@ -45,6 +51,16 @@ A hét hajtómű neve, amelyek a hét faj fő erényeit reprezentálják:
 - Gondoskodás - Űrdelfinek
 - Takarékosság - Űrpapucsok (egysejtű papucsállatkák)
 
+### A Sikolykirály tisztátalan mágiája
+A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé során cselvetéssel beleköltözött az egyik születő hajtóműbe. A vérmágus faj elvileg kiválasztott egy feddhetetlen jellemű önkéntest, hogy a hajtómű megteremtéséhez a tudatot szolgáltassa. A Sikolykirály azonban átvette a hatalmat az önkéntes teste fölött, és mágiájával elérte, hogy titokban az ő tudata kerüljön át a hajtóműbe. Azt hitte, a machináció révén meg tudja őrizni az emlékeit is, de ebben kudarcot vallott. Viszont a megszületett hajtómű személyisége tényleg labilis lett - ezer évvel később meg is őrült.
+
+### A szektor elhagyása, út az ismeretlenben
+Miután a hajtóművek megépültek, a korábban háborúzó fajok, immár laza klánokat alkotva megépítették a Karavánt: vontatókötelekkel a hét hajtómű mögé kötötték az egész flottájukat, ahova bolygóikról átköltöztek, minden kulturális és civilizációs emléket magukkal vittek, amit csak tudtak.
+
+🔴Itt nagy time-gap van, kidolgozatlan🔴
+
+### Első látogatás az Orion ködbe
+🔴TODO🔴
 
 ### A sikolykirály-hajtómű megőrül
 Az Orion-ködbe érnek egy Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központjába, amely a leendő Matéria korában a Galateán űr területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódik az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nincs köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrül.
