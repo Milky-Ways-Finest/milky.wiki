@@ -25,7 +25,7 @@ Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel m
 A 🔵Leviatán legyőzése után a korábban háborúzó fajok - immár békében élve - próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. Megszületett a döntés: el kell hagyni a szektort (🔴mi a szektor neve?🔴). Igen ám, de az aktuális korszak ([Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora-xxxx-t%C5%91l-5000-%C3%A9vvel-ezel%C5%91ttig)) épp lezárult és a szabad mágia rohamosan csökkenni kezdtett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok egyesültek, klánokká szerveződtek: **megszületett a Karaván**, amelynek közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak alternatíva után, de a megoldás még váratott magára.
 
 ### A Bárka és a Karaván találkozása
-Hosszú évszázadok (🔴évezredek?) sodródása után a Bárka találkozott a Karavánnal, mikor annak félig-holt szektorába ért. Megtörtént a kapcsolatfelvétel és a Bárka utasainak felélesztése után megismerkedtek az élő hajtóművel is. A wouk fajt befogadták a Karavánba, egyejogú tagságot kaptak.
+Hosszú évszázadok (🔴évezredek?) sodródása után a Bárka találkozott a Karavánnal, mikor annak félig-holt szektorába ért. Megtörtént a kapcsolatfelvétel és a Bárka utasainak felélesztése után megismerkedtek az élő hajtóművel is. A wouk fajt befogadták a Karavánba, egyenjogú tagságot kaptak.
 
 Így a Karaván alapító fajai a hat, korábban háborúzó fajból, plusz immár a Bárka generációs hajó által szállított wouk fajból tevődtek össze:
 
