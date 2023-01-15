@@ -51,11 +51,15 @@ Az Orion-ködbe érnek egy Szinkronicitás-éra korabeli birodalom, Csillagcitad
 
 A Bölcsesség (vagyis a Sikolykirály-hajtómű) távozása után a maradék hat élő hajtómű között zavar támad. Eredetileg ők voltak azok, akikhez a hús-vér karavántagok kérdéseikkel folyamodtak, de a hajtóművek konszenzusa hozta meg a nagy döntéseket, mint például, hogy merre tartson a klán. A Karaván tagjait eközben az Orion-köd humán kereskedői meggyőzték róla, hogy szerezzenek be materiális térhajtóműveket. A karavántagoknak kapóra jött, hogy nem voltak többé ráutalva az élő hajtóművekre, akikben megrendült eddigi feltétlen hitük. A klántagok a gyermeki létből az önnállóság felé törtek és a gigantikus élő hajtóművek bábáskodása inkább már bilincset jelentett számukra.
 
-Ki szavazott arra, hogy vegyenek -e térhajtóműveket:
+A fentiek ellenére a kérdésben még szavazott a hajtóművek tanácsa, de Bölcsesség eltűnése után már csak hatan maradtak, így felmerült a döntetlen szavazások veszélye, ami rögtön be is következett:\
+A kérdés az alábbi volt: "Vegyen -e térhajtóműveket a Karaván a humánoktól?"
+
+Mellette szavazott:
 - Élelmesség, Gondoskodás, Igazságosság\
-Ne vegyünk:
+Ellene szavazott:
 - Bátorság, Szívósság, Takarékosság
 
+A fenti patthelyzet adta az utolsó, megrendítő csapást a Karaván klánjai és a hajtóművek tanácsa közti bizalmi köteléknek. A tanács felbomlott, a hat gigász szétszéledt és végleg elhagyták a Karavánt!
 
 ### LEGACYK
 
