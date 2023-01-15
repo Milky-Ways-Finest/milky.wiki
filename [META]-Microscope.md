@@ -60,12 +60,13 @@ Ne vegyünk:
 ### LEGACYK
 
 - Ihletet elhanyagolta a Karaván. Megtűrt, kicsit talán lesajnált tag lett, érezte, hogy eltávolodnak.
-  - Beáll a tudós hernyók közé, miután megismeri az eredendően jó civilizációjukat. Ő inspirálja őket arra, hogy nyissanak szabadegyetemeket, stb. A tudós hernyók erkölcsi alapjait ő adja meg.
-- Az Élelmesség nevű élő hajtómű kereskedésből, ügyeskedésből elvolt.
-  - 300 éve ő lett a Konzorcium Székháza, azaz egy nagy űrállomás, amely úgy néz ki, mint egy fekete üvegpiramis. Ő az űrállomás hajtóműve. Bármikor el tudna indulni az egész űrállomás. Saját maga is tagja a Konzorcium boardjának.
+  - Beállt a tudós hernyók közé, miután megismerte az eredendően jóindulatú civilizációjukat. Ő volt az inspiráció forrása, hogy azok szabadegyetemeket nyissanak, tudományos kutatásaikat a közjó érdekében terjesszék. Gyakorlatilh a tudós hernyók erkölcsi alapjait ő teremtette meg.
+- Az Élelmesség nevű élő hajtómű kereskedésből, ügyeskedésből jól elvolt sokáig.
+  - 300 éve - már bőven a Matéria korában - ő lett a Konzorcium Székháza, azaz egy nagy űrállomás, amely úgy néz ki, mint egy fekete üvegpiramis. Ő maga az űrállomás hajtóműve, így bármikor el tudna indulni az egész építménnyel együtt. Élelmesség tagja a Konzorcium igazgatótanácsának is.
 - Gondoskodás holléte ismeretlen pillanatnyilag. Afrodité szerint meg tudná gyógyítani El Amigót.
 - 🔴Bátorságot meggyőzte a Humán császár, hogy egyen a zászlóshajója hajtóműve. Elment a Humánokhoz csíharcot tanulni🔴
-- Takarékosság: elment remetének. Vannak normál élőhajtómű követői, nem akarnak üzemanyagot pazarolni. Gyakorlatilag hiberálnták magukat.
+- Takarékosság: elment remetének. Vannak normál élő hajtómű követői, akik nem akarnak üzemanyagot pazarolni, így gyakorlatilag hibernálták magukat.
 - 🔴Igazságosság: megszállott lett és a Lovagrend zászlóshajója.🔴
-- Szívósság: előkészíti az Alapítványt a következő katakliza (éraváltás) idejére. Level 3 titok, hogy valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre készülnek. A teljes kihalásra is fel van készülve, van nála magbank meg minden élő fajból örökítőanyag. Saját szekta/titkosszolgálat áll a rendelkezésére.
-Igazából ezen a ponton kijelenthető, hogy valszeg az összes de az összes élő hajtómű valamennyire bogaras 😄
+- Szívósság: előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére. **Level 3 titok**, hogy valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre készülnek. A teljes kihalásra is felkészült: van nála magbank és minden élő fajból örökítőanyag. Saját szekta/titkosszolgálat áll a rendelkezésére.
+
+Igazából ezen a ponton kijelenthető, hogy valószínűleg az összes élő hajtómű valamennyire bogaras 😄
