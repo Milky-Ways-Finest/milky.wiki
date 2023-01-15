@@ -78,7 +78,7 @@ Mellette szavazott:
 Ellene szavazott:
 - Bátorság, Szívósság, Takarékosság
 
-A fenti patthelyzet adta az utolsó, megrendítő csapást a Karaván klánjai és a hajtóművek tanácsa közti bizalmi köteléknek. A tanács felbomlott, a hat gigász szétszéledt és végleg elhagyták a Karavánt!
+A fenti patthelyzet adta az utolsó, megrendítő csapást a Karaván klánjai és a hajtóművek tanácsa közti bizalmi köteléknek. A tanács felbomlott, a hat gigász szétszéledt az Orion köd szektorban és végleg elhagyták a Karavánt!
 
 ### LEGACIES
 
