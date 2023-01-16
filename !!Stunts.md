@@ -1,5 +1,4 @@
-## Példa Fate Stuntok
-
+## Fate Stunts examples
 
 ### Technology
 
