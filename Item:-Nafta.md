@@ -1,9 +1,10 @@
-A szuperüzemanyag szleng elnevezése. Hihetetlenül ritka, szivárványszínű, világító folyadék, az [élő hajtóművek](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) üzemanyaga, amely térközi utazást tesz lehetővé. Iszonyú drága kis mennyiségben is, pár deciből is komplett birtokokat vagy egy jól felszerelt űrhajót lehet venni.
+A szuperüzemanyag szleng elnevezése. Hihetetlenül ritka, szivárványszínű, világító folyadék, az [élő hajtóművek](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) üzemanyaga, amely nagysebességű térközi utazást tesz lehetővé. Iszonyú drága kis mennyiségben is, pár deciből is komplett birtokokat vagy egy jól felszerelt űrhajót lehet venni.
 
-Már egy csepp is elég belőle, hogy [nagy távolságokat](./Helysz%C3%ADn:-Orion-k%C3%B6d#k%C3%B6zleked%C3%A9s) sokszoros gyorsasággal megtegyenek a különleges, élő, tudattal rendelkező hajtóművel felszerelt űrhajók, amelyek képesek a megnövekedett sebességhez igazodva végezni a navigációs számításokat. Ezek a hajók jóval ritkábbak, drágábbak az átlagosnál, nem is beszélve róla, hogy hajtóművük saját személyiséggel is bír.
+Már egy csepp is elég belőle, hogy [hatalmas távolságokat](./Helysz%C3%ADn:-Orion-k%C3%B6d#k%C3%B6zleked%C3%A9s) a hagyományos hipertérutazás sebességének 10x-esével megtegyenek az élő hajtóművel felszerelt űrhajók, amelyek képesek a megnövekedett sebességhez igazodva is elvégezni a navigációs számításokat. Ezek a hajók jóval ritkábbak, drágábbak az átlagosnál, nem is beszélve róla, hogy hajtóművük saját személyiséggel is bír.
 
 Ha valaki egy normál hajtómű meghajtására használja a különleges üzemanyagot, kockáztatja, hogy valami balul sül el: átkerülhet a [tüköruniverzumba](./Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum), vagy egyéb váratlan balszerencse érheti.
 
+## Negatív hatásai
 A nafta drogként hat az élő hajtóművekre, testi gyönyört élnek át a hatására. A többségük számára egyáltalán nem addiktív, de örömmel veszik, ha használhatják. Viszont van egy kisebbség, amely súlyosan függővé tud válni tőle. Ezeknek az embereknek az egyetlen életcélja a szer használata. Egy idő után eljutnak arra a szinte, hogy már nem is utaznak, csak álló helyzetben égetik a naftát. Ez súlyos testi és szellemi leépüléshez vezet.
 
 ## Hamisítása
