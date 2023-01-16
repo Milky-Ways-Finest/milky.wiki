@@ -1,4 +1,6 @@
 # Milky Way’s Finest
+Egy teljes körű szerepjáték-világ bemutatása történelemmel, helyszínekkel, főbb személyiségekkel, civilizációkkal.
+
 **Zsáner**: Low-life multikulturális űropera
 
 **Lépték**: szektor ([Orion-köd](./Helysz%C3%ADn:-Orion-k%C3%B6d))
