@@ -68,23 +68,28 @@ Például ha már a sokadik fát vágod ki egy verdant erdejében, lehet, hogy m
 Csak az Orion-ködben előfoduló temetkezési forma. Ha egy intelligens faj egy egyedét halálának pillanatában befonnak verdant kacsok, amelyek egy beleegyező növénylényhez tartoznak, akkor a haldokló tudatának lenyomata bekerülhet a növényi zsongásba. Ehhez a távozó lény hozzájárulása és a verdant pozitív szándéka is kell. Hogy az így beépült tudat pontosan milyen módon él tovább, arról még a Tudós hernyók között is megoszlik a vélekedés.
 
 ## Szövetségesek, ellenségek
-[Tudományos Életközösség](./Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)): a legszorosabb szövetségesük.
+### [Tudományos Életközösség](./Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k))
+A legszorosabb szövetségesük.
 
-[Galateán Császárság](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g): Invictus komplett lakatlan bolygókat adott át benépesítésre az Agra Verdantnak a Császárság véletlenszerű pontjain. Ezek korlátlan idejű bérlemények, és korlátlanul burjánozhat rajtuk. Cserébe a lakott bolygókon is jelentős számban jelen kell lennie, és az a feladata, hogy "szép legyen". Így keletkeztek a Galateán "Élő Kertek", amelyek szektor szerte híresek. Sok galateán bolygó felszínének 99%-át valójában az Agra Verdant uralja, de a galateán esztétikumnak megfelelő kertek és parkok formájában. Tényleg gyönyörűek, a kőembereknek csak a zenében van kétes ízlése.
+### [Galateán Császárság](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g)
+Invictus komplett lakatlan bolygókat adott át benépesítésre az Agra Verdantnak a Császárság véletlenszerű pontjain. Ezek korlátlan idejű bérlemények, és korlátlanul burjánozhat rajtuk. Cserébe a lakott bolygókon is jelentős számban jelen kell lennie, és az a feladata, hogy "szép legyen". Így keletkeztek a Galateán "Élő Kertek", amelyek szektor szerte híresek. Sok galateán bolygó felszínének 99%-át valójában az Agra Verdant uralja, de a galateán esztétikumnak megfelelő kertek és parkok formájában. Tényleg gyönyörűek, a kőembereknek csak a zenében van kétes ízlése.
 
 **Level-2 titok**: a teljesen átadott bolygók az erővonalak gondosan kiválasztott pontjain vannak. Az Agra Verdant megerősíti őket, ezáltal pedig magát Invictust is.
 
-[Humán Birodalom](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom): galateán mintára a Birodalomban is megjelentek az élő kertek. Ezért cserébe szintén kapott az Agra Verdant lakatlan bolygókat. A legnagyobb együttműködés azonban a terraformálás terén zajlik a két civilizáció között. Rájöttek ugyanis a humánok, hogy ezeknek a folyamatoknak a hosszát a töredékére csökkenti az intelligens növények jelenléte. Ezért cserébe azt a jogot kapja az Agra Verdant, hogy az adott bolygó növényzetének 10-90%-át ő adja, megegyezés szerint. Összességében 50%-ot kap.
+### [Humán Birodalom](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom)
+Galateán mintára a Birodalomban is megjelentek az élő kertek. Ezért cserébe szintén kapott az Agra Verdant lakatlan bolygókat. A legnagyobb együttműködés azonban a terraformálás terén zajlik a két civilizáció között. Rájöttek ugyanis a humánok, hogy ezeknek a folyamatoknak a hosszát a töredékére csökkenti az intelligens növények jelenléte. Ezért cserébe azt a jogot kapja az Agra Verdant, hogy az adott bolygó növényzetének 10-90%-át ő adja, megegyezés szerint. Összességében 50%-ot kap.
 
 **Level-2 titok**: a körülmények megfelelő együttállása esetén, ha egy bolygó mágikusan erősen aktív, és jelentős az Agra Verdant jelenlét is, akkor mágikus mutációk keletkezhetnek. Így jött létre például a gnómok alfaja. Erre a Galateán Császárság organikusai és a Tudományos Életközösség hernyói között is van példa.
 
-[Karaván](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n): gyümölcs- és zöldségtermő fák és bokrok képében jelen van a Karaván hajóin is. Ez egy gyümölcsöző együttműködés (dudu-dzsű). Külön személyzetet nem igénylő élelmiszerforrás, amiért cserébe ott szórja szét a magvait szektor szerte, ahol csak tudja. Ennek (is) köszönhetően van jelen az Agra Verdant a szektor legeldugottabb pontjain is.
+### [Karaván](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n)
+Gyümölcs- és zöldségtermő fák és bokrok képében jelen van a Karaván hajóin is. Ez egy gyümölcsöző együttműködés (dudu-dzsű). Külön személyzetet nem igénylő élelmiszerforrás, amiért cserébe ott szórja szét a magvait szektor szerte, ahol csak tudja. Ennek (is) köszönhetően van jelen az Agra Verdant a szektor legeldugottabb pontjain is.
 
 A Karaván kertészeteiben a verdantok által felajánlott gyümölcsöket leszüretelik. A rengetegféle nemesítés és keresztezés közül a legismertebb a dzsuri bogyó, amely különösen sok értelmes faj számára szolgál kellemes ízzel. A dzsuri szörp, a dzsuri párlat (=pálinka) a dzsuri dzsúsz és a hasonló termékek Orion-köd-szerte ismert finomságok, amelyeket a Karaván exportál. 
 
 Egyes gyümölcsnemesítések az Agra Verdant különleges tulajdonságaiba is betekintést engednek a fogyasztóknak. Ezek közül a sucosa nevű apró, fonnyadt, földízű gyümölcs a legismertebb. Ezt a gyümölcsöt megfelelően erjesztve és lepárolva olyan italt lehet készíteni, amely a gerinces fajok számára tudatmódosító hatással bír, amit "egyetértés"-nek neveznek. Sajnos nem lehet túl sokat fogyasztani belőle, a visszaeső fogyasztóknál visszafordíthatatlan kognitív képességromlást jegyeztek fel, egyesek vegetatív állapotba kerültek tőle.
 
-[Konzorcium](./Civiliz%C3%A1ci%C3%B3:-Konzorcium): a legádázabb ellensége. A Konzorcium komplett Agra Verdant bolygókat irtott már ki bányásztevékenysége során, vagy az Agra Verdant által terraformált bolygókat sajátított ki, és épített oda bolygóméretű lakóparkokat. Ezeken a helyeken a növények akaratát semmibe véve igazítják a jómódú vásárlók igényeinek megfelelően a vegetációt, a kellemetlenkedő egyedeket egyszerűen kivágva vagy legyomirtózva.
+### [Konzorcium](./Civiliz%C3%A1ci%C3%B3:-Konzorcium)
+A legádázabb ellensége. A Konzorcium komplett Agra Verdant bolygókat irtott már ki bányásztevékenysége során, vagy az Agra Verdant által terraformált bolygókat sajátított ki, és épített oda bolygóméretű lakóparkokat. Ezeken a helyeken a növények akaratát semmibe véve igazítják a jómódú vásárlók igényeinek megfelelően a vegetációt, a kellemetlenkedő egyedeket egyszerűen kivágva vagy legyomirtózva.
 
 ## Ismert verdantok
 ### Kram Candyhill
