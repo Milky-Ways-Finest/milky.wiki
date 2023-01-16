@@ -11,13 +11,13 @@
 | FŰRÉSZ Unió | x | full vegyes | Demokratikus, erős jogállamiság, erősen bürokratikus |
 | Galateán császárság | x | x | x |
 | Humán birodalom  | x | x | x |
-| Hydro szövetség | x | x | x |
+| Hydro szövetség | x | full vegyes (vizi lények) + pár szárazföldi üzletkötő, diplomata | 🔴Demokratikus köntösbe bújtatott autoriter kleptokrácia. Papíron jogállam, valóságban urambátyám/hűbérúr modell. |
 | Karaván | x | full vegyes | x |
 | Konzorcium | x | full vegyes | x |
 | Lovagrend | x | x | x |
-| Technoid föderáció | x | x | x |
-| Torf Kaganátus | x | 1 faj | Fasisztoid kaganátus |
-| Trapezium | x | full vegyes | x |
+| Technoid föderáció | x | full vegyes (de ízeltlábúak) | x |
+| Torf Kaganátus | x | Torfok + nekk szolgák | Fasisztoid kaganátus |
+| Trapezium | x | full vegyes | Törvényen kívüli övezet, vadnyugat. Az a jogod, amit kiharcolsz magadnak. |
 | Tudományos Életközösség | x | x | x |
 
 ### Uralt naprendszerek mennyisége alapján
