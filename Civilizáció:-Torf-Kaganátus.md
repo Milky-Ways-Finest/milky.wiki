@@ -1,6 +1,6 @@
 A Kaganátust egy uralkodó faj dominálja, a Torf, amely egy hódító fasiszta nép. Hüllőszerű humanoidok, de termetre magasabbak és erősebbek - egy tipikus torf 150-200 kg körül mozog.
 
-Szolgafajokat tartanak, mint a nekkek, amelyek tenyésztett, satnya, humanoid, rusnya lények szerzetesi csuklyában.
+Szolgafajokat tartanak, mint a [nekkek](./Faj:-Nekk), amelyek tenyésztett, satnya, humanoid, rusnya lények szerzetesi csuklyában.
 
 A torfok családcentrikusak, nemzetségeik vannak, de nem egységes faj. Nincs egységkormány, minden nemzetség önálló, államnak megfelelő szervezet. 
 
