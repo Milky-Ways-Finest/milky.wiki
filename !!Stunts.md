@@ -1,4 +1,4 @@
-## Fate Stunts examples
+## Fate Stunt examples
 
 ### Technology
 
