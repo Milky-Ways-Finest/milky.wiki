@@ -107,7 +107,7 @@
 Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerben.
 | # | Civilizáció  | Idő | Megjegyzés |
 | --- | :-----------   | ------- | ------------------------- |
-| 1. |  Lovagrend | xx | Nem az Orion-ködben jött létre. Az Orion-ködben a XXXXX után jelent meg |
+| 1. |  Lovagrend | xx | Nem az Orion-ködben jött létre. Az Orion-ködben az 🔴XXXXX🔴 után jelent meg |
 | 2. |  Karaván | xx | Nem az Orion-ködben jött létre. Az Orion-ködben 300 éve jelent meg |
 | 3. | Humán Birodalom | 5000 | xx |
 | 4. | Tudós hernyók | 4800 | Ekkor kezdték a térhajtóműveket terjeszteni a Humán birodalmon belül is. |
