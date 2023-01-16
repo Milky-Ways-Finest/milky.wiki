@@ -4,7 +4,7 @@ A különleges, élő, érző és tudattal rendelkező hajtóművek **száma né
 
 Képesek hagyományos (propulziós) meghajtásra és hiperűrugrásra is, szemben a hagyományos esettel, amikor egy űrhajóba külön-külön kell hagyományos és ugróhajtóművet is beszerelni.
 
-Egy élő hajtómű **alapállapotban kb. kétszer akkora átlagsebességre képes hipertérben**, mint a normál térhajtóművek.
+Egy élő hajtómű **alapállapotban kb. kétszer akkora átlagsebességre képes hipertérben**, mint a normál térhajtóművek és propulziós meghajtásban is lekőrözi hagyományos vetélytársait.
 
 A GK 77+ szuperüzemanyag, hétköznapi nevén [nafta](./Item:-Nafta) használatával viszont az Élő hajtóművek a hagyományos sebesség **tízszeresével** is képesek a hipertérben való haladásra. Erre hagyományos hajtóművel felszerelt hajók nem képesek, mivel az exponenciálisan megnövekedett számításokat csak élő társaik képesek elvégezni - leginkább ráérzéses alapon, hiszen nem számítógépekről, hanem élőlényekről beszélünk.
 
