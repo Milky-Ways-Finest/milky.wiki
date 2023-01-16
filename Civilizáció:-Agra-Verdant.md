@@ -97,7 +97,7 @@ A [Konzorcium](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) igazgatótanácsából az é
 A tárgyalásnak békés megoldása született. Candyhill először csak megfigyelőként, majd pár évtized után teljes jogú tagként került be az igazgatótanácsba, a tagok mérgezését is abbahagyta (egyelőre). Nevét két, korábban meggyilkolt munkatárs névtábláiból kombinálta össze.
 
 ### Aloe Kacs
-A FŰRÉSZ Unió területén él egy unió szerte ismert verdant influenszer, **_Aloe Kacs_** amely szinte már véglegesen humanoid alakot öltött. Természetesen testének többi része gazdagon borítja be lakhelyét. Felvett nevéhez híven főleg Aloe Vera és számos más értékes növényt termeszt és értékesít, amelyeket "Spóra Percek" nevű videócsatornáján ismertet - tolmács alkalmazásával, akivel egy komplex agyi interfésszel kommunikál. Igazi pénzéhes "p.csa", rajongói, gyűlölői és követői száma elképesztő.
+A [FŰRÉSZ Unió](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) területén él egy unió szerte ismert verdant influenszer, **_Aloe Kacs_** amely szinte már véglegesen humanoid alakot öltött. Természetesen testének többi része gazdagon borítja be lakhelyét. Felvett nevéhez híven főleg Aloe Vera és számos más értékes növényt termeszt és értékesít, amelyeket "Spóra Percek" nevű videócsatornáján ismertet - tolmács alkalmazásával, akivel egy komplex agyi interfésszel kommunikál. Igazi pénzéhes "p.csa", rajongói, gyűlölői és követői száma elképesztő.
 
 ## Szervezetek
 ### Tenebris Spiculum
