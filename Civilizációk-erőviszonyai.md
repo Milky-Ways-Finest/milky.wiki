@@ -133,7 +133,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | Konzorcium | x | x | x | x | x |
 | Lovagrend | x | x | x | x | x |
 | Technoid föderáció | x | x | x | x | x |
-| Torf Kaganátus | x | x | x | x | x |
+| Torf Kaganátus | x | x | x | Galateán császárság | x |
 | Trapezium | x | x | x | x | x |
 | Tudományos Életközösség | x | x | x | x | x |
 
