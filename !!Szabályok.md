@@ -43,9 +43,9 @@ Eltérések:
 * Egy kezdő karakternek 8 db Skillt lehet felvenni
 * Piramis alakban kell elrendezni a skilleket, azaz n+1 skill levelből nem lehet több képzettség, mint n skill levelből
 
-# Stuntok
+# Stunts
 
-Ld. [példa stuntok](./Stuntok)
+Ld. [néhány példa stunt](./!!Stunts)
 
 # Konfliktusok
 
