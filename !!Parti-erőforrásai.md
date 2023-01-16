@@ -1,6 +1,6 @@
 ### Csapat vagyon
 * Csapat Erőforrások: 7.szintű vagyon
-* Nagyságrend: 12500 kredit (FŰRÉSZÓ) (ld. [Pénznemek](./P%C3%A9nznemek)) - ez 6.szintnek felelt meg
+* Nagyságrend: 12500 kredit (FŰRÉSZÓ) (ld. [Pénznemek](./!!Pénznemek) - ez 6.szintnek felelt meg
 
 ### Vagyontárgyak
 * [Pengan Lelke ékkő](./Item:-Pengan-lelke)
