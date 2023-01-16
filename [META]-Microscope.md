@@ -18,13 +18,16 @@ Majd onnan összemazsolázva le kéne írni egyben.
 ## 3. alkalom - ömlesztett
 
 ### A wouk faj és a Bárka
+
 Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) indult útnak egy generációs hajó - a Bárka. Ennek utasai a teljes korszakváltás alatt hibernált állapotban voltak, a [Szinkronicitás korszaka]((./!!%C3%89r%C3%A1k#3-szinkronicit%C3%A1s-korszaka)) alatt viszont a hajó épp egy olyan területen haladt át a korszakhatár idején, ahol egy mágikus fókuszpont lobbant fel - a mágia változásának következtében. Egy űrben élő, testetlen, a [tachionidákhoz](./Faj:-Tachionida) hasonló lény a mágia hatására megerősödött, vagy tán öntudatra is ébredt. Érzékelte a Bárkát és hogy az utasai veszélyben vannak, mert annak hajtóműve megsérült. Az erős mágikus mező segítségével egyesült a Bárka hajtóművével, és létrejött az egyik első [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1), amely a mágia hatására átnemesedett, immáron szerves, élő fémből épült fel. A Szinkronicitás korszaka alatt, a megnövekedett mágia hatására több, más, hasonló élő hajtómű keletkezett.\
 🔴Ezt majd kifejteni kicsit (nem kizárólag Karaván-specifikusak vannak)🔴
 
 ### A Karaván megalakulása, döntés a szektor elhagyásáról
+
 A 🔵Leviatán legyőzése után a korábban háborúzó fajok - immár békében élve - próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. Megszületett a döntés: el kell hagyni a szektort (🔴mi a szektor neve?🔴). Igen ám, de az aktuális korszak ([Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora-xxxx-t%C5%91l-5000-%C3%A9vvel-ezel%C5%91ttig)) épp lezárult és a szabad mágia rohamosan csökkenni kezdtett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok egyesültek, klánokká szerveződtek: **megszületett a Karaván**, amelynek közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak alternatíva után, de a megoldás még váratott magára.
 
 ### A Bárka és a Karaván találkozása
+
 Hosszú évszázadok (🔴évezredek?) sodródása után a Bárka találkozott a Karavánnal, mikor annak félig-holt szektorába ért. Megtörtént a kapcsolatfelvétel és a Bárka utasainak felélesztése után megismerkedtek az élő hajtóművel is. A wouk fajt befogadták a Karavánba, egyenjogú tagságot kaptak.
 
 Így a Karaván alapító fajai a hat, korábban háborúzó fajból, plusz immár a Bárka generációs hajó által szállított wouk fajból tevődtek össze:
@@ -38,10 +41,14 @@ Hosszú évszázadok (🔴évezredek?) sodródása után a Bárka találkozott a
 - Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény.
 
 ### Terv az élő hajtóművek megalkotására
+
 A Bárka hajtóműve megdöbbentette a Karaván mágiatudóit és adta magát az ötlet, hogy építsenek ők is élő hajtóműveket - ekkor kapta tőlük az "**Ihlet**" nevet. Mágikus kutatásra és önkéntesekre viszont még szükség volt, hogy a megfelelő rituálékkal élőlények lelkeit költöztessék át a gépezetekbe. A mágiatudókkal párhuzamosan a mérnökök hét eposzi méretű hajtóművet építettek, amelyek - a terv szerint - vontatókötelekkel képesek lesznek maguk után húzni a teljes flottát, amint majd életre kelnek. A rituáléhoz szükséges elképesztő mennyiségű energiát a Dyson-gömbök szolgáltatták, amik még a Leviatán szolgálatában próbáltak minél több energiát kisajtolni a szektor napjaiból. A Karaván bölcsei tudták: ez lesz az utolsó próbálkozás, a rituálé a maradék energiát is elszívja majd a csillagokból, a szektor halála végleges lesz.
 
 ### A hét hajtómű megszületése
-A Karaván bölcsei és filozófusai megállapodtak, hogy minden faj kiállít egy egyedet, aki társadalmuk legjobbik énjét reprezentálja és aki méltó, hogy lelkét adja, hogy a gigászi gépekkel egyesülve, átnemesítse, életre keltse, szerves fémmé formálja azokat. A rituálé egy teljes héten keresztül tartott, amelynek során az önkéntesek lelke egyesült a gépekkel. A hősök emlékei nagyjából elvesztek, de attitűdjük, karakterük megmaradt, az életre kelt gépek így újszülött, de a Karavánhoz hű lényekként nyertek öntudatot.
+
+A békét kötött fajok maradéka rájött, hogy itt most valami történelmit alkothatnak, egy soha vissza nem térő esemény jött el. Elgondolkodtak, hogy mi lenne ha lényük legjobbját, erkölcsük legtisztább esszenciáját adnák az új faj megszületésekor. Válogatott filozófusaik, tudósaik, erkölcsileg feddhetetlen és humánus nagyjaik adták ekkor életüket, hogy más formában újjászülessenek.
+
+A rituálé egy teljes héten keresztül tartott, amelynek során az önkéntesek lelke egyesült a gépekkel és szerves fémmé formálta át azokat. A hősök tudata ugyan elveszett, de moráljuk és erkölcsük, mely a lelkük esszenciájában lakott megmaradt. A "kelyhek", azaz a hajtóművek, melyekben újjászülettek rendkívül változatos formavilágúak voltak. Nem csak funkcionálisban, de művészi alkotás tekintetében is egyedülállónak mondhatóak.
 
 Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a hajtóművek a neveiket is.
 
@@ -54,9 +61,11 @@ Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a haj
 - Takarékosság - Űrpapucsok (egysejtű papucsállatkák)
 
 ### A Sikolykirály tisztátalan mágiája
+
 A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé során cselvetéssel beleköltözött az egyik születő hajtóműbe. A vérmágus faj elvileg kiválasztott egy feddhetetlen jellemű önkéntest, hogy a hajtómű megteremtéséhez a tudatot szolgáltassa. A Sikolykirály azonban átvette a hatalmat az önkéntes teste fölött, és mágiájával elérte, hogy titokban az ő tudata kerüljön át a hajtóműbe. Azt hitte, a machináció révén meg tudja őrizni az emlékeit is, de ebben kudarcot vallott. Viszont a megszületett hajtómű személyisége tényleg labilis lett, aminek meg is lett az eredménye ([lásd később](./%5BMETA%5D-Microscope#a-sikolykir%C3%A1ly-hajt%C3%B3m%C5%B1-meg%C5%91r%C3%BCl)).
 
 ### A szektor elhagyása, út az ismeretlenbe
+
 Miután a hajtóművek megépültek, a korábban háborúzó fajok, immár laza klánokat alkotva megépítették a Karavánt nem csak formálisan, hanem ezúttal már fizikai valójában is: vontatókötelekkel a hét hajtómű mögé kötötték az egész flottájukat, ahova bolygóikról átköltöztek, minden kulturális és civilizációs emléket magukkal vittek, amit csak tudtak.
 
 🔴Itt nagy time-gap van, kidolgozatlan🔴
@@ -67,9 +76,11 @@ A Karaván a Szinkronicitás korszakában ért először az Orion ködbe.\
 🔴Ez baromira nem stimmel, mert a Matéria kora miatt húzódott vissza a mágia. Most akkor végül is melyik korszakban születtek a hajtóművek és melyik korszakban érkezett a Karaván először az Orion ködbe??🔴
 
 ### A Sikolykirály-hajtómű megőrül
+
 Mikor a Karaván az Orion-ködbe ért, annak is egy Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központjába, amely a leendő [Matéria korában](./wiki/!!%C3%89r%C3%A1k) a [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
 
 ### Megbomló egység
+
 🔴Tisztázni ezt is hogy melyik érában járunk. A materiális hajtóművek a Matéria korában jelentek meg (újra)!🔴\
 Bölcsesség (vagyis a Sikolykirály-hajtómű) távozása után a Karaván maradék, hat élő hajtóműje között zavar támadt. Eredetileg ők voltak azok, akikhez a hús-vér karavántagok kérdéseikkel folyamodtak és az ő konszenzusuk hozta meg a nagy döntéseket, mint például, hogy épp merre tartson a klánok szövetsége.
 
@@ -81,6 +92,10 @@ A kérdés az alábbi volt: "Vegyen -e térhajtóműveket a Karaván a humánokt
 
 A fenti patthelyzet adta az utolsó, megrendítő csapást a Karaván klánjai és a hajtóművek tanácsa közti bizalmi köteléknek. A tanács felbomlott, a hat gigász szétszéledt az Orion köd szektorban és végleg elhagyták a Karavánt, amelynek klánjai eközben alaposan bevásároltak materiális térhajtóművekből, így teljes autonómiához jutottak.
 
+#### Level-1 titok
+A Karaván tagjai előtt is titkos 🔴Szent Kapu klán🔴 egy tagja kavarta a szamócát a háttérben, a klánokat a hajtóművek ellen hangolva. A céljuk a függetlenedés és a továbbindulás volt, hogy kereshessék a Szent Kaput.
+
+
 ### LEGACIES
 
 ### Ihlet távozása és a Tudós hernyók
@@ -90,29 +105,36 @@ A hatok távozása után Ihlet még egy ideig a Karavánnal tartott, de egyre in
 ### A hat hajtómű további sorsa
 
 #### Élelmesség
+
 Kereskedésből, ügyeskedésből jól elvolt sokáig, majd 300 éve - már bőven a Matéria korában - ő lett a Konzorcium Székháza, azaz egy nagy űrállomás, amely úgy néz ki, mint egy fekete üvegpiramis. Ő maga az űrállomás hajtóműve, így bármikor el tudna indulni az egész építménnyel együtt. Élelmesség tagja a Konzorcium igazgatótanácsának is.
 
 #### Gondoskodás
+
 Holléte pillanatnyilag ismeretlen. 🟢Afrodité szerint meg tudná gyógyítani El Amigót.
 
 #### Bátorság
+
 Meggyőzte a Humán császár, hogy legyen a zászlóshajója hajtóműve. Elment a Humánokhoz csíharcot tanulni
 
 🔴TODO: ez sima feltápolás. E helyett kitalálni valami kreatívat.🔴
 
 #### Takarékosság
+
 Elment remetének. Vannak normál élő hajtómű követői, akik nem akarnak üzemanyagot pazarolni, így gyakorlatilag hibernálták magukat.
 
 #### Igazságosság
+
 Megszállott lett és a Lovagrend zászlóshajója.
 
 🔴TODO: ez sima feltápolás. E helyett kitalálni valami kreatívat.🔴
 
 #### Szívósság
+
 Előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére.
 
 **Level 2 titok**\
 Valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre készülnek. A teljes kihalásra is felkészült: van nála magbank és minden élő fajból örökítőanyag. Saját szekta/titkosszolgálat áll a rendelkezésére.
 
 ### Konklúzió
+
 Igazából ezen a ponton kijelenthető, hogy valószínűleg az összes élő hajtómű valamennyire bogaras 😄
