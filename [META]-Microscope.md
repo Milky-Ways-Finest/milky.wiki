@@ -70,7 +70,7 @@ A Karaván a Szinkronicitás korszakában ért először az Orion ködbe.\
 Mikor a Karaván az Orion-ködbe ért, annak is egy Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központjába, amely a leendő [Matéria korában](./wiki/!!%C3%89r%C3%A1k) a [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
 
 ### Megbomló egység
-🔴Tisztázni ezt is hogy melyik érában járunk. A materiális hajtómávek a Matéria korában jelentek meg (újra)!🔴\
+🔴Tisztázni ezt is hogy melyik érában járunk. A materiális hajtóművek a Matéria korában jelentek meg (újra)!🔴\
 Bölcsesség (vagyis a Sikolykirály-hajtómű) távozása után a Karaván maradék, hat élő hajtóműje között zavar támadt. Eredetileg ők voltak azok, akikhez a hús-vér karavántagok kérdéseikkel folyamodtak és az ő konszenzusuk hozta meg a nagy döntéseket, mint például, hogy épp merre tartson a klánok szövetsége.
 
 A Karaván klánjainak tagjait eközben az Orion-köd humán kereskedői környékezték meg és az időközben a szektorban már kifejlesztett, materiális térhajtóműveket akartak számukra eladni. Ez mindent borított, hiszen a karavántagok így nem voltak többé ráutalva az élő hajtóműveikre, és ennek hatására megrendült azokban eddigi feltétlen hitük. A Karaván klánjai a gyermeki létből az önnállóság felé törtek és a gigantikus élő hajtóművek bábáskodása inkább már csak bilincset jelentett számukra.
