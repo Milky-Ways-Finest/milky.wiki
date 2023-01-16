@@ -96,7 +96,7 @@ A FŰRÉSZ Unió területén él egy unió szerte ismert verdant influenszer, **
 
 ## Szervezetek
 ### Tenebris Spiculum
-A [Torf Kaganátus](./Civiliz%C3%A1ci%C3%B3:-Torf-Kagan%C3%A1tus) közepén, már annak több bolygójára is eljutott rejtélyes szervezet, melynek verdant tagjai (általában) humanoid-jellegű manifesztumok képében élnek. Ezek az egyedek a torfok stratégiai logisztikai pontjait, tisztjeit célozzák precíz, meglepetésből intézett orgyilkos támadásokkal. Lopakodásuk, rejtőzködésük emberfeletti, egyes egyedeik méreganyagok kiválasztására, tüskék lövésére is képesek. Kifejlődésük a torfok militáns, háborúzós, agresszív karakterének köszönthető, azzal szemben adott "mentális immunválasz". A torfok valóságos hajtóvadászatot folytatnak ellenük, de a gerillahadviselés ezidáig igen hatékonynak bizonyult.
+A [Torf Kaganátus](./Civiliz%C3%A1ci%C3%B3:-Torf-Kagan%C3%A1tus) közepén, annak már több bolygójára is eljutott rejtélyes szervezet, melynek verdant tagjai (általában) humanoid-jellegű manifesztumok képében élnek. Ezek az egyedek a torfok stratégiai logisztikai pontjait, tisztjeit célozzák precíz, meglepetésből intézett orgyilkos támadásokkal. Lopakodásuk, rejtőzködésük emberfeletti, egyes egyedeik méreganyagok kiválasztására, tüskék lövésére is képesek. Kifejlődésük a torfok militáns, háborúzós, agresszív karakterének köszönthető, azzal szemben adott "mentális immunválasz". A torfok valóságos hajtóvadászatot folytatnak ellenük, de a gerillahadviselés ezidáig igen hatékonynak bizonyult.
 
 Rebesgetnek pletykákat, hogy a kaganátus területén kívül, a szektor más területein is láttak már ilyen manifesztumot, aki saját szakállára végez "kényes" megbízásokat.
 
