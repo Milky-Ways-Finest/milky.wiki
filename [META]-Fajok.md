@@ -7,6 +7,7 @@ Fajok gyűjtő- és metaoldala.
 - [Fungoid](./Faj:-Fungoid)
 - [Haenar](./Faj:-Haenar)
 - [Humán](./Faj:-Hum%C3%A1n)
+- [Nekk](./Faj:-Nekk)
 - [Orvo](./Faj:-Orvo)
 - [Sneeper](./Faj:-Sneeper)
 - [Syle](./Faj:-Syle)
