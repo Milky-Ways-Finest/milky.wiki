@@ -43,6 +43,9 @@ A torfok legszentebb ereklyéi Amoxtli tollai, amit saját magából tépett ki,
 ### A torf nyelv (Quetzalli)
 Teljesen egységes az egész civilizációban és Amoxtli kora óta szinte változatlan. Erről a Coyolxauhqui gondoskodik. A legkisebb kiejtés- vagy hangsúlyozásbeli eltérés, nem megfelelő szóhasználat, vagy bárminemű rövidítés is súlyos büntetést von maga után. Az új kifejezések alkotására szigorú szabályokat dolgozott ki a Nyelvi Tanács és a szükséges új szavakat a Központi Bizottság hagyja jóvá. Ezek általában tudományokhoz vagy más népekhez kapcsolódnak. Emiatt az "áruló" torfokat azonnal kiszúrják az "igaziak", ha az öltözködés önmagában nem lenne elég. Vagy az a tény, hogy szinte egy generáció alatt elhagyják a Quetzallit az emigránsok, pusztán annak sajátosságai miatt is. Nagyon kevesek tudják a Quetzallit második nyelvként elsajátítani még a fajtársak is. A 12 tónust begyakorolni nyelvi környezetet igényel, arra viszont nemigen van lehetőség.
 
+### Nevek
+Gyakori hangzók a nevekben: x, z. Ihletés: azték istenek.
+
 ## Bolygók, helyszínek
 🔴**TODO**🔴
 
@@ -56,6 +59,3 @@ Minden más fajt és civilizációt lenéznek és megvetnek, azonban igazán csa
 
 ### [Agra Verdant](./Civiliz%C3%A1ci%C3%B3:-Agra-Verdant)
 A kaganátusnak rengeteg fejfájást okoz a [Tenebris Spiculum](./Civiliz%C3%A1ci%C3%B3:-Agra-Verdant#tenebris-spiculum) növényi orgyilkos szekta.
-
-## Nevek
-Gyakori hangzók a nevekben: x, z. Ihletés: azték istenek.
