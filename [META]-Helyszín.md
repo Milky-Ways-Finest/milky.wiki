@@ -3,6 +3,10 @@ Helyszínek gyűjtő- és metaoldala.
 ## Bolygók, naprendszerek
 - [Cirrus VII](./Helysz%C3%ADn:-Cirrus-VII---A-lebeg%C5%91-v%C3%A1ros) (A lebegő város, 🔴TODO🔴: melyik civilizáció területén??)
 
+### Agra Verdant
+- [Ríza](./Civiliz%C3%A1ci%C3%B3:-Agra-Verdant#eredetbolyg%C3%B3-r%C3%ADza) (eredetbolygó)
+  - Cetraria, Aculeta, Pollinis (holdjai)
+
 ### [FŰRÉSZ Unió](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3)
 - [Humm bolygó](./Helysz%C3%ADn:-Humm-bolyg%C3%B3) (vízborította bolygó csigákkal)
 - [Syle naprendszer](./Helysz%C3%ADn:-Syle-naprendszer)
