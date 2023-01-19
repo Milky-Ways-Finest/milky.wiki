@@ -32,7 +32,7 @@ Hosszú évszázadok évezredek sodródása után a Bárka találkozott a Karav�
 
 Így a Karaván alapító fajai a hat, korábban háborúzó fajból, plusz immár a Bárka generációs hajó által szállított wouk fajból tevődtek össze:
 
-- Szamuráj narancsok
+- Tachibana: Szamuráj narancsok
 - A hajnal farkasai
 - Éjrókák
 - Vérmágus mackók
@@ -53,7 +53,7 @@ A rituálé egy teljes héten keresztül tartott, amelynek során az önkéntese
 Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a hajtóművek a neveiket is.
 
 - Bölcsesség - Macik ([ursallok](./Faj:-Ursall)) által adott hajtómű (valójában nem a legbölcsebb maci lelke van benne, hanem a Sikolykirályé (lásd lenn))
-- Bátorság - Szamuráj narancsok által adott hajtómű
+- Bátorság - Tachibana Szamuráj narancsok által adott hajtómű
 - Élelmesség - Éjrókák
 - Igazságosság - Hajnal farkasai
 - Szívósság - Woukok
