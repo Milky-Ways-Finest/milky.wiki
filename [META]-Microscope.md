@@ -136,3 +136,8 @@ Valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre kés
 ### Konklúzió
 
 Igazából ezen a ponton kijelenthető, hogy valószínűleg az összes élő hajtómű valamennyire bogaras 😄
+
+## 4. alkalom - A Karaván első távozása az Orion-ködből
+
+Microscope kártyákon, illetve a [projectbe](https://github.com/orgs/Milky-Ways-Finest/projects/1) beírva.\
+Majd onnan összemazsolázva le kéne írni egyben.
