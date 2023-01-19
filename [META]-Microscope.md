@@ -24,11 +24,11 @@ Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel m
 
 ### A Karaván megalakulása, döntés a szektor elhagyásáról
 
-A 🔵Leviatán legyőzése után a korábban háborúzó fajok - immár békében élve - próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. Megszületett a döntés: el kell hagyni a szektort (🔴mi a szektor neve?🔴). Igen ám, de az aktuális korszak ([Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora-xxxx-t%C5%91l-5000-%C3%A9vvel-ezel%C5%91ttig)) épp lezárult és a szabad mágia rohamosan csökkenni kezdtett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok egyesültek, klánokká szerveződtek: **megszületett a Karaván**, amelynek közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak alternatíva után, de a megoldás még váratott magára.
+A 🔵Leviatán legyőzése után a korábban háborúzó fajok - immár békében élve - próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. Megszületett a döntés: el kell hagyni a a Láng-köd szektort. Igen ám, de az aktuális korszak ([Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora-xxxx-t%C5%91l-5000-%C3%A9vvel-ezel%C5%91ttig)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok egyesültek, klánokká szerveződtek: **megszületett a Karaván**, amelynek közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak alternatíva után, de a megoldás még váratott magára.
 
 ### A Bárka és a Karaván találkozása
 
-Hosszú évszázadok (🔴évezredek?) sodródása után a Bárka találkozott a Karavánnal, mikor annak félig-holt szektorába ért. Megtörtént a kapcsolatfelvétel és a Bárka utasainak felélesztése után megismerkedtek az élő hajtóművel is. A wouk fajt befogadták a Karavánba, egyenjogú tagságot kaptak.
+Hosszú évszázadok évezredek sodródása után a Bárka találkozott a Karavánnal, mikor a félig holt Láng-köd szektorba ért. Megtörtént a kapcsolatfelvétel és a Bárka utasainak felélesztése után megismerkedtek az élő hajtóművel is. A wouk fajt befogadták a Karavánba, egyenjogú tagságot kaptak.
 
 Így a Karaván alapító fajai a hat, korábban háborúzó fajból, plusz immár a Bárka generációs hajó által szállított wouk fajból tevődtek össze:
 
@@ -52,7 +52,7 @@ A rituálé egy teljes héten keresztül tartott, amelynek során az önkéntese
 
 Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a hajtóművek a neveiket is.
 
-- Bölcsesség - Macik által adott hajtómű (valójában nem a legbölcsebb maci lelke van benne, hanem a Sikolykirályé (lásd lenn))
+- Bölcsesség - Macik ([ursalok](./Faj:-Ursal)) által adott hajtómű (valójában nem a legbölcsebb maci lelke van benne, hanem a Sikolykirályé (lásd lenn))
 - Bátorság - Szamuráj narancsok által adott hajtómű
 - Élelmesség - Éjrókák
 - Igazságosság - Hajnal farkasai
@@ -72,16 +72,14 @@ Miután a hajtóművek megépültek, a korábban háborúzó fajok, immár laza 
 
 ### Első látogatás az Orion ködbe
 
-A Karaván a Szinkronicitás korszakában ért először az Orion ködbe.\
-🔴Ez baromira nem stimmel, mert a Matéria kora miatt húzódott vissza a mágia. Most akkor végül is melyik korszakban születtek a hajtóművek és melyik korszakban érkezett a Karaván először az Orion ködbe??🔴
+A Karaván a Matéria korszakának elején ért először az Orion ködbe.
 
 ### A Sikolykirály-hajtómű megőrül
 
-Mikor a Karaván az Orion-ködbe ért, annak is egy Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központjába, amely a leendő [Matéria korában](./wiki/!!%C3%89r%C3%A1k) a [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
+Mikor a Karaván az Orion-ködbe ért, annak is egy egykori, Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központjába, amely a [Matéria korában](./wiki/!!%C3%89r%C3%A1k) a leendő [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
 
 ### Megbomló egység
 
-🔴Tisztázni ezt is hogy melyik érában járunk. A materiális hajtóművek a Matéria korában jelentek meg (újra)!🔴\
 Bölcsesség (vagyis a Sikolykirály-hajtómű) távozása után a Karaván maradék, hat élő hajtóműje között zavar támadt. Eredetileg ők voltak azok, akikhez a hús-vér karavántagok kérdéseikkel folyamodtak és az ő konszenzusuk hozta meg a nagy döntéseket, mint például, hogy épp merre tartson a klánok szövetsége.
 
 A Karaván klánjainak tagjait eközben az Orion-köd humán kereskedői környékezték meg és az időközben a szektorban már kifejlesztett, materiális térhajtóműveket akartak számukra eladni. Ez mindent borított, hiszen a karavántagok így nem voltak többé ráutalva az élő hajtóműveikre, és ennek hatására megrendült azokban eddigi feltétlen hitük. A Karaván klánjai a gyermeki létből az önnállóság felé törtek és a gigantikus élő hajtóművek bábáskodása inkább már csak bilincset jelentett számukra. A fentiek ellenére a kérdésben még szavazott a hajtóművek tanácsa, de Bölcsesség eltűnése után már csak hatan maradtak, így felmerült a döntetlen szavazások veszélye, ami rögtön be is következett:
