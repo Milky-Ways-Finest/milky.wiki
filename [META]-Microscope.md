@@ -38,7 +38,7 @@ Hosszú évszázadok évezredek sodródása után a Bárka találkozott a Karav�
 - Vérmágus mackók
 - A Bárka rókái (woukok)
 - Űrdelfinek
-- Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény.
+- Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 
 
 ### Terv az élő hajtóművek megalkotására
 
