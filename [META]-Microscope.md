@@ -38,7 +38,7 @@ Hosszú évszázadok évezredek sodródása után a Bárka találkozott a Karav�
 - Vérmágus mackók
 - A Bárka rókái (woukok)
 - Űrdelfinek
-- Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 
+- Toffeldir: Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 
 
 ### Terv az élő hajtóművek megalkotására
 
@@ -58,7 +58,7 @@ Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a haj
 - Igazságosság - Hajnal farkasai
 - Szívósság - Woukok
 - Gondoskodás - Űrdelfinek
-- Takarékosság - Űrpapucsok (egysejtű papucsállatkák)
+- Takarékosság - Toffeldir (egysejtű papucsállatkák)
 
 ### A Sikolykirály tisztátalan mágiája
 
