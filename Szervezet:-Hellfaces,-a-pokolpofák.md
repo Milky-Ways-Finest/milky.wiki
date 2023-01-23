@@ -2,4 +2,5 @@ A [Trapéziumban](./Szektor:-Trapezium) portyázó számtalan martalócbanda egy
 
 Az ő birtokukban volt [Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md), az [élő hajtóművel](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1)  rendelkező űrhajó, de hogy ők honnan tulajdonították el, az ismeretlen. Tagjai többségükben emberek, illetve olyan emberszerű fajok, amelyek képesek megtanulni az emberi nyelvet.
 
-**Jellemzőik**: létszámuk nem éri el a százat. Tagjaik különböző fajokból verődtek össze, de szinte mindegyikük képes beszélni a humán nyelvet, mert nincs türelmük kommunikálni olyan idegenekkel, akiknek a beszédét nem lehet kiejteni.
+### Jellemzőik
+Létszámuk nem éri el a százat. Tagjaik különböző fajokból verődtek össze, de szinte mindegyikük képes beszélni a humán nyelvet, mert nincs türelmük kommunikálni olyan idegenekkel, akiknek a beszédét nem lehet kiejteni.
