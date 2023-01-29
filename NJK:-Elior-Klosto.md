@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/Milky-Ways-Finest/missions/master/assets/elior-klosto.png)
+![](https://raw.githubusercontent.com/Milky-Ways-Finest/missions/master/pics/elior-klosto.png)
 
 Syle fajú maffiózó.
 Kelin majdnem apósa, Kelin esküvői szökése után adósává tette annak apját. Műkincseket is gyűjt.
