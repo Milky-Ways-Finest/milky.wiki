@@ -6,4 +6,4 @@ A parti segítője volt egy ideig. Különleges kézessége: "A piac láthatatla
 
 🔴Értékei🔴
 
-![](https://github.com/Milky-Ways-Finest/milky/blob/master/pics/rhonin.jpg)
+![](https://github.com/Milky-Ways-Finest/milky/blob/master/pics/saska.jpg)
