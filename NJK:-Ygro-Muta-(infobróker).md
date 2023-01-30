@@ -21,3 +21,5 @@ Egyenes a tartása, és lassan, megfontoltan lépked.
 
 ### Képességei
 Az elméje képes párhuzamosan több különböző feladatra koncentrálni.
+
+![](https://github.com/Milky-Ways-Finest/milky/blob/master/pics/ygro_muta.jpg)
