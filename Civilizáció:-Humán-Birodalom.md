@@ -19,6 +19,8 @@ Nagyjából az európai nemesi rangokból épül fel a nemesi hierarchia: vikomt
 ## Uralkodó
 Jelenleg [XIII. Carvallo a Wyburn házból, Dunming őrlordja](./NJK:-XIII.-Carvallo-a-Wyburn-h%C3%A1zb%C3%B3l) a Humán birodalom uralkodója. Lakhelye [Duncourt](./Helysz%C3%ADn:-Duncourt-(Hum%C3%A1n-birodalom-f%C5%91v%C3%A1rosa))
 
+![](https://github.com/Milky-Ways-Finest/milky/blob/master/pics/human_uralkodo.jpg)
+
 ## A kettészakadt birodalom
 A Humán Birodalom sok-sok ezer évvel ezelőtt nagyobb volt. Egy igen jelentős méretű, a mai Birodalom kiterjedésének majd egyharmadát kitevő terület sok fejfájást okozott a Császároknak. A jelentős kulturális örökséggel bíró Aewoqolis tartomány nem bővelkedett különleges nyersanyagkincsekben, és az akkoriban jelentős intersztelláris kereskedelmi útvonalak is messze húzódtak tőle.
 
