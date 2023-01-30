@@ -1,5 +1,5 @@
 A [Microscope](https://www.lamemage.com/microscope/) világépítő rendszer segítségével megalkotott anyagaink.
-Segédlet: [Microscope Cheatsheet](https://github.com/Milky-Ways-Finest/missions/blob/master/files/Microscope.RPG.pdf)
+Segédlet: [Microscope Cheatsheet](https://github.com/Milky-Ways-Finest/milky/blob/master/files/Microscope.RPG.pdf)
 
 ## Karaván
 - [Project](https://github.com/orgs/Milky-Ways-Finest/projects/1) (kártyák)

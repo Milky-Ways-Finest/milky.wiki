@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/Milky-Ways-Finest/missions/master/pics/elior-klosto.png)
+![](https://raw.githubusercontent.com/Milky-Ways-Finest/milky/master/pics/elior-klosto.png)
 
 Syle fajú maffiózó.
 Kelin majdnem apósa, Kelin esküvői szökése után adósává tette annak apját. Műkincseket is gyűjt.
@@ -12,6 +12,6 @@ A műkincset végül hagyta a parti, hogy Kelin apja megszerezze Klostónak, kü
 A parti elfoglalta és kifosztotta Klosto palazzóját. Ez után derült ki, hogy Klosto [Shin-Leiko](./Helysz%C3%ADn:-Syle-naprendszer#t%C3%B6rt%C3%A9nelmi-mitol%C3%B3giai-szem%C3%A9lyek) szadista történelmi személy megszállott rajongója (és követője) volt.
 
 ### Kapcsolódó kalandok
-[A Szépség vége III. megtalálása](https://github.com/Milky-Ways-Finest/missions/issues/1)
+[A Szépség vége III. megtalálása](https://github.com/Milky-Ways-Finest/milky/issues/1)
 
-[Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/missions/issues/4)
+[Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/milky/issues/4)

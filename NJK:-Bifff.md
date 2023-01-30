@@ -10,4 +10,4 @@ Afroditét 1000 évvel ezelőtt azzal sértette meg, hogy hamis naftát adott el
 
 
 
-⟩ [Értékei](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/npc/Bifff.md)
+⟩ [Értékei](https://github.com/Milky-Ways-Finest/milky/blob/master/karakterek/npc/Bifff.md)

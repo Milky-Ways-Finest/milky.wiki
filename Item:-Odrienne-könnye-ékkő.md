@@ -16,4 +16,4 @@ Később a [Tenebra Station](./Helysz%C3%ADn:-Tenebra-Station) igazgatónője [S
 * Alkukat köt életerőért cserébe, amellyel meghosszabbítja az életét
 
 ### Kapcsolódó kaland
-[Afrodité felszerelése a Hátsó szándékkal](https://github.com/Milky-Ways-Finest/missions/issues/3)
+[Afrodité felszerelése a Hátsó szándékkal](https://github.com/Milky-Ways-Finest/milky/issues/3)

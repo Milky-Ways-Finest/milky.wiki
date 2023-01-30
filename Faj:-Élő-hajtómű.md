@@ -41,5 +41,5 @@ Vannak magányosan járó egyedeik is. Sokak helye ismeretlen, van hogy egy-egy 
 Kb. minden tízezredik hajó van felszerelve élő hajtóművel.
 
 ## Ismert élő hajtóművek
-* [Afrodité](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/jarmuvek/Afrodite.md)
+* [Afrodité](https://github.com/Milky-Ways-Finest/milky/blob/master/karakterek/jarmuvek/Afrodite.md)
 * [El Amigo](./Helysz%C3%ADn:-Pengan#el-amigo)

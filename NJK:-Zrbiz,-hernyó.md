@@ -4,4 +4,4 @@ A [Csillagpor Élménypark űrállomás](./Helysz%C3%ADn:-Csillagpor-%C3%89lm%C3
 Megbízta a partit, hogy hozzák el a [Fuzzballs](./Szervezet:-Fuzzballs-zenekar) zenekart a [Humm](./Helysz%C3%ADn:-Humm-bolyg%C3%B3) bolygóról.
 
 ### Kapcsolódó kaland
-[Fuzzballs zenekar elhozása a Humm bolygóról](https://github.com/Milky-Ways-Finest/missions/issues/6)
+[Fuzzballs zenekar elhozása a Humm bolygóról](https://github.com/Milky-Ways-Finest/milky/issues/6)

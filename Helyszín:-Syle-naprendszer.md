@@ -89,4 +89,4 @@ Azon ünnepek, amelyek ha eltérő formában is, de mindegyik lakott bolygón me
 A parti üldözőbe vette [Elior Klosto](./NJK:-Elior-Klosto), a syle maffiózó hajóját, hogy végezzenek vele és megszerezzék műkincseit. A rajtaütés a Syle naprendszerbe érve történt meg. Klostót a Pensára száműzték, Pueren levő palazzóját elfoglalták.
 
 ### Kapcsolódó kalandok
-[Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/missions/issues/4)
+[Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/milky/issues/4)

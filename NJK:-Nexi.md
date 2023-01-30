@@ -2,7 +2,7 @@ Legendás [syle](./Faj:-Syle) énekesnő a [Puerről](./Helysz%C3%ADn:-Syle-napr
 
 [Elior Klosto](./NJK:-Elior-Klosto) syle maffiózó felesége volt, míg a parti el nem foglalta annak [palazzóját](./Helysz%C3%ADn:-Klosto-palazzo).
 
-[Kelin](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Kelin.md), akinek Nexi tinikori bálványa volt számos kalandot ígért az énekesnőnek, amennyiben velük tart. A palazzó kirablása utáni távozás előestéjén tartott bulin [Imperator](https://github.com/Milky-Ways-Finest/missions/blob/master/karakterek/pc/Imperator.md) összeadta a szerelmeseket :) Másnap együtt hagyták el a Puert [Afrodité](./J%C3%A1rm%C5%B1:-Afrodit%C3%A9) fedélzetén.
+[Kelin](https://github.com/Milky-Ways-Finest/milky/blob/master/karakterek/pc/Kelin.md), akinek Nexi tinikori bálványa volt számos kalandot ígért az énekesnőnek, amennyiben velük tart. A palazzó kirablása utáni távozás előestéjén tartott bulin [Imperator](https://github.com/Milky-Ways-Finest/milky/blob/master/karakterek/pc/Imperator.md) összeadta a szerelmeseket :) Másnap együtt hagyták el a Puert [Afrodité](./J%C3%A1rm%C5%B1:-Afrodit%C3%A9) fedélzetén.
 
 Nexinek nagyon jó hangja van, de nem túl okos, viszont kedves. Nagyon szeretne fellépni a FŰRÉSZOVÍZIÓ zenei fesztiválon.
 

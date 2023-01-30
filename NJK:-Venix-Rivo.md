@@ -7,4 +7,4 @@ Jelenleg [Chedar Broslowski](./NJK:-Chedar-Broslowski) (Kelin apja) irányítás
 Faja: [syle](./Faj:-Syle)
 
 ### Kapcsolódó kaland
-[Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/missions/issues/4)
+[Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/milky/issues/4)

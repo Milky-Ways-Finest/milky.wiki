@@ -7,4 +7,4 @@ A parti itt próbálta megszerezni a [Szépség vége III.](./Item:-Sz%C3%A9ps%C
 [Zyxel Automated Security Systems](./Szervezet:-Zyxel-Automated-Security-Systems)
 
 ### Kapcsolódó kaland
-[A Szépség vége III. megtalálása](https://github.com/Milky-Ways-Finest/missions/issues/1)
+[A Szépség vége III. megtalálása](https://github.com/Milky-Ways-Finest/milky/issues/1)

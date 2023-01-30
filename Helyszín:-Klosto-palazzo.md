@@ -18,4 +18,4 @@ Védelméről kb. 30 syle zsoldos gondoskodik.
 * [Mihi Carus](./J%C3%A1rm%C5%B1:-Mihi-Carus)
 
 ### Kapcsolódó kaland
-[Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/missions/issues/4)
+[Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/milky/issues/4)
