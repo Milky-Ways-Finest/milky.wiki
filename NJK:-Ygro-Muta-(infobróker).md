@@ -19,7 +19,7 @@ Egyenes a tartása, és lassan, megfontoltan lépked.
 ### Megjelenés
 Ízléses, elegáns, földig érő kaftánt hord, amely a mellkasnál van összefűzve. A mellkas fölött kitűzők és nemesfém felvarrások tarkítják a ruhát.
 
+![](https://github.com/Milky-Ways-Finest/milky/blob/master/pics/ygro_muta.jpg)
+
 ### Képességei
 Az elméje képes párhuzamosan több különböző feladatra koncentrálni.
-
-![](https://github.com/Milky-Ways-Finest/milky/blob/master/pics/ygro_muta.jpg)
