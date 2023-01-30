@@ -6,6 +6,8 @@
 
 **Fizikai állapot**: csúcsformában van, már amennyire kibernetikus beültetésekkel ezt lehetséges elérni egy sáskaember számára. A fél arca szétroncsolódott, ezt kibernetikus beültetésekkel pótolták.
 
+![](https://github.com/Milky-Ways-Finest/milky/blob/master/pics/krrtakh_parancsnok.jpg)
+
 ### Képességei
 Teste nagy részét beültetett páncélzat fedi, amely sérült exoskeletonját helyettesíti.
 
