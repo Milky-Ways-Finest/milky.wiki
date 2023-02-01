@@ -39,7 +39,7 @@ A legtöbb társadalom multikulturális, és keverednek a fajok. Az űrállomás
 Fontos! Az a szó, hogy EMBER azt jelenti, hogy "egy értelmes faj egyede". És mindig is ez volt a jelentése minden nyelvben, soha sem volt az, hogy humán. Tehát: "A [torf](./Faj:-Torf) űrhajón 50 ember tartózkodik, 20 torf és 30 nekk."
 
 ### Érák
-Az Orion köd szektorban számos, egymást váltó éra zajlott le.\
+Az Orion-köd szektorban számos, egymást váltó éra zajlott le.\
 → [A szektor érái/korszakai](./!!%C3%89r%C3%A1k)
 
 
