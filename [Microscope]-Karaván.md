@@ -70,9 +70,9 @@ Miután a hajtóművek megépültek, a korábban háborúzó fajok, immár laza 
 
 🔴Itt nagy time-gap van, kidolgozatlan🔴
 
-### Első látogatás az Orion ködbe
+### Első látogatás az Orion-ködbe
 
-A Karaván a [Matéria](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-kora) korszakának elején ért először az Orion ködbe.
+A Karaván a [Matéria](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-kora) korszakának elején ért először az Orion-ködbe.
 
 ### A Sikolykirály-hajtómű megőrül
 
@@ -88,7 +88,7 @@ A kérdés az alábbi volt: "Vegyen -e térhajtóműveket a Karaván a humánokt
 - **Mellette szavazott**: Élelmesség, Gondoskodás, Igazságosság
 - **Ellene szavazott**: Bátorság, Szívósság, Takarékosság
 
-A fenti patthelyzet adta az utolsó, megrendítő csapást a Karaván klánjai és a hajtóművek tanácsa közti bizalmi köteléknek. A tanács felbomlott, a hat gigász szétszéledt az Orion köd szektorban és végleg elhagyták a Karavánt, amelynek klánjai eközben alaposan bevásároltak materiális térhajtóművekből, így teljes autonómiához jutottak.
+A fenti patthelyzet adta az utolsó, megrendítő csapást a Karaván klánjai és a hajtóművek tanácsa közti bizalmi köteléknek. A tanács felbomlott, a hat gigász szétszéledt az Orion-köd szektorban és végleg elhagyták a Karavánt, amelynek klánjai eközben alaposan bevásároltak materiális térhajtóművekből, így teljes autonómiához jutottak.
 
 #### Level-1 titok
 A Karaván tagjai előtt is titkos 🔴Szent Kapu klán🔴 egy tagja kavarta a szamócát a háttérben, a klánokat a hajtóművek ellen hangolva. A céljuk a függetlenedés és a továbbindulás volt, hogy kereshessék a Szent Kaput.
