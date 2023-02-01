@@ -86,7 +86,7 @@ Azon ünnepek, amelyek ha eltérő formában is, de mindegyik lakott bolygón me
 * [Klosto palazzo](./Helysz%C3%ADn:-Klosto-palazzo) (Puer)
 
 ### Események
-A parti üldözőbe vette [Elior Klosto](./NJK:-Elior-Klosto), a syle maffiózó hajóját, hogy végezzenek vele és megszerezzék műkincseit. A rajtaütés a Syle naprendszerbe érve történt meg. Klostót a Pensára száműzték, Pueren levő palazzóját elfoglalták.
+A parti üldözőbe vette [Elior Klosto](./NJK:-Elior-Klosto), syle maffiózó hajóját, hogy végezzenek vele és megszerezzék műkincseit. A rajtaütés a Syle naprendszerbe érve történt meg. Klostót a Pensára száműzték, Pueren levő palazzóját elfoglalták.
 
 ### Kapcsolódó kalandok
 [Rajtaütés Elior Klosto hajóján](https://github.com/Milky-Ways-Finest/milky/issues/4)
