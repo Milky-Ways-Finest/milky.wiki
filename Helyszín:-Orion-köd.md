@@ -8,7 +8,7 @@ Az anyag jelenléte nem jelenti azt, hogy érzékelhetően nagyobb a hőmérsék
 
 ## Közlekedés
 
-Az űrjáró civilizációk térhajtóműveik segítségével az alábbi idők alatt képesek az Orion köd szektort teljes egészében átszelni - egyik szélétől a másikig - a [hipertérben](./Helysz%C3%ADn:-Hipert%C3%A9r):
+Az űrjáró civilizációk térhajtóműveik segítségével az alábbi idők alatt képesek az Orion-köd szektort teljes egészében átszelni - egyik szélétől a másikig - a [hipertérben](./Helysz%C3%ADn:-Hipert%C3%A9r):
 - Normál térhajtóművel: 1 év
 - [Élő hajtóművel](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1): 6 hónap
 - Élő hajtómű [naftával](./Item:-Nafta): ~1 hónap
