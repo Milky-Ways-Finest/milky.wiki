@@ -72,7 +72,7 @@ Miután a hajtóművek megépültek, a korábban háborúzó fajok, immár laza 
 
 ### Első látogatás az Orion-ködbe
 
-A Karaván a [Matéria](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-kora) korszakának elején ért először az Orion-ködbe.
+A Karaván a [Matéria](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-kora) korszakának elején ért először az [Orion-ködbe](./Helysz%C3%ADn:-Orion-k%C3%B6d).
 
 ### A Sikolykirály-hajtómű megőrül
 
