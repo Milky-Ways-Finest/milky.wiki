@@ -57,14 +57,14 @@ A bolygó felszínét gigantikus kanyonok szabdalják, melyeket sok helyen már 
 A Fulgettát nagyjából egy évtizede fedezte fel magának a pueri bűnözés. Illegális, rejtett lerakatok, bázisok épültek a nagyon gyengén felügyelt bolygón. A terraformálási folyamat miatt a bolygó felületén és légkörében a távolsági érzékelők, radarok lényegében használhatatlanok.
 További fejfájást okoz a titokban megépített pensai kolónia, amelyet nemrég fedeztek fel.
 
-* Fulgetta Level 1 titkok:
+* Fulgetta Level-1 titkok:
   * Az ultraortodox syle vallásos erők kb. 4000-en vannak és azért jöttek el a Pensáról, mert véleményük szerint azok túlszaporodnak és nem tartják elég szigorúan a hittételeket.
   * Idősek áldozata ünnep: a Rubrum ünnep helyi, brutálisabb változata. A vörös üstökös felűnésekor a 86 évet elért syle lakosok nyilvánosan végeznek magukkal, hogy ne jelentsenek tehertételt a nép számára.
   * A bolygón kezehetetlen mértékben elkezdett szaporodni néhány növényi faj, melyek embereket is megtámadnak. Az oka: a terraformálás alatt álló Fulgettán rejtegeti [Elior Klosto](./NJK:-Elior-Klosto), imádott bálványa - Shin Leiko (lásd [Történelmi személyek](./Helysz%C3%ADn:-Syle-naprendszer#t%C3%B6rt%C3%A9nelmi-mitol%C3%B3giai-szem%C3%A9lyek)) - tökéletesen mumifikált holttestét.
 A koporsóban növényi magvak is pihennek. Amit senki nem tud: ezek egy része egy szunnyadó Agra Verdant lény magvai. Klosto raktárában ezek életre keltek és elkezdtek növekedni, amit a terraformálás extrém módon fel is gyorsított. Shin Leiko holttestében az agy is szinte érintetlen volt és annak közelsége erőteljesen befolyásolta az ifjú Agra Verdant viselkedését. Shin Leiko beteges, szadista lénye megmérgezte a növénykolóniát, ami ettől agresszív és szadista vonásokat vett fel. A lény Klosto bázisa alatt és egyelőre annak közelében növekszik, de rohamtempóban kezdi meghódítani a bolygót.
 
 
-* Fulgetta Level 3 titkok:
+* Fulgetta Level-3 titkok:
   * miért hibásodnak meg ilyen extrém mennyiségben a terraformáló berendezések?
   * biztos minden úgy történik a terraformálással, ahogy azt eltervezték...?
   * hogy került oda a pensai kolónia és mit akarnak a vallásos erők?
