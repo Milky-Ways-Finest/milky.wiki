@@ -121,7 +121,7 @@ Rebesgetnek pletykákat, hogy a kaganátus területén kívül, a szektor más t
 
 ### Level-2 titkok
 - Mágikus lények, létrejöttük sok közös forrásban egyezik az [élő hajtóművekével](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1).
-- A verdantok mágikus lények, erdőik képesek mágikus csomópontokat létrehozni, áramlatokat befolyásolni. Invictus, a Galateán birodalom feje is ezért adott nekik sok bolygót a birodalom területén, mivel a galateánokat titokban a mágia élteti, anélkül hosszútávon "leprát" kapnak, szoborrá válnak és szétporladnak.
+- A verdantok mágikus lények, erdőik képesek mágikus csomópontokat létrehozni, áramlatokat befolyásolni. [Invictus](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g#invictus-a-cs%C3%A1sz%C3%A1r), a [Galateán császárság](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) feje is ezért adott nekik sok bolygót a birodalom területén, mivel a galateánokat titokban a mágia élteti, anélkül hosszútávon "leprát" kapnak, szoborrá válnak és szétporladnak.
 
 ## Események
 * [Shin Leiko](./Helysz%C3%ADn:-Syle-naprendszer#t%C3%B6rt%C3%A9nelmi-mitol%C3%B3giai-szem%C3%A9lyek) legendás syle tömeggyilkos múmiája mellett nőtt fel és fejlődött veszélyes szadistává egy verdant a [Fulgetta](./Helysz%C3%ADn:-Syle-naprendszer#fulgetta) bolygón. [Lásd a kapcsolódó kalandot](https://github.com/Milky-Ways-Finest/milky/issues/4#issuecomment-824003983).
