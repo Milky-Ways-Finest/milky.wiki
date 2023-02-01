@@ -37,7 +37,7 @@ Helyszínek gyűjtő- és metaoldala.
 
 ## Csillagászati képződmények
 - [Hipertér](./Helysz%C3%ADn:-Hipert%C3%A9r)
-- [Orion köd](./Helysz%C3%ADn:-Orion-k%C3%B6d)
+- [Orion-köd](./Helysz%C3%ADn:-Orion-k%C3%B6d)
 - [Tejút](./Helysz%C3%ADn:-Tej%C3%BAt)
 - [Tüköruniverzum](./Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum)
 - [Űr](./Helysz%C3%ADn:-%C5%B0r)
