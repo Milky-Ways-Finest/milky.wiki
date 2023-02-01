@@ -3,7 +3,7 @@ a hipertér és a háromdimenziós valóság ([Űr](./Helysz%C3%ADn:-%C5%B0r) eg
 
 Galaxisunkban a hipertér szövete nem összefüggő. Arról még nem készültek kutatások, hogy vajon a Tejúton kívül is hasonló-e a helyzet, de az biztos, hogy egyelőre ismeretlen okból a hipertérben hasadékok keletkeztek a galaxisban. Ezekben a hasadékokban nem lehetséges a hiperűrutazás.
 
-A fentiek okairól egy Level-2 titok részleteiben találhatunk magyarázatot: [itt](./Faj:-Terror#level-2-titok).
+A fentiek okairól egy **Level-2** titok részleteiben találhatunk magyarázatot: [itt](./Faj:-Terror#level-2-titok).
 
 ### Törvények
 A hipertérben a fizika törvényei máshogyan működnek. A fény, amely az idővel és a tömeggel összefüggésben meghatározza a haladás sebességének felső korlátját, a hipertérben máshogyan működik. Mintha a fizika konstansait megváltoztatták volna. A hipertérben a tömegvonzás jóval gyengébb, az idő pedig lassabban telik. **Ez lehetővé teszi, hogy a fizikai térben fénysebesség alatt működő hajtóműveink hatalmas sebességeket érjenek el.**
