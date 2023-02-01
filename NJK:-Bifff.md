@@ -4,10 +4,8 @@ Igazi seftes, minden szarral (akár szó szerint is) üzletel. Például pöceg�
 Bifff a gyengébbekkel igen erőszakos és hirtelen haragú, szeret kötözködni, verekedni és lövöldözni. A valódi veszélytől összeszarja magát és sunyi, gyáva módon elmenekül. Emiatt élte meg az ezer évet is. Egy kézi gránátvető revolver a fegyvere, beépített géppisztollyal. 
 Látása gyenge, de nem hord szemüveget.
 
-Afroditét 1000 évvel ezelőtt azzal sértette meg, hogy hamis naftát adott el neki, amitől az évtizedekig volt beteg. A naftahamisítás titkát már csak ő ismeri az egész Orionban.
+Afroditét 1000 évvel ezelőtt azzal sértette meg, hogy [pöceolajat](./Item:-Nafta#hamis%C3%ADt%C3%A1sa) (hamisított naftát) adott el neki, amitől az évtizedekig volt beteg. A naftahamisítás titkát már csak ő ismeri az egész Orionban.
 
 Űrkamionjának neve: "Homok a napszélben"
 
-
-
-⟩ [Értékei](https://github.com/Milky-Ways-Finest/milky/blob/master/karakterek/npc/Bifff.md)
+[Értékei](https://github.com/Milky-Ways-Finest/milky/blob/master/karakterek/npc/Bifff.md)
