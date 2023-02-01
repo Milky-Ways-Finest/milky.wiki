@@ -120,7 +120,7 @@ Rebesgetnek pletykákat, hogy a kaganátus területén kívül, a szektor más t
 - Van már pár, szektort járó, intelligens lény, akik valójában verdant manifesztumok
 
 ### Level-2 titkok
-- Mágikus lények, létrejöttük sok közös forrásban egyezik az élő hajtóművekével.
+- Mágikus lények, létrejöttük sok közös forrásban egyezik az [élő hajtóművekével](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1).
 - A verdantok mágikus lények, erdőik képesek mágikus csomópontokat létrehozni, áramlatokat befolyásolni. Invictus, a Galateán birodalom feje is ezért adott nekik sok bolygót a birodalom területén, mivel a galateánokat titokban a mágia élteti, anélkül hosszútávon "leprát" kapnak, szoborrá válnak és szétporladnak.
 
 ## Események
