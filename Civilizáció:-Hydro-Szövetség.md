@@ -4,27 +4,27 @@ Vannak olyan intelligens vízi lények, amelyek más domináns, szárazföldi ku
 
 A Hydro szövetség tagjai között találunk medúzaszerű és polipszerű gerinctelen életformákat, halembereket, rákembereket egyaránt.
 
-### Államszervezet
+## Államszervezet
 
 Puha diktatúra. A pártvezér nagyon joviális, jóindulatú, autoriter bálna.
 
 Minden nagyon túlbürokratizált, ezért mindent okosba oldanak meg, rengeteg a hálapénz, lefizetés.
 
-### Kultúra
+## Kultúra
 
 Alapvetően materialista, de nem tiltott a vallásgyakorlás.
 
-### Bolygók, helyszínek
+## Bolygók, helyszínek
 
-#### Buborékváros
+### Buborékváros
 
 A Szövetség egyik legnagyobb központja, gyakorlatilag egy mesterséges kisbolygó, egy gömb alakú, vízzel teli űrállomás, ahol vízi lények, fajok hihetetlen kavalkádját találjuk. 🔴**TODO**🔴
 
-#### Csepp űrállomás
+### Csepp űrállomás
 
 Ez a komplexum ad otthont azoknak, akik disszidáltak, de honvágyat éreznek. Szigorúan tiltott itt a korrupció. Az űrállomást fenntartó szervezet vallásos, direkt felvettek egy vallást a Humán birodalom államvallása mintájára. Egy katolikushoz hasonló, anyagias egyház, vezetőjük egy megtermett, vörös páncélos ízeltlábú hatalmas szakállszerű lelógó csápokkal.
 
-### Szövetségesek, ellenségek
+## Szövetségesek, ellenségek
 
 A szövetség rossz szokása, hogy gyakran egyszerűen betolakodnak más, lakott bolygókra, és sunyiban beköltöznek azok óceánaiba - előzetes egyeztetés nélkül. Ezzel sikeresen szert tettek pár haragosra. 
 
@@ -34,7 +34,7 @@ A szövetség rossz szokása, hogy gyakran egyszerűen betolakodnak más, lakott
 
 - [El Amigo](./Helysz%C3%ADn:-Pengan#el-amigo) az [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) körözés alatt áll a szövetség területén [nafta](./Item:-Nafta) lopás és árulás miatt. Bővebben lásd a [szócikke](./Helysz%C3%ADn:-Pengan#el-amigo) elejét. 
 
-### Személyek
+## Személyek
 * Barlon a Fehér: dagadt, ronda, kalapos, hófehér delfin. Hydro diplomata a [FŰRÉSZ Unióban](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3).\
 (Marlon Brando a "Dr Moreau szigete" filmből)
 
