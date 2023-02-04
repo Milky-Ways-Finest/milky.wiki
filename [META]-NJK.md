@@ -4,7 +4,7 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Argruk](./NJK:-Argruk) (tőzsdemágnás, újgazdag balfék az Expón)
 - [Astaala](./NJK:-Astaala-az-%C5%B1rcsiga) (űrcsiga kereskedő)
 - [Astorius](./NJK:-Astorius) (Építész az Expón)
-- [Barlon, a fehér](./Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g#barlon-a-feh%C3%A9r)
+- [Barlon, a fehér](./Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g#barlon-a-feh%C3%A9r) (Hydro-szövetség diplomata delfin)
 - [Bexter Pandora](./NJK:-Bexter-Pandora) (mestertolvaj)
 - [Bifff](./NJK:-Bifff) (űrfuvaros és naftaszőkítő)
 - [Chedar Broslowski](./NJK:-Chedar-Broslowski) (Kelin apja) ⭐
