@@ -26,13 +26,13 @@ Ez a komplexum ad otthont azoknak, akik disszidáltak, de honvágyat éreznek. S
 
 ### Szövetségesek, ellenségek
 
-Gyakran egyszerűen betolakodnak más, lakott bolygókra, és beköltöznek az óceánokba. 
+A szövetség rossz szokása, hogy gyakran egyszerűen betolakodnak más, lakott bolygókra, és sunyiban beköltöznek azok óceánaiba - előzetes egyeztetés nélkül. Ezzel sikeresen szert tettek pár haragosra. 
 
-A [Tudományos életközösséggel](./Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) ezért nem olyan régen össze is különböztek. 
+- A [Tudományos életközösséggel](./Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) ezért nem olyan régen össze is különböztek. 
 
-Előfordult, hogy az [Agrant Verdant](./Civiliz%C3%A1ci%C3%B3:-Agra-Verdant) megjelent az ő életterükön, illetve ugyanez fordítva is. Ez kisebb helyszíni villongásokhoz vezetett.
+- Előfordult, hogy az [Agrant Verdant](./Civiliz%C3%A1ci%C3%B3:-Agra-Verdant) megjelent az ő életterükön, illetve ugyanez fordítva is. Ez kisebb helyszíni villongásokhoz vezetett.
 
-🔴**TODO**🔴: _[El Amigo](./Helysz%C3%ADn:-Pengan#el-amigo) kőrözés alatt áll a H.Sz. területén. Kidolgozni, hogy miért._
+- [El Amigo](./Helysz%C3%ADn:-Pengan#el-amigo) az [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) körözés alatt áll a szövetség területén [nafta](./Item:-Nafta) lopás és árulás miatt. Bővebben lásd a [szócikke](./Helysz%C3%ADn:-Pengan#el-amigo) elejét. 
 
 ### Személyek
 * Barlon a Fehér: dagadt, ronda, kalapos, hófehér delfin. Hydro diplomata a FŰRÉSZ Unióban. (Marlon Brando a "Dr Moreau szigete" filmből)
