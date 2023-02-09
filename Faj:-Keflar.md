@@ -1,0 +1,1 @@
+Medúzaszerű szárazföldi faj. Gyakori a testszőrzet, leginkább a szakáll. Legtöbbjük bongyor, göndör fürtökkel büszkélkedhet. Áttetsző, lábasfejű, sok végtaggal rendelkező, lebegő élőlények az Igazságosság nevű Erény királyságában.  
