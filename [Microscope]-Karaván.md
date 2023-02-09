@@ -135,7 +135,7 @@ Fontos számukra a sport, az Olimpia állandó fogalom náluk.
 
 #### Szívósság
 
-Előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére.
+Előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére. Meggyőződése, hogy a következő kor a Sötétség kora lesz. Ő maga kalandozóként járja a csillagrendszereket, ereklyékre vadászva. Irodalmi emlékeket, fontos kegytárgyakat, tudományos jelentőségű anyagokat gyűjt. A fedélzetén a saját titkosszolgálata/szektája tagjai utaznak, és ők hajtják végre a küldetéseit.
 
 **Level 2 titok**\
 Valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre készülnek. A teljes kihalásra is felkészült: van nála magbank és minden élő fajból örökítőanyag. Saját szekta/titkosszolgálat áll a rendelkezésére.
