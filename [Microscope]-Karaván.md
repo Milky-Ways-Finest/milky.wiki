@@ -112,9 +112,9 @@ Holléte pillanatnyilag ismeretlen. 🟢Afrodité szerint meg tudná gyógyítan
 
 #### Bátorság
 
-Meggyőzte a Humán császár, hogy legyen a zászlóshajója hajtóműve. Elment a Humánokhoz csíharcot tanulni
+Részt vett a Terror elleni háborúban kalandorként. Utána sokáig tevékenykedett önálló kalandozóként az Orion-ködben, de hamar túl sok ellenséget szerzett. Most már évezredek óta inkognitóban tevékenykedik.
 
-🔴TODO: ez sima feltápolás. E helyett kitalálni valami kreatívat.🔴
+Jelenleg az Orion-köd szuperhőse. Senki sem tudja róla, hogy önjelölt igazságosztóként tevékenykedik egy nagy vadászgéppé alakítva. Nincs is fedélzete. Viszont az egész szektor úgy hiszi, hogy egy FŰRÉSZ uniós torf férfi az, aki vezeti a hajót. Arany Sólyom néven ismerik a szuperhőst, valójában egy Helmut Temüdzsin nevű torf színész alakítja. Szinte sosem hagyja el a luxusszigetén lévő haciendáját. Videojátékokban, sorozatokban is felbukkan.
 
 #### Takarékosság
 
