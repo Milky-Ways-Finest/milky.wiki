@@ -108,6 +108,10 @@ Kereskedésből, ügyeskedésből jól elvolt sokáig, majd 300 éve - már bőv
 
 #### Gondoskodás
 
+Amikor kivált a Karavánból, sok karavántag vele tartott. Ők úgy gondolják, hogy valójában ők követik egyedül a Karaván eredeti hitvallását. Állandóan úton vannak, és ahol felbukkannak, hívek veszik körül őket. Ötvözik a mágikus és a hagyományos gyógyászatot. Rengeteg ereklyéjük van. 
+
+Sokszor védelemre szorulnak, de ilyenkor valahogyan mindig felbukkan Bátorság, és megvédi őket. Bátorság és Gondoskodás valójában házastársak, bár van, hogy évtizedekig nem találkoznak. Kicsit mindannyian zakkantak, ezért elég furcsa a kapcsolatuk.
+
 Holléte pillanatnyilag ismeretlen. 🟢Afrodité szerint meg tudná gyógyítani El Amigót.
 
 #### Bátorság
