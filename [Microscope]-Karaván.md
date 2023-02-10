@@ -35,7 +35,7 @@ Hosszú évszázadok évezredek sodródása után a Bárka találkozott a Karav�
 - [Tachibana](./Faj:-Tachibana) (szamuráj narancsok)
 - A hajnal farkasai
 - Éjrókák
-- Vérmágus mackók
+- Vérmágus mackók ([ursallok](./Faj:-Ursall))
 - A Bárka rókái (woukok)
 - Űrdelfinek
 - Toffeldir: Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 
