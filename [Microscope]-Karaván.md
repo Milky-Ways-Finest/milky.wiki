@@ -32,7 +32,7 @@ Hosszú évszázadok évezredek sodródása után a Bárka találkozott a Karav�
 
 Így a Karaván alapító fajai a hat, korábban háborúzó fajból, plusz immár a Bárka generációs hajó által szállított wouk fajból tevődtek össze:
 
-- Tachibana: Szamuráj narancsok
+- [Tachibana](./Faj:-Tachibana) (szamuráj narancsok)
 - A hajnal farkasai
 - Éjrókák
 - Vérmágus mackók
