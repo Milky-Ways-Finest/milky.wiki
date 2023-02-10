@@ -118,10 +118,10 @@ Holléte pillanatnyilag ismeretlen. 🟢Afrodité szerint meg tudná gyógyítan
 
 Részt vett a [Terror](./Faj:-Terror) elleni háborúban kalandorként. Utána sokáig tevékenykedett önálló kalandozóként az Orion-ködben, de hamar túl sok ellenséget szerzett. Most már évezredek óta inkognitóban tevékenykedik.
 
-Jelenleg az Orion-köd szuperhőse. Senki sem tudja róla, hogy önjelölt igazságosztóként tevékenykedik egy nagy vadászgép formájában. Nincs is fedélzete, ennek oka, hogy nem egy űrhajóba építtette be magát, hanem a saját testét formálta át harci űrhajóvá, némi páncélzattal és fegyverekkel beborítva.
+Jelenleg az Orion-köd szuperhőse. Senki sem tudja róla, hogy önjelölt igazságosztóként tevékenykedik egy nagy vadászgép formájában. Nincs is fedélzete, ennek oka, hogy nem egy űrhajóba építtette be magát, hanem a saját testét formálta át harci űrhajóvá - némi külső páncélzattal és fegyverekkel beborítva.
 
 *Level-1 titok*\
-Az egész szektor úgy hiszi, hogy egy [FŰRÉSZ uniós](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) hímnemű [torf](./Faj:-Torf) a hős, aki vezeti az űrhajót, akit Arany Sólyom néven ismernek. Valójában egy Helmut Temüdzsin nevű torf színész alakítja, aki szinte sosem hagyja el luxusszigetén lévő haciendáját, valódi akcióban nem is vesz részt. Videójátékokban, sorozatokban is felbukkan.
+Az egész szektor úgy hiszi, hogy egy [FŰRÉSZ uniós](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) hímnemű [torf](./Faj:-Torf) a hős - Arany Sólyom néven - aki legendás űrhajójával igazságot oszt. Ő valójában egy [Helmut Temüdzsin](./NJK:-Helmut-Tem%C3%BCdzsin) nevű torf színész, akit *Bátorság* fogadott fel és aki szinte sosem hagyja el luxusszigetén lévő haciendáját, valódi akcióban nem is vesz részt, csak videós bejelentkezéseket, riportokat ad CGI háttérrel. Temüdzsin (mint Arany Sólyom) videójátékokban, fiktív sorozatokban is felbukkan, ünnepelt sztár. Valódi neve és identitása nem köztudott.
 
 #### Takarékosság
 
