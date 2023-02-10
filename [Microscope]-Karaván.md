@@ -50,7 +50,8 @@ A békét kötött fajok maradéka rájött, hogy itt most valami történelmit 
 
 A rituálé egy teljes héten keresztül tartott, amelynek során az önkéntesek lelke egyesült a gépekkel és szerves fémmé formálta át azokat. A hősök tudata ugyan elveszett, de moráljuk és erkölcsük, mely a lelkük esszenciájában lakott megmaradt. A "kelyhek", azaz a hajtóművek, melyekben újjászülettek rendkívül változatos formavilágúak voltak. Nem csak funkcionálisban, de művészi alkotás tekintetében is egyedülállónak mondhatóak.
 
-Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a hajtóművek a neveiket is.
+Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a hajtóművek a neveiket is.\
+Ők lettek az [Erények](./NJK:-Erények-(élő-hajtóművek)).
 
 - Bölcsesség - Macik ([ursallok](./Faj:-Ursall)) által adott hajtómű (valójában nem a legbölcsebb maci lelke van benne, hanem a Sikolykirályé (lásd lenn))
 - Bátorság - Tachibana Szamuráj narancsok által adott hajtómű
