@@ -76,7 +76,8 @@ A Karaván a [Matéria](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-kora) korszakának ele
 
 ### A Sikolykirály-hajtómű megőrül
 
-Mikor a Karaván az Orion-ködbe ért, bejárta annak egy egykori, Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központját is, amely a [Matéria korában](./wiki/!!%C3%89r%C3%A1k) a leendő [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
+Mikor a Karaván az Orion-ködbe ért, bejárta annak egy egykori, Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központját is, amely a [Matéria korában](./wiki/!!%C3%89r%C3%A1k) a leendő [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.\
+Ez után sötét útra lépett, erről [bővebben itt](.i/Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom#level-2-titok).
 
 ### Megbomló egység
 
