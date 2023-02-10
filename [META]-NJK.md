@@ -13,6 +13,7 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [El Amigo](./Helysz%C3%ADn:-Pengan#el-amigo) (nafta junkie élő hajtómű)
 - [Elior Klosto](./NJK:-Elior-Klosto) (syle maffiafőnök)
 - [El Presidente Rey Generalissimo Excelencia](./Helysz%C3%ADn:-Pengan#el-presidente-rey-generalissimo-excelencia) ✝️
+- [Erények](./NJK:-Erények-(élő-hajtóművek)) (a Karaván ősi élő hajtóművei)
 - [Geid Baul](./NJK:-Geid-Baul) (Csillagközi maffiózó, ex-szekus, a parti nemezise)
 - [Grkxx27](./NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus) (inszektoid vándorfilozófus)
 - [Helmut Temüdzsin](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Helmut-Tem%C3%BCdzsin) (torf, szuperhőst megszemélyesítő médiaszereplő)
