@@ -15,6 +15,7 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [El Presidente Rey Generalissimo Excelencia](./Helysz%C3%ADn:-Pengan#el-presidente-rey-generalissimo-excelencia) ✝️
 - [Geid Baul](./NJK:-Geid-Baul) (Csillagközi maffiózó, ex-szekus, a parti nemezise)
 - [Grkxx27](./NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus) (inszektoid vándorfilozófus)
+- [Helmut Temüdzsin](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Helmut-Tem%C3%BCdzsin)
 - [Hurvis Ulenor](./NJK:-Hurvis-Ulenor) (syle maffiózó, Elior Klosto utódja) ✝️
 - [Kadhira](./NJK:-Kadhira) (Torf kagán)
 - [Kilégzés](./NJK:-Kil%C3%A9gz%C3%A9s) (Értelmes gombatelep, hacker) ⭐
