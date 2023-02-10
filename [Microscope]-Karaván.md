@@ -62,7 +62,7 @@ Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a haj
 
 ### A Sikolykirály tisztátalan mágiája
 
-A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé során cselvetéssel beleköltözött az egyik születő hajtóműbe. A vérmágus faj elvileg kiválasztott egy feddhetetlen jellemű önkéntest, hogy a *Bölcsesség* nevű hajtómű megteremtéséhez a tudatot szolgáltassa. A Sikolykirály azonban átvette a hatalmat az önkéntes teste fölött, és mágiájával elérte, hogy titokban az ő tudata kerüljön át a hajtóműbe. Azt hitte, a machináció révén meg tudja őrizni az emlékeit is, ám ebben kudarcot vallott. A félig-meddig sikerült mágia hatására viszont a megszületett hajtómű személyisége tényleg labilis lett, aminek meg is lett az eredménye. [Lásd később](./%5BMETA%5D-Microscope#a-sikolykir%C3%A1ly-hajt%C3%B3m%C5%B1-meg%C5%91r%C3%BCl).
+A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé során cselvetéssel beleköltözött az egyik születő hajtóműbe. A vérmágus faj elvileg kiválasztott egy feddhetetlen jellemű önkéntest, hogy a *Bölcsesség* nevű hajtómű megteremtéséhez a tudatot szolgáltassa. A Sikolykirály azonban átvette a hatalmat az önkéntes teste fölött, és mágiájával elérte, hogy titokban az ő tudata kerüljön át a hajtóműbe. Azt hitte, a machináció révén meg tudja őrizni az emlékeit is, ám ebben kudarcot vallott. A félig-meddig sikerült mágia hatására viszont a megszületett hajtómű személyisége tényleg labilis lett, aminek meg is lett az eredménye. [Lásd később](#a-sikolykir%C3%A1ly-hajt%C3%B3m%C5%B1-meg%C5%91r%C3%BCl).
 
 ### A szektor elhagyása, út az ismeretlenbe
 
