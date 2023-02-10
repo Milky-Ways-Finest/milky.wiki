@@ -13,6 +13,7 @@ Fajok gyűjtő- és metaoldala.
 - [Sneeper](./Faj:-Sneeper)
 - [Syle](./Faj:-Syle)
 - [Sáskaember](./Faj:-S%C3%A1skaember)
+- [Tachibana](./Tachibana) (szamuráj narancsok)
 - [Tachionida](./Faj:-Tachionida)
 - [Tecuesan](./Faj:-Tecuesan)
 - [Terror](./Faj:-Terror) (viator)
