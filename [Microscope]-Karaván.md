@@ -62,7 +62,7 @@ Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a haj
 
 ### A Sikolykirály tisztátalan mágiája
 
-A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé során cselvetéssel beleköltözött az egyik születő hajtóműbe. A vérmágus faj elvileg kiválasztott egy feddhetetlen jellemű önkéntest, hogy a hajtómű megteremtéséhez a tudatot szolgáltassa. A Sikolykirály azonban átvette a hatalmat az önkéntes teste fölött, és mágiájával elérte, hogy titokban az ő tudata kerüljön át a hajtóműbe. Azt hitte, a machináció révén meg tudja őrizni az emlékeit is, de ebben kudarcot vallott. Viszont a megszületett hajtómű személyisége tényleg labilis lett, aminek meg is lett az eredménye ([lásd később](./%5BMETA%5D-Microscope#a-sikolykir%C3%A1ly-hajt%C3%B3m%C5%B1-meg%C5%91r%C3%BCl)).
+A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé során cselvetéssel beleköltözött az egyik születő hajtóműbe. A vérmágus faj elvileg kiválasztott egy feddhetetlen jellemű önkéntest, hogy a *Bölcsesség* nevű hajtómű megteremtéséhez a tudatot szolgáltassa. A Sikolykirály azonban átvette a hatalmat az önkéntes teste fölött, és mágiájával elérte, hogy titokban az ő tudata kerüljön át a hajtóműbe. Azt hitte, a machináció révén meg tudja őrizni az emlékeit is, ám ebben kudarcot vallott. A félig-meddig sikerült mágia hatására viszont a megszületett hajtómű személyisége tényleg labilis lett, aminek meg is lett az eredménye ([lásd később](./%5BMETA%5D-Microscope#a-sikolykir%C3%A1ly-hajt%C3%B3m%C5%B1-meg%C5%91r%C3%BCl)).
 
 ### A szektor elhagyása, út az ismeretlenbe
 
@@ -76,7 +76,7 @@ A Karaván a [Matéria](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-kora) korszakának ele
 
 ### A Sikolykirály-hajtómű megőrül
 
-Mikor a Karaván az Orion-ködbe ért, annak is egy egykori, Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központjába, amely a [Matéria korában](./wiki/!!%C3%89r%C3%A1k) a leendő [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
+Mikor a Karaván az Orion-ködbe ért, bejárta annak egy egykori, Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központját is, amely a [Matéria korában](./wiki/!!%C3%89r%C3%A1k) a leendő [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
 
 ### Megbomló egység
 
