@@ -27,10 +27,6 @@ A Hajnal farkasai közül egy bizonyos "Harmat Hercegnő", illetve az Éjrókák
 ## A Sikoly király
 A _Hold herceg_ eltűnt, később a vérmágus ursall mackók találták meg sodródó, súlyosan sérült űrkapszuláját, de már halott volt. Az ilyesmi viszont nem jelentett akadályt a maciknak, akik nekromanta mágiát gyakoroltak, így hát feltámasztották, majd befogadták, sőt mágikus képzésükbe is bevonták, évek alatt igen nagy tudásra tett szert. Teltek az évek és úgy érezte, visszatérhet az Éjrókák közé, sőt a trónra is igényt tartott, amelyet eddigre elfoglalt valamelyik oldalági rokona. Viszont a nép ekkor már nem akarta őt, ebben valószínűleg szerepet játszott élőholt kinézete, iszonyodva fogadták egykori rokonai és az átlagemberek is. Új neve ekkor már _Sikoly király_ volt, ami jobban is illett hozzá, tekintve, hogy már élőholt vérmágusként gondolt magára. Hatalomvágyát és erőszakosságát életében még tudta uralni jobbik énje, de a halál és feltámasztás traumája sokat kiölt régi személyiségéből, így ezen negatív vonásai vették át végül az uralmat jellemében.
 
-
-🔴 A macik hogy kapcsolódtak be a háborúba?
-
-
 ## A vérmágusok felélesztik a Leviatánt
 
 A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egymást és úgy gondolták, nekik is jól jönne pár új naprendszer, ezért úgy gondolták jó ötlet lenne kísérletekkel fegyerré tenni egy titkos ereklyéjüket, ami nemrég találtak az ürben sodródva:\
