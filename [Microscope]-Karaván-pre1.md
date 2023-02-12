@@ -1,4 +1,56 @@
-# A Karaván megjelenése
+# A Karaván történelme
+
+
+## A wouk faj és a Bárka
+
+Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) indult útnak egy generációs hajó - a Bárka. Ennek utasai a teljes korszakváltás alatt hibernált állapotban voltak, a [Szinkronicitás korszaka](./!!%C3%89r%C3%A1k#3-szinkronicit%C3%A1s-korszaka) alatt viszont a hajó épp egy olyan területen haladt át a korszakhatár idején, ahol egy mágikus fókuszpont lobbant fel - a mágia változásának következtében. Egy űrben élő, testetlen, a [tachionidákhoz](./Faj:-Tachionida) hasonló lény a mágia hatására megerősödött, vagy tán öntudatra is ébredt. Érzékelte a Bárkát és hogy az utasai veszélyben vannak, mert annak hajtóműve megsérült. Az erős mágikus mező segítségével egyesült a Bárka hajtóművével, és létrejött az egyik első [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1), amely a mágia hatására átnemesedett, immáron szerves, élő fémből épült fel. A Szinkronicitás korszaka alatt, a megnövekedett mágia hatására több, más, hasonló élő hajtómű keletkezett.\
+🔴Ezt majd kifejteni kicsit (nem kizárólag Karaván-specifikusak vannak)🔴
+
+
+
+## A fajháborúk előzménye
+**Helyszín**: Láng-köd 🔴link\
+**Éra**: [Mágusok kora](./!!%C3%89r%C3%A1k) vége
+
+A Láng-köd **szektorban** 4 különböző faj képviselői éltek saját birodalmaikban, számos naprendszert uralva. 
+
+- Éjrókák (bolygótolvajok, rókaszerű, szárnyas humanoidok)
+- [Tachibanák](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Tachibana) (szamuráj narancsok)
+- [Ursall](./Faj:-Ursall) fajú kis macik (Vérmágusok, "A keserű sóhajok népe")
+- A hajnal farkasai (farkasszerű humanoidok)
+
+Köztük a viszony már erősen romlásnak indult, leginkább a rókák és a farkasok közt, ahol már kimondottan ellenséges volt a viszony, határvillongások, kisebb összecsapások is előfordultak.
+
+A Hajnal farkasai közül egy bizonyos "Harmat Hercegnő", illetve az Éjrókák népéből a "Hold Herceg" - mindketten népük vezető rétegeiből - a tiltások ellenére titokban egymásba szerettek és közösen megszöktek népeiktől. Mindkét faj katonái bolygóról bolygóra üldözték őket, végül a Tachibana narancsok bolygóján rejtőztek el, nem is sejtve, hogy ezzel gyakorlatilag odaviszik a szárba szökő háborút. A rókahercegnő a farkasok rajtaütésében életét vesztette. A narancsok népe, amely szigorú katonai kódex szerint élt, ezen rendkívül feldühödött és megtámadták a háborúzó feleket, mondhatni "belepearlharborozták" magukat a háborúba.
+
+A Hold herceg eltűnt, később a vérmágus ursall mackók találták meg sodródó, súlyosan sérült űrkapszuláját, de már halott volt. Az ilyesmi viszont nem jelentett akadályt a maciknak, akik nekromanta mágiát gyakoroltak, így hát feltámasztották, majd befogadták, sőt mágikus képzésükbe is bevonták, évek alatt igen nagy tudásra tett szert. Teltek az évek és úgy érezte, visszatérhet az Éjrókák közé, sőta trónra is igényt tartott, amelyet eddigre elfoglalt valamelyik oldalági rokona. Viszont a nép ekkor már nem akarta őt, ebben nem sokat segített élőholt kinézete, iszonyodva fogadták egykori rokonai is. Új neve ekkor már *Sikoly király* volt, ami jobban is illett hozzá, tekintve, hogy már egy élőholt vérmágus volt ekkor. Hatalomvágyát és erőszakosságát korábban még tudta uralni, de a halál és feltámasztás traumája sokat kiölt a régi személyiségébő, így ezen jellemvonásai vették át az uralmat személyisége felett.
+
+
+
+## A fajháborúk kitörése
+
+## A vérmágusok felélesztik a Leviatánt
+
+## A vérmágusok rájönnek, hogy nem tudják megállítani a Leviatánt
+
+## A lélekfutárok (Egy kalandozócsapat legyőzi a Leviatánt)
+
+* egyesíteni a két hasonló bekezdést
+
+## A generációs hajó
+
+### Felbukkanás
+
+### A megmaradt fajok találkozása a generációs hajóval
+
+
+## A Leviatán bebörtönzése a fajok összefogásával és a generációs hajtóművel
+
+## A Szent Kapu klán létrejötte
+
+## A Karaván megalakulása, döntés a szektor elhagyásáról
+
+
 
 IDŐPONT: Éraforduló, A Mágusok kora vége, a Matéria kora eleje
 
@@ -20,20 +72,6 @@ A vérmágusok lelkek segítségével leheltek bele új "életet"? Egy teljes sz
 
 ESEMÉNY: A fajháborúk kezdete
 
-Résztvevő fajok:
-
-    Éjrókák (bolygótolvajok)
-    Szamuráj narancsok
-    Vérmágusok (A keserű sóhajok népe) (ursall fajú kis macik)
-    A hajnal farkasai
-
-Hajnal farkasai - Harmat Hercegnő
-Éji rókák - Hold Herceg (később Sikoly király)
-
-Rómeó és Júlia szerelem alakul ki köztük. Bolygóról bolygóra üldözik őket mind a két faj katonái.
-A narancsok bolygóján rejtőztek el, ezzel odavitték a háborút. A hercegnő meghalt az összecsapásban. A narancsok ezen bepipultak és megtámadták a háborúzókat, belepearlharborozták magukat a háborúba.
-
-A herceg eltűnt, a vérmágusok találták meg, feltámasztották, kiképezték. Évekkel később visszatért, és a rókák trónját akarta, amelyet eddigre elfoglalt valamelyik oldalági rokona. A nép ekkor már nem akarta őt. Új neve ekkor már "Sikoly király" volt. Ez jobban is illett hozzá, tekintve, hogy egy kvázi élőholt vérmágus lett. Hatalomvágya és erőszakossága átvette az uralmat személyisége felett.
 
 ---
 
