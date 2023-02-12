@@ -10,7 +10,7 @@ Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel m
 
 ## A fajháborúk előzménye
 **Helyszín**: Láng-köd 🔴link\
-**Éra**: [Mágusok kora](./!!%C3%89r%C3%A1k) vége
+**Éra**: [Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora) végefelé
 
 A Láng-köd **szektorban** 4 különböző faj képviselői éltek saját birodalmaikban, számos naprendszert uralva. 
 
