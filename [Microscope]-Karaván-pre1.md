@@ -6,8 +6,6 @@
 Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) indult útnak egy generációs hajó - a Bárka. Ennek utasai a teljes korszakváltás alatt hibernált állapotban voltak, a [Szinkronicitás korszaka](./!!%C3%89r%C3%A1k#3-szinkronicit%C3%A1s-korszaka) alatt viszont a hajó épp egy olyan területen haladt át a korszakhatár idején, ahol egy mágikus fókuszpont lobbant fel - a mágia változásának következtében. Egy űrben élő, testetlen, a [tachionidákhoz](./Faj:-Tachionida) hasonló lény a mágia hatására megerősödött, vagy tán öntudatra is ébredt. Érzékelte a Bárkát és hogy az utasai veszélyben vannak, mert annak hajtóműve megsérült. Az erős mágikus mező segítségével egyesült a Bárka hajtóművével, és létrejött az egyik első [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1), amely a mágia hatására átnemesedett, immáron szerves, élő fémből épült fel. A Szinkronicitás korszaka alatt, a megnövekedett mágia hatására több, más, hasonló élő hajtómű keletkezett.\
 🔴Ezt majd kifejteni kicsit (nem kizárólag Karaván-specifikusak vannak)🔴
 
-
-
 ## A Láng-köd fajai és birodalmai
 **Helyszín**: Láng-köd 🔴link\
 **Éra**: [Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora) végefelé
@@ -35,7 +33,7 @@ A fenti szerkezetet valójában egy - már kihalt - faj alkotta meg a [Technoló
 
 A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek, melynek során egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - is feláldoztak sötét praktikáik érdekében. Az életre keltő rituálé mágiája sikerült, de azt élőlényekre szabdták, az állomás pedig közel sem volt az. A furcsa hibrid mágia eredményeképpen az állomás valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
 
-Megszületett a **_Napfaló Leviatán!_**\
+## Megszületett a Napfaló Leviatán!
 Természetesen elszabadult, - a maciknak esélye nem volt megállítani - és elkezdte a Láng-köd csillagait "felfalni". Pár évtized alatt elért a háborúzó felek naprendszereibe is - totális megdöbbenést keltve. Senki nem volt felkészülve egy ilyen kaliberű szereplőre, ráadásul ekkorra már rendesen kivérzett minden hadakozó fél, irtózatos népességcsökkenést szenvedtek el az évtizedes, értelmetlen háborúban. A macik mélyen kussoltak a Leviatánnal kapcsolatos szerepükről, így a másik 3 faj mind új, külső fenyegetésként tekintett a betolakodóra. A teljes megsemmisülés veszélye akkora volt, hogy a háborúzó felek kényszerű tűzszünetet kötöttek és összefogtak a közös ellenség ellen.
 
 🔴JELENET: A vérmágusok rájönnek, hogy nem tudják megállítani a Leviatánt
