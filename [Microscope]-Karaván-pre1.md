@@ -8,7 +8,7 @@ Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel m
 
 
 
-## A Lán-köd fajai és birodalmai
+## A Láng-köd fajai és birodalmai
 **Helyszín**: Láng-köd 🔴link\
 **Éra**: [Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora) végefelé
 
