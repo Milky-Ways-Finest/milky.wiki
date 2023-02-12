@@ -8,7 +8,7 @@ Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel m
 
 
 
-## A fajháborúk előzménye
+## A Lán-köd fajai és birodalmai
 **Helyszín**: Láng-köd 🔴link\
 **Éra**: [Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora) végefelé
 
@@ -19,19 +19,32 @@ A Láng-köd **szektorban** 4 különböző faj képviselői éltek saját birod
 - [Ursall](./Faj:-Ursall) fajú kis macik (Vérmágusok, "A keserű sóhajok népe")
 - A hajnal farkasai (farkasszerű humanoidok)
 
-Köztük a viszony már erősen romlásnak indult, leginkább a rókák és a farkasok közt, ahol már kimondottan ellenséges volt a viszony, határvillongások, kisebb összecsapások is előfordultak.
+## A fajháborúk kitörése
+A fenti fajok között a viszony már erősen romlásnak indult, leginkább a rókák és a farkasok közt, ahol már kimondottan ellenséges volt a viszony, határvillongások, kisebb összecsapások is előfordultak.
 
 A Hajnal farkasai közül egy bizonyos "Harmat Hercegnő", illetve az Éjrókák népéből a "Hold Herceg" - mindketten népük vezető rétegeiből - a tiltások ellenére titokban egymásba szerettek és közösen megszöktek népeiktől. Mindkét faj katonái bolygóról bolygóra üldözték őket, végül a Tachibana narancsok bolygóján rejtőztek el, nem is sejtve, hogy ezzel gyakorlatilag odaviszik a szárba szökő háborút. A rókahercegnő a farkasok rajtaütésében életét vesztette. A narancsok népe, amely szigorú katonai kódex szerint élt, ezen rendkívül feldühödött és megtámadták a háborúzó feleket, mondhatni "belepearlharborozták" magukat a háborúba.
 
-A Hold herceg eltűnt, később a vérmágus ursall mackók találták meg sodródó, súlyosan sérült űrkapszuláját, de már halott volt. Az ilyesmi viszont nem jelentett akadályt a maciknak, akik nekromanta mágiát gyakoroltak, így hát feltámasztották, majd befogadták, sőt mágikus képzésükbe is bevonták, évek alatt igen nagy tudásra tett szert. Teltek az évek és úgy érezte, visszatérhet az Éjrókák közé, sőt a trónra is igényt tartott, amelyet eddigre elfoglalt valamelyik oldalági rokona. Viszont a nép ekkor már nem akarta őt, ebben valószínűleg szerepet játszott élőholt kinézete, iszonyodva fogadták egykori rokonai és az átlagemberek is. Új neve ekkor már *Sikoly király* volt, ami jobban is illett hozzá, tekintve, hogy már élőholt vérmágusként gondolt magára. Hatalomvágyát és erőszakosságát életében még tudta uralni jobbik énje, de a halál és feltámasztás traumája sokat kiölt régi személyiségéből, így ezen negatív vonásai vették át végül az uralmat jellemében.
+## A Sikoly király
+A _Hold herceg_ eltűnt, később a vérmágus ursall mackók találták meg sodródó, súlyosan sérült űrkapszuláját, de már halott volt. Az ilyesmi viszont nem jelentett akadályt a maciknak, akik nekromanta mágiát gyakoroltak, így hát feltámasztották, majd befogadták, sőt mágikus képzésükbe is bevonták, évek alatt igen nagy tudásra tett szert. Teltek az évek és úgy érezte, visszatérhet az Éjrókák közé, sőt a trónra is igényt tartott, amelyet eddigre elfoglalt valamelyik oldalági rokona. Viszont a nép ekkor már nem akarta őt, ebben valószínűleg szerepet játszott élőholt kinézete, iszonyodva fogadták egykori rokonai és az átlagemberek is. Új neve ekkor már _Sikoly király_ volt, ami jobban is illett hozzá, tekintve, hogy már élőholt vérmágusként gondolt magára. Hatalomvágyát és erőszakosságát életében még tudta uralni jobbik énje, de a halál és feltámasztás traumája sokat kiölt régi személyiségéből, így ezen negatív vonásai vették át végül az uralmat jellemében.
 
 
+🔴 A macik hogy kapcsolódtak be a háborúba?
 
-## A fajháborúk kitörése
 
 ## A vérmágusok felélesztik a Leviatánt
 
-## A vérmágusok rájönnek, hogy nem tudják megállítani a Leviatánt
+A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egymást és úgy gondolták, nekik is jól jönne pár új naprendszer, ezért úgy gondolták jó ötlet lenne kísérletekkel fegyerré tenni egy titkos ereklyéjüket, ami nemrég találtak az ürben sodródva:\
+egy kisebb hold méretű űrállomás-szerűséget, amiről nem tudtak szinte semmit, de rendkívól potens eszköznek tűnt.
+
+Ezt a szerkezet valójában egy már kihalt faj alkotta a [Technológia korában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) egyszeri használatra, ami után deaktiválták. Egy replikátor automata volt, aminek a feladata egy csillag körbevétele volt egy Dyson-gömbbel és annak energiájának befogása. A feladat után lekapcsolt.
+
+A vérmágusok mágiával kísérleteztek (ehhez értettek), egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - feláldoztak sötét praktikáik során. A mágiába hiba csúszott és az állomás valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
+
+Megszületett a **_Napfaló Leviatán_!**\
+Természetesen elszabadult és elkezdte a Láng-köd csillagait "felfalni", előbb-utóbb elért a háborúzó felek naprendszereibe is. A macik mélyen kussoltak szerepükről, így a többi 3 faj mind új, külső fenyegetésként tekintett a betolakodóra, ami akkora fenyegetést jelent a háborúzó felekre, hogy azok végül kénytelenek összefogni ellene.
+
+🔴JELENET: A vérmágusok rájönnek, hogy nem tudják megállítani a Leviatánt
+
 
 ## A lélekfutárok (Egy kalandozócsapat legyőzi a Leviatánt)
 
@@ -79,11 +92,6 @@ ESEMÉNY: A fajháborúk kitörése
 
 Üres még
 
----
-
-JELENET: A vérmágusok rájönnek, hogy nem tudják megállítani a Leviatánt
-
-Hamar rájönnek, hogy beláthatatlan következményei lesznek annak, hogy feltámasztották a Leviatánt. A többi faj számára sohasem vallották be, hogy ők hozták a szektorra a Leviatánt. Rajtuk kívül senki sem tudja, honnan jött a Leviatánt.
 
 ---
 
