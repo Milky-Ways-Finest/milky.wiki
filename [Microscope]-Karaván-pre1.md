@@ -22,34 +22,6 @@
 
 
 
-IDŐPONT: Éraforduló, A Mágusok kora vége, a Matéria kora eleje
-
----
-
-ESEMÉNY: A vérmágusok felélesztik a Leviatánt ⚫️
-
-Napfaló Leviatán
-
-Dyson-gömbökkel veszi körül a csillagokat, "kiszipolyozza" az energiájukat.
-
-A Leviatánt egy már kihalt faj alkotta a Technológia korában egyszeri használatra, ami után deaktiválták.
-
-A későbbiekben a Leviatán akkora fenyegetést jelent a háborúzó felekre, hogy azok kénytelenek összefogni ellene.
-
-A vérmágusok lelkek segítségével leheltek bele új "életet"? Egy teljes szolgafajt feláldoztak ezért. Félintelligens, bolytudatú termeszeket.
-
----
-
-ESEMÉNY: A fajháborúk kezdete
-
-
----
-
-ESEMÉNY: A fajháborúk kitörése 
-
-Üres még
-
-
 ---
 
 ESEMÉNY: Egy kalandozócsapat legyőzi a Leviatánt 
