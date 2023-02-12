@@ -29,15 +29,14 @@ A _Hold herceg_ eltűnt, később a vérmágus ursall mackók találták meg sod
 
 ## A vérmágusok felélesztik a Leviatánt
 
-A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egymást és úgy gondolták, nekik is jól jönne pár új naprendszer, ezért úgy gondolták jó ötlet lenne kísérletekkel fegyerré tenni egy titkos ereklyéjüket, ami nemrég találtak az ürben sodródva:\
-egy kisebb hold méretű űrállomás-szerűséget, amiről nem tudtak szinte semmit, de rendkívól potens eszköznek tűnt.
+A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egymást és úgy érezték, nekik is jól jönne pár új naprendszer, ezért arra gondoltak, jó ötlet lenne mágikus kísérletekkel fegyerré tenni egy nemrég a mélyűrben talált titkos ereklyéjüket. Ez egy kisebb hold méretű űrállomás volt, amiről a macik nem tudtak szinte semmit, de annyit kiderítettek, hogy mikor működött rendkívül potens eszköznek lehetett, így a háborút is eldöntheti a javukra.
 
-Ezt a szerkezet valójában egy már kihalt faj alkotta a [Technológia korában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) egyszeri használatra, ami után deaktiválták. Egy replikátor automata volt, aminek a feladata egy csillag körbevétele volt egy Dyson-gömbbel és annak energiájának befogása. A feladat után lekapcsolt.
+A fenti szerkezetet valójában egy - már kihalt - faj alkotta meg a [Technológia korában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) egyszeri használatra és feladata elvégzése után deaktiválták. Féynkorában egy replikátor automata volt, amelynek feladata egy csillag körbevétele és annak energiájának befogása volt egy Dyson-gömb felépítésével. Az állomás a feladat elvégeztével magától lekapcsolt.
 
-A vérmágusok mágiával kísérleteztek (ehhez értettek), egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - feláldoztak sötét praktikáik során. A mágiába hiba csúszott és az állomás valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
+A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek, melynek során egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - is feláldoztak sötét praktikáik érdekében. Az életre keltő rituálé mágiája sikerült, de azt élőlényekre szabdták, az állomás pedig közel sem volt az. A furcsa hibrid mágia eredményeképpen az állomás valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
 
-Megszületett a **_Napfaló Leviatán_!**\
-Természetesen elszabadult és elkezdte a Láng-köd csillagait "felfalni", előbb-utóbb elért a háborúzó felek naprendszereibe is. A macik mélyen kussoltak szerepükről, így a többi 3 faj mind új, külső fenyegetésként tekintett a betolakodóra, ami akkora fenyegetést jelent a háborúzó felekre, hogy azok végül kénytelenek összefogni ellene.
+Megszületett a **_Napfaló Leviatán!_**\
+Természetesen elszabadult, - a maciknak esélye nem volt megállítani - és elkezdte a Láng-köd csillagait "felfalni". Pár évtized alatt elért a háborúzó felek naprendszereibe is - totális megdöbbenést keltve. Senki nem volt felkészülve egy ilyen kaliberű szereplőre, ráadásul ekkorra már rendesen kivérzett minden hadakozó fél, irtózatos népességcsökkenést szenvedtek el az évtizedes, értelmetlen háborúban. A macik mélyen kussoltak a Leviatánnak kapcsolatos szerepükről, így a többi 3 faj mind új, külső fenyegetésként tekintett a betolakodóra. A fenyegetés akkora volt, hogy a háborúzó felek kényszerű tűzszünetet kötöttek és kénytelenek voltak összefogni ellene.
 
 🔴JELENET: A vérmágusok rájönnek, hogy nem tudják megállítani a Leviatánt
 
