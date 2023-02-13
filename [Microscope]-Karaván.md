@@ -100,13 +100,6 @@ A bárka 🔴wouk(?) fajú utasait befogadták a Karavánba. Az élő hajtómű 
 - Űrdelfinek 🔴(róluk eddig nem volt szó, ők is háborúztak?)
 - Toffeldir: Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 🔴(róluk eddig nem volt szó, ők is háborúztak?)
 
-
----
-
-🔴🔴🔴 BEILLESZT: [pre1](./%5BMicroscope%5D-Karav%C3%A1n-pre1) 🔴🔴🔴
-
----
-
 ## Terv az élő hajtóművek megalkotására
 
 A Bárka hajtóműve megdöbbentette a Karaván mágiatudóit és adta magát az ötlet, hogy építsenek ők is élő hajtóműveket - ekkor kapta tőlük az "**Ihlet**" nevet. Mágikus kutatásra és önkéntesekre viszont még szükség volt, hogy a megfelelő rituálékkal élőlények lelkeit költöztessék át a gépezetekbe. A mágiatudókkal párhuzamosan a mérnökök hét eposzi méretű hajtóművet építettek, amelyek - a terv szerint - vontatókötelekkel képesek lesznek maguk után húzni a teljes flottát, amint majd életre kelnek. A rituáléhoz szükséges elképesztő mennyiségű energiát a Dyson-gömbök szolgáltatták, amik még a Leviatán szolgálatában próbáltak minél több energiát kisajtolni a szektor napjaiból. A Karaván bölcsei tudták: ez lesz az utolsó próbálkozás, a rituálé a maradék energiát is elszívja majd a csillagokból, a szektor halála végleges lesz.
@@ -132,9 +125,25 @@ Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a haj
 
 A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé során cselvetéssel beleköltözött az egyik születő hajtóműbe. A vérmágus faj elvileg kiválasztott egy feddhetetlen jellemű önkéntest, hogy a *Bölcsesség* nevű hajtómű megteremtéséhez a tudatot szolgáltassa. A Sikolykirály azonban átvette a hatalmat az önkéntes teste fölött, és mágiájával elérte, hogy titokban az ő tudata kerüljön át a hajtóműbe. Azt hitte, a machináció révén meg tudja őrizni az emlékeit is, ám ebben kudarcot vallott. A félig-meddig sikerült mágia hatására viszont a megszületett hajtómű személyisége tényleg labilis lett, aminek meg is lett az eredménye. [Lásd később](#a-sikolykir%C3%A1ly-hajt%C3%B3m%C5%B1-meg%C5%91r%C3%BCl).
 
+## A Leviatán bebörtönzése a fajok összefogásával és a generációs hajtóművel
+
+A vezetőkben felmerült, hogy a Leviatán - hiába van hibernált állapotban - a jövőben újra veszélyt jelenthet, így valahogy be kéne zárni egy biztonságos helyre. Az élő hajtóművek által előállított energia, ami a hipertérutazáshoz kell, elegendő volt ahhoz, hogy a mágus mackók mágiájával rést nyissanak a tér szövetén, és a Leviatánt bebörtönözzék egy zsebuniverzumba.
+
+### Level-2 titok
+
+A Leviatán tudata most a fanatikus _Szent Kapu klán_ belső páholyának elitjének az elméjét mételyezi, mert a bebörtönzéséhez használt rituálé során rákapcsolódtak a tudatára ugyanúgy, mint _Margobango_ és a varázslat végére elméjükben maradt a Leviatán egy tudatszilánkja..
+
+## A Szent Kapu klán létrejötte
+
+A száműző rituálét végző mágusok megőrültek, és pár évtized után a Napfaló Leviatán megszállott hívei lettek. Titkos Páholyt hoztak létre klánukon belül (nagyjából a belső 5%) és azt kutatják, hogyan tudnák visszahozni a Leviatánt.
+
+🔴**LEGACY**: Margobango még él, és ő a jó sámán
+
+🔴**LEGACY**: Két megőrült vérmágus még él, akik a Szent Kapu szekta alapító atyjai
+
 ## A szektor elhagyása, út az ismeretlenbe
 
-Miután a hajtóművek megépültek, a korábban háborúzó fajok, immár laza klánokat alkotva megépítették a Karavánt nem csak formálisan, hanem ezúttal már fizikai valójában is: vontatókötelekkel a hét hajtómű mögé kötötték az egész flottájukat, ahova bolygóikról átköltöztek, minden kulturális és civilizációs emléket magukkal vittek, amit csak tudtak.
+Miután a hajtóművek megépültek, a korábban háborúzó fajok, - immár laza klánokat alkotva - megépítették a Karavánt immár nem csak formálisan, hanem fizikai valójában is: vontatókötelekkel a hét hajtómű mögé kötötték az egész flottájukat, ahova bolygóikról átköltöztek, minden kulturális és civilizációs emléket magukkal vittek, amit csak tudtak.
 
 🔴Itt nagy time-gap van, kidolgozatlan🔴
 
