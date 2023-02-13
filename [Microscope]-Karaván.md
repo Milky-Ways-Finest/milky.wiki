@@ -143,7 +143,7 @@ A száműző rituálét végző mágusok megőrültek, és pár évtized után a
 
 ## A szektor elhagyása, út az ismeretlenbe
 
-Miután a hajtóművek megépültek, a korábban háborúzó fajok, - immár laza klánokat alkotva - megépítették a Karavánt immár nem csak formálisan, hanem fizikai valójában is: vontatókötelekkel a hét hajtómű mögé kötötték az egész flottájukat, ahova bolygóikról átköltöztek, minden kulturális és civilizációs emléket magukkal vittek, amit csak tudtak.
+Miután a hajtóművek megépültek, a korábban háborúzó fajok, - immár laza klánokat alkotva - megépítették a Karavánt immár nem csak formálisan, hanem fizikai valójában is: vontatókötelekkel a hét hajtómű mögé kötötték az egész - a mágia-apály miatt már szinte mozgásképtelen - flottájukat, ahova bolygóikról átköltöztek, minden kulturális és civilizációs emléket magukkal vittek, amit csak tudtak.
 
 🔴Itt nagy time-gap van, kidolgozatlan🔴
 
