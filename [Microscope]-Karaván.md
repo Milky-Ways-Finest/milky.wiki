@@ -42,9 +42,9 @@ A macik megpróbálták uralmuk alá hajlítani, de természetesen elszabadult, 
 
 ## A lélekfutárok, a Leviatán legyőzése
 
-Az évekig/évtizedekig(🔴?) tartó elkeseredett támadások minimális kárt tudtak csak okozni a Leviatánban, fajok egyesült serege pedig lassan a harcképtelenség szélére sodródott. Eddigre már nagyjából rájöttek a Leviatán automata voltára és intelligenciájának elektronikus alapjaira.
+Az évekig/évtizedekig(🔴?) tartó elkeseredett támadások minimális kárt tudtak csak okozni a Leviatánban, a fajok egyesült serege pedig lassan a harcképtelenség szélére sodródott. Eddigre már nagyjából rájöttek a Leviatán automata voltára és intelligenciájának elektronikus alapjaira.
 
-Ekkor jött a zseniális ötlet: kiválogatták minden faj trash TV műsorainak legnyomorultabb valóságshow szereplőit és az ő tudatuk lenyomatát letárolták egy adattárolóban, amit "Frigyládának" neveztek el. A terv abból áll, hogy a letárolt végtelen butasággal és suttyósággal "megfertőzik" a replikátor agyát. Már csak egy csapat kellett, akik bejutnak, erre minden faj kijelölt egyet legkiválóbb embereiből. Ők letteka Lélekfutárok.
+Ekkor jött a zseniális ötlet: kiválogatták minden faj trash TV műsorainak legnyomorultabb valóságshow szereplőit és az ő tudatuk lenyomatát letárolták egy adattárolóban, amit "Frigyládának" neveztek el. A terv abból állt, hogy a letárolt végtelen butasággal és suttyósággal "megfertőzik" a replikátor agyát. Már csak egy csapat kellett, akik bejutnak - erre minden faj kijelölt egyet legkiválóbb embereiből. Ők lettek a Lélekfutárok.
 
 A csapat eljutott a vezérlőterembe, ahol végül be tudták juttatni a Frigyláda tartalmát a Leviatánba, viszont az áttöltés 70%-nál elakadt, mert a Leviatán védekezésképpen hibernációba kapcsolta magát és a kijáratokat is végleg lezárta. A Lélekfutárok tudták, hogy ezzel valamennyi időt nyertek a fajok számára, de végleges megoldást nem jelentett, így végzetes döntést hoztak: ottmaradnak a vezérlőteremben, és a csapat vérmágus mackója élőholttá változtatja mindegyiküket. Önfeláldozásukkal biztosították, hogy ha a Leviatán visszakapcsol, akkor a trash tudatok maradék 30%-át is be tudják majd küldeni.
 
