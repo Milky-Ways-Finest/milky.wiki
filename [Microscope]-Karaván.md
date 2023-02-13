@@ -30,7 +30,7 @@ A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egy
 
 A fenti szerkezetet valójában egy - már kihalt - faj alkotta meg még a [Technológia korában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka), de csak egyszeri használatra - feladata elvégzése után deaktiválták. Fénykorában egy replikátor automata volt, amelynek feladata egy csillag körbevétele és annak energiájának befogása volt egy Dyson-gömb felépítésével. Az állomás a feladat elvégeztével magától lekapcsolt.
 
-A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek, melynek során egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - is feláldoztak sötét praktikáik érdekében. Az életre keltő rituálé mágiája sikerült, de azt élőlényekre szabdták, az állomás pedig közel sem volt az. A furcsa hibrid mágia eredményeképpen az automata valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
+A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek, melynek során egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - is feláldoztak sötét praktikáik érdekében. Az életre keltő rituálé mágiája sikerült, de azt élőlényekre szabták, az állomás pedig közel sem volt az. A furcsa hibrid mágia eredményeképpen az automata valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
 
 ## Megszületett a Napfaló Leviatán!
 🔴JELENET: A vérmágusok rájönnek, hogy nem tudják megállítani a Leviatánt
