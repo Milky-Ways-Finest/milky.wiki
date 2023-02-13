@@ -30,12 +30,16 @@ A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egy
 
 A fenti szerkezetet valójában egy - már kihalt - faj alkotta meg a [Technológia korában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) egyszeri használatra és feladata elvégzése után deaktiválták. Féynkorában egy replikátor automata volt, amelynek feladata egy csillag körbevétele és annak energiájának befogása volt egy Dyson-gömb felépítésével. Az állomás a feladat elvégeztével magától lekapcsolt.
 
-A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek, melynek során egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - is feláldoztak sötét praktikáik érdekében. Az életre keltő rituálé mágiája sikerült, de azt élőlényekre szabdták, az állomás pedig közel sem volt az. A furcsa hibrid mágia eredményeképpen az állomás valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
+A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek, melynek során egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - is feláldoztak sötét praktikáik érdekében. Az életre keltő rituálé mágiája sikerült, de azt élőlényekre szabdták, az állomás pedig közel sem volt az. A furcsa hibrid mágia eredményeképpen az automata valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
 
 ## Megszületett a Napfaló Leviatán!
-Természetesen elszabadult, - a maciknak esélye nem volt megállítani - és elkezdte a Láng-köd csillagait "felfalni". Pár évtized alatt elért a háborúzó felek naprendszereibe is - totális megdöbbenést keltve. Senki nem volt felkészülve egy ilyen kaliberű szereplőre, ráadásul ekkorra már rendesen kivérzett minden hadakozó fél, irtózatos népességcsökkenést szenvedtek el az évtizedes, értelmetlen háborúban. A macik mélyen kussoltak a Leviatánnal kapcsolatos szerepükről, így a másik 3 faj mind új, külső fenyegetésként tekintett a betolakodóra. A teljes megsemmisülés veszélye akkora volt, hogy a háborúzó felek kényszerű tűzszünetet kötöttek és összefogtak a közös ellenség ellen.
-
 🔴JELENET: A vérmágusok rájönnek, hogy nem tudják megállítani a Leviatánt
+
+A macik megpróbálták uralmuk alá hajlítani, de természetesen elszabadult, - esély sem volt a megállítására - és elkezdte a Láng-köd csillagait "felfalni". Pár évtized alatt elért a háborúzó felek naprendszereibe is - totális megdöbbenést keltve. Senki nem volt felkészülve egy ilyen kaliberű szereplőre, ráadásul ekkorra már rendesen kivérzett minden hadakozó fél, irtózatos népességcsökkenést szenvedtek el az évtizedes, egymás ellen folytatott, értelmetlen háborúban. A macik mélyen kussoltak a Leviatánnal kapcsolatos szerepükről, így a másik 3 faj mind új, külső fenyegetésként tekintett a betolakodóra. A háborúban elszenvedett kimondhatatlan veszteségek által fűtött őrjöngő gyűlöletet jéghideg vízként hűtötte le a teljes, végső megsemmisülés külső veszélye. A háborúzó felek fogcsikorgatva kényszerű tűzszünetet kötöttek (🔴 XYZ-béke) és összefogtak a közös ellenség ellen.
+
+## Harc a Leviatánnal
+🔴ESEMÉNY
+
 
 ---
 
