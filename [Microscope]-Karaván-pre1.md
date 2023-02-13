@@ -1,4 +1,4 @@
-# A Karaván történelme
+# A Karaván első megjelenése az Orion-ködben
 
 ...
 
@@ -16,3 +16,16 @@ ESEMÉNY: A góréválasztási valóságshow részeként a Sógun ünnepélyesen
 
 Az ursall fajú góré, aki csalással nyert, befolyásolja a sógunt, hogy az általa preferált irányba elhagyjáj az Orion-ködöt
 
+---
+
+# A Szabadság/Felszabadulás korszaka (A klánok kialakulása)
+
+Kártyákat beírni ide.
+
+---
+
+# A Hydro Szövetség kiválása a Karavánból
+
+Kártyákat beírni ide.
+
+---
