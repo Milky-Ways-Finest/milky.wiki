@@ -60,6 +60,26 @@ Mikor a köd egy lakott naprendszeréhez közelített, beindította a hibernál�
 
 🔴 JELENET: a Bárka  megérkezése az egyik faj egy naprendszerébe
 
+
+## Kapcsolatfelvétel a generációs hajóval
+
+A Leviatánt legyőzték ugyan a kényszerű szövetségbe forrt erők, de hajdan volt civilizációik romokban álltak, populációik 95%-a elpusztult, hadseregeikből mutatóba maradt pár egység.
+
+Ekkorra a vérmágus macik között a volt _Hold Herceg_ - most Sikolykirály - már több generáció óta uralkodott élőhalott királyként.
+
+A rókák uralkodója 🔴XYZ királynő volt.
+
+A Bárka felbukkanása nagy meglepetést okozott, majdnem megtámadták (hátha egy újabb automata), de végül a békés megközelítést választották - minimális haderejük nem bírt volna el még egy háborút.
+
+Miután felvették a kapcsolatot a hajóval és sikerült megállapítani, hogy békések szándékaik, a diplomáciai különítmény a fedélzetre lépett - köztük a Sikolykirállyal. Meglepetésre a Bárka kapitánya egy nő volt, aki - a mítosz szerint - a Sikolykirály egykori farkashercegnő szerelmének a reinkarnációja volt. Valójában csak nagyon hasonlított rá.
+
+🔴🔴TODO: A kapitány NEM róka, hanem FARKAS fajú humanoid kellett legyen. ITT ELLENTMONDÁS VAN. Ez a Wouk faj (rókák) elvileg, DE Farkasnak kell lennie, mert a Sikolykirály szerelme, a hercegnő is farkas volt!🔴🔴
+
+A Sikolykirály elképedve bámult holt szerelme mására és sokak megelepetésére félretette agresszív, hódító stílusát - diplomatikusan próbált viselkedni a kapcsolatfelvételkor.
+
+🔴 JELENET: a Sikolykirály és a kapitány között mi történt? Semmi?
+
+
 ---
 
 🔴🔴🔴 BEILLESZT: [pre1](./%5BMicroscope%5D-Karav%C3%A1n-pre1) 🔴🔴🔴
