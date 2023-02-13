@@ -26,7 +26,7 @@ A _Hold herceg_ eltűnt, később a vérmágus ursall mackók találták meg sod
 
 ## A vérmágusok felélesztik a Leviatánt
 
-A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egymást és úgy érezték, nekik is jól jönne pár új naprendszer, ezért arra gondoltak, jó ötlet lenne mágikus kísérletekkel fegyerré tenni egy nemrég a mélyűrben talált titkos ereklyéjüket. Ez egy kisebb hold méretű űrállomás volt, amiről a macik nem tudtak szinte semmit, de annyit kiderítettek, hogy mikor működött rendkívül potens eszköznek lehetett, így a háborút is eldöntheti a javukra.
+A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egymást és úgy érezték, nekik is jól jönne pár új naprendszer, ezért arra gondoltak, jó ötlet lenne mágikus kísérletekkel fegyerré tenni egy nemrég a mélyűrben talált titkos ereklyéjüket. Ez egy kisebb hold méretű űrállomás volt, amiről a macik nem tudtak szinte semmit, de annyit kiderítettek, hogy mikor működött, rendkívül potens eszköz lehetett, így jó eséllyel a háborút is eldöntheti a javukra.
 
 A fenti szerkezetet valójában egy - már kihalt - faj alkotta meg a [Technológia korában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) egyszeri használatra és feladata elvégzése után deaktiválták. Féynkorában egy replikátor automata volt, amelynek feladata egy csillag körbevétele és annak energiájának befogása volt egy Dyson-gömb felépítésével. Az állomás a feladat elvégeztével magától lekapcsolt.
 
