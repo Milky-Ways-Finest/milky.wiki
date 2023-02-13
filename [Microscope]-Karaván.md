@@ -61,7 +61,7 @@ A Karaván közös célja a szektor elhagyása lett. Mágiatudóik körömszakad
 
 Hosszú évezredek útja után a _Bárka_ a haldokló Láng-köd szektorba ért. A hajtóművel egyesült lény segítsége nélkül ez nem sikerülhetett volna, több életbevágó pályakorrekciót elvégzett, illetve a karbantartásban is kivette a szerepét - miután pár száz év után végre sikerült a fedélzeti számítógéppel való kommunikációra egy megfelelő interfészt megalkotnia.
 
-Mikor a köd egy lakott naprendszeréhez közelített, beindította a hibernálásból ébresztés folyamatát. Egy hét alatt a teljes legénységet felébresztette, a veszteségek egészen minimálisak voltak.
+Mikor a Láng-köd egy lakott naprendszeréhez közelített, beindította a hibernálásból ébresztés folyamatát. Egy hét alatt a teljes legénységet felébresztette, a veszteségek egészen minimálisak voltak.
 
 🔴 JELENET: a Bárka legénysége megismerkedik az élő hajtóművel
 
