@@ -8,57 +8,43 @@
 
 ### Felbukkanás
 
-### A megmaradt fajok találkozása a generációs hajóval
+Hosszú évezredek útja után a _Bárka_ a Láng-köd szektorba ért. A hajtóművel egyesült lény segítsége nélkül ez nem sikerülhetett volna, több életbevágó pályakorrekciót elvégzett, illetve a karbantartásban is kivette a szerepét - miután pár száz év után végre sikerült a fedélzeti számítógéppel való kommunikációra egy megfelelő interfészt megalkotnia.
+
+Mikor a köd egy lakott naprendszeréhez közelített, beindította a hibernálásból ébresztés folyamatát. Egy hét alatt a teljes legénységet felébresztette, a veszteségek egészen minimálisak voltak.
+
+🔴 JELENET: a Bárka legénysége megismerkedik az élő hajtóművel
+
+🔴 JELENET: a Bárka  megérkezése az egyik faj egy naprendszerébe
+
+
+### A fajok maradéka találkozik a generációs hajóval
+
+A Leviatánt legyőzték ugyan a kényszerű szövetségbe forrt erők, de hajdan volt civilizációik romokban álltak, populációik 95%-a elpusztult, hadseregeikből mutatóba maradt pár egység.
+
+Ekkorra a vérmágus macik között a volt _Hold Herceg_ - most Sikolykirály - már több generáció óta uralkodott élőhalott királyként.
+
+A rókák uralkodója 🔴XYZ királynő volt.
+
+A Bárka felbukkanása nagy meglepetést okozott, majdnem megtámadták (hátha egy újabb automata), de végül a békés megközelítést választották - minimális haderejük nem bírt volna el még egy háborút.
+
+Miután felvették a kapcsolatot a hajóval és sikerült megállapítani, hogy békések szándékaik, a diplomáciai különítmény a fedélzetre lépett - köztük a Sikolykirállyal. Meglepetésre a Bárka kapitánya egy nő volt, aki - a mítosz szerint - a Sikolykirály egykori farkashercegnő szerelmének a reinkarnációja volt. Valójában csak nagyon hasonlított rá.
+
+🔴🔴TODO: A kapitány NEM róka, hanem FARKAS fajú humanoid kellett legyen. ITT ELLENTMONDÁS VAN. Ez a Wouk faj (rókák) elvileg, DE Farkasnak kell lennie, mert a Sikolykirály szerelme, a hercegnő is farkas volt!🔴🔴
+
+A Sikolykirály elképedve bámult holt szerelme mására és sokak megelepetésére félretette agresszív, hódító stílusát - diplomatikusan próbált viselkedni a kapcsolatfelvételkor.
+
+🔴 JELENET: a Sikolykirály és a kapitány között mi történt? Semmi?
 
 
 ## A Leviatán bebörtönzése a fajok összefogásával és a generációs hajtóművel
+Az élő hajtóművek által előállított energia, ami a hipertérutazáshoz kell, elegendő volt ahhoz, hogy rést nyissanak a tér szövetén, és a Leviatánt bebörtönözzék egy zsebuniverzumba.
+
+A Leviatán tudata most a fanatikus Szent Kapu klán belső páholyának elitjének az elméjét mételyezi, mert a bebörtönzéséhez használt rituálé során rákapcsolódtak a tudatára ugyanúgy, mint Margobango. Ám a bebörtönzés után az ő elméjükben maradt a Leviatánnak egy tudatszilánkja.
+
 
 ## A Szent Kapu klán létrejötte
 
 ## A Karaván megalakulása, döntés a szektor elhagyásáról
-
-
-
----
-
-ESEMÉNY: Egy kalandozócsapat legyőzi a Leviatánt 
-
-
----
-
-ESEMÉNY: A generációs hajó megjelenik 
-
-A Sikolykirály (a volt herceg) már több generáció óta uralkodik élőhalott királyként a vérmágusok fölött.
-
-A rókák uralkodója XYZ királynő.
-
-Egyszer csak egy ismeretlen civilizáció generációs űrhajója ér a szektorba. A kapitányuk egy nő aki a mítosz szerint a Sikolykirály egykori farkashercegnő szerelmének a reinkarnációja, valójában csak nagyon hasonlít rá. Farkas fajú humanoid. ((ITT ELLENTMONDÁS VAN. Ez a Wouk faj (rókák), de Farkasnak kell lennie, mert a Sikolykirály szerelme, a hercegnő is farkas volt!)
-
-A hajó neve Bárka.
-
-A Leviatánnal történt iszonyú háború után megmaradt maroknyi lény a különböző fajokból megközelíti a Bárkát és bedokkolnak.
-
-A Sikolykirály elképedve bámul holt szerelme mására és megelepetésre félreteszi agresszív, hódító stílusát és diplomatikusan próbál viselkedni a kapcsolatfelvételkor.
-
----
-
-JELENET: A megmaradt fajok találkozása a generációs hajóval
-
-Üres !!! Ezt szerintem lejátszottuk!
-
----
-
-ESEMÉNY: A végtelen energiával, mágiával együtt a mérnökök megalkotják az élő hajtóműveket a flotta számára
-
-EZ MÁR MEGVAN!
-
----
-
-ESEMÉNY: A Leviatán bebörtönzése a fajok összefogásával és a generációs hajtóművel
-
-Az élő hajtóművek által előállított energia, ami a hipertérutazáshoz kell, elegendő volt ahhoz, hogy rést nyissanak a tér szövetén, és a Leviatánt bebörtönözzék egy zsebuniverzumba.
-
-A Leviatán tudata most a fanatikus Szent Kapu klán belső páholyának elitjének az elméjét mételyezi, mert a bebörtönzéséhez használt rituálé során rákapcsolódtak a tudatára ugyanúgy, mint Margobango. Ám a bebörtönzés után az ő elméjükben maradt a Leviatánnak egy tudatszilánkja.
 
 ---
 
