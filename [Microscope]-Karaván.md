@@ -50,9 +50,16 @@ A csapat eljutott a vezérlőterembe, ahol végül be tudták juttatni a Frigyl�
 
 A csapattal a hajójukon együtt utazó kísérő, ursall fajú sámán mackó nő, Margobango tért csak vissza élve, hogy hírét adja a kalandozócsapat önfeláldozásának. Azt is hírül adta, hogy a Leviatán hibernálta magát, amiről onnan értesült, hogy a behatoláshoz rá kellett magát kapcsolnia a Leviatán tudatára.
 
+## A Karaván megalakulása, döntés a szektor elhagyásáról
+🔴 ESEMÉNY: Végső nagy, rituális békekötés a fajok között, soha többé háború
+
+A 🔵Leviatán legyőzése után a korábban háborúzó fajok - immár békében élve - próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. Megszületett a döntés: mielőtt végleg elhal minden csillag, el kell hagyni a a Láng-köd szektort. Igen ám, de az aktuális korszak ([Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok egyesültek, klánokká szerveződtek: **megszületett a Karaván**. A fajok keveredése ekkor még szerénynek volt mondható, a klánok általában egy-egy faj tagjait tömörítették, de megnyílt az átjárás és lassan vegyülni kezdtek.
+
+A Karaván közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak alternatíva után, de a megoldás még váratott magára.
+
 ## A generációs hajó felbukkanása
 
-Hosszú évezredek útja után a _Bárka_ a Láng-köd szektorba ért. A hajtóművel egyesült lény segítsége nélkül ez nem sikerülhetett volna, több életbevágó pályakorrekciót elvégzett, illetve a karbantartásban is kivette a szerepét - miután pár száz év után végre sikerült a fedélzeti számítógéppel való kommunikációra egy megfelelő interfészt megalkotnia.
+Hosszú évezredek útja után a _Bárka_ a haldokló Láng-köd szektorba ért. A hajtóművel egyesült lény segítsége nélkül ez nem sikerülhetett volna, több életbevágó pályakorrekciót elvégzett, illetve a karbantartásban is kivette a szerepét - miután pár száz év után végre sikerült a fedélzeti számítógéppel való kommunikációra egy megfelelő interfészt megalkotnia.
 
 Mikor a köd egy lakott naprendszeréhez közelített, beindította a hibernálásból ébresztés folyamatát. Egy hét alatt a teljes legénységet felébresztette, a veszteségek egészen minimálisak voltak.
 
@@ -79,30 +86,26 @@ A Sikolykirály elképedve bámult holt szerelme mására és sokak megelepetés
 
 🔴 JELENET: a Sikolykirály és a kapitány között mi történt? Semmi?
 
+## A kibővült Karaván
 
----
+A bárka 🔴wouk(?) fajú utasait befogadták a Karavánba. Az élő hajtómű léte döbbenetet váltott ki mindenkiben, még a mágusok sem láttak hasonlót eddig. Miután tisztázódott a hajtómű jó szándéka és élő (nem mesterséges) volta, ő is teljes jogú Karaván tag lett.
 
-🔴🔴🔴 BEILLESZT: [pre1](./%5BMicroscope%5D-Karav%C3%A1n-pre1) 🔴🔴🔴
-
----
-
-## A Karaván megalakulása, döntés a szektor elhagyásáról
-
-A 🔵Leviatán legyőzése után a korábban háborúzó fajok - immár békében élve - próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. Megszületett a döntés: el kell hagyni a a Láng-köd szektort. Igen ám, de az aktuális korszak ([Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok egyesültek, klánokká szerveződtek: **megszületett a Karaván**, amelynek közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak alternatíva után, de a megoldás még váratott magára.
-
-## A Bárka és a Karaván találkozása
-
-Hosszú évszázadok évezredek sodródása után a Bárka találkozott a Karavánnal, mikor a félig holt Láng-köd szektorba ért. Megtörtént a kapcsolatfelvétel és a Bárka utasainak felélesztése után megismerkedtek az élő hajtóművel is. A wouk fajt befogadták a Karavánba, egyenjogú tagságot kaptak.
-
-Így a Karaván alapító fajai a hat, korábban háborúzó fajból, plusz immár a Bárka generációs hajó által szállított wouk fajból tevődtek össze:
+Így a Karaván alapító fajai a hat, korábban háborúzó fajból, plusz immár a Bárka generációs hajó által szállított 🔴wouk(?) fajból tevődtek össze:
 
 - [Tachibana](./Faj:-Tachibana) (szamuráj narancsok)
 - A hajnal farkasai
 - Éjrókák
 - Vérmágus mackók ([ursallok](./Faj:-Ursall))
 - A Bárka rókái (woukok)
-- Űrdelfinek
-- Toffeldir: Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 
+- Űrdelfinek 🔴(róluk eddig nem volt szó, ők is háborúztak?)
+- Toffeldir: Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 🔴(róluk eddig nem volt szó, ők is háborúztak?)
+
+
+---
+
+🔴🔴🔴 BEILLESZT: [pre1](./%5BMicroscope%5D-Karav%C3%A1n-pre1) 🔴🔴🔴
+
+---
 
 ## Terv az élő hajtóművek megalkotására
 
