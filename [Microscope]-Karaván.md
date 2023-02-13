@@ -179,7 +179,7 @@ A Karaván tagjai előtt is titkos 🔴Szent Kapu klán🔴 egy tagja kavarta a 
 
 ## Ihlet távozása és a Tudós hernyók
 
-A hatok távozása után Ihlet még egy ideig a Karavánnal tartott, de egyre inkább már csak megtűrt, lesajnált tagja volt a közösségnek - érezte, hogy eltávolodnak, így végül ő is továbbállt. Felfedezte a Tudós hernyók társadalmát azok magányos bolygóján. Hamar úgy érezte, új patronáltakat talált, miután megismerte eredendően jóindulatú civilizációjukat. Ő volt hernyó társadalom inspirációjának forrása, hogy szabadegyetemeket nyissanak, tudományos kutatásaikat a közjó érdekében terjesszék. Gyakorlatilag a tudós hernyók erkölcsi alapjait ő teremtette meg. Megszületett a [Tudományos életközösség](./Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)).
+A hatok távozása után Ihlet még egy ideig a Karavánnal tartott, de egyre inkább már csak megtűrt, lesajnált tagja volt a közösségnek - érezte, hogy eltávolodnak, így végül ő is továbbállt. Felfedezte a Tudós hernyók társadalmát azok magányos bolygóján. Hamar úgy érezte, új patronáltakat talált, miután megismerte eredendően jóindulatú civilizációjukat. Ő volt a hernyó társadalom inspirációjának forrása olyan ügyekben, mint hogy szabadegyetemeket nyissanak, vagy tudományos kutatásaikat a közjó érdekében terjesszék. Gyakorlatilag a tudós hernyók erkölcsi alapjait ő teremtette meg. Megszületett a [Tudományos életközösség](./Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)).
 
 ## A hat hajtómű további sorsa
 
