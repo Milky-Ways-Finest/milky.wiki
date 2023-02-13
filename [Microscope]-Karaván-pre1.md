@@ -10,12 +10,6 @@ A Leviatán tudata most a fanatikus Szent Kapu klán belső páholyának elitjé
 
 ## A Szent Kapu klán létrejötte
 
-## A Karaván megalakulása, döntés a szektor elhagyásáról
-
----
-
-ESEMÉNY: A Szent Kapu klán létrejötte
-
 A száműző rituálét végző mágusok megőrültek, és a Napfaló Leviatán megszállott hívei lettek. Titkos Páholyt hoztak létre a klánon belül (belső 5%). Elutaztak az Orion ködbe [Freevo: én ezt egy külön kártyára tenném]. X generáció után visszahoznák. 1 Maci még él.
 
 Azt keresik, hogy hogyan tudják visszahozni a Leviatánt.
