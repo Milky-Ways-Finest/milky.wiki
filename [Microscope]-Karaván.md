@@ -50,6 +50,16 @@ A csapat eljutott a vezérlőterembe, ahol végül be tudták juttatni a Frigyl�
 
 A csapattal a hajójukon együtt utazó kísérő, ursall fajú sámán mackó nő, Margobango tért csak vissza élve, hogy hírét adja a kalandozócsapat önfeláldozásának. Azt is hírül adta, hogy a Leviatán hibernálta magát, amiről onnan értesült, hogy a behatoláshoz rá kellett magát kapcsolnia a Leviatán tudatára.
 
+## A generációs hajó felbukkanása
+
+Hosszú évezredek útja után a _Bárka_ a Láng-köd szektorba ért. A hajtóművel egyesült lény segítsége nélkül ez nem sikerülhetett volna, több életbevágó pályakorrekciót elvégzett, illetve a karbantartásban is kivette a szerepét - miután pár száz év után végre sikerült a fedélzeti számítógéppel való kommunikációra egy megfelelő interfészt megalkotnia.
+
+Mikor a köd egy lakott naprendszeréhez közelített, beindította a hibernálásból ébresztés folyamatát. Egy hét alatt a teljes legénységet felébresztette, a veszteségek egészen minimálisak voltak.
+
+🔴 JELENET: a Bárka legénysége megismerkedik az élő hajtóművel
+
+🔴 JELENET: a Bárka  megérkezése az egyik faj egy naprendszerébe
+
 ---
 
 🔴🔴🔴 BEILLESZT: [pre1](./%5BMicroscope%5D-Karav%C3%A1n-pre1) 🔴🔴🔴
