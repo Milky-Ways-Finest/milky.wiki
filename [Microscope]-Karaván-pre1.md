@@ -3,9 +3,27 @@
 
 ...
 
-## A lélekfutárok (Egy kalandozócsapat legyőzi a Leviatánt)
 
-* egyesíteni a két hasonló bekezdést
+## A lélekfutárok, a Leviatán legyőzése
+
+Az évekig/évtizedekig(🔴?) tartó elkeseredett támadások minimális kárt tudtak csak okozni a Leviatánban.
+
+Egy fajokból összeválogatott kalandozócsapat megy be a Leviatánhoz, ami egy replikátor mesterséges intelligencia. Van neki felszíne, építmények vannak rajta, stb. Az alkotói rég kihaltak.
+
+A "Frigyládát" viszik magukkal. Vírusként akarják vele megfertőzni a Leviatánt. Lelkeket szállít, méghozzá minden faj trash tévé sztárjainak a legnyomorultabbikát. Az alacsony intelligenciájukkal tönkre tudják tenni a Leviatán működését.
+
+A Lélekfutárok eljutottak a vezérlőterembe, ahol be tudták juttatni a Frigyláda tartalmát a Leviatánba. Az áttöltés 70%-ig jutott el, amikor a Leviatán védekezésképpen hibernációba kapcsolta magát. Tudták, hogy ezzel valamennyi időt nyertek a fajok számára.
+
+A Lélekfutárok ott maradtak a vezérlőteremben, és élőholttá változtatta mindegyiküket a köztük lévő nekromanta. Önfeláldozásukkal biztosították, hogy ha a Leviatán feltámad, akkor a maradék 30%-ot még be tudják küldeni.
+
+A csapattal a hajón együtt utazó ursall fajú sámán mackó nő, Margobango tért csak vissza élve, hogy hírét adja a kalandozócsapat önfeláldozásának. Azt is hírül adta, hogy a Leviatán hibernálta magát, amit onnan tud, hogy a behatoláshoz rá kellett magát kapcsolnia a Leviatán tudatára.
+
+---
+
+JELENET: A lélekfutárok
+
+A négy különböző faj (összefogás) képviselői vírust töltenek fel a Leviatánba. Ez csak 70%-ban sikerül, a Leviatán vészleállást hajt végre, hibernálja magát. A négy hős élőhalottként ott marad, hogy egyszer majd befejezzék az akciót. Erről a hírt Margobango, a velük tartó boszorkány vitte vissza a túlélő világnak.
+
 
 ## A generációs hajó
 
@@ -26,21 +44,6 @@
 
 ESEMÉNY: Egy kalandozócsapat legyőzi a Leviatánt 
 
-Egy fajokból összeválogatott kalandozócsapat megy be a Leviatánhoz, ami egy replikátor mesterséges intelligencia. Van neki felszíne, építmények vannak rajta, stb. Az alkotói rég kihaltak.
-
-A "Frigyládát" viszik magukkal. Vírusként akarják vele megfertőzni a Leviatánt. Lelkeket szállít, méghozzá minden faj trash tévé sztárjainak a legnyomorultabbikát. Az alacsony intelligenciájukkal tönkre tudják tenni a Leviatán működését.
-
-A Lélekfutárok eljutottak a vezérlőterembe, ahol be tudták juttatni a Frigyláda tartalmát a Leviatánba. Az áttöltés 70%-ig jutott el, amikor a Leviatán védekezésképpen hibernációba kapcsolta magát. Tudták, hogy ezzel valamennyi időt nyertek a fajok számára.
-
-A Lélekfutárok ott maradtak a vezérlőteremben, és élőholttá változtatta mindegyiküket a köztük lévő nekromanta. Önfeláldozásukkal biztosították, hogy ha a Leviatán feltámad, akkor a maradék 30%-ot még be tudják küldeni.
-
-A csapattal a hajón együtt utazó ursall fajú sámán mackó nő, Margobango tért csak vissza élve, hogy hírét adja a kalandozócsapat önfeláldozásának. Azt is hírül adta, hogy a Leviatán hibernálta magát, amit onnan tud, hogy a behatoláshoz rá kellett magát kapcsolnia a Leviatán tudatára.
-
----
-
-JELENET: A lélekfutárok
-
-A négy különböző faj (összefogás) képviselői vírust töltenek fel a Leviatánba. Ez csak 70%-ban sikerül, a Leviatán vészleállást hajt végre, hibernálja magát. A négy hős élőhalottként ott marad, hogy egyszer majd befejezzék az akciót. Erről a hírt Margobango, a velük tartó boszorkány vitte vissza a túlélő világnak.
 
 ---
 
