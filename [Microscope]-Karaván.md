@@ -267,12 +267,12 @@ A show utolsó aktusaként, az eredményhirdetés után a Sógun látványosan e
 ## A Karaván első távozása az Orion-ködből 🔴
 
 Microscope kártyákon, illetve a [projectbe](https://github.com/orgs/Milky-Ways-Finest/projects/1) beírva.\
-Majd onnan összemazsolázva le kéne írni egyben.
+[A Draft oldalon](./%5BMicroscope%5D-Karav%C3%A1n-draft) történik a kifejtő megírása.
 
 ## A Hydro-szövetség kiválása a Karavánból 🔴
 
 Microscope kártyákon, illetve a [projectbe](https://github.com/orgs/Milky-Ways-Finest/projects/1) beírva.\
-Majd onnan összemazsolázva le kéne írni egyben.
+[A Draft oldalon](./%5BMicroscope%5D-Karav%C3%A1n-draft) történik a kifejtő megírása.
 
 
 ---
