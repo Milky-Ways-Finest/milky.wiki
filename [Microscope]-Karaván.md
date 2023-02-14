@@ -97,8 +97,8 @@ A bárka 🔴wouk(?) fajú utasait befogadták a Karavánba. Az élő hajtómű 
 - Éjrókák
 - Vérmágus mackók ([ursallok](./Faj:-Ursall))
 - A Bárka rókái (woukok)
-- Űrdelfinek 🔴(róluk eddig nem volt szó, ők is háborúztak?)
-- Toffeldir: Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 🔴(róluk eddig nem volt szó, ők is háborúztak?)
+- Űrdelfinek 🔴TODO: róluk eddig nem volt szó, ők is háborúztak?
+- Toffeldir: Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 🔴TODO: róluk eddig nem volt szó, ők is háborúztak?
 
 ## Terv az élő hajtóművek megalkotására
 
