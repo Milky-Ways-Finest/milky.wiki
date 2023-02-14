@@ -53,7 +53,7 @@ A csapattal a hajójukon együtt utazó kísérő, ursall fajú sámán mackó n
 ## A Karaván megalakulása, döntés a szektor elhagyásáról
 🔴 ESEMÉNY: Végső nagy, rituális békekötés a fajok között, soha többé háború
 
-A 🔵Leviatán legyőzése után a korábban háborúzó fajok - immár békében élve - próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. Megszületett a döntés: mielőtt végleg elhal minden csillag, el kell hagyni a a Láng-köd szektort. Igen ám, de az aktuális korszak ([Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok egyesültek, klánokká szerveződtek: **megszületett a Karaván**. A fajok keveredése ekkor még szerénynek volt mondható, a klánok általában egy-egy faj tagjait tömörítették, de megnyílt az átjárás és lassan vegyülni kezdtek.
+A 🔵Leviatán legyőzése után a korábban háborúzó fajok - immár békében élve - próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. Megszületett a döntés: mielőtt végleg elhal minden csillag, el kell hagyni a a Láng-köd szektort. Igen ám, de az aktuális korszak ([Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok maradéka egyesült és **megszületett a Karaván**. A fajok keveredése ekkor még szerénynek volt mondható, de megnyílt az átjárás és lassan vegyülni kezdtek.
 
 A Karaván közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak alternatíva után, de a megoldás még váratott magára.
 
@@ -145,7 +145,7 @@ A száműző rituálét végző mágusok megőrültek, és pár évtized után a
 
 ## A szektor elhagyása, út az ismeretlenbe
 
-Miután a hajtóművek megépültek, a korábban háborúzó fajok, - immár laza klánokat alkotva - megépítették a Karavánt immár nem csak formálisan, hanem fizikai valójában is: vontatókötelekkel a hét hajtómű mögé kötötték az egész - a mágia-apály miatt már szinte mozgásképtelen - flottájukat, ahova bolygóikról átköltöztek, minden kulturális és civilizációs emléket magukkal vittek, amit csak tudtak.
+Miután a hajtóművek megépültek, a korábban háborúzó fajok megépítették a Karavánt - immár nem csak formálisan, hanem fizikai valójában is: vontatókötelekkel a hét hajtómű mögé kötötték az egész - a mágia-apály miatt már szinte mozgásképtelen - flottájukat, hatalmas konvojokat hozva létre. Minden faj konvoja a saját, gigászi élő hajtóműve mögé lett kötve. Eddigre bolygóikról minden kulturális és civilizációs emléket - amit csak tudtak - átköltöztettek hajóikra. A konvojok népe útnak indult.
 
 🔴Itt nagy time-gap van, kidolgozatlan🔴
 
@@ -161,18 +161,18 @@ Ez után sötét útra lépett, erről [bővebben itt](./Civiliz%C3%A1ci%C3%B3:-
 
 ### Megbomló egység
 
-Bölcsesség (vagyis a Sikolykirály-hajtómű) távozása után a Karaván maradék, hat élő hajtóműje között zavar támadt. Eredetileg ők voltak azok, akikhez a hús-vér karavántagok kérdéseikkel folyamodtak és az ő konszenzusuk hozta meg a nagy döntéseket, mint például, hogy épp merre tartson a klánok szövetsége.
+Bölcsesség (vagyis a Sikolykirály-hajtómű) távozása után a Karaván maradék, hat élő hajtóműje között zavar támadt. Eredetileg ők voltak azok, akikhez a hús-vér karavántagok kérdéseikkel folyamodtak és az ő konszenzusuk hozta meg a nagy döntéseket, mint például, hogy épp merre tartson a konvojok szövetsége.
 
-A Karaván klánjainak tagjait eközben az Orion-köd humán kereskedői környékezték meg és az időközben a szektorban már kifejlesztett, materiális térhajtóműveket akartak számukra eladni. Ez mindent borított, hiszen a karavántagok így nem voltak többé ráutalva az élő hajtóműveikre, és ennek hatására megrendült azokban eddigi feltétlen hitük. A Karaván klánjai a gyermeki létből az önnállóság felé törtek és a gigantikus élő hajtóművek bábáskodása inkább már csak bilincset jelentett számukra. A fentiek ellenére a kérdésben még szavazott a hajtóművek tanácsa, de Bölcsesség eltűnése után már csak hatan maradtak, így felmerült a döntetlen szavazások veszélye, ami rögtön be is következett:
+A Karaván konvojainak tagjait eközben az Orion-köd humán kereskedői környékezték meg és az időközben a szektorban már kifejlesztett, materiális térhajtóműveket akartak számukra eladni. Ez mindent borított, hiszen a karavántagok így nem voltak többé ráutalva az élő hajtóműveikre, és ennek hatására megrendült azokban eddigi feltétlen hitük. A Karaván konvojai a gyermeki létből az önnállóság felé törtek és a gigantikus élő hajtóművek bábáskodása inkább már csak bilincset jelentett számukra. A fentiek ellenére a kérdésben még szavazott a hajtóművek tanácsa, de Bölcsesség eltűnése után már csak hatan maradtak, így felmerült a döntetlen szavazások veszélye, ami rögtön be is következett:
 
 A kérdés az alábbi volt: "Vegyen -e térhajtóműveket a Karaván a humánoktól?"
 - **Mellette szavazott**: Élelmesség, Gondoskodás, Igazságosság
 - **Ellene szavazott**: Bátorság, Szívósság, Takarékosság
 
-A fenti patthelyzet adta az utolsó, megrendítő csapást a Karaván klánjai és a hajtóművek tanácsa közti bizalmi köteléknek. A tanács felbomlott, a hat gigász szétszéledt az Orion-köd szektorban és végleg elhagyták a Karavánt, amelynek klánjai eközben alaposan bevásároltak materiális térhajtóművekből, így teljes autonómiához jutottak.
+A fenti patthelyzet adta az utolsó, megrendítő csapást a Karaván konvojai és a hajtóművek tanácsa közti bizalmi köteléknek. A tanács felbomlott, a hat gigász szétszéledt az Orion-köd szektorban és végleg elhagyták a Karavánt, amelynek konvojai eközben alaposan bevásároltak materiális térhajtóművekből, így teljes autonómiához jutottak.
 
 #### Level-1 titok
-A Karaván tagjai előtt is titkos 🔴Szent Kapu klán🔴 egy tagja kavarta a szamócát a háttérben, a klánokat a hajtóművek ellen hangolva. A céljuk a függetlenedés és a továbbindulás volt, hogy kereshessék a Szent Kaput.
+A Karaván tagjai előtt is titkos 🔴Szent Kapu klán🔴 egy tagja kavarta a szamócát a háttérben, a konvojokat a hajtóművek ellen hangolva. A céljuk a függetlenedés és a továbbindulás volt, hogy kereshessék a Szent Kaput.
 
 ## Ihlet távozása és a Tudós hernyók
 
