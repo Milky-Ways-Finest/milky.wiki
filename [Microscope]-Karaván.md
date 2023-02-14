@@ -24,6 +24,8 @@ A Hajnal farkasai közül egy bizonyos "Harmat Hercegnő", illetve az Éjrókák
 ## A Sikolykirály
 A _Hold herceg_ eltűnt, később a vérmágus ursall mackók találták meg sodródó, súlyosan sérült űrkapszuláját, de már halott volt. Az ilyesmi viszont nem jelentett akadályt a maciknak, akik nekromanta mágiát gyakoroltak, így hát feltámasztották, majd befogadták, sőt mágikus képzésükbe is bevonták, évek alatt igen nagy tudásra tett szert. Teltek az évek és úgy érezte, visszatérhet az Éjrókák közé, sőt a trónra is igényt tartott, amelyet eddigre elfoglalt valamelyik oldalági rokona. Viszont a nép ekkor már nem akarta őt, ebben valószínűleg szerepet játszott élőholt kinézete, iszonyodva fogadták egykori rokonai és az átlagemberek is. Új neve ekkor már _Sikolykirály_ volt, ami jobban is illett hozzá, tekintve, hogy már élőholt vérmágusként gondolt magára. Hatalomvágyát és erőszakosságát életében még tudta uralni jobbik énje, de a halál és feltámasztás traumája sokat kiölt régi személyiségéből, így ezen negatív vonásai vették át végül az uralmat jellemében.
 
+---
+
 ## A vérmágusok felélesztik a Leviatánt
 
 A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egymást és úgy érezték, nekik is jól jönne pár új naprendszer, ezért arra gondoltak, jó ötlet lenne mágikus kísérletekkel fegyerré tenni egy nemrég a mélyűrben talált titkos ereklyéjüket. Ez egy kisebb hold méretű űrállomás volt, amiről a macik nem tudtak szinte semmit, de annyit kiderítettek, hogy mikor működött, rendkívül potens eszköz lehetett, így jó eséllyel a háborút is eldöntheti a javukra.
@@ -33,6 +35,7 @@ A fenti szerkezetet valójában egy - már kihalt - faj alkotta meg még a [Tech
 A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek, melynek során egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - is feláldoztak sötét praktikáik érdekében. Az életre keltő rituálé mágiája sikerült, de azt élőlényekre szabták, az állomás pedig közel sem volt az. A furcsa hibrid mágia eredményeképpen az automata valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
 
 ## Megszületett a Napfaló Leviatán!
+
 🔴JELENET: A vérmágusok rájönnek, hogy nem tudják megállítani a Leviatánt
 
 A macik megpróbálták uralmuk alá hajlítani, de természetesen elszabadult, - esély sem volt a megállítására - és elkezdte a Láng-köd csillagait "felfalni". Pár évtized alatt elért a háborúzó felek naprendszereibe is - totális megdöbbenést keltve. Senki nem volt felkészülve egy ilyen kaliberű szereplőre, ráadásul ekkorra már rendesen kivérzett minden hadakozó fél, irtózatos népességcsökkenést szenvedtek el az évtizedes, egymás ellen folytatott, értelmetlen háborúban. A macik mélyen kussoltak a Leviatánnal kapcsolatos szerepükről, így a másik 3 faj mind új, külső fenyegetésként tekintett a betolakodóra. A háborúban elszenvedett kimondhatatlan veszteségek által fűtött őrjöngő gyűlöletet jéghideg vízként hűtötte le a teljes, végső megsemmisülés külső veszélye. A háborúzó felek fogcsikorgatva kényszerű tűzszünetet kötöttek (🔴 XYZ-béke) és összefogtak a közös ellenség ellen.
@@ -56,6 +59,8 @@ A csapattal a hajójukon együtt utazó kísérő, ursall fajú sámán mackó n
 A 🔵Leviatán legyőzése után a korábban háborúzó fajok - immár békében élve - próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. Megszületett a döntés: mielőtt végleg elhal minden csillag, el kell hagyni a a Láng-köd szektort. Igen ám, de az aktuális korszak ([Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok maradéka egyesült és **megszületett a Karaván**. A fajok keveredése ekkor még szerénynek volt mondható, de megnyílt az átjárás és lassan vegyülni kezdtek.
 
 A Karaván közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak alternatíva után, de a megoldás még váratott magára.
+
+---
 
 ## A generációs hajó felbukkanása
 
@@ -99,6 +104,8 @@ A bárka 🔴wouk(?) fajú utasait befogadták a Karavánba. Az élő hajtómű 
 - A Bárka rókái (woukok)
 - Űrdelfinek 🔴TODO: róluk eddig nem volt szó, ők is háborúztak?
 - Toffeldir: Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 🔴TODO: róluk eddig nem volt szó, ők is háborúztak?
+
+---
 
 ## Terv az élő hajtóművek megalkotására
 
@@ -148,6 +155,8 @@ A száműző rituálét végző mágusok megőrültek, és pár évtized után a
 Miután a hajtóművek megépültek, a korábban háborúzó fajok megépítették a Karavánt - immár nem csak formálisan, hanem fizikai valójában is: vontatókötelekkel a hét hajtómű mögé kötötték az egész - a mágia-apály miatt már szinte mozgásképtelen - flottájukat, hatalmas konvojokat hozva létre. Minden faj konvoja a saját, gigászi élő hajtóműve mögé lett kötve. Eddigre bolygóikról minden kulturális és civilizációs emléket - amit csak tudtak - átköltöztettek hajóikra. A konvojok népe útnak indult.
 
 🔴Itt nagy time-gap van, kidolgozatlan🔴
+
+---
 
 ## Első látogatás az Orion-ködbe
 
