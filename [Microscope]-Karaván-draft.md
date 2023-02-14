@@ -1,7 +1,3 @@
-# A Karaván első megjelenése az Orion-ködben
-
-...
-
 # A Szabadság/Felszabadulás korszaka (A klánok kialakulása)
 
 Kártyákat beírni ide.
