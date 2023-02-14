@@ -141,7 +141,7 @@ A száműző rituálét végző mágusok megőrültek, és pár évtized után a
 
 🔴**LEGACY**: Két megőrült vérmágus még él, akik a Szent Kapu szekta alapító atyjai
 
-🔴**TODO**A Leviatán "működése" valamilyen módon lelkekhez kapcsolódik, mert később ezáltal tudják megállítani majd. Lehet, hogy a vérmágusok lelkek segítségével leheltek bele új "életet"? Ki lehetne még dolgozni.
+🔴**TODO**: A Leviatán "működése" valamilyen módon lelkekhez kapcsolódik, mert később ezáltal tudják megállítani majd. Lehet, hogy a vérmágusok lelkek segítségével leheltek bele új "életet"? Ki lehetne még dolgozni.
 
 ## A szektor elhagyása, út az ismeretlenbe
 
