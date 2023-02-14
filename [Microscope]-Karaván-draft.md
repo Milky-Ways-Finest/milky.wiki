@@ -28,6 +28,6 @@ ESEMÉNY: A sértett civilizációk hadat üzennek a karavánnak. A vízi fajok 
 
 ESEMÉNY: A karaván bejelenti, hogy a hadüzenet miatt elmérgesedett viszony miatt elhagyják az Orion-ködöt. Ez persze pont egybeesik a Szent Kapu klán titkos terveivel.
 
-ESEMÉNY: Bifff a törvényen kívüli Tenebra Stationön bujdokol a következő 1000 évben, ahova nem ér el a FŰRÉSZ Unió keze. A FŰRÉSZ Unió ugyanis a menekültstátuszért cserébe azt kérte, hogy állítsák elő az olajszőkítőket.
+ESEMÉNY: Bifff a törvényen kívüli Tenebra Stationön bujdokol a következő 1000 évben, ahova nem ér el a FŰRÉSZ Unió keze. A FŰRÉSZ Unió ugyanis a menekültstátuszért cserébe azt kérte, hogy állítsák elő a naftaszőkítőket.
 
 ESEMÉNY: A Hydro szövetség úgy jött létre, hogy végül túl korruptak voltak a FŰRÉSZ Uniónak. Bekéredzkedtek különböző lakatlan vízi bolygókra különböző naprendszerekben. Nincs egy egybefüggő űrterületük.
