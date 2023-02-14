@@ -2,19 +2,22 @@
 
 ...
 
-ESEMÉNY: Az Erények távozása után felemelkedik a Sógun, egy tachibana fajú (narancs) karavántag. A karaván de facto vezetője lesz, ő lesz az, aki átkíséri a karavánt a következő szektorba. ⚪️
+## A Sógun
 
----
+Miután az Erények mind távoztak, a Karaván egy ideig még kiélvezte a szektor adta lehetőségeket, kereskedtek, csencseltek, kalandoztak, új fajok képviselői csatlakoztak hozzájuk. A korábbi rendből viszont túl nagy szabadságba csöppentek, az ellátás is elég ad hoc módon működött, gyorsan felmerült sokakban az igény bizonyos keretekre. Ezt az érzést használta ki jó érzékkel a tachibanák egyik erős embere (narancsa), aki szuggesszív médiakampánnyal tornázta fel ismertségét, amiben - többek között - rendkívül látványosan hajigálta harcművészeti iskolájának tanítványait. A nép imádta, így eljött a nap, mikor bejelentette igényét a Karaván vezetésére. Új nevet vett fel, ő lett a _Sógun_.
 
-A Sógun megszervezte a Górék tanácsát, hogy a Karaván ellátását kialakítsák. Ezeket a minisztereket, akiket a klánok (pontosabban ekkor még a konvojok) delegálnak, valóságshowban választják ki. A műsor címe A Sógun és a Hét Góré
+🔴TODO: Mennyi ideig maradt a Karaván az Orion-ködben?
 
----
+## A Hét Góré
 
-ESEMÉNY: A góréválasztási valóságshow részeként a Sógun ünnepélyesen elvágja a konvojok láncait
+A Karaván ellátása, a logisztika és még egy sor már igazgatási terület megfelelő embereket igényelt. A Sógun nagyszabású valóságshowt indított "A Sógun és a Hét Góré" címmel, amiben a klánok, konvojok által delegált jelöltek mérkőztek meg egymással. A hét győztesből vált végül Góré, azaz a Sógun segítője. Egyikük, aki a vérmágus mackók jelöltje volt - valójában a Szent Kapu klán titkos tagja - csalással szerezte meg a posztot. Célja, hogy a klánérdekeknek megfelelően a Sógunt befolyásolásuk alá vonja. 
 
----
+## Csak a láncainkat veszíthetjük
 
-Az ursall fajú góré, aki csalással nyert, befolyásolja a sógunt, hogy az általa preferált irányba elhagyjáj az Orion-ködöt
+A show utolsó aktusaként, az eredményhirdetés után a Sógun látványosan elvágta a konvojok láncait, melyek a hét Erényre való utaltság utolsó szimbólumai voltak.
+
+🔴 ESEMÉNY: Sógun lesz az, aki átkíséri a karavánt a következő szektorba. ⚪️
+
 
 ---
 
