@@ -16,7 +16,7 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Erények](./NJK:-Erények-(élő-hajtóművek)) (a Karaván ősi élő hajtóművei)
 - [Geid Baul](./NJK:-Geid-Baul) (Csillagközi maffiózó, ex-szekus, a parti nemezise)
 - [Grkxx27](./NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus) (inszektoid vándorfilozófus)
-- [Helmut Temüdzsin](https://github.com/Milky-Ways-Finest/milky/wiki/NJK:-Helmut-Tem%C3%BCdzsin) (torf, szuperhőst megszemélyesítő médiaszereplő)
+- [Helmut Temüdzsin](./NJK:-Helmut-Tem%C3%BCdzsin) (torf, szuperhőst megszemélyesítő médiaszereplő)
 - [Hurvis Ulenor](./NJK:-Hurvis-Ulenor) (syle maffiózó, Elior Klosto utódja) ✝️
 - [Kadhira](./NJK:-Kadhira) (Torf kagán)
 - [Kilégzés](./NJK:-Kil%C3%A9gz%C3%A9s) (Értelmes gombatelep, hacker) ⭐
