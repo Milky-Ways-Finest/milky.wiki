@@ -2,7 +2,7 @@ Helyszínek gyűjtő- és metaoldala.
 
 ## Bolygók, naprendszerek
 - [Cirrus VII](./Helysz%C3%ADn:-Cirrus-VII---A-lebeg%C5%91-v%C3%A1ros) (A lebegő város, 🔴TODO🔴: melyik civilizáció területén??)
-- [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz) (civilizációktól független város, [Igazságosság](https://github.com/Milky-Ways-Finest/milky/wiki/%5BMicroscope%5D-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) székhelye)
+- [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz) (civilizációktól független város, [Igazságosság](./%5BMicroscope%5D-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) székhelye)
 
 ### [Agra Verdant](./Civilizáció:-Agra-Verdant)
 - [Ríza](./Civiliz%C3%A1ci%C3%B3:-Agra-Verdant#eredetbolyg%C3%B3-r%C3%ADza) (eredetbolygó)
