@@ -83,7 +83,7 @@ A Leviatánt legyőzték ugyan a kényszerű szövetségbe forrt erők, de hajda
 
 Ekkorra a vérmágus macik között a volt _Hold Herceg_ - most Sikolykirály - már több generáció óta uralkodott élőhalott királyként.
 
-A rókák uralkodója 🔴XYZ királynő volt.
+A rókák uralkodója Karaka királynő volt.
 
 A Bárka felbukkanása nagy meglepetést okozott, majdnem megtámadták (hátha egy újabb automata), de végül a békés megközelítést választották - minimális haderejük nem bírt volna el még egy háborút.
 
