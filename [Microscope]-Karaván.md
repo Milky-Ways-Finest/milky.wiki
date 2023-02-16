@@ -1,8 +1,8 @@
 # A Karaván történelme
 
-## A wouk faj és a Bárka
+## A fjerfangok faj és a Bárka
 
-Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) indult útnak egy generációs hajó - a Bárka. Ennek utasai a teljes korszakváltás alatt hibernált állapotban voltak, a [Szinkronicitás korszaka](./!!%C3%89r%C3%A1k#3-szinkronicit%C3%A1s-korszaka) alatt viszont a hajó épp egy olyan területen haladt át a korszakhatár idején, ahol egy mágikus fókuszpont lobbant fel - a mágia változásának következtében. Egy űrben élő, testetlen, a [tachionidákhoz](./Faj:-Tachionida) hasonló lény a mágia hatására megerősödött, vagy tán öntudatra is ébredt. Érzékelte a Bárkát és hogy az utasai veszélyben vannak, mert annak hajtóműve megsérült. Az erős mágikus mező segítségével egyesült a Bárka hajtóművével, és létrejött az egyik első [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1), amely a mágia hatására átnemesedett, immáron szerves, élő fémből épült fel. A Szinkronicitás korszaka alatt, a megnövekedett mágia hatására több, más, hasonló élő hajtómű keletkezett.\
+Egy távoli szektorból, fedélzetén **fjerfang** fajú, humanoid rókalényekkel még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) indult útnak egy generációs hajó - a Bárka. Ennek utasai a teljes korszakváltás alatt hibernált állapotban voltak, a [Szinkronicitás korszaka](./!!%C3%89r%C3%A1k#3-szinkronicit%C3%A1s-korszaka) alatt viszont a hajó épp egy olyan területen haladt át a korszakhatár idején, ahol egy mágikus fókuszpont lobbant fel - a mágia változásának következtében. Egy űrben élő, testetlen, a [tachionidákhoz](./Faj:-Tachionida) hasonló lény a mágia hatására megerősödött, vagy tán öntudatra is ébredt. Érzékelte a Bárkát és hogy az utasai veszélyben vannak, mert annak hajtóműve megsérült. Az erős mágikus mező segítségével egyesült a Bárka hajtóművével, és létrejött az egyik első [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1), amely a mágia hatására átnemesedett, immáron szerves, élő fémből épült fel. A Szinkronicitás korszaka alatt, a megnövekedett mágia hatására több, más, hasonló élő hajtómű keletkezett.\
 🔴Ezt majd kifejteni kicsit (nem kizárólag Karaván-specifikusak vannak), de lehet, hogy nem itt, hanem a [saját szócikkükben](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1).🔴
 
 ## A Láng-köd fajai és birodalmai
@@ -11,7 +11,7 @@ Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel m
 
 A Láng-köd **szektorban** 4 különböző faj képviselői éltek saját birodalmaikban, számos naprendszert uralva. 
 
-- Éjrókák (bolygótolvajok, rókaszerű, szárnyas humanoidok)
+- Éjrókák, avagy woukok (bolygótolvajok, rókaszerű, szárnyas humanoidok)
 - [Tachibanák](./Faj:-Tachibana) (szamuráj narancsok)
 - [Ursall](./Faj:-Ursall) fajú kis macik (Vérmágusok, "A keserű sóhajok népe")
 - A hajnal farkasai (farkasszerű humanoidok)
@@ -87,23 +87,21 @@ A Bárka felbukkanása nagy meglepetést okozott, majdnem megtámadták (hátha 
 
 Miután felvették a kapcsolatot a hajóval és sikerült megállapítani, hogy békések szándékaik, a diplomáciai különítmény a fedélzetre lépett - köztük a Sikolykirállyal. Meglepetésre a Bárka kapitánya egy nő volt, aki - a mítosz szerint - a Sikolykirály egykori farkashercegnő szerelmének a reinkarnációja volt. Valójában csak nagyon hasonlított rá.
 
-🔴🔴TODO: A kapitány NEM róka, hanem FARKAS fajú humanoid kellett legyen. ITT ELLENTMONDÁS VAN. Ez a Wouk faj (rókák) elvileg, DE Farkasnak kell lennie, mert a Sikolykirály szerelme, a hercegnő is farkas volt!🔴🔴
-
 A Sikolykirály elképedve bámult holt szerelme mására és sokak megelepetésére félretette agresszív, hódító stílusát - diplomatikusan próbált viselkedni a kapcsolatfelvételkor.
 
 🔴 JELENET: a Sikolykirály és a kapitány között mi történt? Semmi?
 
 ## A kibővült Karaván
 
-A bárka 🔴wouk(?) fajú utasait befogadták a Karavánba. Az élő hajtómű léte döbbenetet váltott ki mindenkiben, még a mágusok sem láttak hasonlót eddig. Miután tisztázódott a hajtómű jó szándéka és élő (nem mesterséges) volta, ő is teljes jogú Karaván tag lett.
+A bárka fjerfang fajú utasait befogadták a Karavánba. Az élő hajtómű léte döbbenetet váltott ki mindenkiben, még a mágusok sem láttak hasonlót eddig. Miután tisztázódott a hajtómű jó szándéka és élő (nem mesterséges) volta, ő is teljes jogú Karaván tag lett.
 
-Így a Karaván alapító fajai a hat, korábban háborúzó fajból, plusz immár a Bárka generációs hajó által szállított 🔴wouk(?) fajból tevődtek össze:
+Így a Karaván alapító fajai a hat, korábban háborúzó fajból, plusz immár a Bárka generációs hajó által szállított fjerfang fajból tevődtek össze:
 
 - [Tachibana](./Faj:-Tachibana) (szamuráj narancsok)
 - A hajnal farkasai
 - Éjrókák
 - Vérmágus mackók ([ursallok](./Faj:-Ursall))
-- A Bárka rókái (woukok)
+- A Bárka szárnyas farkasai, a fjerfangok
 - Űrdelfinek 🔴TODO: róluk eddig nem volt szó, ők is háborúztak?
 - Toffeldir: Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 🔴TODO: róluk eddig nem volt szó, ők is háborúztak?
 
@@ -126,7 +124,7 @@ Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a haj
 - Bátorság - Tachibana Szamuráj narancsok által adott hajtómű
 - Élelmesség - Éjrókák
 - Igazságosság - Hajnal farkasai
-- Szívósság - Woukok
+- Szívósság - Fjerfangok
 - Gondoskodás - Űrdelfinek
 - Takarékosság - Toffeldir (egysejtű papucsállatkák)
 
