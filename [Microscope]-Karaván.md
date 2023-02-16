@@ -83,7 +83,7 @@ A Leviatánt legyőzték ugyan a kényszerű szövetségbe forrt erők, de hajda
 
 Ekkorra a vérmágus macik között a volt _Hold Herceg_ - most Sikolykirály - már több generáció óta uralkodott élőhalott királyként.
 
-A rókák uralkodója Karaka királynő volt.
+A rókák uralkodója ebben az időben _Karaka_ királynő volt.
 
 A Bárka felbukkanása nagy meglepetést okozott, majdnem megtámadták (hátha egy újabb automata), de végül a békés megközelítést választották - minimális haderejük nem bírt volna el még egy háborút.
 
@@ -154,7 +154,7 @@ A száműző rituálét végző mágusok megőrültek, és pár évtized után a
 
 Miután a hajtóművek megépültek, a korábban háborúzó fajok megépítették a Karavánt - immár nem csak formálisan, hanem fizikai valójában is: vontatókötelekkel a hét hajtómű mögé kötötték az egész - a mágia-apály miatt már szinte mozgásképtelen - flottájukat, hatalmas konvojokat hozva létre. Minden faj konvoja a saját, gigászi élő hajtóműve mögé lett kötve. Eddigre bolygóikról minden kulturális és civilizációs emléket - amit csak tudtak - átköltöztettek hajóikra. A konvojok népe útnak indult.
 
-🔴Itt nagy time-gap van, kidolgozatlan🔴
+A cél lakható csillagrendszerek felkutatása volt. Az út sokáig tartott, számos csillagrendszert megjártak - sikertelenül -, míg az Orion-köd szektorba értek. Az induláskor élt egyedek dédunokái voltak a szerencsések, akik a megérkezést megélhették. Azzal viszont nem számoltak, hogy már három generáció alapélménye volt az, hogy folyamatosan úton van - számukra ez lett a természetes. Így a letelepedés gondolata közel sem volt már oly vonzó, mint anno az ősök számára induláskor.
 
 ---
 
