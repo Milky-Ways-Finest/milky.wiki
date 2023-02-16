@@ -4,6 +4,7 @@ Fajok gyűjtő- és metaoldala.
 - [Cornu](./Faj:-Cornu)
 - [Exolusk](./Faj:-Exolusk-(%C5%B1rcsiga))
 - [Élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1)
+- [Fjerfang](./Faj:-Fjerfang)
 - [Fungoid](./Faj:-Fungoid)
 - [Haenar](./Faj:-Haenar)
 - [Humán](./Faj:-Hum%C3%A1n)
