@@ -49,7 +49,7 @@ A macik mélyen kussoltak a Leviatánnal kapcsolatos szerepükről, így a mási
 
 ## A lélekfutárok, a Leviatán legyőzése
 
-Az évekig/évtizedekig(🔴?) tartó elkeseredett támadások minimális kárt tudtak csak okozni a Leviatánban, a fajok egyesült serege pedig lassan a harcképtelenség szélére sodródott. Eddigre már nagyjából rájöttek a Leviatán automata voltára és intelligenciájának elektronikus alapjaira.
+A nemzedékeken át tartó elkeseredett támadások minimális kárt tudtak csak okozni a Leviatánban, a fajok egyesült serege pedig lassan a harcképtelenség szélére sodródott. Eddigre már nagyjából rájöttek a Leviatán automata voltára és intelligenciájának elektronikus alapjaira.
 
 Ekkor jött a zseniális ötlet: kiválogatták minden faj trash TV műsorainak legnyomorultabb valóságshow szereplőit és az ő tudatuk lenyomatát letárolták egy adattárolóban, amit "Frigyládának" neveztek el. A terv abból állt, hogy a letárolt végtelen butasággal és suttyósággal "megfertőzik" a replikátor agyát. Már csak egy csapat kellett, akik bejutnak - erre minden faj kijelölt egyet legkiválóbb embereiből. Ők lettek a Lélekfutárok.
 
