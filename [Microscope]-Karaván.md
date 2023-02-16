@@ -34,7 +34,7 @@ A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egy
 
 A fenti szerkezetet valójában egy - már kihalt - faj alkotta meg még a [Technológia korában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka), de csak egyszeri használatra - feladata elvégzése után deaktiválták. Fénykorában egy replikátor automata volt, amelynek feladata egy csillag körbevétele és annak energiájának befogása volt egy Dyson-gömb felépítésével. Az állomás a feladat elvégeztével magától lekapcsolt.
 
-A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek, melynek során egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - is feláldoztak sötét praktikáik érdekében. Az életre keltő rituálé mágiája sikerült, de azt élőlényekre szabták, az állomás pedig közel sem volt az. A furcsa hibrid mágia eredményeképpen az automata valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
+A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek, melynek során egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - is feláldoztak sötét praktikáik érdekében. Az életre keltő rituálé mágiája sikerült, a termeszek lelke beköltözött a Leviatán géptestébe. Ám azt élőlényekre szabták, az állomás pedig közel sem volt az. A furcsa hibrid mágia eredményeképpen az automata valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
 
 ## Megszületett a Napfaló Leviatán!
 
@@ -104,8 +104,8 @@ A bárka fjerfang fajú utasait befogadták a Karavánba. Az élő hajtómű lé
 - Éjrókák
 - Vérmágus mackók ([ursallok](./Faj:-Ursall))
 - A Bárka szárnyas farkasai, a fjerfangok
-- Űrdelfinek 🔴TODO: róluk eddig nem volt szó, ők is háborúztak?
-- Toffeldir: Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 🔴TODO: róluk eddig nem volt szó, ők is háborúztak?
+- Űrdelfinek 
+- Toffeldir: Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 
 
 ---
 
@@ -149,8 +149,6 @@ A száműző rituálét végző mágusok megőrültek, és pár évtized után a
 🔴**LEGACY**: Margobango még él, és ő a jó sámán
 
 🔴**LEGACY**: Két megőrült vérmágus még él, akik a Szent Kapu szekta alapító atyjai
-
-🔴**TODO**: A Leviatán "működése" valamilyen módon lelkekhez kapcsolódik, mert később ezáltal tudják megállítani majd. Lehet, hogy a vérmágusok lelkek segítségével leheltek bele új "életet"? Ki lehetne még dolgozni.
 
 ## A szektor elhagyása, út az ismeretlenbe
 
