@@ -40,7 +40,7 @@ A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek
 
 A macik megpróbálták uralmuk alá hajlítani, de természetesen elszabadult, - esély sem volt a megállítására - és elkezdte a Láng-köd csillagait "felfalni". Pár évtized alatt elért a háborúzó felek naprendszereibe is - totális megdöbbenést keltve. Senki nem volt felkészülve egy ilyen kaliberű szereplőre, ráadásul ekkorra már rendesen kivérzett minden hadakozó fél, irtózatos népességcsökkenést szenvedtek el az évtizedes, egymás ellen folytatott, értelmetlen háborúban.
 
-A macik mélyen kussoltak a Leviatánnal kapcsolatos szerepükről, így a másik 3 faj mind új, külső fenyegetésként tekintett a betolakodóra. A háborúban elszenvedett kimondhatatlan veszteségek által fűtött őrjöngő gyűlöletet jéghideg vízként hűtötte le a teljes, végső megsemmisülés külső veszélye. A háborúzó felek fogcsikorgatva kényszerű tűzszünetet kötöttek (🔴 XYZ-béke) és összefogtak a közös ellenség ellen.
+A macik mélyen kussoltak a Leviatánnal kapcsolatos szerepükről, így a másik 3 faj mind új, külső fenyegetésként tekintett a betolakodóra. A háborúban elszenvedett kimondhatatlan veszteségek által fűtött őrjöngő gyűlöletet jéghideg vízként hűtötte le a teljes, végső megsemmisülés külső veszélye. A háborúzó felek fogcsikorgatva kényszerű tűzszünetet kötöttek (Alnitaki béke, a papucsállatkák egyik bolygóján) és összefogtak a közös ellenség ellen.
 
 ## Harc a Leviatánnal
 🔴ESEMÉNY
