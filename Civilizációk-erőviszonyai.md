@@ -107,7 +107,6 @@
 Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerben, vagy először bukkant fel az Orion-köd szektorban.
 | # | Civilizáció  | Idő | Megjegyzés |
 | --- | :-----------   | ------- | ------------------------- |
-| 0. |  Lovagrend | xx | Nem az Orion-ködben jött létre. Az Orion-ködben az 🔴XXXXX🔴 után jelent meg |
 | 1. | Humán Birodalom | 4800 | xx |
 | 2. | Tudós hernyók | 4600 | Ekkor kezdték a térhajtóműveket terjeszteni a Humán birodalmon belül is. |
 | 3. | Trapezium | 4550 | Amint elterjedt a térhajómű, a törvényen kívüliek is kirajzottak a peremvidékre. |
@@ -116,9 +115,10 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | 7. | Torf birodalom | xx | xx |
 | 8. | Technoid föderáció | xx | xx |
 | 9. | Galateánok | 3000 | --- |
-| 10. | FŰRÉSZ Unió | 1999 | xx |
-| 11. | Hydro szövetség | 1100 | xx |
-| 12. | Konzorcium | xx | 500 |
+| 10. | Lovagrend | 3000 | Nem az Orion-ködben jött létre. Eredetileg jóval régebbi. |
+| 11. | FŰRÉSZ Unió | 1999 | xx |
+| 12. | Hydro szövetség | 1100 | xx |
+| 13. | Konzorcium | xx | 500 |
 
 ### Civilizációk közötti diplomáciai viszony
 
