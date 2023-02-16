@@ -1,0 +1,1 @@
+![](https://github.com/Milky-Ways-Finest/milky/blob/master/pics/argyn.png?raw=true)
