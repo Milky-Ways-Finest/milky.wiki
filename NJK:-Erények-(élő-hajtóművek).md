@@ -7,18 +7,24 @@ A [Karaván](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n) születésének hajnalán sz
 
 ## Bátorság
 Tachibana Szamuráj narancsok által adott lélekkel felruházott hajtómű.
+- [Sorsa a Karavánból való kiválása után](./%5BMicroscope%5D-Karav%C3%A1n#b%C3%A1tors%C3%A1g)
 
 ## Élelmesség
 Éjrókák által által adott lélekkel felruházott hajtómű.
+- [Sorsa a Karavánból való kiválása után](h./%5BMicroscope%5D-Karav%C3%A1n#%C3%A9lelmess%C3%A9g)
 
 ## Igazságosság
 Hajnal farkasai által adott lélekkel felruházott hajtómű.
+- [Sorsa a Karavánból való kiválása után](./%5BMicroscope%5D-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g)
 
 ## Szívósság
 Woukok által adott lélekkel felruházott hajtómű.
+- [Sorsa a Karavánból való kiválása után](./%5BMicroscope%5D-Karav%C3%A1n#sz%C3%ADv%C3%B3ss%C3%A1g)
 
 ## Gondoskodás
 Űrdelfinek által adott lélekkel felruházott hajtómű.
+- [Sorsa a Karavánból való kiválása után](./%5BMicroscope%5D-Karav%C3%A1n#gondoskod%C3%A1s)
 
 ## Takarékosság
 Toffeldir (egysejtű papucsállatkák) által adott lélekkel felruházott hajtómű.
+- [Sorsa a Karavánból való kiválása után](./%5BMicroscope%5D-Karav%C3%A1n#takar%C3%A9koss%C3%A1g)
