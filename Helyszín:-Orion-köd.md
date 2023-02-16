@@ -19,7 +19,7 @@ Az Orion-köd népsűrűsége annak köszönhető, hogy csillagászatilag igen e
 
 A nyersanyagok - galaktikus léptékben - iszonyatos sebességgel bolygókká formálódnak, amelyeket aztán szinte beterítenek a szerves molekulák, és pillanatok alatt kialakul az élet. Ha ehhez hozzávesszük, hogy a civilizációk nem átallnak beavatkozni más bolygókon kialakult életformák fejlődésébe, hamar eljutunk egy vibráló, burjánzó, űrjáró társadalmakkal teli régióig. 
 
-A ma ismert civilizációk többsége már második, sőt harmadik generációs, és megelőzték őket kihalt űrjáró fajok.
+A ma ismert civilizációk többségét megelőzte sok korábban virágzó, azóta elbukott, vagy átalakult űrjáró közösség. Az [Érák](./!!%C3%89r%C3%A1k) hatása a mágiára általában gyökeresen átformálja a szektor civilizációs viszonyait.
 
 * Lásd: [Civilizációk](./Home#civilizációk)
 
