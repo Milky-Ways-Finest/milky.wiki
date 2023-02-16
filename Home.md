@@ -1,7 +1,7 @@
 # Milky Way’s Finest
 
 Egy teljes körű szerepjáték-világ bemutatása történelemmel, helyszínekkel, főbb személyiségekkel, civilizációkkal.
-\([CC](./LICENC))
+\([CC](./LICENSE))
 
 **Zsáner**: Low-life multikulturális űropera
 
