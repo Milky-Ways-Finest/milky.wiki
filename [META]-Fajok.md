@@ -23,3 +23,4 @@ Fajok gyűjtő- és metaoldala.
 - [Tudós hernyó](./Faj:-Tud%C3%B3s-herny%C3%B3)
 - [Ugla](./Faj:-Ugla)
 - [Ursall](./Faj:-Ursall)
+- [Yakea](./Faj:-Yakea)
