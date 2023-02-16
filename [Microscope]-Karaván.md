@@ -12,7 +12,7 @@ Egy távoli szektorból, fedélzetén **wouk** fajú, humanoid rókalényekkel m
 A Láng-köd **szektorban** 4 különböző faj képviselői éltek saját birodalmaikban, számos naprendszert uralva. 
 
 - Éjrókák (bolygótolvajok, rókaszerű, szárnyas humanoidok)
-- [Tachibanák](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Tachibana) (szamuráj narancsok)
+- [Tachibanák](./Faj:-Tachibana) (szamuráj narancsok)
 - [Ursall](./Faj:-Ursall) fajú kis macik (Vérmágusok, "A keserű sóhajok népe")
 - A hajnal farkasai (farkasszerű humanoidok)
 
@@ -164,7 +164,7 @@ A Karaván a [Matéria](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-kora) korszakának ele
 
 ### A Sikolykirály-hajtómű megőrül
 
-Mikor a Karaván az Orion-ködbe ért, bejárta annak egy egykori, Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központját is, amely a [Matéria korában](./wiki/!!%C3%89r%C3%A1k) a leendő [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
+Mikor a Karaván az Orion-ködbe ért, bejárta annak egy egykori, Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központját is, amely a [Matéria korában](./!!%C3%89r%C3%A1k) a leendő [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
 
 Ez után sötét útra lépett, erről [bővebben itt](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom#level-2-titok).
 
@@ -225,7 +225,7 @@ Elment remetének. Vannak normál élő hajtómű követői, akik nem akarnak ü
 
 ### Igazságosság
 
-Egy saját csillagrendszert ural, amelynek ő az igazságos királya. A naprendszer egyik bolygójának az atmoszférájában egy lebegő várost tart a levegőben. A főváros neve [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz). Ógörög beütésű lehet a hely. A város közepén, a főtér kellős közepén megtalálható a hajtómű orra, és itt lehet Igazságossággal személyesen beszélni. Ez az **Agóra**. A főváros alapvetően az államigazgatás és az élsportolók otthona. A lakosok szakállas szárazföldi medúzák tógában, a [keflarok](./wiki/Faj:-Keflar). Sok köztük a filozófus.
+Egy saját csillagrendszert ural, amelynek ő az igazságos királya. A naprendszer egyik bolygójának az atmoszférájában egy lebegő várost tart a levegőben. A főváros neve [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz). Ógörög beütésű lehet a hely. A város közepén, a főtér kellős közepén megtalálható a hajtómű orra, és itt lehet Igazságossággal személyesen beszélni. Ez az **Agóra**. A főváros alapvetően az államigazgatás és az élsportolók otthona. A lakosok szakállas szárazföldi medúzák tógában, a [keflarok](./Faj:-Keflar). Sok köztük a filozófus.
 
 Fontos számukra a sport, az Olimpia állandóan központi beszédtéma és fontos tényező.
 
