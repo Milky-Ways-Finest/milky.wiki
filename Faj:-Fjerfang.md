@@ -1,1 +1,1 @@
-![](https://github.com/Milky-Ways-Finest/milky/blob/master/pics/hajnalfarkasai.png?raw=true)
+![](https://github.com/Milky-Ways-Finest/milky/blob/master/pics/fjerfang.png?raw=true)
