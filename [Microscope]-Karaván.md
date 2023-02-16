@@ -11,11 +11,11 @@ Egy távoli szektorból, fedélzetén **fjerfang** fajú, humanoid farkaslények
 
 A Láng-köd **szektorban** 6 különböző faj képviselői éltek saját birodalmaikban, számos naprendszert uralva. 
 
-- Éjrókák, avagy woukok (bolygótolvajok, rókaszerű, szárnyas humanoidok)
+- Éjrókák, avagy [woukok](./Faj:-Wouk) (bolygótolvajok, rókaszerű, szárnyas humanoidok)
 - [Tachibanák](./Faj:-Tachibana) (szamuráj narancsok)
 - [Ursall](./Faj:-Ursall) fajú kis macik (Vérmágusok, "A keserű sóhajok népe")
 - A hajnal farkasai (farkasszerű humanoidok)
-- Űrdelfinek avagy a yakea faj (szkafandert viselő, vízi faj, rendkívül intelligensek. Képesek hibernációban megtenni holdak közti távolságokat. Szimbiózisban állnak egy kevésbé intelligens lábasfejű lénnyel, az inika fajjal). 
+- Űrdelfinek avagy a [yakea](./Faj:-Yakea) faj (szkafandert viselő, vízi faj, rendkívül intelligensek. Képesek hibernációban megtenni holdak közti távolságokat. Szimbiózisban állnak egy kevésbé intelligens lábasfejű lénnyel, az inika fajjal). 
 - Papucsállatkák (kb. emberméretű, amőbaszerű lények, amelyek állábakkal közlekednek. A membránjukat vibráltatva tudnak hangokat kiadni, ők a legjobb énekesek, zenészek. Rengeteg hulladékot tudnak megemészteni, újrahasznosítani.)
 
 ## A fajháborúk kitörése
