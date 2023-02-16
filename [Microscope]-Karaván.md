@@ -17,7 +17,7 @@ A Láng-köd **szektorban** 4 különböző faj képviselői éltek saját birod
 - A hajnal farkasai (farkasszerű humanoidok)
 
 ## A fajháborúk kitörése
-A fenti fajok között a viszony már erősen romlásnak indult, leginkább a rókák és a farkasok közt, ahol már kimondottan ellenséges volt a viszony, határvillongások, kisebb összecsapások is előfordultak.
+A fenti fajok közti viszony ezidőre már erősen romlásnak indult, leginkább a rókák és a farkasok közt, ami sokszor már kimondottan ellenségességbe csapott át - határvillongások, kisebb összecsapások is előfordultak.
 
 A Hajnal farkasai közül egy bizonyos "Harmat Hercegnő", illetve az Éjrókák népéből a "Hold Herceg" - mindketten népük vezető rétegeiből - a tiltások ellenére titokban egymásba szerettek és közösen megszöktek népeiktől. Mindkét faj katonái bolygóról bolygóra üldözték őket, végül a Tachibana narancsok bolygóján rejtőztek el, nem is sejtve, hogy ezzel gyakorlatilag odaviszik a szárba szökő háborút. A rókahercegnő a farkasok rajtaütésében életét vesztette. A narancsok népe, amely szigorú katonai kódex szerint élt, ezen rendkívül feldühödött és megtámadták a háborúzó feleket, mondhatni "belepearlharborozták" magukat a háborúba.
 
