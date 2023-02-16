@@ -10,11 +10,13 @@ A jelenlegi kor. Nagyjából a közepén tartunk.
 Az űrutazást a [nafta](./Item:-Nafta) megjelenése erősen befolyásolta. A sima térhajtóműveket is gyakorlatilag újra fel kellett találni, mert a mágikus korszakban azokat mágusok üzemeltették, és csak az azt megelőző korban használtak hasonló, hétköznapi hajtóműveket.
 
 # 2. Mágusok kora
-**🔴XXXX🔴-től 5000 évvel ezelőttig.**
+**17000-től 5000 évvel ezelőttig.**
 
 Sok aktív varázsló tevékenykedett. 
 
 Mágiával tudták gyorsítani az űrutazást.
+
+A kor végefelé drámai gyorsasággal kezdett el visszavonulni a mágia tárgyakba, helyekbe, élőlényekbe. Ez az átmeneti időszak nagyjából 100 évig tartott.
 
 Ennek a kornak a végén keletkezett a [Karaván](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n). 
 
