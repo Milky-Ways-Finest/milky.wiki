@@ -118,7 +118,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | 10. | Lovagrend | 3000 | Nem az Orion-ködben jött létre. Eredetileg jóval régebbi. |
 | 11. | FŰRÉSZ Unió | 1999 | xx |
 | 12. | Hydro szövetség | 1100 | xx |
-| 13. | Konzorcium | xx | 500 |
+| 13. | Konzorcium | 500 | xx |
 
 ### Civilizációk közötti diplomáciai viszony
 
