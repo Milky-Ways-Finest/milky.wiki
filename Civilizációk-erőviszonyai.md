@@ -104,14 +104,14 @@
 | 12. | Agra Verdant | xx | xx |
 
 ### A civilizáció fennállásának ideje alapján
-Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerben.
+Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerben, vagy először bukkant fel az Orion-köd szektorban.
 | # | Civilizáció  | Idő | Megjegyzés |
 | --- | :-----------   | ------- | ------------------------- |
-| 1. |  Lovagrend | xx | Nem az Orion-ködben jött létre. Az Orion-ködben az 🔴XXXXX🔴 után jelent meg |
-| 2. |  Karaván | xx | Nem az Orion-ködben jött létre. Ebben a szektorban a [Matéria kora](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-kora) legelején jelentek meg.|
-| 3. | Humán Birodalom | 5000 | xx |
-| 4. | Tudós hernyók | 4800 | Ekkor kezdték a térhajtóműveket terjeszteni a Humán birodalmon belül is. |
-| 5. | Trapezium | 4750 | Amint elterjedt a térhajómű, a törvényen kívüliek is kirajzottak a peremvidékre. |
+| 0. |  Lovagrend | xx | Nem az Orion-ködben jött létre. Az Orion-ködben az 🔴XXXXX🔴 után jelent meg |
+| 1. | Humán Birodalom | 4800 | xx |
+| 2. | Tudós hernyók | 4600 | Ekkor kezdték a térhajtóműveket terjeszteni a Humán birodalmon belül is. |
+| 3. | Trapezium | 4550 | Amint elterjedt a térhajómű, a törvényen kívüliek is kirajzottak a peremvidékre. |
+| 4. |  Karaván | 4500 | Nem az Orion-ködben jött létre. Ebben a szektorban a [Matéria kora](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-kora) legelején jelentek meg.|
 | 6. | Agra verdant | xx | xx |
 | 7. | Torf birodalom | xx | xx |
 | 8. | Technoid föderáció | xx | xx |
