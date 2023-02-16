@@ -260,7 +260,9 @@ A Karaván ellátása, a logisztika és még egy sor már igazgatási terület m
 
 A show utolsó aktusaként, az eredményhirdetés után a Sógun látványosan elvágta a konvojok láncait, melyek a hét Erényre való utaltság utolsó szimbólumai voltak.
 
-🔴 ESEMÉNY: Sógun lesz az, aki átkíséri a karavánt a következő szektorba. ⚪️
+🔴**LEGACY**: mi lett a hatalmas láncok maradékával? Valamilyen ereklye-szerű kegytárgynak számítanak esetleg? "Hűségesek" szimbóluma?? Mondjuk nem egy jó brand 🙂
+
+🔴 ESEMÉNY: A Sógun lesz az, aki átkíséri a karavánt a következő szektorba. ⚪️
 
 ---
 
