@@ -10,7 +10,7 @@ A jelenlegi kor. Nagyjából a közepén tartunk.
 Az űrutazást a [nafta](./Item:-Nafta) megjelenése erősen befolyásolta. A sima térhajtóműveket is gyakorlatilag újra fel kellett találni, mert a mágikus korszakban azokat mágusok üzemeltették, és csak az azt megelőző korban használtak hasonló, hétköznapi hajtóműveket.
 
 # 2. Mágusok kora
-**XXXX-től 5000 évvel ezelőttig.**
+**🔴XXXX🔴-től 5000 évvel ezelőttig.**
 
 Sok aktív varázsló tevékenykedett. 
 
@@ -22,7 +22,7 @@ Humán magiokrácia előzte meg a mostani [Humán birodalmat](./Civiliz%C3%A1ci%
 
 # 3. Szinkronicitás korszaka
 
-Téridőmágia korszaka. A létező asztrológia korszaka.
+Téridőmágia korszaka. A létező asztrológia korszaka. Pontos időtartama bizonytalan.
 
 Térutazás, időutazás. Ekkor alakultak ki a mágikus térhálók, mint ahol a galateán űr kialakult. 
 
@@ -34,4 +34,4 @@ Ez a kor valakinek még mindig tart, csak nem itt, hanem másKOR 🙂
 
 # 4. Technológia korszaka
 
-A "kis szürkék" korszaka. A most is használatos térhajtómű feltalálása erre datálódik. Minimális mértékben volt jelen a mágia.
+A "kis szürkék" korszaka. A most is használatos térhajtómű feltalálása erre datálódik. Minimális mértékben volt jelen a mágia. Minimális információ maradt fenn róla.
