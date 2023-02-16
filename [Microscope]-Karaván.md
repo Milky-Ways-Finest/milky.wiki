@@ -79,7 +79,7 @@ Mikor a Láng-köd egy lakott naprendszeréhez közelített, beindította a hibe
 
 ## Kapcsolatfelvétel a generációs hajóval
 
-A Leviatánt legyőzték ugyan a kényszerű szövetségbe forrt erők, de hajdan volt civilizációik romokban álltak, populációik 95%-a elpusztult, hadseregeikből mutatóba maradt pár egység.
+A Leviatánt legyőzték ugyan a kényszerű szövetségbe forrt erők, de hajdan volt civilizációik romokban álltak. Populációik szinte teljesen kipusztultak, néhány tízezezernyien maradtak. Hadseregeikből mutatóba maradt pár egység.
 
 Ekkorra a vérmágus macik között a volt _Hold Herceg_ - most Sikolykirály - már több generáció óta uralkodott élőhalott királyként.
 
