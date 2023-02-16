@@ -34,4 +34,4 @@ Ez a kor valakinek még mindig tart, csak nem itt, hanem másKOR 🙂
 
 # 4. Technológia korszaka
 
-A "kis szürkék" korszaka. A most is használatos térhajtómű feltalálása erre datálódik. Minimális mértékben volt jelen a mágia. Minimális információ maradt fenn róla.
+A "kis szürkék" korszaka. A most is használatos térhajtómű feltalálása erre datálódik. Minimális mértékben volt jelen a mágia. Nagyon kevés információ maradt fenn róla.
