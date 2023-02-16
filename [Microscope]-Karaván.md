@@ -9,12 +9,14 @@ Egy távoli szektorból, fedélzetén **fjerfang** fajú, humanoid farkaslények
 **Helyszín**: Láng-köd 🔴link\
 **Éra**: [Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora) végefelé
 
-A Láng-köd **szektorban** 4 különböző faj képviselői éltek saját birodalmaikban, számos naprendszert uralva. 
+A Láng-köd **szektorban** 6 különböző faj képviselői éltek saját birodalmaikban, számos naprendszert uralva. 
 
 - Éjrókák, avagy woukok (bolygótolvajok, rókaszerű, szárnyas humanoidok)
 - [Tachibanák](./Faj:-Tachibana) (szamuráj narancsok)
 - [Ursall](./Faj:-Ursall) fajú kis macik (Vérmágusok, "A keserű sóhajok népe")
 - A hajnal farkasai (farkasszerű humanoidok)
+- Űrdelfinek
+- Papucsállatkákl
 
 ## A fajháborúk kitörése
 A fenti fajok közti viszony ezidőre már erősen romlásnak indult, leginkább a rókák és a farkasok közt, ami sokszor már kimondottan ellenségességbe csapott át - határvillongások, kisebb összecsapások is előfordultak.
