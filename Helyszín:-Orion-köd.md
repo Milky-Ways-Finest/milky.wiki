@@ -21,7 +21,7 @@ A nyersanyagok - galaktikus léptékben - iszonyatos sebességgel bolygókká fo
 
 A ma ismert civilizációk többségét megelőzte sok korábban virágzó, azóta elbukott, vagy átalakult űrjáró közösség. Az [Érák](./!!%C3%89r%C3%A1k) hatása a mágiára általában gyökeresen átformálja a szektor civilizációs viszonyait.
 
-* Lásd: [Civilizációk](./Home#civilizációk)
+→ Lásd: [Civilizációk](./Home#civilizációk)
 
 
 ## Linkek
