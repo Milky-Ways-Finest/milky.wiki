@@ -42,7 +42,7 @@ A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek
 
 A macik megpróbálták uralmuk alá hajlítani, de természetesen elszabadult, - esély sem volt a megállítására - és elkezdte a Láng-köd csillagait "felfalni". Pár évtized alatt elért a háborúzó felek naprendszereibe is - totális megdöbbenést keltve. Senki nem volt felkészülve egy ilyen kaliberű szereplőre, ráadásul ekkorra már rendesen kivérzett minden hadakozó fél, irtózatos népességcsökkenést szenvedtek el az évtizedes, egymás ellen folytatott, értelmetlen háborúban.
 
-A macik mélyen kussoltak a Leviatánnal kapcsolatos szerepükről, így a másik 3 faj mind új, külső fenyegetésként tekintett a betolakodóra. A háborúban elszenvedett kimondhatatlan veszteségek által fűtött őrjöngő gyűlöletet jéghideg vízként hűtötte le a teljes, végső megsemmisülés külső veszélye. A háborúzó felek fogcsikorgatva kényszerű tűzszünetet kötöttek (Alnitaki béke, a papucsállatkák egyik bolygóján) és összefogtak a közös ellenség ellen.
+A macik mélyen kussoltak a Leviatánnal kapcsolatos szerepükről, így a másik 3 faj mind új, külső fenyegetésként tekintett a betolakodóra. A háborúban elszenvedett kimondhatatlan veszteségek által fűtött őrjöngő gyűlöletet jéghideg vízként hűtötte le a teljes, végső megsemmisülés külső veszélye. A háborúzó felek fogcsikorgatva kényszerű tűzszünetet kötöttek és összefogtak a közös ellenség ellen.
 
 ## Harc a Leviatánnal
 🔴ESEMÉNY
@@ -58,9 +58,10 @@ A csapat eljutott a vezérlőterembe, ahol végül be tudták juttatni a Frigyl�
 A csapattal a hajójukon együtt utazó kísérő, ursall fajú sámán mackó nő, Margobango tért csak vissza élve, hogy hírét adja a kalandozócsapat önfeláldozásának. Azt is hírül adta, hogy a Leviatán hibernálta magát, amiről onnan értesült, hogy a behatoláshoz rá kellett magát kapcsolnia a Leviatán tudatára.
 
 ## A Karaván megalakulása, döntés a szektor elhagyásáról
-🔴 ESEMÉNY: Végső nagy, rituális békekötés a fajok között, soha többé háború
 
-A 🔵Leviatán legyőzése után a korábban háborúzó fajok - immár békében élve - próbáltak túlélni és tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül. Megszületett a döntés: mielőtt végleg elhal minden csillag, el kell hagyni a a Láng-köd szektort. Igen ám, de az aktuális korszak ([Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok maradéka egyesült és **megszületett a Karaván**. A fajok keveredése ekkor még szerénynek volt mondható, de megnyílt az átjárás és lassan vegyülni kezdtek.
+A győzelemet ugyan kivívták a kényszerű szövetségbe forrt erők, de hajdan volt civilizációik romokban álltak, populációik szinte teljesen kipusztultak. A megmaradt egyedek száma összesen **néhány tízezezernyire** volt tehető, hadseregeikből mutatóba maradt pár leharcolt egység. A Leviatán legyőzése után a fajok maradéka formálisan is összegyűlt és a papucsállatkák egyik bolygóján megkötötték - a helyszín neve alapján elnevezett - _Alnitaki békét_. Ebben szent fogadalmat tettek, amiben megesküdtek, hogy fajaik soha többé nem háborúznak a többi faj népe ellen. A megsemmisülés szélén állva ez egy olyan erős oszlopa lett identitásuknak, hogy megszeghetetlen törvényként íródott be mindannyiuk szívébe.
+
+A békét kötött fajok ezt követően leginkább próbáltak tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül, hogyan élhetnének túl. Megszületett a döntés: mielőtt végleg elhal minden csillag, **el kell hagyni a a Láng-köd szektort**. Igen ám, de az aktuális korszak ([Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok maradéka egyesült és **megszületett a Karaván**. A fajok keveredése ekkor még szerénynek volt mondható, de megnyílt az átjárás és lassan vegyülni kezdtek.
 
 A Karaván közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak alternatíva után, de a megoldás még váratott magára.
 
@@ -79,19 +80,13 @@ Mikor a Láng-köd egy lakott naprendszeréhez közelített, beindította a hibe
 
 ## Kapcsolatfelvétel a generációs hajóval
 
-A Leviatánt legyőzték ugyan a kényszerű szövetségbe forrt erők, de hajdan volt civilizációik romokban álltak. Populációik szinte teljesen kipusztultak, néhány tízezezernyien maradtak. Hadseregeikből mutatóba maradt pár egység.
+Ekkorra a vérmágus macik között a volt _Hold Herceg_ - most Sikolykirály - már több generáció óta uralkodott élőhalott királyként, wouk uralkodó ebben az időben pedig _Karaka_ királynő volt.
 
-Ekkorra a vérmágus macik között a volt _Hold Herceg_ - most Sikolykirály - már több generáció óta uralkodott élőhalott királyként.
-
-A rókák uralkodója ebben az időben _Karaka_ királynő volt.
-
-A Bárka felbukkanása nagy meglepetést okozott, majdnem megtámadták (hátha egy újabb automata), de végül a békés megközelítést választották - minimális haderejük nem bírt volna el még egy háborút.
+A Bárka felbukkanása nagy meglepetést okozott, majdnem megtámadták (hátha egy újabb automata), de végül a békés megközelítést választották - leginkább azért, mert minimális haderejük nem bírt volna el még egy háborút.
 
 Miután felvették a kapcsolatot a hajóval és sikerült megállapítani, hogy békések szándékaik, a diplomáciai különítmény a fedélzetre lépett - köztük a Sikolykirállyal. Meglepetésre a Bárka kapitánya egy nő volt, aki - a mítosz szerint - a Sikolykirály egykori farkashercegnő szerelmének a reinkarnációja volt. Valójában csak nagyon hasonlított rá.
 
 A Sikolykirály elképedve bámult holt szerelme mására és sokak megelepetésére félretette agresszív, hódító stílusát - diplomatikusan próbált viselkedni a kapcsolatfelvételkor.
-
-🔴 JELENET: a Sikolykirály és a kapitány között mi történt? Semmi?
 
 ## A kibővült Karaván
 
@@ -101,7 +96,7 @@ A bárka fjerfang fajú utasait befogadták a Karavánba. Az élő hajtómű lé
 
 - [Tachibana](./Faj:-Tachibana) (szamuráj narancsok)
 - A hajnal farkasai
-- Éjrókák
+- Éjrókák, azaz woukok
 - Vérmágus mackók ([ursallok](./Faj:-Ursall))
 - A Bárka szárnyas farkasai, a fjerfangok
 - Űrdelfinek 
@@ -136,15 +131,17 @@ A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé sor�
 
 ## A Leviatán bebörtönzése a fajok összefogásával és a generációs hajtóművel
 
-A vezetőkben felmerült, hogy a Leviatán - hiába van hibernált állapotban - a jövőben újra veszélyt jelenthet, így valahogy be kéne zárni egy biztonságos helyre. Az élő hajtóművek által előállított energia, ami a hipertérutazáshoz kell, elegendő volt ahhoz, hogy a mágus mackók mágiájával rést nyissanak a tér szövetén, és a Leviatánt bebörtönözzék egy zsebuniverzumba.
+A vezetőkben felmerült, hogy a Leviatán - hiába van hibernált állapotban - a jövőben újra veszélyt jelenthet, így valahogy be kéne zárni egy biztonságos helyre. Az élő hajtóművek által előállított energia, ami a hipertérutazáshoz kell, elegendő volt ahhoz, hogy a mágus mackók mágiájával rést nyissanak a tér szövetén, és a Leviatánt száműzzék. Az állomány el is tűnt, de hogy hova, arról legyőzőinek fogalma sem volt.
 
 ### Level-2 titok
 
-A Leviatán tudata most a fanatikus _Szent Kapu klán_ belső páholyának elitjének az elméjét mételyezi, mert a bebörtönzéséhez használt rituálé során rákapcsolódtak a tudatára ugyanúgy, mint _Margobango_ és a varázslat végére elméjükben maradt a Leviatán egy tudatszilánkja..
+A Leviatán a [tüköruniverzuma](./Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum) került át.
+
+A Leviatán tudata a fanatikus _Szent Kapu klán_ belső páholy elitjének az elméjét mételyezte, mert a bebörtönzéséhez használt rituálé során rákapcsolódtak annak tudatára ugyanúgy, mint korábban _Margobango_. A varázslat végére elméjükben maradt a Leviatán egy őrjítő tudati lenyomata..
 
 ## A Szent Kapu klán létrejötte
 
-A száműző rituálét végző mágusok megőrültek, és pár évtized után a Napfaló Leviatán megszállott hívei lettek. Titkos Páholyt hoztak létre klánukon belül (nagyjából a belső 5%) és azt kutatják, hogyan tudnák visszahozni a Leviatánt.
+A száműző rituálét végző mágusok a Leviatán tudatától megőrültek, és pár évtized után annak megszállott hívei lettek. Titkos Páholyt hoztak létre klánukon belül (nagyjából a belső 5%) és azt kutatják, hogyan tudnák visszahozni borzalmas istenüket.
 
 🔴**LEGACY**: Margobango még él, és ő a jó sámán
 
@@ -256,7 +253,7 @@ Miután az Erények mind távoztak, a Karaván egy ideig még kiélvezte a szekt
 
 ## A Hét Góré
 
-A Karaván ellátása, a logisztika és még egy sor már igazgatási terület megfelelő embereket igényelt. A Sógun nagyszabású valóságshowt indított "A Sógun és a Hét Góré" címmel, amiben a konvojok által delegált jelöltek mérkőztek meg egymással. A hét győztesből vált végül Góré, azaz a Sógun segítője. Egyikük, aki a vérmágus mackók jelöltje volt - valójában a Szent Kapu klán titkos tagja - csalással szerezte meg a posztot. Célja, hogy a klánérdekeknek megfelelően a Sógunt befolyásolásuk alá vonja. 
+A Karaván ellátása, a logisztika és még egy sor már igazgatási terület megfelelő embereket igényelt. A Sógun nagyszabású valóságshowt indított "A Sógun és a Hét Góré" címmel, amiben a konvojok által delegált jelöltek mérkőztek meg egymással. A hét győztesből vált végül Góré, azaz a Sógun segítője. Egyikük, aki a vérmágus mackók jelöltje volt - valójában a Szent Kapu klán titkos tagja - csalással szerezte meg a posztot. Célja - a klánérdekeknek megfelelően - a Sógun befolyásolás alá vonása volt.
 
 ## Csak a láncainkat veszíthetjük
 
