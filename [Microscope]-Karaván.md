@@ -137,7 +137,7 @@ A vezetőkben felmerült, hogy a Leviatán - hiába van hibernált állapotban -
 
 A Leviatán a [tüköruniverzuma](./Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum) került át.
 
-A Leviatán tudata a fanatikus _Szent Kapu klán_ belső páholy elitjének az elméjét mételyezte, mert a bebörtönzéséhez használt rituálé során rákapcsolódtak annak tudatára ugyanúgy, mint korábban _Margobango_. A varázslat végére elméjükben maradt a Leviatán egy őrjítő tudati lenyomata..
+A Leviatán tudata a varázslatot végző elit nekromanták elméjét mételyezte, mert a bebörtönzéséhez használt rituálé során rákapcsolódtak annak tudatára ugyanúgy, mint korábban _Margobango_. A varázslat végére elméjükben maradt a Leviatán egy őrjítő tudati lenyomata..
 
 ## A Szent Kapu klán létrejötte
 
@@ -180,7 +180,7 @@ A kérdés az alábbi volt: "Vegyen -e térhajtóműveket a Karaván a humánokt
 A fenti patthelyzet adta az utolsó, megrendítő csapást a Karaván konvojai és a hajtóművek tanácsa közti bizalmi köteléknek. A tanács felbomlott, a hat gigász szétszéledt az Orion-köd szektorban és végleg elhagyták a Karavánt, amelynek konvojai eközben alaposan bevásároltak materiális térhajtóművekből, így teljes autonómiához jutottak.
 
 #### Level-1 titok
-A Karaván tagjai előtt is titkos 🔴Szent Kapu klán🔴 egy tagja kavarta a szamócát a háttérben, a konvojokat a hajtóművek ellen hangolva. A céljuk a függetlenedés és a továbbindulás volt, hogy kereshessék a Szent Kaput.
+A Karaván tagjai előtt is titkos [Szent Kapu klán](#a-szent-kapu-kl%C3%A1n-l%C3%A9trej%C3%B6tte) egy tagja kavarta a szamócát a háttérben, a konvojokat a hajtóművek ellen hangolva. A céljuk a függetlenedés és a továbbindulás volt, hogy kereshessék a Szent Kaput.
 
 ## Ihlet távozása és a Tudós hernyók
 
