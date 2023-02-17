@@ -141,7 +141,7 @@ A Leviatán tudata a varázslatot végző elit nekromanták elméjét mételyezt
 
 ## A Szent Kapu klán létrejötte
 
-A száműző rituálét végző mágusok a Leviatán tudatától megőrültek, és pár évtized után annak megszállott hívei lettek. Titkos Páholyt hoztak létre klánukon belül (nagyjából a belső 5%) és azt kutatják, hogyan tudnák visszahozni borzalmas istenüket.
+A száműző rituálét végző mágusok a Leviatán tudatától megőrültek, és pár év után annak megszállott hívei lettek. Titkos Páholyt hoztak létre mágusklánjukon belül (nagyjából a belső 5%) és azt kutatták, hogyan tudnák visszahozni borzalmas istenüket. Pár évtized után a folyamatos kudarcok után szárnya kelt egy pletyka - melynek forrása is nagy valószínűséggel a klánon belülről származott -, hogy létezik egy titkos hely, egy "kapu" a galaxisban, ahol a megfelelő rituáléval vissza tudják hozni a Leviatánt ebbe a világba. Ennek valójában semmi alapja nem volt, de a tagok addig fanatizálták egymást, míg mindannyian elhitték és azóta ez ad értelmet megkínzott elméjüknek.
 
 🔴**LEGACY**: Margobango még él, és ő a jó sámán
 
