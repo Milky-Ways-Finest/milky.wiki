@@ -131,7 +131,7 @@ A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé sor�
 
 ## A Leviatán bebörtönzése a fajok összefogásával és a generációs hajtóművel
 
-A vezetőkben felmerült, hogy a Leviatán - hiába van hibernált állapotban - a jövőben újra veszélyt jelenthet, így valahogy be kéne zárni egy biztonságos helyre. Az élő hajtóművek által előállított energia, ami a hipertérutazáshoz kell, elegendő volt ahhoz, hogy a mágus mackók mágiájával rést nyissanak a tér szövetén, és a Leviatánt száműzzék. Az állomány el is tűnt, de hogy hova, arról legyőzőinek fogalma sem volt.
+A vezetőkben felmerült, hogy a Leviatán - hiába van hibernált állapotban - a jövőben újra veszélyt jelenthet, így valahogy be kéne zárni egy biztonságos helyre. Az élő hajtóművek által előállított energia, ami a hipertérutazáshoz kell, elegendő volt ahhoz, hogy a mágus mackók mágiájával rést nyissanak a tér szövetén, és a Leviatánt száműzzék. Az állomás el is tűnt, de hogy hova, arról legyőzőinek fogalma sem volt.
 
 ### Level-2 titok
 
