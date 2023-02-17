@@ -151,7 +151,7 @@ A száműző rituálét végző mágusok a Leviatán tudatától megőrültek, �
 
 Miután a hajtóművek megépültek, a korábban háborúzó fajok megépítették a Karavánt - immár nem csak formálisan, hanem fizikai valójában is: vontatókötelekkel a hét hajtómű mögé kötötték az egész - a mágia-apály miatt már szinte mozgásképtelen - flottájukat, hatalmas konvojokat hozva létre. Minden faj konvoja a saját, gigászi élő hajtóműve mögé lett kötve. Eddigre bolygóikról minden kulturális és civilizációs emléket - amit csak tudtak - átköltöztettek hajóikra. A konvojok népe útnak indult, elhagyta a haldokló Láng-köd szektort.
 
-Céljuk elsődlegesen lakható csillagrendszerek felkutatása volt. Az út sokáig tartott, számos csillagrendszert megjártak - sikertelenül -, míg végül az Orion-köd szektorba értek. A konvojok indulásakor élt egyedek dédunokái voltak azok a szerencsések, akik a megélhették a megérkezés pillanatát. Azzal viszont nem számoltak, hogy már három generáció alapélménye volt az, hogy folyamatosan úton van - számukra ez lett a természetes. Így a letelepedés gondolata közel sem volt már oly vonzó, mint anno az ősök számára induláskor.
+Céljuk elsődlegesen lakható csillagrendszerek felkutatása volt. Az út sokáig tartott, számos csillagrendszert megjártak - sikertelenül -, míg végül az Orion-köd szektorba értek. A konvojok indulásakor élt egyedek dédunokái voltak azok a szerencsések, akik megélhették a megérkezés pillanatát. Azzal viszont nem számoltak, hogy már három generáció alapélménye volt az, hogy folyamatosan úton van - számukra ez lett a természetes. Így a letelepedés gondolata közel sem volt már oly vonzó, mint anno az ősök számára induláskor.
 
 ---
 
