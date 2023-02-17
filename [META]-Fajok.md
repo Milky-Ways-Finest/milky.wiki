@@ -1,5 +1,6 @@
 Fajok gyűjtő- és metaoldala.
 
+- [Argyn](./Faj:-Argyn)
 - [Borth](./Faj:-Borth)
 - [Cornu](./Faj:-Cornu)
 - [Exolusk](./Faj:-Exolusk-(%C5%B1rcsiga))
