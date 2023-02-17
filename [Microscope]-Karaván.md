@@ -135,7 +135,7 @@ A vezetőkben felmerült, hogy a Leviatán - hiába van hibernált állapotban -
 
 ### Level-2 titok
 
-A Leviatán a [tüköruniverzuma](./Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum) került át.
+A Leviatán a [tüköruniverzumba](./Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum) került át.
 
 A Leviatán tudata a varázslatot végző elit nekromanták elméjét mételyezte, mert a bebörtönzéséhez használt rituálé során rákapcsolódtak annak tudatára ugyanúgy, mint korábban _Margobango_. A varázslat végére elméjükben maradt a Leviatán egy őrjítő tudati lenyomata..
 
