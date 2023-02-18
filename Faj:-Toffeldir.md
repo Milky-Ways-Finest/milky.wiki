@@ -1,4 +1,4 @@
-Űrpapucsok, értelmes papucsállatkák, űrsvábok. A Karaván egyik alapító faja.
+Űrpapucsok, értelmes papucsállatkák, űrsvábok. A [Karaván](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n) egyik alapító faja.
 
 Emberméretű, amőbaszerű lények, amelyek állábakkal közlekednek. Minden szart (szó szerint is) le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény.
 
