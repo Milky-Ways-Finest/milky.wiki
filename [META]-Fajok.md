@@ -19,6 +19,7 @@ Fajok gyűjtő- és metaoldala.
 - [Tachionida](./Faj:-Tachionida)
 - [Tecuesan](./Faj:-Tecuesan)
 - [Terror](./Faj:-Terror) (viator)
+- [Toffeldir](./Faj:-Toffeldir)
 - [Torf](./Faj:-Torf)
 - [Traxán](./Faj:-Trax%C3%A1n)
 - [Tudós hernyó](./Faj:-Tud%C3%B3s-herny%C3%B3)
