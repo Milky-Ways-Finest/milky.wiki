@@ -9,6 +9,7 @@ Fajok gyűjtő- és metaoldala.
 - [Fungoid](./Faj:-Fungoid)
 - [Haenar](./Faj:-Haenar)
 - [Humán](./Faj:-Hum%C3%A1n)
+- [Inika](./Faj:-Inika)
 - [Keflar](./Faj:-Keflar)
 - [Nekk](./Faj:-Nekk)
 - [Orvo](./Faj:-Orvo)
