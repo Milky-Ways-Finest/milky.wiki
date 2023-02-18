@@ -15,7 +15,7 @@ A Láng-köd **szektorban** 6 különböző faj képviselői éltek saját birod
 - [Tachibanák](./Faj:-Tachibana) (szamuráj narancsok)
 - [Ursall](./Faj:-Ursall) fajú kis macik (Vérmágusok, "A keserű sóhajok népe")
 - A hajnal farkasai, avagy az [argyn](./Faj:-Argyn) faj (farkasszerű humanoidok)
-- Űrdelfinek avagy a [yakea](./Faj:-Yakea) faj (szkafandert viselő, vízi faj, rendkívül intelligensek. Képesek hibernációban megtenni holdak közti távolságokat. Szimbiózisban állnak egy kevésbé intelligens lábasfejű lénnyel, az inika fajjal). 
+- Űrdelfinek avagy a [yakea](./Faj:-Yakea) faj
 - [Toffeldirek](Faj:-Toffeldir), az űrpapucsok
 
 ## A fajháborúk kitörése
