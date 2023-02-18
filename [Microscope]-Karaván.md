@@ -16,7 +16,7 @@ A Láng-köd **szektorban** 6 különböző faj képviselői éltek saját birod
 - [Ursall](./Faj:-Ursall) fajú kis macik (Vérmágusok, "A keserű sóhajok népe")
 - A hajnal farkasai, avagy az [argyn](./Faj:-Argyn) faj (farkasszerű humanoidok)
 - Űrdelfinek avagy a [yakea](./Faj:-Yakea) faj (szkafandert viselő, vízi faj, rendkívül intelligensek. Képesek hibernációban megtenni holdak közti távolságokat. Szimbiózisban állnak egy kevésbé intelligens lábasfejű lénnyel, az inika fajjal). 
-- Papucsállatkák (kb. emberméretű, amőbaszerű lények, amelyek állábakkal közlekednek. A membránjukat vibráltatva tudnak hangokat kiadni, ők a legjobb énekesek, zenészek. Rengeteg hulladékot tudnak megemészteni, újrahasznosítani.)
+- [Toffeldirek](Faj:-Toffeldir), az űrpapucsok
 
 ## A fajháborúk kitörése
 A fenti fajok közti viszony ezidőre már erősen romlásnak indult, leginkább a rókák és a farkasok közt, ami sokszor már kimondottan ellenségességbe csapott át - határvillongások, kisebb összecsapások is előfordultak.
@@ -94,13 +94,13 @@ A bárka fjerfang fajú utasait befogadták a Karavánba. Az élő hajtómű lé
 
 Így a Karaván alapító fajai a hat, korábban háborúzó fajból, plusz immár a Bárka generációs hajó által szállított fjerfang fajból tevődtek össze:
 
-- [Tachibana](./Faj:-Tachibana) (szamuráj narancsok)
-- A hajnal farkasai
-- Éjrókák, azaz woukok
-- Vérmágus mackók ([ursallok](./Faj:-Ursall))
-- A Bárka szárnyas farkasai, a fjerfangok
-- Űrdelfinek 
-- Toffeldir: Űrpapucsok - értelmes papucsállatkák, űrsvábok. Minden szart le tudnak bontani, nincs számukra semmi undorító, mindent tudnak hasznosítani. Innen származik a “Semmit nem dobunk ki” Karaván-törvény. A membránjuk segítségével beszédhangot, esetleg zenét is képesek generálni. Egymással is a saját, vibráló hangjuk nyelvén kommunikálnak. 
+- [Tachibanák](./Faj:-Tachibana), a szamuráj narancsok
+- [Argynok](./Faj:-Argyn), A hajnal farkasai
+- [Woukok](./Faj:-Wouk), az Éjrókák
+- [Ursallok](./Faj:-Ursall) vérmágus mackók
+- [Fjerfangok](./Faj:-Fjerfang), a Bárka szárnyas farkasai
+- [Yakea](./Faj:-Yakea) űrdelfinek 
+- [Toffeldir](./Faj:-Toffeldir) űrpapucsok
 
 ---
 
