@@ -16,7 +16,7 @@ A Láng-köd **szektorban** 6 különböző faj képviselői éltek saját birod
 - [Ursall](./Faj:-Ursall) fajú kis macik (Vérmágusok, "A keserű sóhajok népe")
 - A hajnal farkasai, avagy az [argyn](./Faj:-Argyn) faj (farkasszerű humanoidok)
 - Űrdelfinek avagy a [yakea](./Faj:-Yakea) faj
-- [Toffeldirek](Faj:-Toffeldir), az űrpapucsok
+- [Toffeldirek](./Faj:-Toffeldir), az űrpapucsok
 
 ## A fajháborúk kitörése
 A fenti fajok közti viszony ezidőre már erősen romlásnak indult, leginkább a rókák és a farkasok közt, ami sokszor már kimondottan ellenségességbe csapott át - határvillongások, kisebb összecsapások is előfordultak.
