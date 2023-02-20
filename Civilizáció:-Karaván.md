@@ -2,8 +2,12 @@
 → [Microscope project - Karaván](https://github.com/orgs/Milky-Ways-Finest/projects/1)
 
 ---
+- [A Karaván törvénye](#a-karav%C3%A1n-t%C3%B6rv%C3%A9nye) ↓
+- [Általánosságok](#%C3%A1ltal%C3%A1noss%C3%A1gok) ↓
+- [Klánok](#kl%C3%A1nok) ↓
+- [A Karaván történelme](#a-karav%C3%A1n-t%C3%B6rt%C3%A9nelme) ↓
 
-[A Karaván történelme](#a-karav%C3%A1n-t%C3%B6rt%C3%A9nelme) ↓
+---
 
 Űrcigányok, vegyes faji összetétellel. Nincs egy alapfajuk, hanem a szektor/galaxis lényeinek szedett-vedett csoportja.
 
@@ -11,7 +15,7 @@
 
 Az éra során, ötezer év alatt ötször bukkantak már fel az Orion-ködben, a mostani az ötödik megjelenésük. 
 
-## A Karaván Törvénye
+# A Karaván Törvénye
 * minden tag szerves létforma
 * gyerekedet adoptáltasd azonnal
 * semmit nem dobunk ki
@@ -19,12 +23,12 @@ Az éra során, ötezer év alatt ötször bukkantak már fel az Orion-ködben, 
 * nem háborúzol másik klán ellen
 * azt teszel a testeddel, amit akarsz
 
-## Általánosságok
+# Általánosságok
 * Minden klánban mindenfajta hivatású tag megtalálható, de általában van pár domináns céhük, amelyek meghatározzák a fő erejüket. Az egyszerűség kedvéért ezek szerint csoportosítjuk őket. Tehát egy "harcos" klánban is vannak agrármérnökök és orvosok, de a legerősebb céhük harcosokat nevel.
 * Sámánok minden klánban vannak
 
-## Klánok
-### Harcos klánok
+# Klánok
+## Harcos klánok
 Elsődlegesen harci feladatok (portyázás, fosztogatás, zsákmányolás) elvégzése vág legjobban profiljukba. Pár nevesebb harcos klán:
 * Kievan Rus: az "Űrvikingek". Vezetőjük Galnur Skondarson.
 * Gazdaságos: ők gyártják a híres _Afterburner_ márkájú dzsunka űrhajókat űrszemétből. Bővebben lásd a klánfőnök leírását: [Mario, a gengszter delfin](./NJK:-Mario,-a-gengszter-delfin)
@@ -37,32 +41,34 @@ Elsődlegesen harci feladatok (portyázás, fosztogatás, zsákmányolás) elvé
 * Űrmagyarok
 * Assassin
 
-### Agrár klánok
+## Agrár klánok
 növénytartás, állattartás, gomba, élesztőtermesztés. Gyűjtik a humuszt.
 
-### Tudományos klánok
+## Tudományos klánok
 Ők a Tudás őrzői. Írott és szájhagyomány formájában.
 
-### Bányász klánok
+## Bányász klánok
 Jellemzően (de nem kizárólagosan) leginkább kisebb fajok találták meg itt a számításaikat, akik alkalmasabbak erre a tevékenységre.
 
-### Orvos klánok
+## Orvos klánok
 xx
 
-### Technikus, szerelő klánok
+## Technikus, szerelő klánok
 * precíz, nulláról építők
 * berhelő, újrahasznosítók
 * építészek
 * "Jó lesz az úgy" klán
 
-### Kereskedő klánok
+## Kereskedő klánok
 Elsődleges profiljuk a belső és külső kereskedelem.
 
-### Művész klánok
+## Művész klánok
 Színészek, írók, költők, festészek, artisták.
 
-### Vallási fanatikus klán
-Ez egy konkrét klán, akik a Karaván legendáiban szereplő "Szent kapu" keresésébe őrültek bele, így egyfajta olvasztótégely szegény megháborodott tagoknak. Más klánok tagjai nem szívesen keresik a társaságukat.
+## A Szent kapu klán
+Ez egy konkrét klán, akik az álítólagos "Szent kapu" keresésébe őrültek bele, vallási fanatikusok, így egyfajta olvasztótégely szegény megháborodott, de korántsem veszélytelen tagoknak. Léte titok még a Karaván többi klánja számára is. [Bővebben ↓](#a-szent-kapu-kl%C3%A1n-l%C3%A9trej%C3%B6tte)
+
+---
 
 # A Karaván történelme
 
