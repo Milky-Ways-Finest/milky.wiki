@@ -65,7 +65,7 @@ Elsődleges profiljuk a belső és külső kereskedelem.
 Színészek, írók, költők, festészek, artisták.
 
 ## A Szent kapu klán
-Ez egy konkrét klán, akik az álítólagos "Szent kapu" keresésébe őrültek bele, vallási fanatikusok, így egyfajta olvasztótégely szegény megháborodott, de korántsem veszélytelen tagoknak. Léte titok még a Karaván többi klánja számára is. [Bővebben ↓](#a-szent-kapu-kl%C3%A1n-l%C3%A9trej%C3%B6tte)
+Ez egy konkrét klán, akik az állítólagos "Szent kapu" keresésébe őrültek bele, vallási fanatikusok, így egyfajta olvasztótégely szegény megháborodott, de korántsem veszélytelen tagoknak. Léte titok még a Karaván többi klánja számára is. [Bővebben ↓](#a-szent-kapu-kl%C3%A1n-l%C3%A9trej%C3%B6tte)
 
 ---
 
