@@ -183,7 +183,7 @@ A rituálé egy teljes héten keresztül tartott, amelynek során az önkéntese
 Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a hajtóművek a neveiket is.\
 Ők lettek az [Erények](./NJK:-Erények-(élő-hajtóművek)).
 
-- Bölcsesség - Macik ([ursallok](./Faj:-Ursall)) által adott hajtómű (valójában nem a legbölcsebb maci lelke van benne, hanem a Sikolykirályé (lásd lenn))
+- Bölcsesség - Macik (ursallok) által adott hajtómű (valójában nem a legbölcsebb maci lelke van benne, hanem a Sikolykirályé (lásd lenn))
 - Bátorság - Tachibana Szamuráj narancsok által adott hajtómű
 - Élelmesség - Éjrókák
 - Igazságosság - Hajnal farkasai
