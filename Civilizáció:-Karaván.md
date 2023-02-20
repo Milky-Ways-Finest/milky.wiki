@@ -184,12 +184,12 @@ Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a haj
 Ők lettek az [Erények](./NJK:-Erények-(élő-hajtóművek)).
 
 - Bölcsesség - Macik (ursallok) által adott hajtómű (valójában nem a legbölcsebb maci lelke van benne, hanem a Sikolykirályé (lásd lenn))
-- Bátorság - Tachibana Szamuráj narancsok által adott hajtómű
-- Élelmesség - Éjrókák
-- Igazságosság - Hajnal farkasai
-- Szívósság - Fjerfangok
-- Gondoskodás - Űrdelfinek
-- Takarékosság - Toffeldir (egysejtű papucsállatkák)
+- Bátorság - Szamuráj narancsok (tachibanák) által adott hajtómű
+- Élelmesség - Éjrókák (woukok)
+- Igazságosság - Hajnal farkasai (argynok)
+- Szívósság - a Bárka farkasai (fjerfangok)
+- Gondoskodás - Űrdelfinek (yakeák)
+- Takarékosság - Papucsállatkák (toffeldirek)
 
 ## A Sikolykirály tisztátalan mágiája
 
