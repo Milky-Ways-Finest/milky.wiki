@@ -30,16 +30,15 @@ Az éra során, ötezer év alatt ötször bukkantak már fel az Orion-ködben, 
 # Klánok
 ## Harcos klánok
 Elsődlegesen harci feladatok (portyázás, fosztogatás, zsákmányolás) elvégzése vág legjobban profiljukba. Pár nevesebb harcos klán:
-* Kievan Rus: az "Űrvikingek". Vezetőjük Galnur Skondarson.
-* Gazdaságos: ők gyártják a híres _Afterburner_ márkájú dzsunka űrhajókat űrszemétből. Bővebben lásd a klánfőnök leírását: [Mario, a gengszter delfin](./NJK:-Mario,-a-gengszter-delfin)
-* Focihuligánok
-  * Egész kultúrájuk a focihuliganizmus köré fonódik.
-  * Szakkifejezéseik
-    * "Double Strike": a csapatuk is győzött és a tömegverekedést is megnyerték
-    * "Hegylakó": a ritka eset, mikor a tömegverekedés végén csak egy tag marad állva
-
-* Űrmagyarok
-* Assassin
+- Kievan Rus: az "Űrvikingek". Vezetőjük Galnur Skondarson.
+- Gazdaságos: ők gyártják a híres _Afterburner_ márkájú dzsunka űrhajókat űrszemétből. Bővebben lásd a klánfőnök leírását: [Mario, a gengszter delfin](./NJK:-Mario,-a-gengszter-delfin)
+- Focihuligánok
+  - Egész kultúrájuk a focihuliganizmus köré fonódik.
+  - Szakkifejezéseik
+    - "Double Strike": a csapatuk is győzött és a tömegverekedést is megnyerték
+    - "Hegylakó": a ritka eset, mikor a tömegverekedés végén csak egy tag marad állva
+- Űrmagyarok
+- Assassin
 
 ## Agrár klánok
 növénytartás, állattartás, gomba, élesztőtermesztés. Gyűjtik a humuszt.
@@ -54,10 +53,10 @@ Jellemzően (de nem kizárólagosan) leginkább kisebb fajok találták meg itt 
 xx
 
 ## Technikus, szerelő klánok
-* precíz, nulláról építők
-* berhelő, újrahasznosítók
-* építészek
-* "Jó lesz az úgy" klán
+- precíz, nulláról építők
+- berhelő, újrahasznosítók
+- építészek
+- "Jó lesz az úgy" klán
 
 ## Kereskedő klánok
 Elsődleges profiljuk a belső és külső kereskedelem.
