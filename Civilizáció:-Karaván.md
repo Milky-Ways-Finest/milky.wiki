@@ -78,7 +78,7 @@ Egy távoli szektorból, fedélzetén **[fjerfang](./Faj:-Fjerfang)** fajú, hum
 
 ## A Láng-köd fajai és birodalmai
 **Helyszín**: Láng-köd 🔴link\
-**Éra**: [Mágusok korszaka](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora) végefelé
+**Éra**: [Mágusok korszaka](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-korszaka) végefelé
 
 A Láng-köd **szektorban** 6 különböző faj képviselői éltek saját birodalmaikban, számos naprendszert uralva. 
 
@@ -132,7 +132,7 @@ A csapattal a hajójukon együtt utazó kísérő, ursall fajú sámán mackó n
 
 A győzelemet ugyan kivívták a kényszerű szövetségbe forrt erők, de hajdan volt civilizációik romokban álltak, populációik szinte teljesen kipusztultak. A megmaradt egyedek száma összesen **néhány tízezezernyire** volt tehető, hadseregeikből mutatóba maradt pár leharcolt egység. A Leviatán legyőzése után a fajok maradéka formálisan is összegyűlt és a papucsállatkák egyik bolygóján megkötötték - a helyszín neve alapján elnevezett - _Alnitaki békét_. Ebben szent fogadalmat tettek, amiben megesküdtek, hogy fajaik soha többé nem háborúznak a többi faj népe ellen. A megsemmisülés szélén állva ez egy olyan erős oszlopa lett identitásuknak, hogy megszeghetetlen törvényként íródott be mindannyiuk szívébe.
 
-A békét kötött fajok ezt követően leginkább próbáltak tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül, hogyan élhetnének túl. Megszületett a döntés: mielőtt végleg elhal minden csillag, **el kell hagyni a a Láng-köd szektort**. Igen ám, de az aktuális korszak ([Mágusok](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok maradéka egyesült és **megszületett a Karaván**. A fajok keveredése ekkor még szerénynek volt mondható, de megnyílt az átjárás és lassan vegyülni kezdtek.
+A békét kötött fajok ezt követően leginkább próbáltak tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül, hogyan élhetnének túl. Megszületett a döntés: mielőtt végleg elhal minden csillag, **el kell hagyni a a Láng-köd szektort**. Igen ám, de az aktuális korszak ([Mágusok](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-korszaka)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok maradéka egyesült és **megszületett a Karaván**. A fajok keveredése ekkor még szerénynek volt mondható, de megnyílt az átjárás és lassan vegyülni kezdtek.
 
 A Karaván közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak alternatíva után, de a megoldás még váratott magára.
 
@@ -228,7 +228,7 @@ Céljuk elsődlegesen lakható csillagrendszerek felkutatása volt. Az út soká
 
 ## Első látogatás az Orion-ködbe
 
-A Karaván a [Matéria](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-kora) korszakának elején ért először az [Orion-ködbe](./Helysz%C3%ADn:-Orion-k%C3%B6d).
+A Karaván a [Matéria](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-korszaka) korszakának elején ért először az [Orion-ködbe](./Helysz%C3%ADn:-Orion-k%C3%B6d).
 
 Ebben a szektorban ekkorra a korszakforduló okozta civilizációs felbolydulás már nagyjából alábbhagyott, a Humán birodalom már stabilnak mondható módon működött.
 
