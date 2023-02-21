@@ -26,7 +26,7 @@ Még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszak
 
 ### Level-2 titok
 
-A [Karavánt](./Civilizáció:-Karaván) alapító fajok létrehoztak 6 gigászi élő hajtóművet mágia segítségével, a [Mágusok korszaka](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora) végén. Ők lettek az [Erények](./NJK:-Er%C3%A9nyek-(%C3%A9l%C5%91-hajt%C3%B3m%C5%B1vek)).
+A [Karavánt](./Civilizáció:-Karaván) alapító fajok létrehoztak 6 gigászi élő hajtóművet mágia segítségével, a [Mágusok korszaka](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-korszaka) végén. Ők lettek az [Erények](./NJK:-Er%C3%A9nyek-(%C3%A9l%C5%91-hajt%C3%B3m%C5%B1vek)).
 
 ## Kognitív tulajdonságok, érzékek
 
