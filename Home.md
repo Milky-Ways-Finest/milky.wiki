@@ -26,6 +26,8 @@ Istenek, központi nagyhatalom, mesterséges intelligencia (AI), tudattal rendel
 ### Preferált témák
 Nem szerves létformák (pl. ásványi alapú), mechanikus létformák, összeesküvések, ritka implantátumok, erős de ritka mágia, fantasy fajok kicsavarva, űrgárdisták, megavállalatok, alvilág, ősi fajok, [tüköruniverzum](./Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum), alvilág és politika összefonódása, feudális társadalmak (bárók, hercegek, stb.)
 
+---
+
 ### Világ felépítése, közlekedés
 A játék a [Tejút](./Helysz%C3%ADn:-Tej%C3%BAt) galaxison belül az [Orion-köd](./Helysz%C3%ADn:-Orion-k%C3%B6d) szektorban játszódik elsődlegesen, bár [térkapukon](./Item:-T%C3%A9rkapu) keresztül más szektorok is elérhetőek. A szektorok között holttér van, ahol az űrutazás csak sokkal lassabban működik. A kapukon való átkelést vagyonosabb kereskedők, illetve civilizációk vezetői engedhetik meg maguknak, szóval nem példa nélküli, de egy-egy átkelésről azért beszámol a média. Szektoron belül a [hipertér](./Helysz%C3%ADn:-Hipert%C3%A9r) segítségével lehet nagyobb távolságokat megtenni. A hipertér eloszlása nem egyenletes, ún. hipertérbuborékokon belül lehet fénynél gyorsabban közlekedni. Fontos szereplő az [élő hajtóművek](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) faja, amelynek tagjai köré épített hajók akár 10x gyorsabban is képesek a hipertérben közlekedni a [nafta](./Item:-Nafta) nevű ritka szuperüzemanyag segítségével.
 
@@ -33,7 +35,6 @@ A játék a [Tejút](./Helysz%C3%ADn:-Tej%C3%BAt) galaxison belül az [Orion-kö
 * Elterjedtek a közelharci fegyverek. Ennek oka, hogy bizonyos körülmények között megbízhatatlanul viselkednek az energiafegyverek. Nem olyan stabil a lőfegyverek hajtóanyaga/akkumulátora. 
 * Az űrhajók és űrállomások is sérülékenyek, a burkolatuk és a berendezéseik is megsérülhetnek. 
 * A térkapuk környezetében lévő torzulások is befolyásolják a fegyverek működését. Ott maximum ballisztikus/kinetikus lőfegyvereket lehet használni, energiafegyvereket nem.
-
 
 ### Fajok, társadalmak viszonya
 A legtöbb társadalom multikulturális, és keverednek a fajok. Az űrállomásokon is vannak külön területek a különféle életteret igénylő fajok számára, pl. vízalatti szárny a vízi fajok részére. Nincs fajok közti szaporodás. Vannak céhek (mesterségek, kereskedők stb. interplanetáris érdekvédelmi szervezete)
@@ -44,6 +45,7 @@ Fontos! Az a szó, hogy EMBER azt jelenti, hogy "egy értelmes faj egyede". És 
 Az Orion-köd szektorban számos, egymást váltó éra zajlott le.\
 → [A szektor érái/korszakai](./!!%C3%89r%C3%A1k)
 
+---
 
 ### Civilizációk
 Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényezőnek számít. Van néhány erősebb közülük amely más szektorokban is kiépített már némi befolyást. A civilizációk sokszor nem fajhoz kötöttek, inkább kultúrális, gazdasági, érdekszövetségi alapon tömörülnek. Kivétel persze akad.
