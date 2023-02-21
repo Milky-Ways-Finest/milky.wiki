@@ -22,7 +22,11 @@ A fajuk valódi nevéről, származásukról, szaporodásukról(?) nem hajlandó
 
 ### Level-2 titok
 
-🔴**TODO**🔴: beírni a Microscope-os részeket a Karaván előzmény-történetből.
+Még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) született meg az egyik legrégibbi élő hajtómű, a _Bárka_ nevű generációs hajó [életre kelt hajtóműve](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#a-fjerfang-faj-%C3%A9s-a-b%C3%A1rka), aki később az [_Ihlet_ nevet kapta](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#terv-az-%C3%A9l%C5%91-hajt%C3%B3m%C5%B1vek-megalkot%C3%A1s%C3%A1ra).
+
+### Level-2 titok
+
+A [Karavánt](./Civilizáció:-Karaván) alapító fajok hoztak létre 6 gigászi élő hajtóművet mágia segítségével. Ők lettek az [Erények](./NJK:-Er%C3%A9nyek-(%C3%A9l%C5%91-hajt%C3%B3m%C5%B1vek)). Bővebben lásd ott.
 
 ## Kognitív tulajdonságok, érzékek
 
