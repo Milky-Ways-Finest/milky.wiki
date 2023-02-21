@@ -110,7 +110,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | 1. | Humán Birodalom | 4800 | xx |
 | 2. | Tudós hernyók | 4600 | Ekkor kezdték a térhajtóműveket terjeszteni a Humán birodalmon belül is. |
 | 3. | Trapezium | 4550 | Amint elterjedt a térhajómű, a törvényen kívüliek is kirajzottak a peremvidékre. |
-| 4. |  Karaván | 4500 | Nem az Orion-ködben jött létre. Ebben a szektorban a [Matéria kora](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-kora) legelején jelentek meg.|
+| 4. |  Karaván | 4500 | Nem az Orion-ködben jött létre. Ebben a szektorban a [Matéria korszaka](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-korszaka) legelején jelentek meg.|
 | 6. | Agra verdant | xx | xx |
 | 7. | Torf birodalom | xx | xx |
 | 8. | Technoid föderáció | xx | xx |
