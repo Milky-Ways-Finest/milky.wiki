@@ -78,7 +78,7 @@ Egy távoli szektorból, fedélzetén **[fjerfang](./Faj:-Fjerfang)** fajú, hum
 
 ## A Láng-köd fajai és birodalmai
 **Helyszín**: Láng-köd 🔴link\
-**Éra**: [Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora) végefelé
+**Éra**: [Mágusok korszaka](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora) végefelé
 
 A Láng-köd **szektorban** 6 különböző faj képviselői éltek saját birodalmaikban, számos naprendszert uralva. 
 
@@ -103,7 +103,7 @@ A _Hold herceg_ eltűnt, később a vérmágus ursall mackók találták meg sod
 
 A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egymást és úgy érezték, nekik is jól jönne pár új naprendszer, ezért arra gondoltak, jó ötlet lenne mágikus kísérletekkel fegyerré tenni egy nemrég a mélyűrben talált titkos ereklyéjüket. Ez egy kisebb hold méretű űrállomás volt, amiről a macik nem tudtak szinte semmit, de annyit kiderítettek, hogy mikor működött, rendkívül potens eszköz lehetett, így jó eséllyel a háborút is eldöntheti a javukra.
 
-A fenti szerkezetet valójában egy - már kihalt - faj alkotta meg még a [Technológia korában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka), de csak egyszeri használatra - feladata elvégzése után deaktiválták. Fénykorában egy replikátor automata volt, amelynek feladata egy csillag körbevétele és annak energiájának befogása volt egy Dyson-gömb felépítésével. Az állomás a feladat elvégeztével magától lekapcsolt.
+A fenti szerkezetet valójában egy - már kihalt - faj alkotta meg még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka), de csak egyszeri használatra - feladata elvégzése után deaktiválták. Fénykorában egy replikátor automata volt, amelynek feladata egy csillag körbevétele és annak energiájának befogása volt egy Dyson-gömb felépítésével. Az állomás a feladat elvégeztével magától lekapcsolt.
 
 A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek, melynek során egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - is feláldoztak sötét praktikáik érdekében. Az életre keltő rituálé mágiája sikerült, a termeszek lelke beköltözött a Leviatán géptestébe. Ám azt élőlényekre szabták, az állomás pedig közel sem volt az. A furcsa hibrid mágia eredményeképpen az automata valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
 
@@ -132,7 +132,7 @@ A csapattal a hajójukon együtt utazó kísérő, ursall fajú sámán mackó n
 
 A győzelemet ugyan kivívták a kényszerű szövetségbe forrt erők, de hajdan volt civilizációik romokban álltak, populációik szinte teljesen kipusztultak. A megmaradt egyedek száma összesen **néhány tízezezernyire** volt tehető, hadseregeikből mutatóba maradt pár leharcolt egység. A Leviatán legyőzése után a fajok maradéka formálisan is összegyűlt és a papucsállatkák egyik bolygóján megkötötték - a helyszín neve alapján elnevezett - _Alnitaki békét_. Ebben szent fogadalmat tettek, amiben megesküdtek, hogy fajaik soha többé nem háborúznak a többi faj népe ellen. A megsemmisülés szélén állva ez egy olyan erős oszlopa lett identitásuknak, hogy megszeghetetlen törvényként íródott be mindannyiuk szívébe.
 
-A békét kötött fajok ezt követően leginkább próbáltak tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül, hogyan élhetnének túl. Megszületett a döntés: mielőtt végleg elhal minden csillag, **el kell hagyni a a Láng-köd szektort**. Igen ám, de az aktuális korszak ([Mágusok kora](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok maradéka egyesült és **megszületett a Karaván**. A fajok keveredése ekkor még szerénynek volt mondható, de megnyílt az átjárás és lassan vegyülni kezdtek.
+A békét kötött fajok ezt követően leginkább próbáltak tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül, hogyan élhetnének túl. Megszületett a döntés: mielőtt végleg elhal minden csillag, **el kell hagyni a a Láng-köd szektort**. Igen ám, de az aktuális korszak ([Mágusok](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-kora)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok maradéka egyesült és **megszületett a Karaván**. A fajok keveredése ekkor még szerénynek volt mondható, de megnyílt az átjárás és lassan vegyülni kezdtek.
 
 A Karaván közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak alternatíva után, de a megoldás még váratott magára.
 
@@ -234,7 +234,7 @@ Ebben a szektorban ekkorra a korszakforduló okozta civilizációs felbolydulás
 
 ### A Sikolykirály-hajtómű megőrül
 
-Mikor a Karaván az Orion-ködbe ért, bejárta annak egy egykori, Szinkronicitás-éra korabeli birodalom, Csillagcitadella nevű központját is, amely a [Matéria korában](./!!%C3%89r%C3%A1k) a leendő [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
+Mikor a Karaván az Orion-ködbe ért, bejárta annak egy egykori, Szinkronicitás-korszakbeli birodalom, Csillagcitadella nevű központját is, amely a [Matéria korszakában](./!!%C3%89r%C3%A1k) a leendő [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
 
 Ez után sötét útra lépett, erről [bővebben itt](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom#level-2-titok).
 
@@ -261,7 +261,7 @@ A hatok távozása után Ihlet még egy ideig a Karavánnal tartott, de egyre in
 
 ### Élelmesség
 
-Kereskedésből, ügyeskedésből jól elvolt sokáig, majd 300 éve - már bőven a Matéria korában - ő lett a Konzorcium Székháza, azaz egy nagy űrállomás, amely úgy néz ki, mint egy fekete üvegpiramis. Ő maga az űrállomás hajtóműve, így bármikor el tudna indulni az egész építménnyel együtt. Élelmesség tagja a Konzorcium igazgatótanácsának is.
+Kereskedésből, ügyeskedésből jól elvolt sokáig, majd 300 éve - már bőven a Matéria korszakában - ő lett a Konzorcium Székháza, azaz egy nagy űrállomás, amely úgy néz ki, mint egy fekete üvegpiramis. Ő maga az űrállomás hajtóműve, így bármikor el tudna indulni az egész építménnyel együtt. Élelmesség tagja a Konzorcium igazgatótanácsának is.
 
 ---
 
@@ -305,7 +305,7 @@ Igazságosság kiléte nem titok, mindenki tisztában van nevével, származás�
 
 ### Szívósság
 
-Előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére. Meggyőződése, hogy a következő kor a Sötétség kora lesz. Ő maga kalandozóként járja a csillagrendszereket, ereklyékre vadászva. Irodalmi emlékeket, fontos kegytárgyakat, tudományos jelentőségű anyagokat gyűjt. A fedélzetén a saját titkosszolgálata/szektája tagjai utaznak, és ők hajtják végre a küldetéseit.
+Előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére. Meggyőződése, hogy a következő a Sötétség korszaka lesz. Ő maga kalandozóként járja a csillagrendszereket, ereklyékre vadászva. Irodalmi emlékeket, fontos kegytárgyakat, tudományos jelentőségű anyagokat gyűjt. A fedélzetén a saját titkosszolgálata/szektája tagjai utaznak, és ők hajtják végre a küldetéseit.
 
 **Level 2 titok**\
 Valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre készülnek. A teljes kihalásra is felkészült: van nála magbank és minden élő fajból örökítőanyag. Saját szekta/titkosszolgálat áll a rendelkezésére.
