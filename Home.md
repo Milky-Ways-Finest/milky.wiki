@@ -31,7 +31,7 @@ Nem szerves létformák (pl. ásványi alapú), mechanikus létformák, összees
 ### Világ felépítése, közlekedés
 A játék a [Tejút](./Helysz%C3%ADn:-Tej%C3%BAt) galaxison belül az [Orion-köd](./Helysz%C3%ADn:-Orion-k%C3%B6d) szektorban játszódik elsődlegesen, bár [térkapukon](./Item:-T%C3%A9rkapu) keresztül más szektorok is elérhetőek. A szektorok között holttér van, ahol az űrutazás csak sokkal lassabban működik. A kapukon való átkelést vagyonosabb kereskedők, illetve civilizációk vezetői engedhetik meg maguknak, szóval nem példa nélküli, de egy-egy átkelésről azért beszámol a média. Szektoron belül a [hipertér](./Helysz%C3%ADn:-Hipert%C3%A9r) segítségével lehet nagyobb távolságokat megtenni. A hipertér eloszlása nem egyenletes, ún. hipertérbuborékokon belül lehet fénynél gyorsabban közlekedni. Fontos szereplő az [élő hajtóművek](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) faja, amelynek tagjai köré épített hajók akár 10x gyorsabban is képesek a hipertérben közlekedni a [nafta](./Item:-Nafta) nevű ritka szuperüzemanyag segítségével.
 
-Hagyományos, materiális térhajtóművekkel az út a szektor két legtávolabbi pontja között 🔴X hónapot vesz igénybe. Élő hajtóművek számára ugyanez alapesetben 🔴X/2 hónap, a fent említett nafta segítségével pedig csak 🔴X/10 hónap.
+Hagyományos, materiális térhajtóművekkel az út a szektor két legtávolabbi pontja között 10 hónapot vesz igénybe. Élő hajtóművek számára ugyanez alapesetben 5 hónap, a fent említett nafta segítségével pedig mindössze 1 hónap.
 
 ### Speciális jellemzők
 * Elterjedtek a közelharci fegyverek. Ennek oka, hogy bizonyos körülmények között megbízhatatlanul viselkednek az energiafegyverek. Nem olyan stabil a lőfegyverek hajtóanyaga/akkumulátora. 
