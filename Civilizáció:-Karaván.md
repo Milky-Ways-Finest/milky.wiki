@@ -324,7 +324,7 @@ Miután az Erények mind távoztak, a Karaván egy ideig még kiélvezte a szekt
 
 ## A Hét Góré
 
-A Karaván ellátása, a logisztika és még egy sor más igazgatási terület megfelelő embereket igényelt. A Sógun nagyszabású valóságshowt indított "A Sógun és a Hét Góré" címmel, amiben a konvojok által delegált jelöltek mérkőztek meg egymással. A hét győztesből vált végül Góré, azaz a Sógun segítője. Egyikük, aki a vérmágus mackók jelöltje volt - valójában a Szent Kapu klán titkos tagja - csalással szerezte meg a posztot. Célja - a klánérdekeknek megfelelően - a Sógun befolyásolás alá vonása volt.
+A Karaván ellátása, a logisztika és még egy sor más igazgatási terület megfelelő embereket igényelt. A Sógun nagyszabású valóságshowt indított "A Sógun és a Hét Góré" címmel, amiben a konvojok által delegált jelöltek mérkőztek meg egymással. A hét győztesből vált végül Góré, azaz a Sógun segítője. Egyikük, aki a vérmágus mackók jelöltje volt - valójában a Szent Kapu klán titkos tagja - csalással szerezte meg a posztot. Célja - a klánérdekeknek megfelelően - a Sógun befolyás alá vonása volt.
 
 ## Csak a láncainkat veszíthetjük
 
