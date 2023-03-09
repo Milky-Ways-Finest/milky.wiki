@@ -99,7 +99,7 @@ A _Hold herceg_ eltűnt, később a vérmágus ursall mackók találták meg sod
 
 ---
 
-## A vérmágusok felélesztik a Leviatánt
+## A vérmágusok felélesztik a Napfalót
 
 🔴TODO: Az egész Leviatán történet gyakorlatilag az Expanse történetfonalat követi. Át kéne írni.🔴
 
@@ -107,32 +107,27 @@ A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egy
 
 A fenti szerkezetet valójában egy - már kihalt - faj alkotta meg még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka), de csak egyszeri használatra - feladata elvégzése után deaktiválták. Fénykorában egy replikátor automata volt, amelynek feladata egy csillag körbevétele és annak energiájának befogása volt egy Dyson-gömb felépítésével. Az állomás a feladat elvégeztével magától lekapcsolt.
 
-A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek, melynek során egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - is feláldoztak sötét praktikáik érdekében. Az életre keltő rituálé mágiája sikerült, a termeszek lelke beköltözött a Leviatán géptestébe. Ám azt élőlényekre szabták, az állomás pedig közel sem volt az. A furcsa hibrid mágia eredményeképpen az automata valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
+A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek, melynek során egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - is feláldoztak sötét praktikáik érdekében. Az életre keltő rituálé mágiája sikerült, a termeszek lelke beköltözött a Napfaló géptestébe. Ám azt élőlényekre szabták, az állomás pedig közel sem volt az. A furcsa hibrid mágia eredményeképpen az automata valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
 
-## Megszületett a Napfaló Leviatán!
-
-🔴JELENET: A vérmágusok rájönnek, hogy nem tudják megállítani a Leviatánt
+## Megszületett a Napfaló!
 
 A macik megpróbálták uralmuk alá hajlítani, de természetesen elszabadult, - esély sem volt a megállítására - és elkezdte a Láng-köd csillagait "felfalni". Pár évtized alatt elért a háborúzó felek naprendszereibe is - totális megdöbbenést keltve. Senki nem volt felkészülve egy ilyen kaliberű szereplőre, ráadásul ekkorra már rendesen kivérzett minden hadakozó fél, irtózatos népességcsökkenést szenvedtek el az évtizedes, egymás ellen folytatott, értelmetlen háborúban.
 
-A macik mélyen kussoltak a Leviatánnal kapcsolatos szerepükről, így a másik 3 faj mind új, külső fenyegetésként tekintett a betolakodóra. A háborúban elszenvedett kimondhatatlan veszteségek által fűtött őrjöngő gyűlöletet jéghideg vízként hűtötte le a teljes, végső megsemmisülés külső veszélye. A háborúzó felek fogcsikorgatva kényszerű tűzszünetet kötöttek és összefogtak a közös ellenség ellen.
+A macik mélyen kussoltak a Napfalóval kapcsolatos szerepükről, így a másik 3 faj mind új, külső fenyegetésként tekintett a betolakodóra. A háborúban elszenvedett kimondhatatlan veszteségek által fűtött őrjöngő gyűlöletet jéghideg vízként hűtötte le a teljes, végső megsemmisülés külső veszélye. A háborúzó felek fogcsikorgatva kényszerű tűzszünetet kötöttek és összefogtak a közös ellenség ellen.
 
-## Harc a Leviatánnal
-🔴ESEMÉNY
+## A lélekfutárok, a Napfaló legyőzése
 
-## A lélekfutárok, a Leviatán legyőzése
-
-A nemzedékeken át tartó elkeseredett támadások minimális kárt tudtak csak okozni a Leviatánban, a fajok egyesült serege pedig lassan a harcképtelenség szélére sodródott. Eddigre már nagyjából rájöttek a Leviatán automata voltára és intelligenciájának elektronikus alapjaira.
+A nemzedékeken át tartó elkeseredett támadások minimális kárt tudtak csak okozni a Napfalóban, a fajok egyesült serege pedig lassan a harcképtelenség szélére sodródott. Eddigre már nagyjából rájöttek a Napfaló automata voltára és intelligenciájának elektronikus alapjaira.
 
 Ekkor jött a zseniális ötlet: kiválogatták minden faj trash TV műsorainak legnyomorultabb valóságshow szereplőit és az ő tudatuk lenyomatát letárolták egy adattárolóban, amit "Frigyládának" neveztek el. A terv abból állt, hogy a letárolt végtelen butasággal és suttyósággal "megfertőzik" a replikátor agyát. Már csak egy csapat kellett, akik bejutnak - erre minden faj kijelölt egyet legkiválóbb embereiből. Ők lettek a Lélekfutárok.
 
-A csapat eljutott a vezérlőterembe, ahol végül be tudták juttatni a Frigyláda tartalmát a Leviatánba, viszont az áttöltés 70%-nál elakadt, mert a Leviatán védekezésképpen hibernációba kapcsolta magát és a kijáratokat is végleg lezárta. A Lélekfutárok tudták, hogy ezzel valamennyi időt nyertek a fajok számára, de végleges megoldást nem jelentett, így végzetes döntést hoztak: ottmaradnak a vezérlőteremben, és a csapat vérmágus mackója élőholttá változtatja mindegyiküket. Önfeláldozásukkal biztosították, hogy ha a Leviatán visszakapcsol, akkor a trash tudatok maradék 30%-át is be tudják majd küldeni.
+A csapat eljutott a vezérlőterembe, ahol végül be tudták juttatni a Frigyláda tartalmát a Napfalóba, viszont az áttöltés 70%-nál elakadt, mert a Napfaló védekezésképpen hibernációba kapcsolta magát és a kijáratokat is végleg lezárta. A Lélekfutárok tudták, hogy ezzel valamennyi időt nyertek a fajok számára, de végleges megoldást nem jelentett, így végzetes döntést hoztak: ottmaradnak a vezérlőteremben, és a csapat vérmágus mackója élőholttá változtatja mindegyiküket. Önfeláldozásukkal biztosították, hogy ha a Napfaló visszakapcsol, akkor a trash tudatok maradék 30%-át is be tudják majd küldeni.
 
-A csapattal a hajójukon együtt utazó kísérő, ursall fajú sámán mackó nő, Margobango tért csak vissza élve, hogy hírét adja a kalandozócsapat önfeláldozásának. Azt is hírül adta, hogy a Leviatán hibernálta magát, amiről onnan értesült, hogy a behatoláshoz rá kellett magát kapcsolnia a Leviatán tudatára.
+A csapattal a hajójukon együtt utazó kísérő, ursall fajú sámán mackó nő, Margobango tért csak vissza élve, hogy hírét adja a kalandozócsapat önfeláldozásának. Azt is hírül adta, hogy a Napfaló hibernálta magát, amiről onnan értesült, hogy a behatoláshoz rá kellett magát kapcsolnia a „ tudatára.
 
 ## A Karaván megalakulása, döntés a szektor elhagyásáról
 
-A győzelemet ugyan kivívták a kényszerű szövetségbe forrt erők, de hajdan volt civilizációik romokban álltak, populációik szinte teljesen kipusztultak. A megmaradt egyedek száma összesen **néhány tízezezernyire** volt tehető, hadseregeikből mutatóba maradt pár leharcolt egység. A Leviatán legyőzése után a fajok maradéka formálisan is összegyűlt és a papucsállatkák egyik bolygóján megkötötték - a helyszín neve alapján elnevezett - _Alnitaki békét_. Ebben szent fogadalmat tettek, amiben megesküdtek, hogy fajaik soha többé nem háborúznak a többi faj népe ellen. A megsemmisülés szélén állva ez egy olyan erős oszlopa lett identitásuknak, hogy megszeghetetlen törvényként íródott be mindannyiuk szívébe.
+A győzelemet ugyan kivívták a kényszerű szövetségbe forrt erők, de hajdan volt civilizációik romokban álltak, populációik szinte teljesen kipusztultak. A megmaradt egyedek száma összesen **néhány tízezezernyire** volt tehető, hadseregeikből mutatóba maradt pár leharcolt egység. A „ legyőzése után a fajok maradéka formálisan is összegyűlt és a papucsállatkák egyik bolygóján megkötötték - a helyszín neve alapján elnevezett - _Alnitaki békét_. Ebben szent fogadalmat tettek, amiben megesküdtek, hogy fajaik soha többé nem háborúznak a többi faj népe ellen. A megsemmisülés szélén állva ez egy olyan erős oszlopa lett identitásuknak, hogy megszeghetetlen törvényként íródott be mindannyiuk szívébe.
 
 A békét kötött fajok ezt követően leginkább próbáltak tervet kovácsolni, hogy mit kezdjenek a Dyson gömbök által már majdnem teljesen leszívott erejű csillagok nélkül, hogyan élhetnének túl. Megszületett a döntés: mielőtt végleg elhal minden csillag, **el kell hagyni a a Láng-köd szektort**. Igen ám, de az aktuális korszak ([Mágusok](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-korszaka)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett. A fajok maradéka egyesült és **megszületett a Karaván**. A fajok keveredése ekkor még szerénynek volt mondható, de megnyílt az átjárás és lassan vegyülni kezdtek.
 
