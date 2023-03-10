@@ -101,8 +101,6 @@ A _Hold herceg_ eltűnt, később a vérmágus ursall mackók találták meg sod
 
 ## A vérmágusok felélesztik a Napfalót
 
-🔴TODO: Az egész Leviatán történet gyakorlatilag az Expanse történetfonalat követi. Át kéne írni.🔴
-
 A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egymást és úgy érezték, nekik is jól jönne pár új naprendszer, ezért arra gondoltak, jó ötlet lenne mágikus kísérletekkel fegyerré tenni egy nemrég a mélyűrben talált titkos ereklyéjüket. Ez egy kisebb hold méretű űrállomás volt, amiről a macik nem tudtak szinte semmit, de annyit kiderítettek, hogy mikor működött, rendkívül potens eszköz lehetett, így jó eséllyel a háborút is eldöntheti a javukra. Az űrállomás egy gigantikus ipari szerkezet volt, kb. úgy nézett ki, mint a Nostromo.
 
 A fenti szerkezetet valójában egy - már kihalt - faj alkotta meg még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka), de csak egyszeri használatra - feladata elvégzése után deaktiválták. Fénykorában egy gyár volt, amelynek feladata egy csillag körbevétele és annak energiájának befogása volt egy Dyson-gömb felépítésével. A közepén egy dimenziókapu működött, amely a Tüköruniverzumból szipkázta át az anyagot, hogy a Dyson-gömböt kb. egy év leforgása alatt felépítse. Az állomás a feladat elvégeztével magától lekapcsolt.
