@@ -175,7 +175,7 @@ A bárka fjerfang fajú utasait befogadták a Karavánba. Az élő hajtómű lé
 
 ## Terv az élő hajtóművek megalkotására
 
-A Bárka hajtóműve megdöbbentette a Karaván mágiatudóit és adta magát az ötlet, hogy építsenek ők is élő hajtóműveket - ekkor kapta tőlük az "**Ihlet**" nevet. Mágikus kutatásra és önkéntesekre viszont még szükség volt, hogy a megfelelő rituálékkal élőlények lelkeit költöztessék át a gépezetekbe. A mágiatudókkal párhuzamosan a mérnökök hét eposzi méretű hajtóművet építettek, amelyek - a terv szerint - vontatókötelekkel képesek lesznek maguk után húzni a teljes flottát, amint majd életre kelnek. A rituáléhoz szükséges elképesztő mennyiségű energiát a Dyson-gömbök szolgáltatták, amik még a Leviatán szolgálatában próbáltak minél több energiát kisajtolni a szektor napjaiból. A Karaván bölcsei tudták: ez lesz az utolsó próbálkozás, a rituálé a maradék energiát is elszívja majd a csillagokból, a szektor halála végleges lesz.
+A Bárka hajtóműve megdöbbentette a Karaván mágiatudóit és adta magát az ötlet, hogy építsenek ők is élő hajtóműveket - ekkor kapta tőlük az "**Ihlet**" nevet. Mágikus kutatásra és önkéntesekre viszont még szükség volt, hogy a megfelelő rituálékkal élőlények lelkeit költöztessék át a gépezetekbe. A mágiatudókkal párhuzamosan a mérnökök hét eposzi méretű hajtóművet építettek, amelyek - a terv szerint - vontatókötelekkel képesek lesznek maguk után húzni a teljes flottát, amint majd életre kelnek. A rituáléhoz szükséges elképesztő mennyiségű energiát a Dyson-gömbök szolgáltatták, amik még a Napfaló szolgálatában próbáltak minél több energiát kisajtolni a szektor napjaiból. A Karaván bölcsei tudták: ez lesz az utolsó próbálkozás, a rituálé a maradék energiát is elszívja majd a csillagokból, a szektor halála végleges lesz.
 
 ## A hét hajtómű megszületése
 
@@ -198,19 +198,19 @@ Mivel minden faj egy fő erényt testesített meg, így ezek után kapták a haj
 
 A Sikolykirály (a vérmágus mackók éjróka fajú vezetője) a rituálé során cselvetéssel beleköltözött az egyik születő hajtóműbe. A vérmágus faj elvileg kiválasztott egy feddhetetlen jellemű önkéntest, hogy a *Bölcsesség* nevű hajtómű megteremtéséhez a tudatot szolgáltassa. A Sikolykirály azonban átvette a hatalmat az önkéntes teste fölött, és mágiájával elérte, hogy titokban az ő tudata kerüljön át a hajtóműbe. Azt hitte, a machináció révén meg tudja őrizni az emlékeit is, ám ebben kudarcot vallott. A félig-meddig sikerült mágia hatására viszont a megszületett hajtómű személyisége tényleg labilis lett, aminek meg is lett az eredménye. [Lásd később](#a-sikolykir%C3%A1ly-hajt%C3%B3m%C5%B1-meg%C5%91r%C3%BCl).
 
-## A Leviatán bebörtönzése a fajok összefogásával és a generációs hajtóművel
+## A Napfaló bebörtönzése a fajok összefogásával és a generációs hajtóművel
 
-A vezetőkben felmerült, hogy a Leviatán - hiába van hibernált állapotban - a jövőben újra veszélyt jelenthet, így valahogy be kéne zárni egy biztonságos helyre. Az élő hajtóművek által előállított energia, ami a hipertérutazáshoz kell, elegendő volt ahhoz, hogy a mágus mackók mágiájával rést nyissanak a tér szövetén, és a Leviatánt száműzzék. Az állomás el is tűnt, de hogy hova, arról legyőzőinek fogalma sem volt.
+A vezetőkben felmerült, hogy a Napfaló - hiába van hibernált állapotban - a jövőben újra veszélyt jelenthet, így valahogy be kéne zárni egy biztonságos helyre. Az élő hajtóművek által előállított energia, ami a hipertérutazáshoz kell, elegendő volt ahhoz, hogy a mágus mackók mágiájával rést nyissanak a tér szövetén, és a Napfalót száműzzék. Az gyárkomplexum el is tűnt, de hogy hova, arról legyőzőinek fogalma sem volt.
 
 ### Level-2 titok
 
-A Leviatán a [tüköruniverzumba](./Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum) került át.
+A Napfaló a [tüköruniverzumba](./Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum) került át.
 
-A Leviatán tudata a varázslatot végző elit nekromanták elméjét mételyezte, mert a bebörtönzéséhez használt rituálé során rákapcsolódtak annak tudatára ugyanúgy, mint korábban _Margobango_. A varázslat végére elméjükben maradt a Leviatán egy őrjítő tudati lenyomata..
+A Napfaló tudata a varázslatot végző elit nekromanták elméjét mételyezte, mert a bebörtönzéséhez használt rituálé során rákapcsolódtak annak tudatára ugyanúgy, mint korábban _Margobango_. A varázslat végére elméjükben maradt a Napfaló egy őrjítő tudati lenyomata..
 
 ## A Szent Kapu klán létrejötte
 
-A száműző rituálét végző mágusok a Leviatán tudatától megőrültek, és pár év után annak megszállott hívei lettek. Titkos Páholyt hoztak létre mágusklánjukon belül (nagyjából a belső 5%) és azt kutatták, hogyan tudnák visszahozni borzalmas istenüket. Pár évtized után a folyamatos kudarcok után szárnya kelt egy pletyka - melynek forrása is nagy valószínűséggel a klánon belülről származott -, hogy létezik egy titkos hely, egy "kapu" a galaxisban, ahol a megfelelő rituáléval vissza tudják hozni a Leviatánt ebbe a világba. Ennek valójában semmi alapja nem volt, de a tagok addig fanatizálták egymást, míg mindannyian elhitték és azóta ez ad értelmet megkínzott elméjüknek.
+A száműző rituálét végző mágusok a Napfaló tudatától megőrültek, és pár év után annak megszállott hívei lettek. Titkos Páholyt hoztak létre mágusklánjukon belül (nagyjából a belső 5%) és azt kutatták, hogyan tudnák visszahozni borzalmas istenüket. Pár évtized után a folyamatos kudarcok után szárnya kelt egy pletyka - melynek forrása is nagy valószínűséggel a klánon belülről származott -, hogy létezik egy titkos hely, egy "kapu" a galaxisban, ahol a megfelelő rituáléval vissza tudják hozni a Napfalót ebbe a világba. Ennek valójában semmi alapja nem volt, de a tagok addig fanatizálták egymást, míg mindannyian elhitték és azóta ez ad értelmet megkínzott elméjüknek.
 
 🔴**LEGACY**: Margobango még él, és ő a jó sámán
 
