@@ -9,4 +9,4 @@ Megszámlálhatatlan számú faj nehézkes, lomhán működő szuper PC uniója.
 
 [Pénzneme](./P%C3%A9nznemek) a FŰRÉSZÓ.
 
-### → [Helyszínek](./%5BMETA%5D-Helysz%C3%ADn#f%C5%B1r%C3%A9sz-uni%C3%B3)
+### → [Helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#f%C5%B1r%C3%A9sz-uni%C3%B3)

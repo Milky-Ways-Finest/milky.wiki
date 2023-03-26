@@ -107,7 +107,7 @@ Rebesgetnek pletykákat, hogy a kaganátus területén kívül, a szektor más t
 
 ## Űrállomások
 🔴**TODO**🔴
-* beírni őket majd [ide](./%5BMETA%5D-Helysz%C3%ADn#%C5%B1r%C3%A1llom%C3%A1sok)
+* beírni őket majd [ide](./%5BMETA%5D-Helysz%C3%ADnek#%C5%B1r%C3%A1llom%C3%A1sok)
 * kevés számú legyen
 * a legtöbb helye nem publikus
 

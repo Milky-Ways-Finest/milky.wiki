@@ -72,7 +72,7 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 ### META oldalak
 
 - [Nem Játékos Karakterek (NJK)](./%5BMETA%5D-NJK)
-- [Helyszínek](./%5BMETA%5D-Helysz%C3%ADn)
+- [Helyszínek](./%5BMETA%5D-Helysz%C3%ADnek)
 - [Fajok](./%5BMETA%5D-Fajok)
 - [Szervezetek](./%5BMETA%5D-Szervezetek)
 - [Tárgyak](./%5BMETA%5D-Items)
