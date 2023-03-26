@@ -14,7 +14,7 @@ Sok aktív varázsló tevékenykedett. Az űrutazás mágikus meghajtással tör
 
 A kor végefelé drámai gyorsasággal kezdett el visszavonulni a mágia tárgyakba, helyekbe, élőlényekbe. Ez az átmeneti időszak nagyjából 100 évig tartott.
 
-A Mágia korszaka végén keletkezett a [Karaván](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n). 
+A Mágia korszaka végén keletkezett a [Karaván](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#a-karav%C3%A1n-t%C3%B6rt%C3%A9nelme). 
 
 Ebben a korszakban a Humán magiokrácia élte fénykorát - a Matéria-kori [Humán birodalom](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) elődeként.
 
