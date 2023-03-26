@@ -11,7 +11,7 @@ Egy teljes körű szerepjáték-világ bemutatása történelemmel, helyszínekk
 
 **[Szabályok](./!!Szab%C3%A1lyok)**
 
-**[Világtervezés](./!!Vil%C3%A1gtervez%C3%A9s)**
+**[Világtervezés](./%5BMETA%5D-Vil%C3%A1gtervez%C3%A9s)**
 
 ### Inspirációk
 - Guardians of the Galaxy - weird shit, családias csapat, rengeteg bolygó, humor
