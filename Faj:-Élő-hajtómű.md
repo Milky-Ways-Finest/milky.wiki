@@ -22,11 +22,11 @@ A fajuk valódi nevéről, származásukról, szaporodásukról(?) nem hajlandó
 
 ### Level-2 titok
 
-Még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) született meg az egyik legrégibbi élő hajtómű, a _Bárka_ nevű generációs hajó [életre kelt hajtóműve](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#a-fjerfang-faj-%C3%A9s-a-b%C3%A1rka), aki később az [_Ihlet_ nevet kapta](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#terv-az-%C3%A9l%C5%91-hajt%C3%B3m%C5%B1vek-megalkot%C3%A1s%C3%A1ra).
+Még a [Technológia korszakában](./[META]-Érák#4-technol%C3%B3gia-korszaka) született meg az egyik legrégibbi élő hajtómű, a _Bárka_ nevű generációs hajó [életre kelt hajtóműve](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#a-fjerfang-faj-%C3%A9s-a-b%C3%A1rka), aki később az [_Ihlet_ nevet kapta](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#terv-az-%C3%A9l%C5%91-hajt%C3%B3m%C5%B1vek-megalkot%C3%A1s%C3%A1ra).
 
 ### Level-2 titok
 
-A [Karavánt](./Civilizáció:-Karaván) alapító fajok létrehoztak 6 gigászi élő hajtóművet mágia segítségével, a [Mágusok korszaka](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-korszaka) végén. Ők lettek az [Erények](./NJK:-Er%C3%A9nyek-(%C3%A9l%C5%91-hajt%C3%B3m%C5%B1vek)).
+A [Karavánt](./Civilizáció:-Karaván) alapító fajok létrehoztak 6 gigászi élő hajtóművet mágia segítségével, a [Mágusok korszaka](./[META]-Érák#2-m%C3%A1gusok-korszaka) végén. Ők lettek az [Erények](./NJK:-Er%C3%A9nyek-(%C3%A9l%C5%91-hajt%C3%B3m%C5%B1vek)).
 
 ## Kognitív tulajdonságok, érzékek
 

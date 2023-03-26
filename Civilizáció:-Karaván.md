@@ -73,12 +73,12 @@ Ez egy konkrét klán, akik az állítólagos "Szent kapu" keresésébe őrülte
 
 ## A fjerfang faj és a Bárka
 
-Egy távoli szektorból, fedélzetén **[fjerfang](./Faj:-Fjerfang)** fajú, humanoid farkaslényekkel még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka) indult útnak egy generációs hajó - a Bárka. Ennek utasai a teljes korszakváltás alatt hibernált állapotban voltak, a [Szinkronicitás korszaka](./!!%C3%89r%C3%A1k#3-szinkronicit%C3%A1s-korszaka) alatt viszont a hajó épp egy olyan területen haladt át a korszakhatár idején, ahol egy mágikus fókuszpont lobbant fel - a mágia változásának következtében. Egy űrben élő, testetlen, a [tachionidákhoz](./Faj:-Tachionida) hasonló lény a mágia hatására megerősödött, vagy tán öntudatra is ébredt. Érzékelte a Bárkát és hogy az utasai veszélyben vannak, mert annak hajtóműve megsérült. Az erős mágikus mező segítségével egyesült a Bárka hajtóművével, és létrejött az egyik első [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1), amely a mágia hatására átnemesedett, immáron szerves, élő fémből épült fel. A Szinkronicitás korszaka alatt, a megnövekedett mágia hatására több, más, hasonló élő hajtómű keletkezett.\
+Egy távoli szektorból, fedélzetén **[fjerfang](./Faj:-Fjerfang)** fajú, humanoid farkaslényekkel még a [Technológia korszakában](./[META]-Érák#4-technol%C3%B3gia-korszaka) indult útnak egy generációs hajó - a Bárka. Ennek utasai a teljes korszakváltás alatt hibernált állapotban voltak, a [Szinkronicitás korszaka](./[META]-Érák#3-szinkronicit%C3%A1s-korszaka) alatt viszont a hajó épp egy olyan területen haladt át a korszakhatár idején, ahol egy mágikus fókuszpont lobbant fel - a mágia változásának következtében. Egy űrben élő, testetlen, a [tachionidákhoz](./Faj:-Tachionida) hasonló lény a mágia hatására megerősödött, vagy tán öntudatra is ébredt. Érzékelte a Bárkát és hogy az utasai veszélyben vannak, mert annak hajtóműve megsérült. Az erős mágikus mező segítségével egyesült a Bárka hajtóművével, és létrejött az egyik első [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1), amely a mágia hatására átnemesedett, immáron szerves, élő fémből épült fel. A Szinkronicitás korszaka alatt, a megnövekedett mágia hatására több, más, hasonló élő hajtómű keletkezett.\
 🔴Ezt majd kifejteni kicsit (nem kizárólag Karaván-specifikusak vannak), de lehet, hogy nem itt, hanem a [saját szócikkükben](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1).🔴
 
 ## A Láng-köd fajai és birodalmai
 **Helyszín**: Láng-köd 🔴link\
-**Éra**: [Mágusok korszaka](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-korszaka) végefelé
+**Éra**: [Mágusok korszaka](./[META]-Érák#2-m%C3%A1gusok-korszaka) végefelé
 
 A Láng-köd **szektorban** 6 különböző faj képviselői éltek saját birodalmaikban, számos naprendszert uralva. 
 
@@ -103,7 +103,7 @@ A _Hold herceg_ eltűnt, később a vérmágus ursall mackók találták meg sod
 
 A vérmágus macik kivártak, míg a 3 háborúzó faj kellően meggyengíti egymást és úgy érezték, nekik is jól jönne pár új naprendszer, ezért arra gondoltak, jó ötlet lenne mágikus kísérletekkel fegyerré tenni egy nemrég a mélyűrben talált titkos ereklyéjüket. Ez egy kisebb hold méretű űrállomás volt, amiről a macik nem tudtak szinte semmit, de annyit kiderítettek, hogy mikor működött, rendkívül potens eszköz lehetett, így jó eséllyel a háborút is eldöntheti a javukra. Az űrállomás egy gigantikus ipari szerkezet volt, kb. úgy nézett ki, mint a Nostromo.
 
-A fenti szerkezetet valójában egy - már kihalt - faj alkotta meg még a [Technológia korszakában](./!!%C3%89r%C3%A1k#4-technol%C3%B3gia-korszaka), de csak egyszeri használatra - feladata elvégzése után deaktiválták. Fénykorában egy gyár volt, amelynek feladata egy csillag körbevétele és annak energiájának befogása volt egy Dyson-gömb felépítésével. A közepén egy dimenziókapu működött, amely a Tüköruniverzumból szipkázta át az anyagot, hogy a Dyson-gömböt kb. egy év leforgása alatt felépítse. Az állomás a feladat elvégeztével magától lekapcsolt.
+A fenti szerkezetet valójában egy - már kihalt - faj alkotta meg még a [Technológia korszakában](./[META]-Érák#4-technol%C3%B3gia-korszaka), de csak egyszeri használatra - feladata elvégzése után deaktiválták. Fénykorában egy gyár volt, amelynek feladata egy csillag körbevétele és annak energiájának befogása volt egy Dyson-gömb felépítésével. A közepén egy dimenziókapu működött, amely a Tüköruniverzumból szipkázta át az anyagot, hogy a Dyson-gömböt kb. egy év leforgása alatt felépítse. Az állomás a feladat elvégeztével magától lekapcsolt.
 
 A vérmágusok nem értettek a technológiához, így mágiával kísérleteztek, melynek során egy teljes szolgafajt - félintelligens, bolytudatú termeszeket - is feláldoztak sötét praktikáik érdekében. Az életre keltő rituálé mágiája sikerült, a termeszek lelke beköltözött a Napfaló géptestébe. Ám azt élőlényekre szabták, az állomás pedig közel sem volt az. A furcsa hibrid mágia eredményeképpen az automata valóban újraéledt, de végtelen ciklusba kerülve minden csillagot Dyson-gömbbel akart körbevenni és energiáját nullára szívni.
 
@@ -130,7 +130,7 @@ A győzelemet ugyan kivívták a kényszerű szövetségbe forrt erők, de hajda
 A Napfaló legyőzése után a fajok maradéka formálisan is összegyűlt, és a papucsállatkák utolsó, aprócska holdján, amelyet mágiával a Napfaló által már majdnem körbeépített utolsó Nap mellé mozgattak az egyetlen, apró rés mellé, ahol még nem volt teljes a Dyson-gömb.  
 Itt a fajok megkötötték - a hold neve alapján elnevezett - _Alnitaki békét_. Ebben szent fogadalmat tettek, amiben megesküdtek, hogy fajaik soha többé nem háborúznak a többi faj népe ellen. A megsemmisülés szélén állva ez egy olyan erős oszlopa lett identitásuknak, hogy megszeghetetlen törvényként íródott be mindannyiuk szívébe.
 
-A békét kötött fajok ezt követően leginkább próbáltak tervet kovácsolni, hogy mit kezdjenek a Dyson gömbökkel már szinte teljesen körbeépített és leszívott erejű csillagok nélkül, hogyan élhetnének túl. Megszületett a döntés: **el kell hagyni a Láng-köd szektort**. Igen ám, de az aktuális korszak ([Mágusok](./!!%C3%89r%C3%A1k#2-m%C3%A1gusok-korszaka)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett, űrhajóik lelassultak, vagy egyszerűen leálltak.
+A békét kötött fajok ezt követően leginkább próbáltak tervet kovácsolni, hogy mit kezdjenek a Dyson gömbökkel már szinte teljesen körbeépített és leszívott erejű csillagok nélkül, hogyan élhetnének túl. Megszületett a döntés: **el kell hagyni a Láng-köd szektort**. Igen ám, de az aktuális korszak ([Mágusok](./[META]-Érák#2-m%C3%A1gusok-korszaka)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett, űrhajóik lelassultak, vagy egyszerűen leálltak.
 
 A fajok maradéka egyesült és **megszületett a Karaván**. A fajok keveredése ekkor még szerénynek volt mondható, de megnyílt az átjárás és lassan vegyülni kezdtek. A Karaván közös célja a szektor elhagyása lett. Mágiatudóik körömszakadtáig kutattak alternatíva után, de a megoldás még váratott magára.
 
@@ -226,13 +226,13 @@ Céljuk elsődlegesen lakható csillagrendszerek felkutatása volt. Az út soká
 
 ## Első látogatás az Orion-ködbe
 
-A Karaván a [Matéria](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-korszaka) korszakának elején ért először az [Orion-ködbe](./Helysz%C3%ADn:-Orion-k%C3%B6d).
+A Karaván a [Matéria](./[META]-Érák#1-mat%C3%A9ria-korszaka) korszakának elején ért először az [Orion-ködbe](./Helysz%C3%ADn:-Orion-k%C3%B6d).
 
 Ebben a szektorban ekkorra a korszakforduló okozta civilizációs felbolydulás már nagyjából alábbhagyott, a Humán birodalom már stabilnak mondható módon működött.
 
 ### A Sikolykirály-hajtómű megőrül
 
-Mikor a Karaván az Orion-ködbe ért, bejárta annak egy egykori, Szinkronicitás-korszakbeli birodalom, Csillagcitadella nevű központját is, amely a [Matéria korszakában](./!!%C3%89r%C3%A1k#1-mat%C3%A9ria-korszaka) a leendő [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
+Mikor a Karaván az Orion-ködbe ért, bejárta annak egy egykori, Szinkronicitás-korszakbeli birodalom, Csillagcitadella nevű központját is, amely a [Matéria korszakában](./[META]-Érák#1-mat%C3%A9ria-korszaka) a leendő [Galateán űr](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) területének felel majd meg. A hely látens mágiája miatt a Sikolykirályban aktiválódott az egykori lélekmágia, amellyel átmentette magát a géptestbe. A tudatának visszatérésében nem volt köszönet, a testi diszfóriába és az eltelt ezer évbe beleőrült.
 
 Ez után sötét útra lépett, erről [bővebben itt](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom#level-2-titok).
 

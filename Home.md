@@ -45,7 +45,7 @@ Fontos! Az a szó, hogy EMBER azt jelenti, hogy "egy értelmes faj egyede". És 
 
 ### Érák
 Az Orion-köd szektorban számos, egymást váltó éra zajlott le.\
-→ [A szektor érái/korszakai](./!!%C3%89r%C3%A1k)
+→ [A szektor érái/korszakai](./[META]-Érák)
 
 ---
 
