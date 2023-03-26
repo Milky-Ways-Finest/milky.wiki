@@ -212,9 +212,9 @@ A Napfaló tudata a varázslatot végző elit nekromanták elméjét mételyezte
 
 A száműző rituálét végző mágusok a Napfaló tudatától megőrültek, és pár év után annak megszállott hívei lettek. Titkos Páholyt hoztak létre mágusklánjukon belül (nagyjából a belső 5%) és azt kutatták, hogyan tudnák visszahozni borzalmas istenüket. Pár évtized után a folyamatos kudarcok után szárnya kelt egy pletyka - melynek forrása is nagy valószínűséggel a klánon belülről származott -, hogy létezik egy titkos hely, egy "kapu" a galaxisban, ahol a megfelelő rituáléval vissza tudják hozni a Napfalót ebbe a világba. Ennek valójában semmi alapja nem volt, de a tagok addig fanatizálták egymást, míg mindannyian elhitték és azóta ez ad értelmet megkínzott elméjüknek.
 
-🔴**LEGACY**: Margobango még él, és ő a jó sámán
+⚪️**LEGACY**: Margobango még él, és ő a jó sámán
 
-🔴**LEGACY**: Két megőrült vérmágus még él, akik a Szent Kapu szekta alapító atyjai
+⚪️**LEGACY**: Két megőrült vérmágus még él, akik a Szent Kapu szekta alapító atyjai
 
 ## A szektor elhagyása, út az ismeretlenbe
 
