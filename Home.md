@@ -9,7 +9,7 @@ Egy teljes körű szerepjáték-világ bemutatása történelemmel, helyszínekk
 
 **Galaxis**: [Tejút](./Helysz%C3%ADn:-Tej%C3%BAt)
 
-**[Szabályok](./!!Szab%C3%A1lyok)**
+**[Szabályok](./%5BStat%5D-Szab%C3%A1lyok)**
 
 **[Világtervezés](./%5BMETA%5D-Vil%C3%A1gtervez%C3%A9s)**
 
