@@ -95,5 +95,5 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 * Hhur, aki különféle frissen elhalt lények testébe képes költözni, majd tovább egy másikba
 * [Rho’Nin](./NJK:-Rho'Nin) (libertárius sáskalény)
 
-### [Parti eddigi kalandjai](./!!Parti-kalandjai)
-### [Parti erőforrásai](./!!Parti-er%C5%91forr%C3%A1sai)
+### [Parti eddigi kalandjai](./%5BParti%5D-kalandjai)
+### [Parti erőforrásai](./%5BParti%5D-er%C5%91forr%C3%A1sai)
