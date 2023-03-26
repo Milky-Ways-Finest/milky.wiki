@@ -10,6 +10,7 @@
 ### Járművek
 * [Afrodité](https://github.com/Milky-Ways-Finest/milky/blob/master/karakterek/jarmuvek/Afrodite.md) az élő hajtómű és űrhajó
 * [Hátsó Szándék](./Item:-H%C3%A1ts%C3%B3-sz%C3%A1nd%C3%A9k) behatolóegység
+* [Fekete Ánusz](./Jármű:-Fekete-Ánusz)
 
 ###  Üzemanyag
 * [Nafta](./Item:-Nafta) (hiperüzemanyag): 2 utazásra elég
