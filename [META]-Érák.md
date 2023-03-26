@@ -10,15 +10,13 @@ Az űrutazást a [nafta](./Item:-Nafta) megjelenése erősen befolyásolta. A si
 # 2. Mágusok korszaka
 **17000-től 5000 évvel ezelőttig.**
 
-Sok aktív varázsló tevékenykedett. 
-
-Mágiával tudták gyorsítani az űrutazást.
+Sok aktív varázsló tevékenykedett. Az űrutazás mágikus meghajtással történt, a materiális és mechanikus meghajtás szinte teljesen kikopott.
 
 A kor végefelé drámai gyorsasággal kezdett el visszavonulni a mágia tárgyakba, helyekbe, élőlényekbe. Ez az átmeneti időszak nagyjából 100 évig tartott.
 
-Ennek a kornak a végén keletkezett a [Karaván](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n). 
+A Mágia korszaka végén keletkezett a [Karaván](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n). 
 
-Humán magiokrácia előzte meg a mostani [Humán birodalmat](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom).
+Ebben a korszakban a Humán magiokrácia élte fénykorát - a Matéria-kori [Humán birodalom](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) elődeként.
 
 # 3. Szinkronicitás korszaka
 
