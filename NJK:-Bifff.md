@@ -8,4 +8,21 @@ Afroditét 1000 évvel ezelőtt azzal sértette meg, hogy [pöceolajat](./Item:-
 
 Űrkamionjának neve: "Homok a napszélben"
 
-[Értékei](https://github.com/Milky-Ways-Finest/milky/blob/master/karakterek/npc/Bifff.md)
+---
+
+## Aspects
+
+- High Concept: Jól megtermett ugla űrkamionos
+- Trouble: 🔴TODO🔴
+- Több mint ezer éve lakója a Tenebra állomásnak
+
+## Approaches
+
+Refresh: 5
+
+- Careful: +3
+- Clever: +0
+- Flashy: +3
+- Forceful: +2
+- Quick: +1
+- Sneaky: +4
