@@ -1,5 +1,4 @@
-Kelin Broslowski (Kelin a syle)
-=======
+"Kelin a syle".
 
 ## Aspects
 
@@ -83,6 +82,8 @@ Magas, nyúlánk humanoid macskaféle ([syle](./Faj:-Syle) fajú)
 
 ## Rokonok
 Apja: [Chedar Broslowski](./NJK:-Chedar-Broslowski)
+
+---
 
 ## Háttér
 A multikulti FŰRÉSZ Unióból származik, szülei a Tudós Hernyók bolygóján voltak diplomaták.
