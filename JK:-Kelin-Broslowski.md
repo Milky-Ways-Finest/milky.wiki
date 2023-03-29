@@ -36,7 +36,7 @@ Refresh: 4
 <details>
   <summary>Faith Core + háziszabályok szerint</summary>
 
-### Refresh: 6
+Refresh: 6
 
 ### Physical
 - Fight: 3
@@ -65,6 +65,8 @@ Refresh: 4
 - Kalandonként 1x egy ismeretlen szimpatikusnak talál
 
 </details>
+
+---
 
 ## Felszerelés
 
