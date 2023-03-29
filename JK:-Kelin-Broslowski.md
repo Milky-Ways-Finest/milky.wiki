@@ -78,7 +78,7 @@ Refresh: 4
 - Optikai pontosságú kristályok
 
 
-## Megjelenés
+## Megjelenés, faj
 Magas, nyúlánk humanoid macskaféle ([syle](./Faj:-Syle) fajú)
 
 ## Rokonok
