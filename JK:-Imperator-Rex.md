@@ -77,7 +77,7 @@ Refresh: 5
 
 ## Megjelenés, faj
 
-XXXX. Galateán.
+XXXX. [Galateán](./Faj:-Galateán).
 
 ## Rokonok
 
