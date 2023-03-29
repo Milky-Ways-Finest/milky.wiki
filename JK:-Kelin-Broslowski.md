@@ -3,33 +3,34 @@ Kelin Broslowski (Kelin a syle)
 
 ## Aspects
 
-* High Concept: Hotshot syle fajú betörő ninja (macskaszerű humán)
-* Trouble: egy kaland értékesebb, mint a végtelen luxus
-* Trouble: sokkal tartozik Ulfurnak
-* Kopoltyú bioware
-* Méregmester
-* Könnyűtestű, halk mozgású, de sebezhető
+- High Concept: Hotshot syle fajú betörő ninja (macskaszerű humán)
+- Trouble: egy kaland értékesebb, mint a végtelen luxus
+- Trouble: sokkal tartozik Ulfurnak
+- Kopoltyú bioware
+- Méregmester
+- Könnyűtestű, halk mozgású, de sebezhető
 
-Stats
-------
+## Stats
+
 <details>
   <summary>Faith Accelerated statisztikák szerint</summary>
 
-### Refresh: 4
+Refresh: 4
 
 ### Approaches
-* Careful: +2
-* Clever: +2
-* Flashy: +1
-* Forceful: +1
-* Quick: +5
-* Sneaky: +4
+
+- Careful: +2
+- Clever: +2
+- Flashy: +1
+- Forceful: +1
+- Quick: +5
+- Sneaky: +4
 
 ### Stunts
-* Meglepetés esetén +2 attack fizikai támadás esetén (sneaky)
-* Méregfiola dobálás harc közben (create advantage) (quick)
-* Elsőnek mozdul események belendülése előtti pillanatban
-* Kalandonként 1x egy ismeretlen szimpatikusnak talál
+- Meglepetés esetén +2 attack fizikai támadás esetén (sneaky)
+- Méregfiola dobálás harc közben (create advantage) (quick)
+- Elsőnek mozdul események belendülése előtti pillanatban
+- Kalandonként 1x egy ismeretlen szimpatikusnak talál
 
 </details>
 
@@ -39,42 +40,42 @@ Stats
 ### Refresh: 6
 
 ### Physical
-* Fight: 3
-* Move: 4
-* Physique: 1
-* Pilot: 0
-* Shoot/Perception: 2
-* Stealth: 3
+- Fight: 3
+- Move: 4
+- Physique: 1
+- Pilot: 0
+- Shoot/Perception: 2
+- Stealth: 3
 
 ### Mental
-* Intellect: 0
-* Investigate: 1
-* Streetwise: 2
-* Technology: 0
+- Intellect: 0
+- Investigate: 1
+- Streetwise: 2
+- Technology: 0
 
 ### Social
-* Charisma: 1
-* Intimidation: 0
-* Manipulation: 0
-* Resources: 0
+- Charisma: 1
+- Intimidation: 0
+- Manipulation: 0
+- Resources: 0
 
 ### Stunts (3)
-* ((Meglepetés esetén +2 attack fizikai támadás esetén (stealth)))
-* Méregfiola dobálás harc közben (create advantage) (move)
-* Elsőnek mozdul események belendülése előtti pillanatban
-* Kalandonként 1x egy ismeretlen szimpatikusnak talál
+- ((Meglepetés esetén +2 attack fizikai támadás esetén (stealth)))
+- Méregfiola dobálás harc közben (create advantage) (move)
+- Elsőnek mozdul események belendülése előtti pillanatban
+- Kalandonként 1x egy ismeretlen szimpatikusnak talál
 
 </details>
 
------
+---
 
 ## Equipment, Loot
-* Pókméreg
-* Póklézer
-* Vizi bányász szkafander
-* Űrlift személyzet álcaruha
-* Odrienne lelke ékkő
-* Optikai pontosságú kristályok
+- Pókméreg
+- Póklézer
+- Vizi bányász szkafander
+- Űrlift személyzet álcaruha
+- Odrienne lelke ékkő
+- Optikai pontosságú kristályok
 
 
 ## Megjelenés
@@ -103,18 +104,18 @@ Közben Elior Klosto Konzorciumból toborzott bérgyilkos PMC-ket küldött rá,
 
 2 éve jelentett utoljára a Hernyóknak. Eléggé szégyenli magát a lebukás miatt és fél is, hogy ráakad a Hydro nemessége, vagy Klosto emberei.
 
-
+---
 
 Questions
 ------
-* What makes your character get out of bed in the morning?
+***What makes your character get out of bed in the morning?***
 
 Minél több drága, csillogó tárgyat szerezni.
 
-* What keeps your character awake at night?
+***What keeps your character awake at night?***
 
 Rátalál a Hydro nemesség.    
 
-* What would your character dive into fire to obtain?
+***What would your character dive into fire to obtain?***
 
 Birodalmi koronázási ékszerek.
