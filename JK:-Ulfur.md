@@ -8,9 +8,16 @@
 - Műkincsek iránti "rajongás"
 - Alvilági kapcsolatok
 
+## Stats
+
+<details>
+  <summary>Faith Accelerated statisztikák szerint</summary>
+
+Refresh: 5 (aktuális: 6)
+
 ## Approaches
 
-- Refresh: 5 (aktuális: 6)
+
 
 - Careful: +2
 - Clever:  +1
@@ -26,12 +33,12 @@
 - Gyors kitérés:  +2 Quick Defend
 - Késsel!:        +2 Quick Attack
 
-## Stats
+</details>
 
 <details>
-  <summary>Faith Accelerated statisztikák szerint</summary>
+  <summary>Faith Core + háziszabályok szerint</summary>
 
-### Refresh: 5
+Refresh: 5
 
 ### Physical
 - Fight: xx
@@ -58,6 +65,8 @@
 - xx
 
 </details>
+
+---
 
 ## Felszerelés
 
