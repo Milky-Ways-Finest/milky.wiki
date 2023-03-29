@@ -7,6 +7,7 @@ Fajok gyűjtő- és metaoldala.
 - [Élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1)
 - [Fjerfang](./Faj:-Fjerfang)
 - [Fungoid](./Faj:-Fungoid)
+- [Galateán](./Faj:-Galateán)
 - [Haenar](./Faj:-Haenar)
 - [Humán](./Faj:-Hum%C3%A1n)
 - [Inika](./Faj:-Inika)
