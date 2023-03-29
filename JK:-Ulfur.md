@@ -75,7 +75,8 @@ Refresh: 5
 
 ## Megjelenés, faj
 
-Űrviking a [Karavánból](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n).
+Vad kinézetű űrviking.\
+Humán a [Karavánból](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n).
 
 ## Rokonok
 Apja: xx (delfin)
