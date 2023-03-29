@@ -82,7 +82,7 @@ Refresh: 4
 Magas, nyúlánk humanoid macskaféle.
 
 ## Rokonok
-Apja: Chedar Broslowski
+Apja: [Chedar Broslowski](./NJK:-Chedar-Broslowski)
 
 ## Háttér
 A multikulti FŰRÉSZ Unióból származik, szülei a Tudós Hernyók bolygóján voltak diplomaták.
