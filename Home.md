@@ -82,7 +82,7 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 
 ### Játékos karakterek
 * [Ulfur](./JK:-Ulfur) az űrviking
-* [Imperator Rex](https://github.com/Milky-Ways-Finest/milky/blob/master/karakterek/pc/Imperator.md) a bulicsászár
+* [Imperator Rex](./JK:-Imperator-Rex) a galateán bulicsászár
 * [Kelin Broslowski](./JK:-Kelin-Broslowski) a mestertolvaj syle macskalény
 
 ### A csapat NJK segítői
