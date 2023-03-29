@@ -79,7 +79,7 @@ Refresh: 4
 
 
 ## Megjelenés
-Magas, nyúlánk humanoid macskaféle.
+Magas, nyúlánk humanoid macskaféle ([syle](./Faj:-Syle) fajú)
 
 ## Rokonok
 Apja: [Chedar Broslowski](./NJK:-Chedar-Broslowski)
