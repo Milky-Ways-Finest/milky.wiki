@@ -88,22 +88,23 @@ Apja: [Chedar Broslowski](./NJK:-Chedar-Broslowski)
 ---
 
 ## Háttér
-A multikulti FŰRÉSZ Unióból származik, szülei a Tudós Hernyók bolygóján voltak diplomaták.
+A multikulti [FŰRÉSZ Unióból](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) származik, szülei a [Tudós Hernyók](./Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k)) bolygóján voltak diplomaták.
 Már fiatal korában kiütközött a fényes tárgyak eltulajdonításának vágya, emiatt sokszor kellemetlen helyzetbe hozta magát és szüleit.
 
-Végül egy laboratóriumba tört be és egy terraformáló berendezésből lopott volna kristályokat, amikor terraformálásnál használatos gáz szabadult ki és súlyosan roncsolta a tüdejét. A Hernyók megmentették, folyadékban tartották huzamosabb ideig és mesterségesen táplálták oxigénnel. Tüdeje túl erősen károsodott, ezért Kelinre kopoltyúkat növesztettek.
+Végül egy laboratóriumba tört be és egy terraformáló berendezésből lopott volna kristályokat, amikor a folyamathoz használatos gáz szabadult ki és súlyosan roncsolta a tüdejét. A Hernyók megmentették, folyadékban tartották huzamosabb ideig és mesterségesen táplálták oxigénnel. Tüdeje túl erősen károsodott, ezért Kelinre kopoltyúkat növesztettek.
 
 A Hydro szövetség nagyköveteinek rokonaival tudott így leginkább társasági életet élni.
 Tüdeje sokat gyógyult, de kb 40%-os kapacitáson működik, ez a hétköznapokban nem zavarja.
 
 Mikor szülei pár évvel később visszatértek az Unióba, ő maradni akart.
-A Hernyók és a Hydro Szövetség közt megromlott a viszony, a Hernyóktól lehetőséget kapott, hogy kiképzik kémnek és ezzel végleg elfelejtik a régi incidenst.
-Belement, 1 évig kémkedett a Hydro Szövetség Buborékvárosában.
-Mikor szabadsága alatt hazaköltözött, szülei megszervezték a házasságát Elior Klosto maffiafőnök lányával. Kelin félt, hogy kiderül kémkedős tevékenysége, ezért elszabotálta az esküvőt: ellopta leendő apósától annak anyjának hamvait, plusz a családi ékszereket is úgy, hogy biztos tudják: ő volt. Lelépett, a szülei pedig ez után nem keresték...
+A Hernyók és a [Hydro Szövetség](./Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g) közt megromlott a viszony, a Hernyóktól lehetőséget kapott, hogy kiképzik kémnek és ezzel végleg elfelejtik a régi incidenst.
 
-Visszatért a Buborékvárosba, folytatta a kémtevékenységet, de kleptomániája felülkerekedett és több betörést is elkövetett. Lebukott, menekülnie kellett. 
+Belement, 1 évig kémkedett a Hydro Szövetség [Buborékvárosában](./Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g#bubor%C3%A9kv%C3%A1ros).
+Mikor szabadsága alatt hazaköltözött, szülei megszervezték a házasságát [Elior Klosto](./NJK:-Elior-Klosto) maffiafőnök lányával. Kelin félt, hogy kiderül kémkedős tevékenysége, ezért elszabotálta az esküvőt: ellopta leendő apósától annak anyjának hamvait, plusz a családi ékszereket is úgy, hogy biztos tudják: ő volt. Lelépett, a szülei pedig ez után nem keresték...
 
-Közben Elior Klosto Konzorciumból toborzott bérgyilkos PMC-ket küldött rá, bosszúja elől nem volt hova bújni. Kelin egyik szemét elvesztette, de túlélte a támadásokat. Megrendezte a halálát, erősen remélte, hogy hihetően. A konzorcium fejvadászaival folytatott összecsapás során ismerkedett meg Ulfurral az űrvikinggel, majd később Imperator Rexszel, a galateán bulicsászárral.
+Visszatért Buborékvárosba, folytatta a kémtevékenységet, de kleptomániája felülkerekedett és több betörést is elkövetett. Lebukott, menekülnie kellett. 
+
+Közben Elior Klosto [Konzorciumból](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) toborzott bérgyilkos PMC-ket küldött rá, bosszúja elől nem volt hova bújni. Kelin egyik szemét elvesztette, de túlélte a támadásokat. Megrendezte a halálát, erősen remélte, hogy hihetően. A konzorcium fejvadászaival folytatott összecsapás során ismerkedett meg [Ulfurral](./JK:-Ulfur) az űrvikinggel, majd később Imperator Rexszel, a [galateán](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) bulicsászárral.
 
 2 éve jelentett utoljára a Hernyóknak. Eléggé szégyenli magát a lebukás miatt és fél is, hogy ráakad a Hydro nemessége, vagy Klosto emberei.
 
