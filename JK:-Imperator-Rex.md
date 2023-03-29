@@ -1,5 +1,5 @@
 "A bulicsászár".\
-Pengan önjelölt bulicsászára, hivatalosan királya.
+Pengan önjelölt [galateán](./Faj:-Galateán) bulicsászára, hivatalosan királya.
 
 ## Aspects
 
