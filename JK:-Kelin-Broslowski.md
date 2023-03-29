@@ -1,4 +1,5 @@
-"Kelin a syle".
+"Kelin a [syle](./wiki/Faj:-Syle)".\
+A mestertolvaj macskalény.
 
 ## Aspects
 
