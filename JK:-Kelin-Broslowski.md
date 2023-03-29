@@ -66,9 +66,8 @@ Refresh: 4
 
 </details>
 
----
+## Felszerelés
 
-## Equipment, Loot
 - Pókméreg
 - Póklézer
 - Vizi bányász szkafander
@@ -76,6 +75,7 @@ Refresh: 4
 - Odrienne lelke ékkő
 - Optikai pontosságú kristályok
 
+---
 
 ## Megjelenés, faj
 Magas, nyúlánk humanoid macskaféle ([syle](./Faj:-Syle) fajú)
