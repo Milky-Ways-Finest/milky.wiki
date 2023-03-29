@@ -107,8 +107,8 @@ Közben Elior Klosto Konzorciumból toborzott bérgyilkos PMC-ket küldött rá,
 
 ---
 
-Questions
-------
+## Kérdések
+
 ***What makes your character get out of bed in the morning?***
 
 Minél több drága, csillogó tárgyat szerezni.
