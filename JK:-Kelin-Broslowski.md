@@ -104,7 +104,7 @@ Mikor szabadsága alatt hazaköltözött, szülei megszervezték a házasságát
 
 Visszatért Buborékvárosba, folytatta a kémtevékenységet, de kleptomániája felülkerekedett és több betörést is elkövetett. Lebukott, menekülnie kellett. 
 
-Közben Elior Klosto [Konzorciumból](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) toborzott bérgyilkos PMC-ket küldött rá, bosszúja elől nem volt hova bújni. Kelin egyik szemét elvesztette, de túlélte a támadásokat. Megrendezte a halálát, erősen remélte, hogy hihetően. A konzorcium fejvadászaival folytatott összecsapás során ismerkedett meg [Ulfurral](./JK:-Ulfur) az űrvikinggel, majd később Imperator Rexszel, a [galateán](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) bulicsászárral.
+Közben Elior Klosto [Konzorciumból](./Civiliz%C3%A1ci%C3%B3:-Konzorcium) toborzott bérgyilkos PMC-ket küldött rá, bosszúja elől nem volt hova bújni. Kelin egyik szemét elvesztette, de túlélte a támadásokat. Megrendezte a halálát, erősen remélte, hogy hihetően. A konzorcium fejvadászaival folytatott összecsapás során ismerkedett meg [Ulfurral](./JK:-Ulfur) az űrvikinggel, majd később [Imperator Rexszel](./JK:-Imperator-Rex), a [galateán](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g) bulicsászárral.
 
 2 éve jelentett utoljára a Hernyóknak. Eléggé szégyenli magát a lebukás miatt és fél is, hogy ráakad a Hydro nemessége, vagy Klosto emberei.
 
