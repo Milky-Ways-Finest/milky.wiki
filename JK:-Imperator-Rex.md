@@ -1,4 +1,5 @@
-"A bulicsászár".
+"A bulicsászár".\
+Pengan önjelölt bulicsászára, hivatalosan királya.
 
 ## Aspects
 
