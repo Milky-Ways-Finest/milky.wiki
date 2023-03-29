@@ -17,14 +17,12 @@ Refresh: 5 (aktuális: 6)
 
 ## Approaches
 
-
-
 - Careful: +2
-- Clever:  +1
-* Flashy:  +0
-* Sneaky:  +1
-* Quick:   +5
-* Forceful:+6
+- Clever: +1
+- Flashy: +0
+- Forceful: +6
+- Quick: +5
+- Sneaky: +1
 
 ## Stunts
 
