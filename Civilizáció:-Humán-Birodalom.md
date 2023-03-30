@@ -1,3 +1,5 @@
+→ [Humán Birodalom alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#hum%C3%A1n-birodalom)
+
 ## Felépítés
 [Domináns faja a humán.](./Faj:-Hum%C3%A1n)
 Nagyjából az európai nemesi rangokból épül fel a nemesi hierarchia: vikomtok, bárók, grófok, márkik vezetik a bolygókat, városokat, rendszereket. Az uralkodói család tagjai és a vezető politiusok különálló titulusokkal rendelkeznek, lásd a brit királyi család elnevezéseit. Például:  
