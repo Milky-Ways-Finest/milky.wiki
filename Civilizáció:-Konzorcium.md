@@ -1,3 +1,5 @@
+**→ [Konzorcium alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#karav%C3%A1n)**
+
 Csillagközi nagyvállalat, az **Orion-köd** legnagyobb kereskedelmi szervezete, interplanetáris megavállalat, amely gyakorlatilag _mindennel_ foglalkozik. Technológia, információ, bankszektor. Előszeretettel használnak ki fejletlen bolygókat.
 
 A névadó "Konzorcium" csak egyike a számos nagyvállalatnak. Akkora a hatalmuk, hogy már önálló társadalomnak tekinthetőek. Vannak saját állampolgáraik, hatalmas űrhajóik és űrvárosaik is. Vegyes faji összetétel jellemzi.
