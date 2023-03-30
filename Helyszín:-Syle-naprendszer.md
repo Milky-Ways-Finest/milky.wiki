@@ -57,19 +57,26 @@ A bolygó felszínét gigantikus kanyonok szabdalják, melyeket sok helyen már 
 A Fulgettát nagyjából egy évtizede fedezte fel magának a pueri bűnözés. Illegális, rejtett lerakatok, bázisok épültek a nagyon gyengén felügyelt bolygón. A terraformálási folyamat miatt a bolygó felületén és légkörében a távolsági érzékelők, radarok lényegében használhatatlanok.
 További fejfájást okoz a titokban megépített pensai kolónia, amelyet nemrég fedeztek fel.
 
-* Fulgetta Level-1 titkok:
-  * Az ultraortodox syle vallásos erők kb. 4000-en vannak és azért jöttek el a Pensáról, mert véleményük szerint azok túlszaporodnak és nem tartják elég szigorúan a hittételeket.
-  * Idősek áldozata ünnep: a Rubrum ünnep helyi, brutálisabb változata. A vörös üstökös felűnésekor a 86 évet elért syle lakosok nyilvánosan végeznek magukkal, hogy ne jelentsenek tehertételt a nép számára.
-  * A bolygón kezehetetlen mértékben elkezdett szaporodni néhány növényi faj, melyek embereket is megtámadnak. Az oka: a terraformálás alatt álló Fulgettán rejtegeti [Elior Klosto](./NJK:-Elior-Klosto), imádott bálványa - Shin Leiko (lásd [Történelmi személyek](./Helysz%C3%ADn:-Syle-naprendszer#t%C3%B6rt%C3%A9nelmi-mitol%C3%B3giai-szem%C3%A9lyek)) - tökéletesen mumifikált holttestét.
+<details>
+<summary>Fulgetta Level-1 titkok</summary>
+
+* Az ultraortodox syle vallásos erők kb. 4000-en vannak és azért jöttek el a Pensáról, mert véleményük szerint azok túlszaporodnak és nem tartják elég szigorúan a hittételeket.
+* Idősek áldozata ünnep: a Rubrum ünnep helyi, brutálisabb változata. A vörös üstökös felűnésekor a 86 évet elért syle lakosok nyilvánosan végeznek magukkal, hogy ne jelentsenek tehertételt a nép számára.
+* A bolygón kezehetetlen mértékben elkezdett szaporodni néhány növényi faj, melyek embereket is megtámadnak. Az oka: a terraformálás alatt álló Fulgettán rejtegeti [Elior Klosto](./NJK:-Elior-Klosto), imádott bálványa - Shin Leiko (lásd [Történelmi személyek](./Helysz%C3%ADn:-Syle-naprendszer#t%C3%B6rt%C3%A9nelmi-mitol%C3%B3giai-szem%C3%A9lyek)) - tökéletesen mumifikált holttestét.
 A koporsóban növényi magvak is pihennek. Amit senki nem tud: ezek egy része egy szunnyadó [Agra Verdant](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-Agra-Verdant) lény magvai. Klosto raktárában ezek életre keltek és elkezdtek növekedni, amit a terraformálás extrém módon fel is gyorsított. Shin Leiko holttestében az agy is szinte érintetlen volt és annak közelsége erőteljesen befolyásolta az ifjú _verdant_ viselkedését. Shin Leiko beteges, szadista lénye megmérgezte a növénykolóniát, ami ettől agresszív és szadista vonásokat vett fel. A lény Klosto bázisa alatt és egyelőre annak közelében növekszik, de rohamtempóban kezdi meghódítani a bolygót.
 
+</details>
 
-* Fulgetta Level-3 titkok:
-  * miért hibásodnak meg ilyen extrém mennyiségben a terraformáló berendezések?
-  * biztos minden úgy történik a terraformálással, ahogy azt eltervezték...?
-  * hogy került oda a pensai kolónia és mit akarnak a vallásos erők?
-  * milyen más alvilági erők aktívak a bolygón?
-  * csak syle egyedek jártak eddig a Fulgettán..?
+<details>
+<summary>Fulgetta Level-2 titkok</summary>
+
+* miért hibásodnak meg ilyen extrém mennyiségben a terraformáló berendezések?
+* biztos minden úgy történik a terraformálással, ahogy azt eltervezték...?
+* hogy került oda a pensai kolónia és mit akarnak a vallásos erők?
+* milyen más alvilági erők aktívak a bolygón?
+* csak syle egyedek jártak eddig a Fulgettán..?
+
+</details>
 
 ### Történelmi, mitológiai személyek
 * **Szent Arius a kutyák legyőzője**: a Pensán őshonos kutya és farkas fajokat a Tudós hernyók által létrehozott és értelmet nyert syle népek irtani kezdték - apró "malőr" a hernyóktól: a kutyáktól való irtózás "benn maradt" az alap macska faj génállományában. A nagy leszámolásban Szent Arius jeleskedett leginkább, szörnyű irtóhadjáratát romantikus "kalandozásokként" írják le az ősi tekercsek.
