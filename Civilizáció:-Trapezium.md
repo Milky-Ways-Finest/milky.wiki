@@ -1,3 +1,5 @@
+**→ [Trapezium alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#trapezium)**
+
 ### Asztronómia
 
 Az Orion-köd közepén kialakult csillagbölcső. A nevét a határában található négy, "kék óriás" csillagból álló rendszerről kapta. Átmérője kb. tíz fényév, és ezer csillagnak ad otthont. A formáció alig egymillió éves.
