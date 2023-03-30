@@ -1,4 +1,4 @@
-→ [FŰRÉSZ Unió alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#f%C5%B1r%C3%A9sz-uni%C3%B3)
+#### → [FŰRÉSZ Unió alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#f%C5%B1r%C3%A9sz-uni%C3%B3)
 
 Diszfunkcionális Unió, hivatalos nevén FŰRÉSZ Unió.
 * **F**üggetlen
@@ -10,5 +10,3 @@ Diszfunkcionális Unió, hivatalos nevén FŰRÉSZ Unió.
 Megszámlálhatatlan számú faj nehézkes, lomhán működő szuper PC uniója. A bürokrácia szintje olyan magas, hogy emiatt (mellékhatásként) rendkívül alacsony a korrupció.
 
 [Pénzneme](./%5BStat%5D-P%C3%A9nznemek) a FŰRÉSZÓ.
-
-### → [Helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#f%C5%B1r%C3%A9sz-uni%C3%B3)
