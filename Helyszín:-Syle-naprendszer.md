@@ -68,7 +68,7 @@ A koporsóban növényi magvak is pihennek. Amit senki nem tud: ezek egy része 
 </details>
 
 <details>
-<summary>Fulgetta Level-2 titkok</summary>
+<summary>Fulgetta Level-3 titkok</summary>
 
 * miért hibásodnak meg ilyen extrém mennyiségben a terraformáló berendezések?
 * biztos minden úgy történik a terraformálással, ahogy azt eltervezték...?
