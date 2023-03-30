@@ -1,3 +1,5 @@
+**→ [Lovagrend alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#lovagrend)**
+
 Más néven Űrgárdisták. Sziklaóriássárkányok esszenciáját, életerejét kell kivonni, hogy abból létrehozzák az űrgárdistákat. Bármilyen értelmes faj tagjából lehet űrgárdistát teremteni. A sziklaóriássárkányokból kevés van, nehéz őket elkapni.
 Az átnemesítő rituálét 2 év "felkészítés" előzi meg, amely során a célszemélyt a megfelelő mentális állapotba hozzák, leendő céljait megfellebezhetetlenül az agyába vésik.
 A rituálé során a jelölt megőrül - ezt az őrületet irányítja és formálja szigorú princípiumokká a levezető pap.
