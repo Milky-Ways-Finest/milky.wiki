@@ -1,4 +1,4 @@
-→ [Humán Birodalom alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#hum%C3%A1n-birodalom)
+**→ [Humán Birodalom alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#hum%C3%A1n-birodalom)**
 
 ## Felépítés
 [Domináns faja a humán.](./Faj:-Hum%C3%A1n)
