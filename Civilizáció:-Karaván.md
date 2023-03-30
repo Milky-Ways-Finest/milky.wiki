@@ -2,6 +2,8 @@
 → [Microscope project - Karaván](https://github.com/orgs/Milky-Ways-Finest/projects/1)
 
 ---
+
+**→ [Karaván alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#karav%C3%A1n)**
 - [A Karaván törvénye](#a-karav%C3%A1n-t%C3%B6rv%C3%A9nye) ↓
 - [Általánosságok](#%C3%A1ltal%C3%A1noss%C3%A1gok) ↓
 - [Klánok](#kl%C3%A1nok) ↓
