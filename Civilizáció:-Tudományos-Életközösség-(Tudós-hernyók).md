@@ -1,3 +1,5 @@
+**→ [Tudományos Életközösség alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#tudom%C3%A1nyos-%C3%A9letk%C3%B6z%C3%B6ss%C3%A9g)**
+
 Tudós hernyókból álló, békés faj.
 
 A civilizáció neve Tudományos Életközösség. Békés civilizáció, államformája scientokrácia. A államigazgatási pozíciókat nem választással döntik el, hanem a releváns tudományokban elért eredmények alapján az objektíven legjobb jelentkező tölti be automatikusan.
