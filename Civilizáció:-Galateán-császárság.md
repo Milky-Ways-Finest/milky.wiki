@@ -1,3 +1,5 @@
+→ [Galateán császárság alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g)
+
 Egy konkrét kő alapú faj alkotta civilizáció.
 Tagjai ókori kőszoborszerű, gyönyörű lények. Élvhajhász, szépségimádó faj.
 
