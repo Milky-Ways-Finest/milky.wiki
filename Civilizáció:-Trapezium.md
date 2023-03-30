@@ -32,7 +32,3 @@ A Caligo ház és a Magnus megavállalat holt területeire beköltöző bukott h
 ### Nyersanyagok
 
 Hidrogénizotópok, illetve számtalan nehezen bányászható nyersanyag, amelyek a csillagok születésekor melléktermékként keletkeznek.
-
-### Helyszínek
-
-* [Tenebra Station](./Helysz%C3%ADn:-Tenebra-Station)
