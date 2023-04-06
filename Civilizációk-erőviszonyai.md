@@ -9,13 +9,13 @@
 | :----------- | :-------: | :-------: | ------- | 
 | Agra Verdant | x | full vegyes (csak növényi)* | x |
 | FŰRÉSZ Unió | x | full vegyes | Demokratikus, erős jogállamiság, erősen bürokratikus |
-| Galateán császárság | x | x | x |
-| Humán birodalom  | x | x | x |
+| Galateán császárság | x | x | Autokrácia |
+| Humán birodalom  | x | x | Felvilágosult abszolutizmus, de fontos a vallás szerepe |
 | Hydro szövetség | x | full vegyes (vizi lények) + pár szárazföldi üzletkötő, diplomata | 🔴Demokratikus köntösbe bújtatott autoriter kleptokrácia. Papíron jogállam, valóságban urambátyám/hűbérúr modell. |
-| Karaván | x | full vegyes | x |
-| Konzorcium | x | full vegyes | x |
-| Lovagrend | x | x | x |
-| Technoid föderáció | x | full vegyes (de ízeltlábúak) | x |
+| Karaván | x | full vegyes | Törzsi berendezkedés. A klánokon belül változó a vezetési modell: öregek tanácsa, legerősebb harcos, stb. stb. A 33 klán küldöttgyűlése a fő döntő szerv |
+| Konzorcium | x | full vegyes | Meritokrácia |
+| Lovagrend | x | x | Teokrácia |
+| Technoid föderáció | x | full vegyes (de ízeltlábúak) | Kommunizmus (informális kasztrendszerrel, amelyet az egyes tag fajok általános intelligenciaszintje határoz meg) |
 | Torf Kaganátus | x | Torfok + nekk szolgák | Fasisztoid kaganátus |
 | Trapezium | x | full vegyes | Törvényen kívüli övezet, vadnyugat. Az a jogod, amit kiharcolsz magadnak. |
 | Tudományos Életközösség | x | x | x |
