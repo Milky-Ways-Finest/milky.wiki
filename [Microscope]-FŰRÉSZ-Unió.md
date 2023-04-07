@@ -35,7 +35,7 @@ Konzorcium saját területen belül is tud kvantumot (?)
 ### Főbb fajok
 Kb. száz faj faj, de ezek a meghatározóbbak. A többit nem kell külön kidolgozni.
 
-Fungoid, keflár, kukook'a, orvó, sneeper, syle, tecuesan, ugla, aberrklaus, peltyx, lem (humanoid rákfaj), republikánus humán (menekültek). 
+Fungoid, keflár, kukook'a, orvó, sneeper, syle, tecuesan, ugla, aberrklaus, peltyx, lem (humanoid rákfaj), preen, republikánus humán (menekültek). 
 
 ### Bevándorló fajok
 
@@ -44,6 +44,8 @@ Humán (repik), torfok
 ### Alapító fajok
 
 Kukook’a, peltyx, aberrklaus, republikánus humán, keflár (+Igazságosság), ugla + reszli.
+
+Három alapvetően militarista faj volt az alapítók között. Uglák, pletyxek és a republikánus humánok.
 
 #### Kukook'a
 (Kockás fülű) nyúlra emlékeztető, aranyos, kb 40 cm magas faj, akik a fülükkel tudnak repülni. Ők a diplomata faj, amely összeszervezte az Unió alapját képező katonai szövetséget.
@@ -88,15 +90,23 @@ Felderítő, agár-csubakka szerű, gyorsreagálású katonák. Modern fegyverek
 
 Ettől függetlenül alapjában nem egy militarista faj.
 
+
 #### Humán republikánusok
 
-Szeretnek harcolni, tudat alatt azért h készüljenek az esetleges humán birodalmi visszafoglaló támadásra.
+Szeretnek harcolni, tudat alatt azért, hogy készüljenek az esetleges humán birodalmi támadásra, ami üldözi őket, a lázadó menekülteket.
 
-Három alapvetően militarista faj volt az alapítók között. Uglák, pletyxek és a republikánus humánok
 
 #### Syle faj
 
 Legkésőbb csatlakozott faj “horvátok”. Velük bővült az Unió területe.
+
+
+### Preen faj
+
+Freevo: Van egy preen nevű fűrész uniós faj akik tollas humanoidok.
+
+Úgy néznek ki mint a Jedi visszatérben aminek a Leia beöltözik Jabba palotájában 😄 
+
 
 ---
 
@@ -104,7 +114,7 @@ Legkésőbb csatlakozott faj “horvátok”. Velük bővült az Unió területe
 
 ### kvantumkommunikáció
 
-(NEIDE)
+🔴 NEIDE 🔴
 
 _Nagyon_ szűk a sávszél, reléhálózat a szektorban.
 Átlagember előfizető kb. 512 bit/sec sebességgel tud kommunikálni. Kb. Chat-elni tud szöveget lassan.
@@ -114,12 +124,6 @@ A nagyon nagyon gazdagok rossz minőségű videóhívást is ki tudnak fizetni, 
 Internet egyes bolygókon van csak.
 
 Bolygók között van kommunikáció csak lassú (óràk) és az nem kvantumkommunikáció (rádió)
-
-### Preen faj
-
-Freevo: Van egy preen nevű fűrész uniós faj akik tollas humanoidok. Lehet hogy még nem kerültek elő a játékban csak az ötleteim közt volt
-
-Úgy néznek ki mint a Jedi visszatérben aminek a Leia beöltözik Jabba palotájában :D
 
 ### Hidroszövetség
 
