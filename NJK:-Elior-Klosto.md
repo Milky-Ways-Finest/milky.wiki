@@ -5,7 +5,7 @@ Kelin majdnem apósa, Kelin esküvői szökése után adósává tette annak apj
 Űrhajója a [Mihi Carus](./J%C3%A1rm%C5%B1:-Mihi-Carus).
 
 ### Események
-A [FŰRÉSZ Únió](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) Expójára elküldte Kelin apját, hogy szerezze meg a [Szépség Vége 3](./Item:-Sz%C3%A9ps%C3%A9g-V%C3%A9ge-2-%C3%A9s-3) műalkotást. Az Expón amúgy ő is részt vett, találkozott is a partival.
+A [FŰRÉSZ Unió](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) Expójára elküldte Kelin apját, hogy szerezze meg a [Szépség Vége 3](./Item:-Sz%C3%A9ps%C3%A9g-V%C3%A9ge-2-%C3%A9s-3) műalkotást. Az Expón amúgy ő is részt vett, találkozott is a partival.
 
 A műkincset végül hagyta a parti, hogy Kelin apja megszerezze Klostónak, különben veszélybe került volna az élete. A terv az, hogy a hazafelé tartó Klosto hajóját támadják meg és úgy szerzik meg a műtárgyat. Klostót végül elkapták a hídon, leborotválták a szőrét és egy mentőkapszulában kilőtték a [Pensára](./Helysz%C3%ADn:-Syle-naprendszer#pensa) egy ottani ultravallásos kolostort becélozva.
 
