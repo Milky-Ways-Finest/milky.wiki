@@ -2,7 +2,6 @@ Helyszínek gyűjtő- és metaoldala.
 
 ## Bolygók, naprendszerek
 - [Cirrus VII](./Helysz%C3%ADn:-Cirrus-VII---A-lebeg%C5%91-v%C3%A1ros) (A lebegő város, 🔴TODO🔴: melyik civilizáció területén??)
-- [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz) (civilizációktól független város, [Igazságosság](./%5BMicroscope%5D-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) székhelye)
 
 ### [Agra Verdant](./Civilizáció:-Agra-Verdant)
 - [Ríza](./Civiliz%C3%A1ci%C3%B3:-Agra-Verdant#eredetbolyg%C3%B3-r%C3%ADza) (eredetbolygó)
@@ -17,6 +16,7 @@ Helyszínek gyűjtő- és metaoldala.
   - [Fulgetta](./Helysz%C3%ADn:-Syle-naprendszer#fulgetta) (terraformálás alatt álló bolygó)
     - Armis öv, Arolos öv, Conced öv: a bolygót körülvevő aszteroidamezők gyűrűi
 - [Triplicat](./Helysz%C3%ADn:-Triplicat-bolyg%C3%B3) (brutalista stílusú bolygó)
+- [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz) ([Igazságosság](./%5BMicroscope%5D-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) székhelye, keflárok lakóhelye)
 
 ### [Galateán császárság](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g)
 - [Galatea](./Helysz%C3%ADn:-Galatea-bolyg%C3%B3) (A császárság központja)
