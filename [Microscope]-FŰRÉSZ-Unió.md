@@ -1,4 +1,20 @@
+## FŰRÉSZ Unió eredete
 
+Torfokkal harcoltak, össze kellett fogni az egymástól külön élő népeknek. Katonai szövetségnek indult. Sok a lakható bolygó, nyersanyag.
+Maradtak torf hadifoglyok meg akiket ott felejtettek egy bolygón. Beolvadtak.
+Az egyik alapító faj az ugla (owlbear) akik militáris faj voltak.
+
+Az Igazságosság nevű Erény letelepedésekor a Keflar fajjal teremtette meg az Unió alapjait. Kvázi ők az alapítók.
+
+A fajokat egy “diplomata” faj (Kukook'a) szervezte össze. A háború után/alatt a keflárok és Igazságosság kulturális hatása “megfertőzte” jó értelemben a szövetséget.
+
+Igazságosság kb. ilyen Tölgyessy Péter, ritkán szólal meg, akkor bölcseket mond. Nem tudják róla, hogy a Karavánból származik.
+
+## FŰRÉSZ Unió időszámítás kezdete
+: a háború végét megünneplő fesztiváltól, ami olyan sikeres lett h minden évben megismételték. Ez lett a Fűrészoviziós dalfesztivál.
+
+
+A kukook'a civilizáció rendelkezett a megfelelően fejlett kommunikációs technológiával, ezt építették ki a Nagy háború során. Ez lett az alapja a későbbi komhálózatnak
 
 ## FŰRÉSZ Unió telekommunikációja
 Három szintű átviteli kategória, ők mindeháromban nagyon jók, ez a fejlettségük és gazdasági erejük egyik kulcsa.
@@ -12,30 +28,14 @@ Illetve a közktatás is legjobbak között van.
 
 Konzorcium saját területen belül is tud kvantumot (?)
 
-
-## FŰRÉSZ Unió eredet
-
-Torfokkal harcoltak, össze kellett fogni az egymástól külön élő népeknek. Katonai szövetségnek indult. Sok a lakható bolygó, nyersanyag.
-Maradtak torf hadifoglyok meg akiket ott felejtettek egy bolygón. Beolvadtak.
-Az egyik alapító faj az ugla (owlbear) akik militáris faj voltak.
-
-Az Igazságosság nevű Erény letelepedésekor a Keflar fajjal teremtette meg az Unió alapjait. Kvázi ők az alapítók.
-A fajokat egy “diplomata” faj szervezte össze (Kokook'a). A háború után/alatt a keflárok és Igazságosság kulturális hatása “megfertőzte” jó értelemben a szövetséget.
-
-Igazságosság kb. ilyen Tölgyessy Péter, ritkán szólal meg, akkor bölcseket mond. Nem tudják róla, hogy a Karavánból származik.
-
-## FŰRÉSZ Unió időszámítás kezdete
-: a háború végét megünneplő fesztiváltól, ami olyan sikeres lett h minden évben megismételték. Ez lett a Fűrészoviziós dalfesztivál.
-
-
-A kokook'a civilizáció rendelkezett a megfelelően fejlett kommunikációs technológiával, ezt építették ki a Nagy háború során. Ez lett az alapja a későbbi komhálózatnak
+---
 
 ## FŰRÉSZ Unió fajai
 
 ### Főbb fajok
 Kb. száz faj faj, de ezek a meghatározóbbak. A többit nem kell külön kidolgozni.
 
-Fungoid, keflár, orvó, sneeper, syle, tecuesan, ugla, lem (humanoid rákfaj)
+Fungoid, keflár, kukook'a, orvó, sneeper, syle, tecuesan, ugla, aberrklaus, peltyx, lem (humanoid rákfaj), republikánus humán (menekültek). 
 
 ### Bevándorló fajok
 
@@ -43,10 +43,10 @@ Humán (repik), torfok
 
 ### Alapító fajok
 
-Peltyx, kokook’a, aberrklaus, repi humán, keflár (+Igazságosság), ugla + reszli.
+Kukook’a, peltyx, aberrklaus, republikánus humán, keflár (+Igazságosság), ugla + reszli.
 
-#### Kokook'a
-(Kockás fülű) nyúlra emlékeztető, aranyos, kb 40 cm magas faj, akik a fülükkel tudnak repülni. Ők a diplomata faj, amely összeszervezte az Únió alapját képező katonai szövetséget
+#### Kukook'a
+(Kockás fülű) nyúlra emlékeztető, aranyos, kb 40 cm magas faj, akik a fülükkel tudnak repülni. Ők a diplomata faj, amely összeszervezte az Unió alapját képező katonai szövetséget.
 
 
 #### Peltyx faj
@@ -64,21 +64,25 @@ Ulfur klánfőnöke is Peltyx.
 
 
 #### Aberrclaus faj
+
 Euszociális faj, az összedolgozás és az építés vágya ösztönösen bennük van. Egy királynő rakja a tojásokat.
-Rendkívül erős, masszív és ügyes kézügyességű faj, amely azonban meglehetősen lomha. Négy erős lábuk van. Egy pár emelő karral és egy pár ügyes manipuláló karral rendelkezik. Endo- és exoszkeletonnal is rendelkeznek, emiatt hatalmas terheket képesek megmozgatni. Nagyon fejlett szonárral rendelkeznek, ez helyettesíti a szemeket, és érzékelik a mágneses mezőket.
+
+Rendkívül erős, masszív és nagy kézügyességű faj, amely azonban meglehetősen lomha. Négy erős lábuk van. Egy pár emelő karral és egy pár ügyes manipuláló karral rendelkeznek. Endo- és exoszkeletonnal is rendelkeznek, emiatt hatalmas terheket képesek megmozgatni. Nagyon fejlett szonárral rendelkeznek, ez helyettesíti a szemeket, és érzékelik a mágneses mezőket.
 
 Ők adták a Nagy háborúban az ipari termelés nagy részét.
-Később nagyon nehéz volt ránevelni őket a környezetvédelemre, mert iszonyatos pusztítast végeznek a természetben, bárhol kezdenek el TERMELNI
+Később nagyon nehéz volt ránevelni őket a környezetvédelemre, mert iszonyatos pusztítast végeznek a természetben, bárhol kezdenek el TERMELNI.
 
 Exoskeletonjukon fogaskerékszerű csigolyáik vannak, amin az emelőkar haladni tud. Az erős karjaik alfajonként eltérő jellegűek. Emelő, kanál, fúrófej, …
 
 
-#### Uglák
+#### Ugla faj
 
 Porosz/svájci jellegű nagyon szabálykövető, rendpárti civilizáció volt.
+
 Az első Fűrészovíziós dalfesztivált egy nyugalmazott ugla tábornok nyerte. Ő a Nagy háború egyik legnagyobb hőse volt, a döntő csatában győzelemre vezette az egyesült civilizációk hadseregét. Azonban a végén "légnyomást" kapott, emiatt kicsit habókos lett. Leszerelt, minden tollát más színűre festette, és énekelni kezdett. Elég rosszul, de a hírneve győzelmet okozott neki a dalfesztiválon.
 
-#### Orvo
+
+#### Orvo faj
 
 Felderítő, agár-csubakka szerű, gyorsreagálású katonák. Modern fegyverek, kevesebb hadifelszerelés, de nagyon jó minőségű, precíziós. “Finnek”.
 
