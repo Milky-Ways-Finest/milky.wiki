@@ -1,4 +1,4 @@
-**→ [Microscope világépítés - FŰRÉSZ Unió](/[Microscope]-FŰRÉSZ-Unió)**
+**→ [Microscope világépítés - FŰRÉSZ Unió](./[Microscope]-FŰRÉSZ-Unió)**
 
 ---
 
