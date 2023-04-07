@@ -11,16 +11,16 @@ A fajokat egy “diplomata” faj (Kukook'a) szervezte össze. A háború után/
 Igazságosság kb. ilyen Tölgyessy Péter, ritkán szólal meg, akkor bölcseket mond. Nem tudják róla, hogy a Karavánból származik.
 
 ## FŰRÉSZ Unió időszámítás kezdete
-: a háború végét megünneplő fesztiváltól, ami olyan sikeres lett h minden évben megismételték. Ez lett a Fűrészoviziós dalfesztivál.
+A torf háború végét megünneplő fesztiváltól számítják, ami olyan sikeres lett, hogy minden évben megismételték. Ez lett a _Fűrészoviziós dalfesztivál_.
 
-
-A kukook'a civilizáció rendelkezett a megfelelően fejlett kommunikációs technológiával, ezt építették ki a Nagy háború során. Ez lett az alapja a későbbi komhálózatnak
 
 ## FŰRÉSZ Unió telekommunikációja
 Három szintű átviteli kategória, ők mindeháromban nagyon jók, ez a fejlettségük és gazdasági erejük egyik kulcsa.
 - I. Bolygószintű: egységes netszabvány
 - II. Csillagrendszeren belüli is kiépített
 - III. Kvantumkommunikáció nagy távolságra
+
+A kukook'a faj rendelkezett a megfelelően fejlett kommunikációs technológiával, ezt építették ki a Nagy háború során. Ez lett az alapja a későbbi komhálózatnak.
 
 Az Unió területe sűrűbb. Közelebb vannak egymáshoz a csillagrendszerek. Gyorsabb a belső kereskedelem.
 A legjobban szervezett és kiépített kommunikációs hálózattal rendelkezik az Unió, emiatt az ipar és a gazdaság működése jobban összehangolt
@@ -52,6 +52,8 @@ Három alapvetően militarista faj volt az alapítók között. Uglák, pletyxek
 #### Kukook'a
 (Kockás fülű) nyúlra emlékeztető, aranyos, kb 40 cm magas faj, akik a fülükkel tudnak repülni. Ők a diplomata faj, amely összeszervezte az Unió alapját képező katonai szövetséget.
 
+Nagyon jók telekommunikáció technológiában is.
+
 
 #### Peltyx faj
 
@@ -64,7 +66,7 @@ Egy fanatikus természetvallás irányzat meghódította a bolygójukat, majd a 
 
 Peltyxek azért militánsak, mert gyakorlatilag egy szekta hajtotta erőszakosan az uralma alá az egész csillagrendszert, ami rengeteg harccal járt az idök során.
 
-Ulfur klánfőnöke is Peltyx.
+Ulfur klánfőnöke is peltyx.
 
 
 #### Aberrclaus faj
@@ -76,7 +78,7 @@ Rendkívül erős, masszív és nagy kézügyességű faj, amely azonban meglehe
 Ők adták a Nagy háborúban az ipari termelés nagy részét.
 Később nagyon nehéz volt ránevelni őket a környezetvédelemre, mert iszonyatos pusztítast végeznek a természetben, bárhol kezdenek el TERMELNI.
 
-Exoskeletonjukon fogaskerékszerű csigolyáik vannak, amin az emelőkar haladni tud. Az erős karjaik alfajonként eltérő jellegűek. Emelő, kanál, fúrófej, …
+Exoskeletonjukon fogaskerékszerű csigolyáik vannak, amin az emelőkar haladni tud. Az erős karjaik alfajonként eltérő jellegűek. Emelő, kanál, fúrófej, stb.
 
 
 #### Ugla faj
@@ -95,7 +97,7 @@ Ettől függetlenül alapjában nem egy militarista faj.
 
 #### Humán republikánusok
 
-Szeretnek harcolni, tudat alatt azért, hogy készüljenek az esetleges humán birodalmi támadásra, ami üldözi őket, a lázadó menekülteket.
+Szeretnek harcolni, tudat alatt azért, hogy készüljenek az esetleges humán birodalmi támadásra, mert üldözik őket, mint lázadó menekülteket.
 
 
 #### Syle faj
@@ -105,7 +107,7 @@ Legkésőbb csatlakozott faj “horvátok”. Velük bővült az Unió területe
 
 #### Preen faj
 
-Freevo: Van egy preen nevű fűrész uniós faj akik tollas humanoidok.
+Van egy preen nevű fűrész uniós faj akik tollas humanoidok.
 
 Úgy néznek ki mint a Jedi visszatérben aminek a Leia beöltözik Jabba palotájában 😄 
 
