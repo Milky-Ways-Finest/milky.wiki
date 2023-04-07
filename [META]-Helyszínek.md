@@ -1,6 +1,6 @@
 Helyszínek gyűjtő- és metaoldala.
 
-## Bolygók, naprendszerek
+## Bolygók, naprendszerek, állomások
 - [Cirrus VII](./Helysz%C3%ADn:-Cirrus-VII---A-lebeg%C5%91-v%C3%A1ros) (A lebegő város, 🔴TODO🔴: melyik civilizáció területén??)
 
 ### [Agra Verdant](./Civilizáció:-Agra-Verdant)
@@ -29,12 +29,13 @@ Helyszínek gyűjtő- és metaoldala.
 
 ### [Hydro szövetség](./Civilizáció:-Hydro-Szövetség)
 - [Buborékváros](./Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g#bubor%C3%A9kv%C3%A1ros)
+- [Csepp űrállomás](./Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g#csepp-%C5%B1r%C3%A1llom%C3%A1s)
 
 ### [Karaván](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n)
 - []()
 
 ### [Konzorcium](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-Konzorcium)
-- []()
+- [Gyémánthíd bányászállomás](./Helyszín:-Gyémánthíd)
 
 ### [Lovagrend](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-Lovagrend)
 - []()
@@ -46,12 +47,13 @@ Helyszínek gyűjtő- és metaoldala.
 - []()
 
 ### [Trapezium](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium)
-- []()
+- [Csillagpor élménypark](./Helysz%C3%ADn:-Csillagpor-%C3%89lm%C3%A9nypark-%C5%B1r%C3%A1llom%C3%A1s) 
+- [Tenebra Station](./Helysz%C3%ADn:-Tenebra-Station)
 
 ### [Tudományos Életközösség](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k))
 - []()
 
-## Űrállomások
+## Űrállomások kigyűjtve
 - [Csepp űrállomás](./Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g#csepp-%C5%B1r%C3%A1llom%C3%A1s) (Hydro szövetség)
 - [Csillagpor élménypark](./Helysz%C3%ADn:-Csillagpor-%C3%89lm%C3%A9nypark-%C5%B1r%C3%A1llom%C3%A1s) (Trapezium)
 - [Gyémánthíd bányászállomás](./Helyszín:-Gyémánthíd) (Konzorcium)
