@@ -39,7 +39,9 @@ Fungoid, keflár, kukook'a, orvó, sneeper, syle, tecuesan, ugla, aberrklaus, pe
 
 ### Bevándorló fajok
 
-Humán (repik), torfok
+Humán republikánusok, torfok.
+
+A torfok egyrészt a hadifoglyok leszármazottai, akikkel elég jól bántak, másrészt egy speciális egység leszármazottai, akiket ledobtak egy holdra, hogy ott legyen a műveleti központ, de az utánpótlásukat szétlőtték a feletteseikkel együtt, így elfeledkeztek róluk és ottragadtak minden nélkül. Kb. egy generációval később fedezték fel őket az Unió erői, akkor már béke volt.
 
 ### Alapító fajok
 
@@ -101,7 +103,7 @@ Szeretnek harcolni, tudat alatt azért, hogy készüljenek az esetleges humán b
 Legkésőbb csatlakozott faj “horvátok”. Velük bővült az Unió területe.
 
 
-### Preen faj
+#### Preen faj
 
 Freevo: Van egy preen nevű fűrész uniós faj akik tollas humanoidok.
 
