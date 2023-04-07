@@ -33,7 +33,7 @@ Konzorcium saját területen belül is tud kvantumot (?)
 ## FŰRÉSZ Unió fajai
 
 ### Főbb fajok
-Kb. száz faj faj, de ezek a meghatározóbbak. A többit nem kell külön kidolgozni.
+Kb. száz faj, de ezek a meghatározóbbak. A többit nem kell külön kidolgozni.
 
 Fungoid, keflár, kukook'a, orvó, sneeper, syle, tecuesan, ugla, aberrklaus, peltyx, lem (humanoid rákfaj), preen, republikánus humán (menekültek). 
 
