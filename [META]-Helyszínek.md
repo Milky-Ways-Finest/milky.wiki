@@ -14,13 +14,13 @@ Helyszínek gyűjtő- és metaoldala.
 Az unióhoz csatlakozott fajok anyabolygói és csillagrendszerei.
 
 - [Humm bolygó](./Helysz%C3%ADn:-Humm-bolyg%C3%B3) (vízborította bolygó csigákkal)
+- [Lem naprendszer](./Helyszín:-Lem-naprendszer)
 - [Syle naprendszer](./Helysz%C3%ADn:-Syle-naprendszer)
   - [Pensa](./Helysz%C3%ADn:-Syle-naprendszer#pensa) (eredetbolygó)
   - [Puer](./Helysz%C3%ADn:-Syle-naprendszer#puer) (elsőnek terraformált bolygó)
     - [Klosto palazzo](./Helysz%C3%ADn:-Klosto-palazzo) ([Elior Klosto](./NJK:-Elior-Klosto) syle maffiózó palazzója)
   - [Fulgetta](./Helysz%C3%ADn:-Syle-naprendszer#fulgetta) (terraformálás alatt álló bolygó)
     - Armis öv, Arolos öv, Conced öv: a bolygót körülvevő aszteroidamezők gyűrűi
-- Lem naprendszer - a Technoid föderációtól való félelmükben megválasztották uralkodójuknak a Humán császárt, hátha ő majd megvédi őket. Nem így lett. Közben azonban a FŰRÉSZ unió megerősödött, és a szárnyai alá vette a lemeket. Ennek ellenére máig alkotmányos monarchiaként működnek az Unión belül. 
 
 #### Metroplanéták
 
