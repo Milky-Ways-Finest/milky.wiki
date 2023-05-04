@@ -107,7 +107,7 @@ Legkésőbb csatlakozott faj “horvátok”. Velük bővült az Unió területe
 
 #### Preen faj
 
-Van egy preen nevű fűrész uniós faj akik pihe tollas humanoidok. Tömzsi, cuki lények, hatalmas a szemük. A víz hatására lelapul az alapból borzas tolluk. A szájuk valójában hatalmas, és több sornyi foguk van, de ezt nagyon ritkán látni, mert fütyülve kommunikálnak. Az alkarjukban visszahúzható, recés karmaik vannak, amelyek rendkívül veszélyes közelharci fegyverek. A megjelenésük annyira cuki, hogy ezt a tulajdonságukat kihasználva, invazív fajként, el tudtak terjedni az anyabolygójukon. A náluk értelmesebb domináns fajt így irtották ki, és vették át a helyüket.
+Van egy preen nevű fűrész uniós faj akik pihe tollas humanoidok. Tömzsi, egy méter magas, cuki lények, hatalmas a szemük. A víz hatására lelapul az alapból borzas tolluk. A szájuk valójában hatalmas, és több sornyi foguk van, de ezt nagyon ritkán látni, mert fütyülve kommunikálnak. Az alkarjukban visszahúzható, recés karmaik vannak, amelyek rendkívül veszélyes közelharci fegyverek. A megjelenésük annyira cuki, hogy ezt a tulajdonságukat kihasználva, invazív fajként, el tudtak terjedni az anyabolygójukon. A náluk értelmesebb domináns fajt így irtották ki, és vették át a helyüket.
 
 Náluk nem tabu az értelmes lények elfogyasztása. Nem kannibálok, de más értelmes fagyokat megesznek, legalábbis azokat, amelyeket finomnak találnak.
 
@@ -117,7 +117,9 @@ Erdős területeken élnek, a városok peremén. Kábé olyan építményekben, 
 
 A legnagyobb titokban, az Unió legelvetemültebb bolygóin, találni preenviadalokat, ahol ketrecharcolnak a moslékon tartott harcos preenek.
 
-Mivel sokszor csak úgy elpottyantanak tojásokat űrhajók fedélzetén, ezért uniószerte sok a preen egyed, akik nem a civilizációjukban nevelkedtek, ezért egészen jól beilleszkedtek a társadalomba. 
+Mivel sokszor csak úgy elpottyantanak tojásokat űrhajók fedélzetén, ezért uniószerte sok a preen egyed, akik nem a civilizációjukban nevelkedtek, ezért egészen jól beilleszkedtek a társadalomba. Az anyabolygójukon kívül már nem szaporodásképesek; csak ott van valami a légkörben, ami a tojások kikelését elősegíti. Ezért az idegen bolygókon élő preenek kockázat nélkül szexelhetnek, a tojásaik nem fognak kikelni. 
+
+Az unión belül vannak erre szakosodott cégek, akik a preen anyabolygóról toborozzák a munkásokat.
 
 ---
 
