@@ -107,10 +107,7 @@ Legkésőbb csatlakozott faj “horvátok”. Velük bővült az Unió területe
 
 #### Preen faj
 
-Van egy preen nevű fűrész uniós faj akik tollas humanoidok.
-
-Úgy néznek ki mint a Jedi visszatérben aminek a Leia beöltözik Jabba palotájában 😄 
-
+Van egy preen nevű fűrész uniós faj akik pihe tollas humanoidok.
 
 ---
 
