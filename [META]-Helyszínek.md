@@ -7,6 +7,8 @@ Helyszínek gyűjtő- és metaoldala.
 - [Ríza](./Civiliz%C3%A1ci%C3%B3:-Agra-Verdant#eredetbolyg%C3%B3-r%C3%ADza) (eredetbolygó)
   - Cetraria, Aculeta, Pollinis (holdjai)
 
+---
+
 ### [FŰRÉSZ Unió](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3)
 
 #### Tagrendszerek
@@ -34,6 +36,8 @@ Azok a bolygók és naprendszerek, amelyeken az Unió szervezetének a tartóosz
 
 - [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz) ([Igazságosság](./%5BMicroscope%5D-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) székhelye, keflárok lakóhelye)
 - [Protopolisz](./Helysz%C3%ADn:-Protopolisz) (A Főváros)
+
+---
 
 ### [Galateán császárság](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g)
 - [Galatea](./Helysz%C3%ADn:-Galatea-bolyg%C3%B3) (A császárság központja)
