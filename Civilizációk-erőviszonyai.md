@@ -40,20 +40,20 @@
 
 ### Hasznos terület (uralt lakott/bányászott/hasznosított bolygók mennyisége) alapján
 
-| #  | Civilizáció | Csillagok száma | Kihasználtság | Megjegyzés |
-| -- | :----------- | --------------- | ------------- | ---------- |
-| 1. | Fűrész Unió | 290 | 60% | |
-| 2. | Humán Birodalom | 250 | 42% | |
-| 3. | Konzorcium | 230 | 100% | |
-| 4. | Technoid Föderáció | 150 | 78% | |
-| 5. | Torf Kaganátus | 140 | 52% | |
-| 6. | Agra Verdant | 130 | 216%  | 60 saját felségterület +30 Tudós hernyó + 20 Humán és + 20 Galateán territórium |
-| 7. | Galateán Császárság | 120 | 40% | |
-| 8. | Hydro szövetség | 75 | 83% | Nagyjából még egyszer ennyi bolygó (~70), ahova illegálisan, vagy titokban betelepedtek azok tengereibe, lehetőség szerint nehezen megközelíthető helyekre. Ha emiatt bárki tiltakozna, akkor áldozatként állítják be magukat és sokat panaszkodnak. |
-| 9. | Tudományos Életközösség | 50 | 45% | |
-| 10. | Karaván | 50 | 100% | |
-| 11. | Trapézium | 6 | 0,6% | Emellett számtalan űrállomás, nem feltétlenül csak csillagok körül, elvégre fény az van dögivel |
-| 12. | Lovagrend | 3 | 100% |
+| #  | Civilizáció | Csillagok száma | Kihasználtság | Területe | Megjegyzés |
+| -- | :----------- | --------------- | ------------- | ---------- | ---------- |
+| 1. | Fűrész Unió | 290 | 60% | egybefüggő |
+| 2. | Humán Birodalom | 250 | 42% | egybefüggő | |
+| 3. | Konzorcium | 230 | 100% | tagolt | |
+| 4. | Technoid Föderáció | 150 | 78% | tagolt | |
+| 5. | Torf Kaganátus | 140 | 52% | egybefüggő | |
+| 6. | Agra Verdant | 130 | 216% | tagolt | 60 saját felségterület +30 Tudós hernyó + 20 Humán és + 20 Galateán territórium |
+| 7. | Galateán Császárság | 120 | 40% | egybefüggő | |
+| 8. | Hydro szövetség | 75 | 83% | tagolt | Nagyjából még egyszer ennyi bolygó (~70), ahova illegálisan, vagy titokban betelepedtek azok tengereibe, lehetőség szerint nehezen megközelíthető helyekre. Ha emiatt bárki tiltakozna, akkor áldozatként állítják be magukat és sokat panaszkodnak. |
+| 9. | Tudományos Életközösség | 50 | 45% | egybefüggő | |
+| 10. | Karaván | 50 | 100% | tagolt | |
+| 11. | Trapézium | 6 | 0,6% | egybefüggő | Emellett számtalan űrállomás, nem feltétlenül csak csillagok körül, elvégre fény az van dögivel |
+| 12. | Lovagrend | 3 | 100% | tagolt | |
 
 ### Hadi érdekérvényesítő erő szerint
 | # | Civilizáció  | Egység | Megjegyzés |
