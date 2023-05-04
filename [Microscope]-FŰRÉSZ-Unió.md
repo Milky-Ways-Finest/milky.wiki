@@ -129,8 +129,7 @@ A Technoid föderációval hidegháborús a viszony. A lem fajon vesztek össze,
 
 ## Jelentős helyszínek
 
-Ld. [./%5BMETA%5D-Helysz%C3%ADnek#f%C5%B1r%C3%A9sz-uni%C3%B3](Helyszínek)
-
+Lásd: [Helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#f%C5%B1r%C3%A9sz-uni%C3%B3)
 
 ---
 
