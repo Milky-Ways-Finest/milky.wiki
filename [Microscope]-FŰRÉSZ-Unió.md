@@ -107,7 +107,17 @@ Legkésőbb csatlakozott faj “horvátok”. Velük bővült az Unió területe
 
 #### Preen faj
 
-Van egy preen nevű fűrész uniós faj akik pihe tollas humanoidok.
+Van egy preen nevű fűrész uniós faj akik pihe tollas humanoidok. Tömzsi, cuki lények, hatalmas a szemük. A víz hatására lelapul az alapból borzas tolluk. A szájuk valójában hatalmas, és több sornyi foguk van, de ezt nagyon ritkán látni, mert fütyülve kommunikálnak. Az alkarjukban visszahúzható, recés karmaik vannak, amelyek rendkívül veszélyes közelharci fegyverek. A megjelenésük annyira cuki, hogy ezt a tulajdonságukat kihasználva, invazív fajként, el tudtak terjedni az anyabolygójukon. A náluk értelmesebb domináns fajt így irtották ki, és vették át a helyüket.
+
+Náluk nem tabu az értelmes lények elfogyasztása. Nem kannibálok, de más értelmes fagyokat megesznek, legalábbis azokat, amelyeket finomnak találnak.
+
+A fejlettségi színvonaluk alacsony, bronzkori volt eredetileg. Emberáldozatokat bemutató, véres, teokratikus civilizáció voltak. Hamar elterjedtek az Unióban, miután felvették velük a kapcsolatot. A preenek előszeretettel potyautaznak bolygók közt. Apró tojásokat hagynak a fedélzeteken, és nagyon szaporák. Emiatt elterjedt, hogy a potyautas preeneket befogták a legalantasabb fizikai munkákra. A preenek az unión belül a leggyakrabban a takarítók, szerelők, karbantartók, edénymosogatók. 
+
+Erdős területeken élnek, a városok peremén. Kábé olyan építményekben, mint a keltetők, fa kalyibákban több tíz méter magasságban, amelyeket fa rámpák kötnek össze. Nyilvánosan üzekednek, náluk nem alakult ki az intimitáshoz kapcsolódó privát szféra. "Dugnak mint a preenek."
+
+A legnagyobb titokban, az Unió legelvetemültebb bolygóin, találni preenviadalokat, ahol ketrecharcolnak a moslékon tartott harcos preenek.
+
+Mivel sokszor csak úgy elpottyantanak tojásokat űrhajók fedélzetén, ezért uniószerte sok a preen egyed, akik nem a civilizációjukban nevelkedtek, ezért egészen jól beilleszkedtek a társadalomba. 
 
 ---
 
