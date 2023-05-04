@@ -125,7 +125,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | Civilizáció  | szövetséges| semleges | hidegháborús | nyíltan ellenséges | háborús |
 | :----------- | ------- | ------- | ------- | ------- | ------- |
 | Agra Verdant | x | x | x | x | x |
-| FŰRÉSZ Unió | x | x | x | x | x |
+| FŰRÉSZ Unió | x | Humán, Galateán, T.É., Agra V., Karaván, Trapezium, Konzorcium | Technoid f., Hydro szövetség, Lovagrend | Torf Kaganátus | x |
 | Galateán császárság | Humán birodalom | x | x | Torf Kaganátus | x |
 | Humán birodalom  | Galateán császárság | x | x | x | x |
 | Hydro szövetség | x | x | Karaván | x | x |
