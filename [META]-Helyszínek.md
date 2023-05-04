@@ -33,7 +33,7 @@ Kolonizált, terraformált bolygók, amelyeket az Unió központi irányítása 
 Azok a bolygók és naprendszerek, amelyeken az Unió szervezetének a tartóoszlopai működnek (jog, politika, stb.).
 
 - [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz) ([Igazságosság](./%5BMicroscope%5D-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) székhelye, keflárok lakóhelye)
-- [Protopolisz](./Helysz%C3%ADn:-Protopolisz) A Főváros, amelynek a hivatalos nevében nem tudtak megegyezni.
+- [Protopolisz](./Helysz%C3%ADn:-Protopolisz) (A Főváros)
 
 ### [Galateán császárság](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g)
 - [Galatea](./Helysz%C3%ADn:-Galatea-bolyg%C3%B3) (A császárság központja)
