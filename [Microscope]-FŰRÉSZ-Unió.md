@@ -121,6 +121,14 @@ Mivel sokszor csak úgy elpottyantanak tojásokat űrhajók fedélzetén, ezért
 
 Az unión belül vannak erre szakosodott cégek, akik a preen anyabolygóról toborozzák a munkásokat.
 
+## Külpolitika, külgazdaság
+
+A Hydro szövetség gyakorlatilag bepofátlankodott minden civilizáció területére, így a FŰRÉSZ unióba is. Betelepülnek olyan bolygókra, amelyeknek vannak tengereik. Így aztán vannak bolygók, amelyeket mindkét civilizáció magáénak gondol, mert a szárazföldön uniós, a víz alatt meg hydro szövetséges. 
+
+A Technoid föderációval hidegháborús a viszony. A lem fajon vesztek össze, amelyek ízeltlábúak, és a Technoid föderáció igényt tartott volna rájuk. A lemek naprendszere igen gazdag nyersanyagokban, ezért a FŰRÉSZ Unió hajnalán a kookoo'ka faj diplomáciával be akarták őket léptetni az Unióba. Ám a Technoid föderáció úgy gondolkodott, hogy minden ízeltlábú fajnak alapvetően a föderációban a helye, ezért megpróbálták a lemeket maguk mellé állítani. Ebből rövid háborús konfliktus is lett, és a mostani állapot az, hogy a lem naprendszert mind a kettő fél magáénak tekinti. A lemek magukat uniós tagnak tekintik, de a Technoid föderáció az "Egységes Ízeltláb Elvében" hisz, és a részüknek tekintik a lem naprendszert. A Technoid föderáció részéről az utóbbi időben a kolonizációs törekvések eléggé hatástalanok voltak, mert mindig egy bukott párttagra bízzák a lemek kiborgizációját, akinek a küldetésre eleve kudarcra van ítélve, hogy aztán jól megbüntethessék. 
+
+
+
 ---
 
 ## Vegyes jegyzetek
