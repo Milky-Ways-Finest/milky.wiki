@@ -1,0 +1,1 @@
+A [FŰRÉSZ Unió](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) fővárosa, "A Főváros" - amelynek a hivatalos nevében nem tudtak megegyezni.
