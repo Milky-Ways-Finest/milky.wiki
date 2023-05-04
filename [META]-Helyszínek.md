@@ -15,7 +15,8 @@ Helyszínek gyűjtő- és metaoldala.
     - [Klosto palazzo](./Helysz%C3%ADn:-Klosto-palazzo) ([Elior Klosto](./NJK:-Elior-Klosto) syle maffiózó palazzója)
   - [Fulgetta](./Helysz%C3%ADn:-Syle-naprendszer#fulgetta) (terraformálás alatt álló bolygó)
     - Armis öv, Arolos öv, Conced öv: a bolygót körülvevő aszteroidamezők gyűrűi
-- [Triplicat](./Helysz%C3%ADn:-Triplicat-bolyg%C3%B3) (brutalista stílusú bolygó)
+- [Triplicat](./Helysz%C3%ADn:-Triplicat-bolyg%C3%B3) (brutalista stílusú bolygó) - uniós szinten kolonizált/benépesített bolygó, amely nem tartozik egyetlen nép/fajhoz sem
+- Lem naprendszer - a Technoid föderációtól való félelmükben megválasztották uralkodójuknak a Humán császárt, hátha ő majd megvédi őket. Nem így lett. Közben azonban a FŰRÉSZ unió megerősödött, és a szárnyai alá vette a lemeket. Ennek ellenére máig alkotmányos monarchiaként működnek az Unión belül. 
 - [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz) ([Igazságosság](./%5BMicroscope%5D-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) székhelye, keflárok lakóhelye)
 
 ### [Galateán császárság](./Civiliz%C3%A1ci%C3%B3:-Galate%C3%A1n-cs%C3%A1sz%C3%A1rs%C3%A1g)
