@@ -4,7 +4,7 @@ Torfokkal harcoltak, össze kellett fogni az egymástól külön élő népeknek
 Maradtak torf hadifoglyok meg akiket ott felejtettek egy bolygón. Beolvadtak.
 Az egyik alapító faj az ugla (owlbear) akik militáris faj voltak.
 
-Az Igazságosság nevű Erény letelepedésekor a Keflar fajjal teremtette meg az Unió alapjait. Kvázi ők az alapítók.
+Az Igazságosság nevű Erény letelepedésekor a Keflár fajjal teremtette meg az Unió alapjait. Kvázi ők az alapítók.
 
 A fajokat egy “diplomata” faj (Kukook'a) szervezte össze. A háború után/alatt a keflárok és Igazságosság kulturális hatása “megfertőzte” jó értelemben a szövetséget.
 
