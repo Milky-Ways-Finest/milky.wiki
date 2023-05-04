@@ -142,7 +142,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | Civilizáció  | szabad | szabad, de vámszabályozott | korlátozott | tiltott |
 | :----------- | ------- | ------- | ------- | ------- | 
 | Agra Verdant | x | x | x | x | 
-| FŰRÉSZ Unió | Humán birodalom | x | x | x |
+| FŰRÉSZ Unió | Humán birodalom, Galateánok, Konzorcium, T.É., Agra Verdant | Karaván, Hydro szövetség | Trapezium, Torf Kaganátus, Technoid föderáció | Lovagrend |
 | Galateán császárság | x | x | x | x |
 | Humán birodalom  | FŰRÉSZ Unió | x | x | x |
 | Hydro szövetség | x | x | x | x |
