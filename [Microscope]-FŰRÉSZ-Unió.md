@@ -13,23 +13,6 @@ Igazságosság kb. ilyen Tölgyessy Péter, ritkán szólal meg, akkor bölcseke
 ## FŰRÉSZ Unió időszámítás kezdete
 A torf háború végét megünneplő fesztiváltól számítják, ami olyan sikeres lett, hogy minden évben megismételték. Ez lett a _Fűrészoviziós dalfesztivál_.
 
-
-## FŰRÉSZ Unió telekommunikációja
-Három szintű átviteli kategória, ők mindeháromban nagyon jók, ez a fejlettségük és gazdasági erejük egyik kulcsa.
-- I. Bolygószintű: egységes netszabvány
-- II. Csillagrendszeren belüli is kiépített
-- III. Kvantumkommunikáció nagy távolságra
-
-A kukook'a faj rendelkezett a megfelelően fejlett kommunikációs technológiával, ezt építették ki a Nagy háború során. Ez lett az alapja a későbbi komhálózatnak.
-
-Az Unió területe sűrűbb. Közelebb vannak egymáshoz a csillagrendszerek. Gyorsabb a belső kereskedelem.
-A legjobban szervezett és kiépített kommunikációs hálózattal rendelkezik az Unió, emiatt az ipar és a gazdaság működése jobban összehangolt
-Illetve a közktatás is legjobbak között van.
-
-Konzorcium saját területen belül is tud kvantumot (?)
-
----
-
 ## FŰRÉSZ Unió fajai
 
 ### Főbb fajok
@@ -130,6 +113,22 @@ A Technoid föderációval hidegháborús a viszony. A lem fajon vesztek össze,
 ## Jelentős helyszínek
 
 Lásd: [Helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#f%C5%B1r%C3%A9sz-uni%C3%B3)
+
+---
+
+## FŰRÉSZ Unió telekommunikációja
+Három szintű átviteli kategória, ők mindeháromban nagyon jók, ez a fejlettségük és gazdasági erejük egyik kulcsa.
+- I. Bolygószintű: egységes netszabvány
+- II. Csillagrendszeren belüli is kiépített
+- III. Kvantumkommunikáció nagy távolságra
+
+A kukook'a faj rendelkezett a megfelelően fejlett kommunikációs technológiával, ezt építették ki a Nagy háború során. Ez lett az alapja a későbbi komhálózatnak.
+
+Az Unió területe sűrűbb. Közelebb vannak egymáshoz a csillagrendszerek. Gyorsabb a belső kereskedelem.
+A legjobban szervezett és kiépített kommunikációs hálózattal rendelkezik az Unió, emiatt az ipar és a gazdaság működése jobban összehangolt
+Illetve a közktatás is legjobbak között van.
+
+Konzorcium saját területen belül is tud kvantumot (?)
 
 ---
 
