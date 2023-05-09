@@ -14,7 +14,7 @@ A quelm faj a [/Civilizáció:-FŰRÉSZ-Unió](FŰRÉSZ Unió) létrejötte elő
 
 Kozmopolita a civilizációjuk, mivel a FŰRÉSZ Unióhoz való csatlakozásuk után igen hamar forgalmas űrközponttá fejlesztették őket. Naponta ezernyi hajó fordul meg a Quelm naprendszerben, így a quelmek hozzá vannak szokva az idegenekhez. Többségük sok nyelven beszél, és ügyesen el tudják sajátítani a különböző fajok hangképzéseit, ámbár a recsegő-szörcsögő "akcentusuk" mindig hallatszik.
 
-### Aspektusok
+### Aspektusok
 
 - Diplomáciai érzék / Kozmopolita / Minden naprendszerben otthon van
 - Kétéltű
