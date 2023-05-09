@@ -18,7 +18,7 @@ A torf háború végét megünneplő fesztiváltól számítják, ami olyan sike
 ### Főbb fajok
 Kb. száz faj, de ezek a meghatározóbbak. A többit nem kell külön kidolgozni.
 
-Fungoid, keflár, kukook'a, orvó, sneeper, syle, tecuesan, ugla, aberrklaus, peltyx, lem (humanoid rákfaj), preen, republikánus humán (menekültek). 
+Fungoid, keflár, kukook'a, orvó, sneeper, syle, tecuesan, ugla, aberrklaus, peltyx, quelm (humanoid rákfaj), preen, republikánus humán (menekültek).
 
 ### Bevándorló fajok
 
@@ -94,21 +94,21 @@ Van egy preen nevű fűrész uniós faj akik pihe tollas humanoidok. Tömzsi, eg
 
 Náluk nem tabu az értelmes lények elfogyasztása. Nem kannibálok, de más értelmes fagyokat megesznek, legalábbis azokat, amelyeket finomnak találnak.
 
-A fejlettségi színvonaluk alacsony, bronzkori volt eredetileg. Emberáldozatokat bemutató, véres, teokratikus civilizáció voltak. Hamar elterjedtek az Unióban, miután felvették velük a kapcsolatot. A preenek előszeretettel potyautaznak bolygók közt. Apró tojásokat hagynak a fedélzeteken, és nagyon szaporák. Emiatt elterjedt, hogy a potyautas preeneket befogták a legalantasabb fizikai munkákra. A preenek az unión belül a leggyakrabban a takarítók, szerelők, karbantartók, edénymosogatók. 
+A fejlettségi színvonaluk alacsony, bronzkori volt eredetileg. Emberáldozatokat bemutató, véres, teokratikus civilizáció voltak. Hamar elterjedtek az Unióban, miután felvették velük a kapcsolatot. A preenek előszeretettel potyautaznak bolygók közt. Apró tojásokat hagynak a fedélzeteken, és nagyon szaporák. Emiatt elterjedt, hogy a potyautas preeneket befogták a legalantasabb fizikai munkákra. A preenek az unión belül a leggyakrabban a takarítók, szerelők, karbantartók, edénymosogatók.
 
 Erdős területeken élnek, a városok peremén. Kábé olyan építményekben, mint a keltetők, fa kalyibákban több tíz méter magasságban, amelyeket fa rámpák kötnek össze. Nyilvánosan üzekednek, náluk nem alakult ki az intimitáshoz kapcsolódó privát szféra. "Dugnak mint a preenek."
 
 A legnagyobb titokban, az Unió legelvetemültebb bolygóin, találni preenviadalokat, ahol ketrecharcolnak a moslékon tartott harcos preenek.
 
-Mivel sokszor csak úgy elpottyantanak tojásokat űrhajók fedélzetén, ezért uniószerte sok a preen egyed, akik nem a civilizációjukban nevelkedtek, ezért egészen jól beilleszkedtek a társadalomba. Az anyabolygójukon kívül már nem szaporodásképesek; csak ott van valami a légkörben, ami a tojások kikelését elősegíti. Ezért az idegen bolygókon élő preenek kockázat nélkül szexelhetnek, a tojásaik nem fognak kikelni. 
+Mivel sokszor csak úgy elpottyantanak tojásokat űrhajók fedélzetén, ezért uniószerte sok a preen egyed, akik nem a civilizációjukban nevelkedtek, ezért egészen jól beilleszkedtek a társadalomba. Az anyabolygójukon kívül már nem szaporodásképesek; csak ott van valami a légkörben, ami a tojások kikelését elősegíti. Ezért az idegen bolygókon élő preenek kockázat nélkül szexelhetnek, a tojásaik nem fognak kikelni.
 
 Az unión belül vannak erre szakosodott cégek, akik a preen anyabolygóról toborozzák a munkásokat.
 
 ## Külpolitika, külgazdaság
 
-A Hydro szövetség gyakorlatilag bepofátlankodott minden civilizáció területére, így a FŰRÉSZ unióba is. Betelepülnek olyan bolygókra, amelyeknek vannak tengereik. Így aztán vannak bolygók, amelyeket mindkét civilizáció magáénak gondol, mert a szárazföldön uniós, a víz alatt meg hydro szövetséges. 
+A Hydro szövetség gyakorlatilag bepofátlankodott minden civilizáció területére, így a FŰRÉSZ unióba is. Betelepülnek olyan bolygókra, amelyeknek vannak tengereik. Így aztán vannak bolygók, amelyeket mindkét civilizáció magáénak gondol, mert a szárazföldön uniós, a víz alatt meg hydro szövetséges.
 
-A Technoid föderációval hidegháborús a viszony. A lem fajon vesztek össze, amelyek ízeltlábúak, és a Technoid föderáció igényt tartott volna rájuk. A lemek naprendszere igen gazdag nyersanyagokban, ezért a FŰRÉSZ Unió hajnalán a kukook'a faj diplomáciával be akarták őket léptetni az Unióba. Ám a Technoid föderáció úgy gondolkodott, hogy minden ízeltlábú fajnak alapvetően a föderációban a helye, ezért megpróbálták a lemeket maguk mellé állítani. Ebből rövid háborús konfliktus is lett, és a mostani állapot az, hogy a lem naprendszert mind a kettő fél magáénak tekinti. A lemek magukat uniós tagnak tekintik, de a Technoid föderáció az "Egységes Ízeltláb Elvében" hisz, és a részüknek tekintik a lem naprendszert. A Technoid föderáció részéről az utóbbi időben a kolonizációs törekvések eléggé hatástalanok voltak, mert mindig egy bukott párttagra bízzák a lemek kiborgizációját, akinek a küldetésre eleve kudarcra van ítélve, hogy aztán jól megbüntethessék. 
+A Technoid föderációval hidegháborús a viszony. A quelm fajon vesztek össze, amelyek ízeltlábúak, és a Technoid föderáció igényt tartott volna rájuk. A quelmek naprendszere igen gazdag nyersanyagokban, ezért a FŰRÉSZ Unió hajnalán a kukook'a faj diplomáciával be akarták őket léptetni az Unióba. Ám a Technoid föderáció úgy gondolkodott, hogy minden ízeltlábú fajnak alapvetően a föderációban a helye, ezért megpróbálták a quelmeket maguk mellé állítani. Ebből rövid háborús konfliktus is lett, és a mostani állapot az, hogy a quelm naprendszert mind a kettő fél magáénak tekinti. A quelmek magukat uniós tagnak tekintik, de a Technoid föderáció az "Egységes Ízeltláb Elvében" hisz, és a részüknek tekintik a quelm naprendszert. A Technoid föderáció részéről az utóbbi időben a kolonizációs törekvések eléggé hatástalanok voltak, mert mindig egy bukott párttagra bízzák a quelmek kiborgizációját, akinek a küldetésre eleve kudarcra van ítélve, hogy aztán jól megbüntethessék.
 
 ## Jelentős helyszínek
 

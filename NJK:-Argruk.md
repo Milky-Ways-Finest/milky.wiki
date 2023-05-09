@@ -1,4 +1,4 @@
-* "Lem" fajú egyén (vörös bőrű, rákpáncélos faj)
+* Quelm fajú egyén (vörös bőrű, rákpáncélos faj)
 * "Mészáros Lőrinc" tőzsdemágnás, újgazdag balfék
 * szexbotrányai vannak
 * A brutalista bolygón levő Expón találkoztunk vele

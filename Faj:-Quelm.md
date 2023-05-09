@@ -1,0 +1,22 @@
+FŰRÉSZ Unió tagja.
+
+![quelm by midjourney](https://raw.githubusercontent.com/Milky-Ways-Finest/milky/master/pics/quelm-small.png)
+
+### Kinézet
+
+Magas, vékony testalkatú, kitinpáncélos lények. Kezeik rákollószerűek, fejükön, hátukon aprócska uszonyok vannak. Teljesen kétéltűek. Furcsa, recsegő, szörcsögő hangon beszélik az anyanyelvüket.
+
+### Történet
+
+A quelm faj a [/Civilizáció:-FŰRÉSZ-Unió](FŰRÉSZ Unió) létrejötte előtt civilizációktól függetlenül élt. A [/Civilizáció:-Technoid-föderáció](Technoid föderációtól) való félelmükben megválasztották uralkodójuknak a [/Civilizáció:-Humán-Birodalom](Humán) császárt, hátha ő majd megvédi őket. Nem így lett, mert a Humán birodalmat nem különösebben érdeklik idegen fajok. Közben azonban a FŰRÉSZ Unió megerősödött, és a szárnyai alá vette a quelmeket, mivel a naprendszerük a FŰRÉSZ Unió elhelyezkedése szempontjából ideálisan helyezkedett el. Ennek ellenére máig alkotmányos monarchiaként működnek az Unión belül, bár a Humán császár egyáltalán nem vesz tudomást róluk.
+
+### Jellemzők
+
+Kozmopolita a civilizációjuk, mivel a FŰRÉSZ Unióhoz való csatlakozásuk után igen hamar forgalmas űrközponttá fejlesztették őket. Naponta ezernyi hajó fordul meg a Quelm naprendszerben, így a quelmek hozzá vannak szokva az idegenekhez. Többségük sok nyelven beszél, és ügyesen el tudják sajátítani a különböző fajok hangképzéseit, ámbár a recsegő-szörcsögő "akcentusuk" mindig hallatszik.
+
+### Aspektusok
+
+- Diplomáciai érzék / Kozmopolita / Minden naprendszerben otthon van
+- Kétéltű
+- Kitinpáncél - némi védelmet nyújt a pengék és a lövések ellen is
+- Humán fétis - imádják a humán arisztokratikus kulturát, zabálják a királyi dinasztiával kapcsolatos bulvárt, majmolják az emberi divatot

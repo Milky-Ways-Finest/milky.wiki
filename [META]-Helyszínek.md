@@ -16,7 +16,7 @@ Helyszínek gyűjtő- és metaoldala.
 Az unióhoz csatlakozott fajok anyabolygói és csillagrendszerei.
 
 - [Humm bolygó](./Helysz%C3%ADn:-Humm-bolyg%C3%B3) (vízborította bolygó csigákkal)
-- [Lem naprendszer](./Helyszín:-Lem-naprendszer)
+- [Quelm naprendszer](./Helyszín:-Quelm-naprendszer)
 - [Syle naprendszer](./Helysz%C3%ADn:-Syle-naprendszer)
   - [Pensa](./Helysz%C3%ADn:-Syle-naprendszer#pensa) (eredetbolygó)
   - [Puer](./Helysz%C3%ADn:-Syle-naprendszer#puer) (elsőnek terraformált bolygó)
@@ -68,7 +68,7 @@ Azok a bolygók és naprendszerek, amelyeken az Unió szervezetének a tartóosz
 - []()
 
 ### [Trapezium](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-Trapezium)
-- [Csillagpor élménypark](./Helysz%C3%ADn:-Csillagpor-%C3%89lm%C3%A9nypark-%C5%B1r%C3%A1llom%C3%A1s) 
+- [Csillagpor élménypark](./Helysz%C3%ADn:-Csillagpor-%C3%89lm%C3%A9nypark-%C5%B1r%C3%A1llom%C3%A1s)
 - [Tenebra Station](./Helysz%C3%ADn:-Tenebra-Station)
 
 ### [Tudományos Életközösség](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-Tudom%C3%A1nyos-%C3%89letk%C3%B6z%C3%B6ss%C3%A9g-(Tud%C3%B3s-herny%C3%B3k))
