@@ -295,7 +295,7 @@ Elment remetének. Vannak normál élő hajtómű követői, akik nem akarnak ü
 
 ### Igazságosság
 
-Egy saját csillagrendszert ural, amelynek ő az igazságos királya. Székhelye a naprendszer egyik bolygója (⭕név⭕) melynek atmoszférájában a lebegő fővárost tart a levegőben, melynek neve [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz). A hely ógörög hangulatot áraszt, a város közepén, a főtér - az **Agóra** - kellős közepén pedig megtalálható a hajtómű orra, itt lehet Igazságossággal személyesen is beszélni. A főváros alapvetően az államigazgatás és az élsportolók otthona. Lakosai a [keflárok](./Faj:-Keflár), szakállas szárazföldi medúzák tógában. Sok köztük a filozófus.
+Egy saját csillagrendszert ural, amelynek ő az igazságos királya. Székhelye a naprendszer egyik bolygója (⭕név⭕) melynek atmoszférájában a lebegő fővárost tartja a levegőben, melynek neve [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz). A hely ógörög hangulatot áraszt, a város közepén fekszik a főtér - más néven **Agóra** -, amelynek kellős közepén, épületekbe ágyazva megtalálható a hajtómű orra - itt lehet Igazságossággal személyesen is beszélni. A főváros alapvetően az államigazgatás és az élsportolók otthona. Lakosai a [keflárok](./Faj:-Keflár), szakállas szárazföldi medúzák tógában - sok köztük a filozófus.
 
 A keflár nép számára fontos a sport, az Olimpia állandóan központi beszédtéma és fontos tényező.
 
