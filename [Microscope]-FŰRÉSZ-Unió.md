@@ -18,7 +18,7 @@ A torf háború végét megünneplő fesztiváltól számítják, ami olyan sike
 ### Főbb fajok
 Kb. száz faj, de ezek a meghatározóbbak. A többit nem kell külön kidolgozni.
 
-Fungoid, keflár, kukook'a, orvó, sneeper, syle, tecuesan, ugla, aberrklaus, peltyx, quelm (humanoid rákfaj), preen, republikánus humán (menekültek).
+Fungoid, keflár, kukook'a, orvó, sneeper, syle, tecuesan, ugla, aberrklaus, peltyx, quelm (humanoid rákfaj), dravek, republikánus humán (menekültek).
 
 ### Bevándorló fajok
 
