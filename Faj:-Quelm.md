@@ -12,7 +12,7 @@ A quelm faj a [FŰRÉSZ Unió](./Civilizáció:-FŰRÉSZ-Unió) létrejötte el�
 
 ### Jellemzők
 
-Mivel a FŰRÉSZ Unióhoz való csatlakozásuk után igen hamar forgalmas űrközponttá fejlesztették őket, civilizációjuk igen gyorsan kozmopolitává vált. Naponta ezernyi hajó fordul meg a Quelm naprendszerben, így a quelmek hozzá vannak szokva az idegenekhez. Többségük sok nyelven beszél, és ügyesen el tudják sajátítani a különböző fajok hangképzéseit, ámbár a recsegő-szörcsögő "akcentusuk" mindig hallatszik.
+Mivel a FŰRÉSZ Unióhoz való csatlakozásuk után igen hamar forgalmas űrközponttá fejlesztették őket, civilizációjuk igen gyorsan kozmopolitává vált. Naponta ezernyi hajó fordul meg a [Quelm naprendszerben](./Helyszín:-Quelm-naprendszer), így a quelmek hozzá vannak szokva az idegenekhez. Többségük sok nyelven beszél, és ügyesen el tudják sajátítani a különböző fajok hangképzéseit, ámbár a recsegő-szörcsögő "akcentusuk" mindig hallatszik.
 
 ### Aspektusok
 
