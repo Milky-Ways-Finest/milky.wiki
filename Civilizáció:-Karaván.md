@@ -289,7 +289,7 @@ Az egész szektor úgy hiszi, hogy egy [FŰRÉSZ uniós](./Civiliz%C3%A1ci%C3%B3
 
 ### Takarékosság
 
-Elment remetének. Vannak normál élő hajtómű követői, akik nem akarnak üzemanyagot pazarolni, így gyakorlatilag hibernálták magukat.
+Elment remetének és "átlagos" élő hajtóműveket vonzott maga köré követőknek. Alapelvük, hogy nem pazarolnak üzemanyagot, így gyakorlatilag hibernáltációba merültek különböző, egymáshoz közeli aszteroidákon sodródva. Néha rádión kommunikának egymással, de hajtóműindításra csak évtizedenként párszor kerül sor - akkor is csak nagyon indokolt esetben.
 
 ---
 
