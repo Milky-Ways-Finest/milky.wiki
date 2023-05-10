@@ -88,21 +88,21 @@ Szeretnek harcolni, tudat alatt azért, hogy készüljenek az esetleges humán b
 Legkésőbb csatlakozott faj “horvátok”. Velük bővült az Unió területe.
 
 
-#### Preen faj
+#### Dravek faj
 
-Van egy preen nevű fűrész uniós faj akik pihe tollas humanoidok. Tömzsi, egy méter magas, cuki lények, hatalmas a szemük. A víz hatására lelapul az alapból borzas tolluk. A szájuk valójában hatalmas, és több sornyi foguk van, de ezt nagyon ritkán látni, mert fütyülve kommunikálnak. Az alkarjukban visszahúzható, recés karmaik vannak, amelyek rendkívül veszélyes közelharci fegyverek. A megjelenésük annyira cuki, hogy ezt a tulajdonságukat kihasználva, invazív fajként, el tudtak terjedni az anyabolygójukon. A náluk értelmesebb domináns fajt így irtották ki, és vették át a helyüket.
+Pihe tollas humanoidok. Tömzsi, egy méter magas, cuki lények, hatalmas a szemük. A víz hatására lelapul az alapból borzas tolluk. A szájuk valójában hatalmas, és több sornyi foguk van, de ezt nagyon ritkán látni, mert fütyülve kommunikálnak. Az alkarjukban visszahúzható, recés karmaik vannak, amelyek rendkívül veszélyes közelharci fegyverek. A megjelenésük annyira cuki, hogy ezt a tulajdonságukat kihasználva, invazív fajként, el tudtak terjedni az anyabolygójukon. A náluk értelmesebb domináns fajt így irtották ki, és vették át a helyüket.
 
 Náluk nem tabu az értelmes lények elfogyasztása. Nem kannibálok, de más értelmes fagyokat megesznek, legalábbis azokat, amelyeket finomnak találnak.
 
-A fejlettségi színvonaluk alacsony, bronzkori volt eredetileg. Emberáldozatokat bemutató, véres, teokratikus civilizáció voltak. Hamar elterjedtek az Unióban, miután felvették velük a kapcsolatot. A preenek előszeretettel potyautaznak bolygók közt. Apró tojásokat hagynak a fedélzeteken, és nagyon szaporák. Emiatt elterjedt, hogy a potyautas preeneket befogták a legalantasabb fizikai munkákra. A preenek az unión belül a leggyakrabban a takarítók, szerelők, karbantartók, edénymosogatók.
+A fejlettségi színvonaluk alacsony, bronzkori volt eredetileg. Emberáldozatokat bemutató, véres, teokratikus civilizáció voltak. Hamar elterjedtek az Unióban, miután felvették velük a kapcsolatot. A dravekek előszeretettel potyautaznak bolygók közt. Apró tojásokat hagynak a fedélzeteken, és nagyon szaporák. Emiatt elterjedt, hogy a potyautas dravekeket befogták a legalantasabb fizikai munkákra. A dravekek az unión belül a leggyakrabban a takarítók, szerelők, karbantartók, edénymosogatók.
 
-Erdős területeken élnek, a városok peremén. Kábé olyan építményekben, mint a keltetők, fa kalyibákban több tíz méter magasságban, amelyeket fa rámpák kötnek össze. Nyilvánosan üzekednek, náluk nem alakult ki az intimitáshoz kapcsolódó privát szféra. "Dugnak mint a preenek."
+Erdős területeken élnek, a városok peremén. Kábé olyan építményekben, mint a keltetők, fa kalyibákban több tíz méter magasságban, amelyeket fa rámpák kötnek össze. Nyilvánosan üzekednek, náluk nem alakult ki az intimitáshoz kapcsolódó privát szféra. "Dugnak mint a dravekek."
 
-A legnagyobb titokban, az Unió legelvetemültebb bolygóin, találni preenviadalokat, ahol ketrecharcolnak a moslékon tartott harcos preenek.
+A legnagyobb titokban, az Unió legelvetemültebb bolygóin, találni dravekviadalokat, ahol ketrecharcolnak a moslékon tartott harcos dravekek.
 
-Mivel sokszor csak úgy elpottyantanak tojásokat űrhajók fedélzetén, ezért uniószerte sok a preen egyed, akik nem a civilizációjukban nevelkedtek, ezért egészen jól beilleszkedtek a társadalomba. Az anyabolygójukon kívül már nem szaporodásképesek; csak ott van valami a légkörben, ami a tojások kikelését elősegíti. Ezért az idegen bolygókon élő preenek kockázat nélkül szexelhetnek, a tojásaik nem fognak kikelni.
+Mivel sokszor csak úgy elpottyantanak tojásokat űrhajók fedélzetén, ezért uniószerte sok a preen egyed, akik nem a civilizációjukban nevelkedtek, ezért egészen jól beilleszkedtek a társadalomba. Az anyabolygójukon kívül már nem szaporodásképesek; csak ott van valami a légkörben, ami a tojások kikelését elősegíti. Ezért az idegen bolygókon élő dravekek kockázat nélkül szexelhetnek, a tojásaik nem fognak kikelni.
 
-Az unión belül vannak erre szakosodott cégek, akik a preen anyabolygóról toborozzák a munkásokat.
+Az unión belül vannak erre szakosodott cégek, akik a dravek anyabolygóról toborozzák a munkásokat.
 
 ## Külpolitika, külgazdaság
 
