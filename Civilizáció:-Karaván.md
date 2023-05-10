@@ -267,9 +267,9 @@ Kereskedésből, ügyeskedésből jól elvolt sokáig, majd 300 éve - már bőv
 
 ### Gondoskodás
 
-Amikor kivált a Karavánból, sok karavántag vele tartott. Ők úgy gondolják, hogy valójában ők követik egyedül a Karaván eredeti hitvallását. Állandóan úton vannak, és ahol felbukkannak, hívek veszik körül őket. Ötvözik a mágikus és a hagyományos gyógyászatot. Rengeteg ereklyéjük van. 
+Mikor kivált a Karavánból, sok karavántag is vele tartott, akik úgy gondolták, hogy valójában ők követik egyedül a Karaván eredeti hitvallását. Állandóan úton vannak, és ahol felbukkannak, hívek veszik körül őket. Ötvözik a mágikus és a hagyományos gyógyászatot és rengeteg ereklyét gyűjtöttek össze. 
 
-Sokszor védelemre szorulnak, de ilyenkor valahogyan mindig felbukkan Bátorság, és megvédi őket. Bátorság és Gondoskodás valójában házastársak, bár van, hogy évtizedekig nem találkoznak. Kicsit mindannyian zakkantak, ezért elég furcsa a kapcsolatuk.
+Sokszor védelemre szorulnak, de ilyenkor valahogyan mindig felbukkan Bátorság, és megvédi őket. Bátorság és Gondoskodás valójában házastársak, bár van, hogy évtizedekig nem találkoznak. Kicsit mindannyian zakkantak, ezért elég furcsának mondható a kapcsolatuk.
 
 Holléte pillanatnyilag ismeretlen. 🟢Afrodité szerint meg tudná gyógyítani El Amigót.
 
@@ -277,9 +277,9 @@ Holléte pillanatnyilag ismeretlen. 🟢Afrodité szerint meg tudná gyógyítan
 
 ### Bátorság
 
-Részt vett a [Terror](./Faj:-Terror) elleni háborúban kalandorként. Utána sokáig tevékenykedett önálló kalandozóként az Orion-ködben, de hamar túl sok ellenséget szerzett. Most már évezredek óta inkognitóban tevékenykedik.
+Részt vett a [Terror](./Faj:-Terror) elleni háborúban kalandorként, majd sokáig tevékenykedett önálló kalandozóként az Orion-ködben, ahol hamar (túl) sok ellenséget szerzett, így már ⭕évezredek⭕ óta inkognitóban tevékenykedik.
 
-Jelenleg az Orion-köd szuperhőse. Senki sem tudja róla, hogy önjelölt igazságosztóként tevékenykedik egy nagy vadászgép formájában. Nincs is fedélzete, ennek oka, hogy nem egy űrhajóba építtette be magát, hanem a saját testét formálta át harci űrhajóvá - némi külső páncélzattal és fegyverekkel beborítva.
+Jelenleg az Orion-köd szuperhőse, senki sem tudja róla, hogy önjelölt igazságosztóként tevékenykedik egy nagy vadászgép formájában. Az gépnek még fedélzete sincs, ennek oka, hogy nem egy űrhajóba építtette be magát, hanem a saját testét formálta át harci űrhajóvá - némi külső páncélzattal és fegyverekkel beborítva.
 
 #### Level-1 titok
 
@@ -305,10 +305,10 @@ Igazságosság kiléte nem titok, mindenki tisztában van nevével és fajával,
 
 ### Szívósság
 
-Előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére. Meggyőződése, hogy a következő a Sötétség korszaka lesz. Ő maga kalandozóként járja a csillagrendszereket, ereklyékre vadászva. Irodalmi emlékeket, fontos kegytárgyakat, tudományos jelentőségű anyagokat gyűjt. A fedélzetén a saját titkosszolgálata/szektája tagjai utaznak, és ők hajtják végre a küldetéseit.
+Előkészíti az Alapítványt a következő kataklizma (éraváltás) idejére. Meggyőződése, hogy a következő a Sötétség korszaka lesz, ezért kalandozóként járja a csillagrendszereket, ereklyékre vadászva. Irodalmi emlékeket, fontos kegytárgyakat, tudományos jelentőségű anyagokat gyűjt. A fedélzetén a saját titkosszolgálata/szektája tagjai utaznak, és ők hajtják végre a küldetéseit.
 
 **Level 2 titok**\
-Valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre készülnek. A teljes kihalásra is felkészült: van nála magbank és minden élő fajból örökítőanyag. Saját szekta/titkosszolgálat áll a rendelkezésére.
+Valahol van egy nagy űrállomás, tele csupa prepperrel, akik túlélésre készülnek. Szívósság a teljes kihalásra is felkészült: van nála magbank és minden élő fajból örökítőanyag. Ezen kívül saját szekta/titkosszolgálat áll rendelkezésére.
 
 ## Konklúzió az Erényekről
 
