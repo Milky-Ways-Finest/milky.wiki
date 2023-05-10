@@ -100,7 +100,7 @@ Erdős területeken élnek, a városok peremén. Kábé olyan építményekben, 
 
 A legnagyobb titokban, az Unió legelvetemültebb bolygóin, találni dravekviadalokat, ahol ketrecharcolnak a moslékon tartott harcos dravekek.
 
-Mivel sokszor csak úgy elpottyantanak tojásokat űrhajók fedélzetén, ezért uniószerte sok a preen egyed, akik nem a civilizációjukban nevelkedtek, ezért egészen jól beilleszkedtek a társadalomba. Az anyabolygójukon kívül már nem szaporodásképesek; csak ott van valami a légkörben, ami a tojások kikelését elősegíti. Ezért az idegen bolygókon élő dravekek kockázat nélkül szexelhetnek, a tojásaik nem fognak kikelni.
+Mivel sokszor csak úgy elpottyantanak tojásokat űrhajók fedélzetén, ezért uniószerte sok a dravek egyed, akik nem a civilizációjukban nevelkedtek, ezért egészen jól beilleszkedtek a társadalomba. Az anyabolygójukon kívül már nem szaporodásképesek; csak ott van valami a légkörben, ami a tojások kikelését elősegíti. Ezért az idegen bolygókon élő dravekek kockázat nélkül szexelhetnek, a tojásaik nem fognak kikelni.
 
 Az unión belül vannak erre szakosodott cégek, akik a dravek anyabolygóról toborozzák a munkásokat.
 
