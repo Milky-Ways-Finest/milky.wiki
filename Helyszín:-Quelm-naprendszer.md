@@ -1,4 +1,4 @@
-A FŰRÉSZ Unió tagja.
+A [FŰRÉSZ Unió](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) tagja.
 
 A Quelm anyabolygó jelentős kereskedelmi űrkikötő, ahol űrhajók ezrei fordulnak meg naponta. Gigantikus tankerhajók, konténerszállító konvojok állomásoznak körülötte állandóan. A FŰRÉSZ Unió nyersanyag-termelésének, kiskereskedelmi forgalmának jelentős része a Quelm naprendszeren keresztül zajlik, mert hipertér-útvonalak szempontjából, és a többi fontos kereskedelmi partner civilizáció fizikai közelsége szempontjából ideális az elhelyezkedése.
 
