@@ -1,4 +1,4 @@
-FŰRÉSZ Unió tagja.
+FŰRÉSZ Unió tagjai.
 
 ![quelm by midjourney](https://raw.githubusercontent.com/Milky-Ways-Finest/milky/master/pics/quelm-small.jpg)
 
@@ -8,7 +8,7 @@ Magas, vékony testalkatú, kitinpáncélos lények. Kezeik rákollószerűek, f
 
 ### Történet
 
-A quelm faj a [./Civilizáció:-FŰRÉSZ-Unió](FŰRÉSZ Unió) létrejötte előtt civilizációktól függetlenül élt. A [./Civilizáció:-Technoid-föderáció](Technoid föderációtól) való félelmükben megválasztották uralkodójuknak a [./Civilizáció:-Humán-Birodalom](Humán) császárt, hátha ő majd megvédi őket. Nem így lett, mert a Humán birodalmat nem különösebben érdeklik idegen fajok. Közben azonban a FŰRÉSZ Unió megerősödött, és a szárnyai alá vette a quelmeket, mivel a naprendszerük a FŰRÉSZ Unió elhelyezkedése szempontjából ideálisan helyezkedett el. Ennek ellenére máig alkotmányos monarchiaként működnek az Unión belül, bár a Humán császár egyáltalán nem vesz tudomást róluk.
+A quelm faj a [FŰRÉSZ Unió](./Civilizáció:-FŰRÉSZ-Unió) létrejötte előtt civilizációktól függetlenül élt. A [Technoid föderációtól](./Civilizáció:-Technoid-föderáció) való félelmükben megválasztották uralkodójuknak a Humán császárt, hátha ő majd megvédi őket. Nem így lett, mert a [Humán birodalmat](./Civilizáció:-Humán-Birodalom) nem különösebben érdeklik idegen fajok. Közben azonban a FŰRÉSZ Unió megerősödött, és a szárnyai alá vette a quelmeket, mivel a naprendszerük a FŰRÉSZ Unió elhelyezkedése szempontjából ideálisan helyezkedett el. Ennek ellenére máig alkotmányos monarchiaként működnek az Unión belül, bár a Humán császár egyáltalán nem vesz tudomást róluk.
 
 ### Jellemzők
 
