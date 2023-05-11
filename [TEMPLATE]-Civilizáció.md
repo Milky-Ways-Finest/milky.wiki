@@ -15,52 +15,52 @@
 
 <!-- Bevezető szöveg, pár mondatban tömören a civilizációról -->
 
-# Domináns faj, fajok
+## Domináns faj, fajok
 
-<!-- Itt legyen a civilizáció domináns faja, vagy ha több van, akkor h2-vel felsorolva az összes. A külső megjelenésük is legyen itt leírva. A fizikai leírásuk, biológiai jellemzőik nagyon tömören legyen, egy-két mondatban. A civilizáción belüli szerepük viszont legyen itt kifejtve. A fizikai-biológiai jellemzőik, ha kifejtést igényelnek, legyenek egy külö Faj típusú szócikkben, és legyen itt egy link. -->
+<!-- Itt legyen a civilizáció domináns faja, vagy ha több van, akkor h3-mal felsorolva az összes. A külső megjelenésük is legyen itt leírva. A fizikai leírásuk, biológiai jellemzőik nagyon tömören legyen, egy-két mondatban. A civilizáción belüli szerepük viszont legyen itt kifejtve. A fizikai-biológiai jellemzőik, ha kifejtést igényelnek, legyenek egy külö Faj típusú szócikkben, és legyen itt egy link. -->
 
-# Államberendezkedés
+## Államberendezkedés
 
 <!-- politikai irányultság, hierarchia -->
 
-# Kultúra
+## Kultúra
 
-# Kereskedelem
+## Kereskedelem
 
 <!-- Fontos nyersanyagok, fontos technológiák -->
 
-# Történelem
+## Történelem
 
-<!-- A fontosabb történelmi korszakokat h2 címsorral tagoljuk -->
+<!-- A fontosabb történelmi korszakokat h3 címsorral tagoljuk -->
 
-# Haderő
+## Haderő
 
-# Szövetségesek, ellenségek
+## Szövetségesek, ellenségek
 
-<!-- rivális, illetve szövetséges civilizációk, és a velük való viszonyuk kifejtve. Vagy tömören, egy pontozott listában, vagy h2 címsorokkal tagolva, ha hosszabb kifejtést igényel -->
+<!-- rivális, illetve szövetséges civilizációk, és a velük való viszonyuk kifejtve. Vagy tömören, egy pontozott listában, vagy h3 címsorokkal tagolva, ha hosszabb kifejtést igényel -->
 
 Ld. még [Civilizációk erőviszonyai - Hadi érdekérvényesítő erő szerint](./Civiliz%C3%A1ci%C3%B3k-er%C5%91viszonyai#hadi-%C3%A9rdek%C3%A9rv%C3%A9nyes%C3%ADt%C5%91-er%C5%91-szerint)
 
-# Bolygók, helyszínek
+## Bolygók, helyszínek
 
-## Naprendszerek, bolygók 
+### Naprendszerek, bolygók 
 
-## Űrállomások
+### Űrállomások
 
-# Szervezetek
+## Szervezetek
 
-<!-- vagy pontozott listába szedve, ha h2 címsorokkal tagolva a játék szempontjából fontos szervezetek -->
+<!-- vagy pontozott listába szedve, ha h3 címsorokkal tagolva a játék szempontjából fontos szervezetek -->
 
-# Személyek
+## Személyek
 
-<!-- vagy pontozott listába szedve, ha h2 címsorokkal tagolva a játék szempontjából fontos személyesek -->
+<!-- vagy pontozott listába szedve, ha h3 címsorokkal tagolva a játék szempontjából fontos személyesek -->
 
-# Események
+## Események
 
-<!-- vagy pontozott listába szedve, ha h2 címsorokkal tagolva a játék szempontjából fontos események -->
+<!-- vagy pontozott listába szedve, ha h3 címsorokkal tagolva a játék szempontjából fontos események -->
 <!-- Itt lehetnek linkek a kalandokra is -->
 
-# Titkok
+## Titkok
 
 ## Level 1
 
