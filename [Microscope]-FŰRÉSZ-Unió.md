@@ -130,6 +130,10 @@ Illetve a közktatás is legjobbak között van.
 
 Konzorcium saját területen belül is tud kvantumot (?)
 
+## Haderő
+
+A FŰRÉSZ Unió hadereje épp elegendő arra, hogy megvédje a saját területét, de hódításra már elégtelen. Nincs egységes, uniós szintű hadserege. Ehelyett a komolyabb haderővel rendelkező, határmenti fajok őrzik a FŰRÉSZ Unió területi integritását. A közös hadsereg létrehozása mindig elakad egy bürokratikus kátyúban, valahol a Parlament, a Bizottság és a Tanács közt. 
+
 ---
 
 ## Vegyes jegyzetek
