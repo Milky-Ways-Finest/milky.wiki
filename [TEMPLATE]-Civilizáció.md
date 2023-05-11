@@ -66,7 +66,7 @@ Ld. még [Civilizációk erőviszonyai - Hadi érdekérvényesítő erő szerint
 
 <!-- Amit az átlag szektorlakó nem tud, de nyomozással kideríthető. -->
 
-## Level 2
+## Level 2
 
 <!-- A világot meghatározó titok. -->
 
