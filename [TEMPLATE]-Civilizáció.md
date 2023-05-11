@@ -62,14 +62,14 @@ Ld. még [Civilizációk erőviszonyai - Hadi érdekérvényesítő erő szerint
 
 ## Titkok
 
-## Level 1
+### Level 1
 
 <!-- Amit az átlag szektorlakó nem tud, de nyomozással kideríthető. -->
 
-## Level 2
+### Level 2
 
 <!-- A világot meghatározó titok. -->
 
-## Level 3
+### Level 3
 
 <!-- Csak a KM tudja, ez addig üres, míg a játékosok rá nem jönnek. -->
