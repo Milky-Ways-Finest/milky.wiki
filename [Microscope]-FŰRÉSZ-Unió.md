@@ -33,10 +33,10 @@ Kukook’a, peltyx, aberrklaus, republikánus humán, keflár (+Igazságosság),
 Három alapvetően militarista faj volt az alapítók között. Uglák, pletyxek és a republikánus humánok.
 
 #### Kukook'a
+
 (Kockás fülű) nyúlra emlékeztető, aranyos, kb 40 cm magas faj, akik a fülükkel tudnak repülni. Ők a diplomata faj, amely összeszervezte az Unió alapját képező katonai szövetséget.
 
 Nagyon jók telekommunikáció technológiában is.
-
 
 #### Peltyx faj
 
@@ -103,6 +103,10 @@ A legnagyobb titokban, az Unió legelvetemültebb bolygóin, találni dravekviad
 Mivel sokszor csak úgy elpottyantanak tojásokat űrhajók fedélzetén, ezért uniószerte sok a dravek egyed, akik nem a civilizációjukban nevelkedtek, ezért egészen jól beilleszkedtek a társadalomba. Az anyabolygójukon kívül már nem szaporodásképesek; csak ott van valami a légkörben, ami a tojások kikelését elősegíti. Ezért az idegen bolygókon élő dravekek kockázat nélkül szexelhetnek, a tojásaik nem fognak kikelni.
 
 Az unión belül vannak erre szakosodott cégek, akik a dravek anyabolygóról toborozzák a munkásokat.
+
+#### Lorñonok
+
+Ld. [Faj: Lorñon](./Faj:-Lorñon)
 
 ## Külpolitika, külgazdaság
 
