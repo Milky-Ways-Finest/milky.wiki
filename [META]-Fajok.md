@@ -14,6 +14,7 @@ Fajok gyűjtő- és metaoldala.
 - [Humán](./Faj:-Hum%C3%A1n)
 - [Inika](./Faj:-Inika)
 - [Keflár](./Faj:-Keflár)
+- [Lorñon](./Faj:-Lorñon)
 - [Quelm](./Faj:-Quelm)
 - [Nekk](./Faj:-Nekk)
 - [Orvo](./Faj:-Orvo)
