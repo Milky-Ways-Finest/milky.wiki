@@ -16,7 +16,7 @@ Képesek a fotoszintézisre, azaz oxigénhiányos - de napfényes - környezetbe
 
 Röpképesek, de a lábaik megnyúltak, hosszú karmaikkal nagyon ügyesen tudnak tárgyakat használni. 
 
-Anyabolygójukon az értelmes lorñonok spontán születnek. A szaporodó türkizkék poszáták sokszor olyan fészkeket, amelyek a smaragdmohát is tartalmazzák. A tojások, amelyek smaragdmohában kelnek ki, már a fejlődésük során szimbiózisba lépnek a spórás növénnyel. Együttesen alkotnak intelligens lényt, a két faj tulajdonságai együtt teszik képessé a lorñont az értelmes gondolkodásra, ettől alakul ki az öntudatuk.
+Anyabolygójukon az értelmes lorñonok spontán születnek. A szaporodó türkizkék poszáták sokszor építenek olyan fészkeket, amelyek a smaragdmohát is tartalmazzák. A tojások, amelyek smaragdmohában kelnek ki, már a fejlődésük során szimbiózisba lépnek a spórás növénnyel. Együttesen alkotnak intelligens lényt, a két faj tulajdonságai együtt teszik képessé a lorñont az értelmes gondolkodásra, ettől alakul ki az öntudatuk.
 
 ## Civilizációk
 
