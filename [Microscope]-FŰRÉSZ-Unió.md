@@ -104,7 +104,7 @@ Mivel sokszor csak úgy elpottyantanak tojásokat űrhajók fedélzetén, ezért
 
 Az unión belül vannak erre szakosodott cégek, akik a dravek anyabolygóról toborozzák a munkásokat.
 
-#### Lorñonok
+#### Lorñon faj
 
 Ld. [Faj: Lorñon](./Faj:-Lorñon)
 
