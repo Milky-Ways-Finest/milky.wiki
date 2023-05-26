@@ -1,6 +1,6 @@
 Kis termetű, madárszerű lények, amelyek egy mohával szimbiózisba lépve alkotnak értelmes fajt. 
 
-A FŰRÉSZ Unió tagjai. 
+A [FŰRÉSZ Unió](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) tagjai. 
 
 ![](https://github.com/Milky-Ways-Finest/milky/blob/master/pics/lornon-small.jpg?raw=true)
 
@@ -20,7 +20,7 @@ Anyabolygójukon az értelmes lorñonok spontán születnek. A szaporodó türki
 
 ## Civilizációk
 
-<!-- Elég link szinten felsorolni a civilizációkat, amelyekben a faj tagjai élnek. Legyen népesség szerint sorba rendezve -->
+- [FŰRÉSZ Unió](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3)
 
 ## Történet
 
