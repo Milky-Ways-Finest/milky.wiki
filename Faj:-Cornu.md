@@ -8,7 +8,7 @@ Denevérszerű szárnyai - amelyekkel repülni is képes -, loncsos, pulikutyasz
 
 ## Ökölógia és élőhely
 
-Elsődlegesen magas hegyek sziklás üregeiben él, de az utóbbi években terjeszkedni kezdett a populáció és egyre gyakoribbak a syle kolóniákkal való találkozások.
+Elsődlegesen magas hegyek sziklás üregeiben él, de az utóbbi években terjeszkedni kezdett a populáció és egyre gyakoribbak a syle kolóniákkal való találkozások. A cornu rendkívül békés, nyugodt életet él, gyakran rejtőzködik, de alapvetően barátságos. Intelligenciája segítségével a legtöbb ragadozót képes elkerülni. Ennek következtében számuk is érezhetően megugrott.
 
 ## Civilizációk
 
@@ -28,4 +28,4 @@ Megjelenése számos etikai problémát vetett fel, mivel rendkívül értelmes,
 
 ## Aspektus
 
-- "Azt még megeszed...? ... Én megenném..."
+- "Azt még megeszed...? ... Én megenném..." 🙂
