@@ -1,4 +1,4 @@
-Szárnyas, pulikutya szerű lény, amely képes testének mintázatát változtatni.
+Kiázrólag a Syle naprendszer Puer nevű bolygóján élő értelmes, szárnyas, pulikutya szerű lény, amely képes testének mintázatát változtatni.
 
 <!-- Kép 350x350 méretben belinkelve a repóból a pics folderből -->
 
