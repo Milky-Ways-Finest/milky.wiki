@@ -42,4 +42,5 @@ A szövetség rossz szokása, hogy gyakran egyszerűen betolakodnak más, lakott
 Dagadt, ronda, kalapos, hófehér delfin. Hydro diplomata a [FŰRÉSZ Unióban](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3).\
 (Marlon Brando a "Dr Moreau szigete" filmből)
 
+![](https://github.com/Milky-Ways-Finest/milky/blob/master/pics/barlon.png)
 ![](https://github.com/Milky-Ways-Finest/milky/blob/master/pics/barlon.jpg)
