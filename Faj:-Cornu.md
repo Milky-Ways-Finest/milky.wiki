@@ -4,7 +4,7 @@ Szárnyas, pulikutya szerű lény, amely képes testének mintázatát változta
 
 ## Kinézet
 
-Denevérszerű szárnyai - amelyekkel repülni is képes -, loncsos, pulikutyaszerű testéhez simulnak. Mérete középtermetű kutyához hasonlatos. Teste és szárnyai is képesek szín és mintázat változtatására.
+Denevérszerű szárnyai - amelyekkel repülni is képes -, loncsos, pulikutyaszerű testéhez simulnak. Mérete középtermetű kutyához hasonlatos. Teste és szárnyai is képesek szín és mintázat változtatására. Szárnyain fogásra alkalmas "kezek" is kialakultak.
 
 ## Ökölógia és élőhely
 
@@ -16,7 +16,7 @@ Elsődleges lakóhelye: [FŰRÉSZ Unió](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89
 
 ## Történet
 
-A syle faj által terraformált bolygón fejlődött ki néhány évtized alatt véletlenül - a rosszul kalibrált, felgyorsult terraformálási folyamat "melléktermékeként". Szellemi képessége egy 10 éves gyerekének felel meg, beszédre és eszközhasználatra is képes. Szárnyain fogásra alkalmas "kezek" is kialakultak. 
+A syle faj által terraformált bolygón fejlődött ki néhány évtized alatt véletlenül - a rosszul kalibrált, felgyorsult terraformálási folyamat "melléktermékeként". Szellemi képessége egy 10 éves gyerekének felel meg, beszédre és eszközhasználatra is képes.
 
 Megjelenése számos etikai problémát vetett fel, mivel rendkívül értelmes, de egy felnőtt syle-hoz képest nyilvánvalóan elmaradottabb, így populációjának integrálása rendkívül nehézkes lehet, valamint a syle fajban megmaradt kutyaiszony sem sokat segít a helyzeten. Filozófusok, törvényhozók, véleményformálók próbálják elejét venni egy esetleges társadalmi tragédiának.
 
