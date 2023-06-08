@@ -13,9 +13,9 @@
 
 Űrcigányok, vegyes faji összetétellel. Nincs egy alapfajuk, hanem a szektor/galaxis lényeinek szedett-vedett csoportja.
 
-33 klánjuk mindegyikének más fajú a vezetője, de a klánokon belül is hatalmas a diverzitás. Ezt úgy tartják fenn, hogy a pároknak örökbe kell adniuk az újszülöttjeiket, akik először dajkákhoz kerülnek, majd amint lehet, eltérő fajú nevelőszülőkhöz. Így érik el, hogy a klántagok identitása elsősorban a klánhoz, és ne a születési fajukhoz kötődjön. 
+33 klánjuk mindegyikének más fajú a vezetője, de a klánokon belül is hatalmas a diverzitás. Ezt úgy tartják fenn, hogy a pároknak örökbe kell adniuk az újszülöttjeiket, akik először dajkákhoz kerülnek, majd amint lehet, eltérő fajú nevelőszülőkhöz. Így érik el, hogy a klántagok identitása elsősorban a klánhoz, és ne a születési fajukhoz kötődjön.
 
-Az éra során, ötezer év alatt ötször bukkantak már fel az Orion-ködben, a mostani az ötödik megjelenésük. 
+Az éra során, ötezer év alatt ötször bukkantak már fel az Orion-ködben, a mostani az ötödik megjelenésük.
 
 # A Karaván Törvénye
 * minden tag szerves létforma
@@ -82,7 +82,7 @@ Egy távoli szektorból, fedélzetén **[fjerfang](./Faj:-Fjerfang)** fajú, hum
 **Helyszín**: Láng-köd 🔴link\
 **Éra**: [Mágusok korszaka](./[META]-Érák#2-m%C3%A1gusok-korszaka) végefelé
 
-A Láng-köd **szektorban** 6 különböző faj képviselői éltek saját birodalmaikban, számos naprendszert uralva. 
+A Láng-köd **szektorban** 6 különböző faj képviselői éltek saját birodalmaikban, számos naprendszert uralva.
 
 - Éjrókák, avagy [woukok](./Faj:-Wouk) (bolygótolvajok, rókaszerű, szárnyas humanoidok)
 - [Tachibanák](./Faj:-Tachibana) (szamuráj narancsok)
@@ -129,7 +129,7 @@ A csapattal a hajójukon együtt utazó kísérő, ursall fajú sámán mackó n
 
 A győzelemet ugyan kivívták a kényszerű szövetségbe forrt erők, de hajdan volt civilizációik romokban álltak, populációik szinte teljesen kipusztultak - az elzárt Napok nélkül lakott bolygóik azonnal lakhatatlanná váltak, a népesség szinte teljesen kihalt. A megmaradt egyedek száma összesen **néhány tízezezernyire** volt tehető, akik az elérhető mágikus hajtású űrhajóikon húzódtak meg, hadseregeikből mutatóba maradt pár leharcolt egység.
 
-A Napfaló legyőzése után a fajok maradéka formálisan is összegyűlt, és a papucsállatkák utolsó, aprócska holdján, amelyet mágiával a Napfaló által már majdnem körbeépített utolsó Nap mellé mozgattak az egyetlen, apró rés mellé, ahol még nem volt teljes a Dyson-gömb.  
+A Napfaló legyőzése után a fajok maradéka formálisan is összegyűlt, és a papucsállatkák utolsó, aprócska holdján, amelyet mágiával a Napfaló által már majdnem körbeépített utolsó Nap mellé mozgattak az egyetlen, apró rés mellé, ahol még nem volt teljes a Dyson-gömb.
 Itt a fajok megkötötték - a hold neve alapján elnevezett - _Alnitaki békét_. Ebben szent fogadalmat tettek, amiben megesküdtek, hogy fajaik soha többé nem háborúznak a többi faj népe ellen. A megsemmisülés szélén állva ez egy olyan erős oszlopa lett identitásuknak, hogy megszeghetetlen törvényként íródott be mindannyiuk szívébe.
 
 A békét kötött fajok ezt követően leginkább próbáltak tervet kovácsolni, hogy mit kezdjenek a Dyson gömbökkel már szinte teljesen körbeépített és leszívott erejű csillagok nélkül, hogyan élhetnének túl. Megszületett a döntés: **el kell hagyni a Láng-köd szektort**. Igen ám, de az aktuális korszak ([Mágusok](./[META]-Érák#2-m%C3%A1gusok-korszaka)) épp lezárult és a szabad mágia rohamosan csökkenni kezdett, fókuszokba húzódott vissza (tárgyak, helyek, személyek). Mivel ez idő tájt a fajoknak még csak mágikus hajtóműveik voltak, lassan kezdték elveszteni a közlekedés képességét, ami civilizációik megsemmisülésével fenyegetett, űrhajóik lelassultak, vagy egyszerűen leálltak.
@@ -170,7 +170,7 @@ A bárka fjerfang fajú utasait befogadták a Karavánba. Az élő hajtómű lé
 - [Woukok](./Faj:-Wouk), az Éjrókák
 - [Ursallok](./Faj:-Ursall) vérmágus mackók
 - [Fjerfangok](./Faj:-Fjerfang), a Bárka szárnyas farkasai
-- [Yakea](./Faj:-Yakea) űrdelfinek 
+- [Yakea](./Faj:-Yakea) űrdelfinek
 - [Toffeldir](./Faj:-Toffeldir) űrpapucsok
 
 ---
@@ -267,7 +267,7 @@ Kereskedésből, ügyeskedésből jól elvolt sokáig, majd 300 éve - már bőv
 
 ### Gondoskodás
 
-Mikor kivált a Karavánból, sok karavántag is vele tartott, akik úgy gondolták, hogy valójában ők követik egyedül a Karaván eredeti hitvallását. Állandóan úton vannak, és ahol felbukkannak, hívek veszik körül őket. Ötvözik a mágikus és a hagyományos gyógyászatot és rengeteg ereklyét gyűjtöttek össze. 
+Mikor kivált a Karavánból, sok karavántag is vele tartott, akik úgy gondolták, hogy valójában ők követik egyedül a Karaván eredeti hitvallását. Állandóan úton vannak, és ahol felbukkannak, hívek veszik körül őket. Ötvözik a mágikus és a hagyományos gyógyászatot és rengeteg ereklyét gyűjtöttek össze.
 
 Sokszor védelemre szorulnak, de ilyenkor valahogyan mindig felbukkan Bátorság, és megvédi őket. Bátorság és Gondoskodás valójában házastársak, bár van, hogy évtizedekig nem találkoznak. Kicsit mindannyian zakkantak, ezért elég furcsának mondható a kapcsolatuk.
 
@@ -295,7 +295,7 @@ Elment remetének és "átlagos" élő hajtóműveket vonzott maga köré követ
 
 ### Igazságosság
 
-Egy saját csillagrendszert ural, amelynek ő az igazságos királya. Székhelye a naprendszer egyik bolygója (⭕név⭕) melynek atmoszférájában a lebegő fővárost, [Zenithopoliszt](./Helysz%C3%ADn:-Zenithopolisz) tartja a levegőben. A hely ógörög hangulatot áraszt, a város közepén fekszik a főtér - más néven **Agóra** -, amelynek kellős közepén, épületekbe ágyazva megtalálható a hajtómű orra - itt lehet Igazságossággal személyesen is beszélni. A főváros alapvetően az államigazgatás és az élsportolók otthona. Lakosai a [keflárok](./Faj:-Keflár), szakállas szárazföldi medúzák tógában - sok köztük a filozófus.
+Egy saját csillagrendszert ural, amelynek ő az igazságos királya. Székhelye a naprendszer egyik bolygója (Ilanta) melynek atmoszférájában a lebegő fővárost, [Zenithopoliszt](./Helysz%C3%ADn:-Zenithopolisz) tartja a levegőben. A hely ógörög hangulatot áraszt, a város közepén fekszik a főtér - más néven **Agóra** -, amelynek kellős közepén, épületekbe ágyazva megtalálható a hajtómű orra - itt lehet Igazságossággal személyesen is beszélni. A főváros alapvetően az államigazgatás és az élsportolók otthona. Lakosai a [keflárok](./Faj:-Keflár), szakállas szárazföldi medúzák tógában - sok köztük a filozófus.
 
 A keflár nép számára fontos a sport, az Olimpia állandóan központi beszédtéma és fontos tényező.
 
