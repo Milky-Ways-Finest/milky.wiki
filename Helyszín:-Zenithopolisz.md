@@ -24,7 +24,7 @@ A bolygónak csak a pereme lakható, mert a bolygó szinkronizáltan kering a cs
 
 Az Ilanta kis méretű bolygó, alacsony a gravitációja, és sűrű a légköre.
 
-Domináns faja a keflár, amely a bolygó adottságainak és a magas páratartalomnak köszönhetően a szárazföldön létezni képes hínár faj.
+Domináns faja a keflár, amely a bolygó adottságainak és a magas páratartalomnak köszönhetően a szárazföldön létezni képes medúza faj.
 
 A bolygón - főleg Zenithopolisz környékén, az elektronika hiánya miatt - kialakult, hogy hőlégballonokkal, pedálos repülőgépekkel közlekednek.
 
