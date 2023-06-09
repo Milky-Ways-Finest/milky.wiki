@@ -14,6 +14,6 @@ Igazságosság testéből szándékosan olyan elektromágneses hullámokat bocs�
 
 A fentiek miatt Zenithopolisz szinte megközelíthetetlen modern eszközökkel. A távolságok leküzdésére hőlégballonokat, pedálos repülőgépeket és hajtányokat használnak. A lebegő várostól pár száz kilométerre rövid időre már le lehet szállni űrhajóval komolyabb műszaki károsodás nélkül, onnan viszont már csak a fent említett mechanikus szerkezetekkel lehet továbbutazni. Ilantát kiterjedt sínhálózat fonja be, melyen főleg hajtányok közlekednek.
 
-### Pupuláció
+### Populáció
 
 A bolygó populációja igen alacsony, a technológia hiánya szinte mindenkit elriaszt.
