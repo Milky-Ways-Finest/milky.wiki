@@ -4,7 +4,7 @@ Az [Igazságosság](./%5BMicroscope%5D-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) nev�
 
 A hely ógörög hangulatot áraszt, a város közepén fekszik a főtér - más néven **Agóra** -, amelynek kellős közepén, kőépületekbe ágyazva megtalálható a hajtómű orra - itt lehet Igazságossággal személyesen is beszélni. A főváros alapvetően az államigazgatás és az élsportolók otthona. Lakosai a [keflárok](./Faj:-Keflár), szakállas szárazföldi medúzák tógában - sok köztük a filozófus, Igazságossággal együtt a FŰRÉSZ Unió egyik alapítói.
 
-Zenitopolisz a FŰRÉSZ unió szinte már misztikus helye, szellemiségének kiindulópontja. (földi hasonlattal: Vatikán és Strasbourg keveréke)
+Zenitopolisz a FŰRÉSZ unió szinte már misztikus helye, szellemiségének kiindulópontja (földi hasonlattal: Vatikán és Strasbourg keveréke).
 
 ---
 
