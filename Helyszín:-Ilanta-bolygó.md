@@ -1,13 +1,15 @@
-A [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) területén található bolygó, amely a lebegő városnak, [Zenitopolisznak](./Helysz%C3%ADn:-Zenithopolisz) ad otthont. Testvérbolygója a [Seppanta](./Helysz%C3%ADn:-Seppanta-bolyg%C3%B3).
+A [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) területén található bolygó, amely a lebegő városnak, [Zenitopolisznak](./Helysz%C3%ADn:-Zenithopolisz) ad otthont, mely az [Igazságosság](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) nevű [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) lakhelye. Testvérbolygója a [Seppanta](./Helysz%C3%ADn:-Seppanta-bolyg%C3%B3).
 
 A bolygónak csak a pereme lakható, mert szinkronizáltan kering a csillaga körül, így egyik oldala folyamatos napfénynek van kitéve, a másik fele pedig állandó éjszakában dermedt meg. Bár még ezeken az extrém féltekéken is élnek különleges fajok, az élet túlnyomó része _A Peremen_ alakult ki, az állandó naplemente balzsamos, mediterrán melegében. Ilantát hatalmas óceánok borítják, így a hőkiegyenlítődés segít a peremen kívüli rendkívüli meleg és hideg kompenzálásában - igaz, még így sem választja szinte senki az örök forróság és a végtelen hideg kontinenseit.
 
 Ilanta kisméretű bolygó, gravitációja meglehetősen alacsony, valamint sűrű a légköre. Ennek köszönhetően lett domináns faj a [keflár](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Kefl%C3%A1r), amely a bolygó adottságainak és a magas páratartalomnak köszönhetően a szárazföldön is létezni képes medúza faj.
 
-A Perem zöld gyűrűként fonja körbe a bolygót, dús legelők, hegyek tarkítják, melyek köözt vidám faházak, kis veteményesek és legelő állatok lelhetők fel.
+A Perem zöld gyűrűként fonja körbe a bolygót, dús legelők, hegyek tarkítják, melyek között vidám faházak, kis veteményesek és legelő állatok bukkannak fel.
 
-A bolygón - főleg Zenithopolisz környékén, az elektronikus eszközök konstans meghibásodása miatt - a távolságok leküzdésére hőlégballonokat és pedálos repülőgépeket használnak.
+### Technológia (LEVEL-1 titok)
 
-A populáció igen alacsony, a technológiai hiánya szinte mindenkit elriaszt.
+Igazságosság testéből szándékosan olyan elektromágneses hullámokat bocsát ki, amelyek a bolygó nagy részén kis idő elteltével az elektronikai eszközöket tönkreteszik. Ennek oka, hogy az öreg hajtómű nyugalmat és rejteket szeretne. Kiléte nem titok, de származása (Karaván) igen.
 
-Űrhajók képesek - a fővárostól viszonylagos távolságban - leszállni, de csak rövid időt bírnak ki meghibásodás nélkül.
+A fentiek miatt Zenithopolisz szinte megközelíthetetlen modern eszközökkel. A távolságok leküzdésére hőlégballonokat, pedálos repülőgépeket és hajtányokat használnak. A lebegő várostól pár száz kilométerre rövid időre már le lehet szállni űrhajóval komolyabb műszaki károsodás nélkül, onnan viszont már csak a fent említett mechanikus szerkezetekkel lehet továbbutazni. Ilantát kiterjedt sínhálózat fonja be, melyen főleg hajtányok közlekednek.
+
+A bolygó populációja igen alacsony, a technológia hiánya szinte mindenkit elriaszt.
