@@ -34,7 +34,7 @@ Kolonizált, terraformált bolygók, amelyeket az Unió központi irányítása 
 
 Azok a bolygók és naprendszerek, amelyeken az Unió szervezetének a tartóoszlopai működnek (jog, politika, stb.).
 
-- [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz) ([Igazságosság](./%5BMicroscope%5D-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) székhelye, keflárok lakóhelye)
+- [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz) ([Igazságosság](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) székhelye, keflárok lakóhelye)
 - [Protopolisz](./Helysz%C3%ADn:-Protopolisz) (A Főváros)
 
 ---
