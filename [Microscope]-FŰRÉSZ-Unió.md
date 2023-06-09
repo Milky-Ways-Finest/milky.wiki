@@ -52,7 +52,7 @@ Peltyxek azért militánsak, mert gyakorlatilag egy szekta hajtotta erőszakosan
 Ulfur klánfőnöke is peltyx.
 
 
-#### Aberrclaus faj
+#### Aberrklaus faj
 
 Euszociális faj, az összedolgozás és az építés vágya ösztönösen bennük van. Egy királynő rakja a tojásokat.
 
@@ -62,6 +62,8 @@ Rendkívül erős, masszív és nagy kézügyességű faj, amely azonban meglehe
 Később nagyon nehéz volt ránevelni őket a környezetvédelemre, mert iszonyatos pusztítast végeznek a természetben, bárhol kezdenek el TERMELNI.
 
 Exoskeletonjukon fogaskerékszerű csigolyáik vannak, amin az emelőkar haladni tud. Az erős karjaik alfajonként eltérő jellegűek. Emelő, kanál, fúrófej, stb.
+
+Szonárral kommunikálnak.
 
 
 #### Ugla faj
@@ -75,7 +77,7 @@ Az első Fűrészovíziós dalfesztivált egy nyugalmazott ugla tábornok nyerte
 
 Felderítő, agár-csubakka szerű, gyorsreagálású katonák. Modern fegyverek, kevesebb hadifelszerelés, de nagyon jó minőségű, precíziós. “Finnek”.
 
-Ettől függetlenül alapjában nem egy militarista faj.
+Ettől függetlenül alapjában nem egy militarista faj. Hosszú szőrük masszívnak mutatja őket, pedig valójában filingrán alkatúak.
 
 
 #### Humán republikánusok
