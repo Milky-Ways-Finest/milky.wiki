@@ -14,8 +14,6 @@ Igazságosság a "legfelsőbb bíró", aki ritkán szólal meg, és figyelmeztet
 
 Igazságosság alkotta a FŰRÉSZ Unió alkotmányát. Az alkotmányt a testébe olvasztott aranytáblákra véste fel. A táblák a több hónapos folyamat révén szervessé váltak, azaz már élő hajtómű az anyaguk.
 
-Igazságosság a testéből elektromágneses hullámokat bocsát ki, hogy az elektronikai eszközöket tönkretegye. Emiatt Zenithopolisz megközelíthetetlen modern eszközökkel. Hőlégballonnal, kis, pedálos repülőgépekkel, hajtánnyal lehet Igazságosságot megközelíteni. A lebegő várostól pár száz kilométerre már le lehet szállni űrhajóval komolyabb műszaki károsodás nélkül, onnan viszont már csak a fent említett mechanikus szerkezetekkel lehet továbbutazni. Kiterjedt sínhálózat fonja be Ilantát, melyen főleg hajtányok közlekednek.
-
 Zenithopolisz lakói közt vannak a FŰRÉSZ Unió legfelsőb bírái, összesen százan. Ha valamilyen ügyben döntetlen ítéletet hoznak, akkor fordulnak Igazságossághoz.
 
 Ezen kívül bárki folyamodhat audienciáért Igazságossághoz, hogy az alkotmányosság eszméjét megértse.
