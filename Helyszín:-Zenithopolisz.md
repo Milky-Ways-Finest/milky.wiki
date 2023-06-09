@@ -18,7 +18,7 @@ Ezen kívül bárki folyamodhat audienciáért Igazságossághoz, hogy az alkotm
 
 Igazságosság kegyelemben részesítheti a FŰRÉSZ Unió polgárait. Amikor már minden bírósági lehetőség elfogyott, akkor tud egy elítélt Igazságossághoz fordulni.
 
-### Ilanta
+### [Ilanta](./Helyszín:-Ilanta-bolygó)
 
 A bolygónak csak a pereme lakható, mert a bolygó szinkronizáltan kering a csillaga körül. Azaz az egyik oldala folyamatos napfénynek van kitéve, a másik fele állandó éjszakában dermedt meg. Míg ezeken az extrém féltekéken is élnek különleges fajok, az élet túlnyomó része A Peremen alakult ki, az állandó naplemente balzsamos, mediterrán melegében.
 
@@ -28,6 +28,6 @@ Domináns faja a keflár, amely a bolygó adottságainak és a magas páratartal
 
 A bolygón - főleg Zenithopolisz környékén, az elektronika hiánya miatt - kialakult, hogy hőlégballonokkal, pedálos repülőgépekkel közlekednek.
 
-### Seppanta
+### [Seppanta](./Helyszín:-Seppanta-bolygó)
 
 Az Olimpiabolygó. Ugyanabban a naprendszerben kering, mint Ilanta. A keflárok elterjesztették az olimpia szellemiségét a FŰRÉSZ Unióban, és kilobbizták, hogy terraformálják a Seppantát, naprendszerük második bolygóját. Mivel rengeteg a FŰRÉSZ unió faja, rengeteg különböző fizikai adottsággal, ezért rengeteg sportágban versengenek. Az olimpiai játékok is jóval tovább tartanak.
