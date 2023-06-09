@@ -4,4 +4,10 @@ A bolygónak csak a pereme lakható, mert szinkronizáltan kering a csillaga kö
 
 Ilanta kisméretű bolygó, gravitációja meglehetősen alacsony, valamint sűrű a légköre. Ennek köszönhetően lett domináns faj a [keflár](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Kefl%C3%A1r), amely a bolygó adottságainak és a magas páratartalomnak köszönhetően a szárazföldön is létezni képes medúza faj.
 
+A Perem zöld gyűrűként fonja körbe a bolygót, dús legelők, hegyek tarkítják, melyek köözt vidám faházak, kis veteményesek és legelő állatok lelhetők fel.
+
 A bolygón - főleg Zenithopolisz környékén, az elektronikus eszközök konstans meghibásodása miatt - a távolságok leküzdésére hőlégballonokat és pedálos repülőgépeket használnak.
+
+A populáció igen alacsony, a technológiai hiánya szinte mindenkit elriaszt.
+
+Űrhajók képesek - a fővárostól viszonylagos távolságban - leszállni, de csak rövid időt bírnak ki meghibásodás nélkül.
