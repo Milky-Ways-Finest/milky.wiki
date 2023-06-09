@@ -8,7 +8,7 @@ Zenitopolisz a FŰRÉSZ unió szinte már misztikus helye, szellemiségének kii
 
 ---
 
-⭕ INNEN LEFELÉ ÚJRAFOGALMAZANDÓ, EGYES RÉSZEK ÁTKERÜLNEK A "FŰRÉSZ UNIÓ SZÓCIKKBE ⭕ 
+⭕ INNEN LEFELÉ ÚJRAFOGALMAZANDÓ, EGYES RÉSZEK ÁTKERÜLNEK A "CIVILIZÁCIÓ: FŰRÉSZ UNIÓ" SZÓCIKKBE ⭕ 
 
 Igazságosság a "legfelsőbb bíró", aki ritkán szólal meg, és figyelmezteti népét, hogy a törvénynek nem a betűje, hanem a szellemisége számít.
 
