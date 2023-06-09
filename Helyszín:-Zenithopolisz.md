@@ -22,16 +22,6 @@ Ezen kívül bárki folyamodhat audienciáért Igazságossághoz, hogy az alkotm
 
 Igazságosság kegyelemben részesítheti a FŰRÉSZ Unió polgárait. Amikor már minden bírósági lehetőség elfogyott, akkor tud egy elítélt Igazságossághoz fordulni.
 
-### [Ilanta](./Helyszín:-Ilanta-bolygó)
+A keflár nép számára fontos a sport, az Olimpia állandóan központi beszédtéma és fontos tényező.
 
-A bolygónak csak a pereme lakható, mert a bolygó szinkronizáltan kering a csillaga körül. Azaz az egyik oldala folyamatos napfénynek van kitéve, a másik fele állandó éjszakában dermedt meg. Míg ezeken az extrém féltekéken is élnek különleges fajok, az élet túlnyomó része A Peremen alakult ki, az állandó naplemente balzsamos, mediterrán melegében.
-
-Az Ilanta kis méretű bolygó, alacsony a gravitációja, és sűrű a légköre.
-
-Domináns faja a keflár, amely a bolygó adottságainak és a magas páratartalomnak köszönhetően a szárazföldön létezni képes medúza faj.
-
-A bolygón - főleg Zenithopolisz környékén, az elektronika hiánya miatt - kialakult, hogy hőlégballonokkal, pedálos repülőgépekkel közlekednek.
-
-### [Seppanta](./Helyszín:-Seppanta-bolygó)
-
-Az Olimpiabolygó. Ugyanabban a naprendszerben kering, mint Ilanta. A keflárok elterjesztették az olimpia szellemiségét a FŰRÉSZ Unióban, és kilobbizták, hogy terraformálják a Seppantát, naprendszerük második bolygóját. Mivel rengeteg a FŰRÉSZ unió faja, rengeteg különböző fizikai adottsággal, ezért rengeteg sportágban versengenek. Az olimpiai játékok is jóval tovább tartanak.
+Igazságosság kiléte nem titok, mindenki tisztában van nevével és fajával, de azzal nem, hogy a [Karavánból](./Civilizáció:-Karaván) származik.
