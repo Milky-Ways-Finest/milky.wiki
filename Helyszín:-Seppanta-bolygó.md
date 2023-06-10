@@ -34,7 +34,7 @@ Az Unió építészeti technológiáinak legjavát felvonultatta a csarnokok és
 A versenyzők ellátása kiváló, mindenhol polgári csúcstechnológiát találhatunk.
 
 ## Katonai erő
-⭕Felszínen⭕
+A felszínen katonai erő nem, csak számos rendfenntartói alakulat (az esetleges sporthuligánok megfékezésére) és rendőrség működik.
 
 A bolygó körül kering egy uniós helyőrségi bázis. Legrosszabb esetben a közeli [Ilanta](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Ilanta-bolyg%C3%B3) védelmi alakulatai is képesek besegíteni.
 
