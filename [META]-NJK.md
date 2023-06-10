@@ -1,6 +1,7 @@
 A Nem Játékos Karakterek gyűjtő- és metaoldala.
 
 - [Agrox](./NJK:-Agrox-(infobr%C3%B3ker)) (infobróker) ℹ️
+- [Aloe Kacs](./NJK:-Aloe-Kacs) (Verdant származású influenszer)
 - [Argruk](./NJK:-Argruk) (tőzsdemágnás, újgazdag balfék az Expón)
 - [Astaala](./NJK:-Astaala-az-%C5%B1rcsiga) (űrcsiga kereskedő)
 - [Astorius](./NJK:-Astorius) (Építész az Expón)
@@ -22,6 +23,7 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Kilégzés](./NJK:-Kil%C3%A9gz%C3%A9s) (Értelmes gombatelep, hacker) ⭐
 - [Kommander Generális](./Helysz%C3%ADn:-Pengan#kommander-gener%C3%A1lis) (Harcművész, specialista, katonai parancsnok Penganon) ✝️
 - [Korall báró](./NJK:-Korall-B%C3%A1r%C3%B3) (Tengeri-csillag űrhajó kapitány)
+- [Karm Candyhill](./NJK:-Kram-Candyhill) (Verdant származású Konzorcium-igazgatótanács tag)
 - [Krr'takh parancsnok](./NJK:-Krr'takh-parancsnok) (Őrült sáskaember parancsnok) ✝️
 - [Lengua Mierda](./Helysz%C3%ADn:-Pengan#lengua-mierda-kancell%C3%A1r) (Pengan bolygó kancellárja)
 - [Lian Bastul](./NJK:-Lian-Bastul) (ex-uniós hírszerző, magánnyomozó) ℹ️
