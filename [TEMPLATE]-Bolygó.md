@@ -1,13 +1,19 @@
-<!-- Bevezető: egy-két mondatos nagyon alap információk. Civilizáció (linkkel), naprendszer (linkkel), kapcsolódó bolygók csak felsorolva. Pár szavas jellemzők. Fontos személy megemlítése. -->
+<!-- Bevezető: egy-két mondatos nagyon alap információk. Civilizáció (linkkel), naprendszer (linkkel), kapcsolódó bolygók csak felsorolva. Pár szavas jellemzők. Fontos személyek név szerinti említése. -->
 
 ## Geológia
-<!-- Főbb jellemzők, mint klimatikus viszonyok, lakható területek, bolygó mozgási/keringési jellemzői, fontos kontinensek, időjárás -->
+<!-- Főbb földtani jellemzők, klimatikus viszonyok, lakható területek, bolygó mozgási/keringési jellemzői, fontos kontinensek, időjárás -->
 
 ## Populáció
 <!-- A népesség mennyisége, eloszlása -->
 
 ## Fajok
-<!-- Domináns és értelmes fajok, egyéb, a helyre jellemző egyedi fajok, viszonyuk. -->
+<!-- Domináns és értelmes fajok, egyéb, a helyre jellemző egyedi fajok, viszonyuk. A faj jellemzőinek leírását külön szócikkbe, ide csak linket. A bolygóhoz való viszony, betöltött hierarchikus szerep jöhet ide. -->
 
 ## Technológia
-<!-- -->
+<!-- Fejlettség, elterjedtség, jelleg. Hasonlítás más civilizációkhoz. -->
+
+## Katonai erő
+<!-- Hadsereg jellege, volumene. Védekezőképesség, támadó kapacitások (felszíni, légköri és űrharc szinten). -->
+
+## Fontos személyek
+<!-- A bolygón élő, vagy megfordult jelentős személyek, történelmi alakok. -->
