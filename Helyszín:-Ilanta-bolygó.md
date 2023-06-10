@@ -10,7 +10,7 @@ A Perem zöld gyűrűként fonja körbe a bolygót, dús legelők, hegyek tarkí
 
 ### Technológia (LEVEL-1 titok)
 
-Igazságosság testéből szándékosan olyan elektromágneses hullámokat bocsát ki, amelyek a bolygó nagy részén kis idő elteltével az elektronikai eszközöket tönkreteszik. Ennek oka, hogy az öreg hajtómű nyugalmat és rejteket szeretne. Kiléte nem titok, de származása (Karaván) igen.
+Igazságosság testéből szándékosan olyan elektromágneses hullámokat bocsát ki, amelyek a bolygó nagy részén kis idő elteltével az elektronikai eszközöket tönkreteszik. Ennek oka, hogy az öreg hajtómű nyugalmat és rejteket szeretne. Kiléte nem titok, de  [származása (Karaván)](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#terv-az-%C3%A9l%C5%91-hajt%C3%B3m%C5%B1vek-megalkot%C3%A1s%C3%A1ra) igen.
 
 A fentiek miatt Zenithopolisz szinte megközelíthetetlen modern eszközökkel. A távolságok leküzdésére hőlégballonokat, pedálos repülőgépeket és hajtányokat használnak. A lebegő várostól pár száz kilométerre rövid időre már le lehet szállni űrhajóval komolyabb műszaki károsodás nélkül, onnan viszont már csak a fent említett mechanikus szerkezetekkel lehet továbbutazni. Ilantát kiterjedt sínhálózat fonja be, melyen főleg hajtányok közlekednek.
 
