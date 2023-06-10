@@ -30,7 +30,7 @@ Az anyabolygójukon az intelligenciájukra nem volt igazán szükség a túlél�
 
 A lorñonok nem viccesek. Mégis folyton próbálkoznak, ám a favicceik galaxisszerte süket fülekre találnak.
 
-Vonzódnak a bürokratikus intézmények iránt. Ösztönösen organizálnak, rendszereznek, iktatnak, kérvényeznek, iratokat rendeznek, három példányban beadnak. Hatékonyságuk a FŰRÉSZ Unió komplikált demokráciájának az olajává teszi őket. Minden pillérbolygón megtalálhatóak, a hivatalokat ők népesítik be. A hivatalok úgy vannak kialakítva, mint óriási madárkalitkák, amelyekben 3D-ben elrendezve az egekig érnek az irattartók, amelyeknek a szisztémáját egyes-egyedül a lorñonok látják át. Persze a FŰRÉSZ Unió annyira inkluzív, hogy minden hivatal teljesen bejárható más lények számára is, de annyira hatástalanul végzik a munkát a lorñonokhoz képest, hogy a madarak gyakorlatilag teljesen kisajátították maguknak a területet.
+Vonzódnak a bürokratikus intézmények iránt. Ösztönösen organizálnak, rendszereznek, iktatnak, kérvényeznek, iratokat rendeznek, három példányban beadnak. Hatékonyságuk a FŰRÉSZ Unió komplikált demokráciáját olajozza hatékonyan. Minden pillérbolygón megtalálhatóak, a hivatalokat ők népesítik be. A hivatalok úgy vannak kialakítva, mint óriási madárkalitkák, amelyekben 3D-ben elrendezve az egekig érnek az irattartók. Ezt a szisztémát egyes-egyedül a lorñonok látják át. Persze a FŰRÉSZ Unió annyira inkluzív, hogy minden hivatal teljesen bejárható más lények számára is, de annyira hatékonytalan az így végzett munka a lorñonokhoz képest, hogy a madarak gyakorlatilag teljesen kisajátították maguknak a területet.
 
 Mesterien terveznek. Bolygóközi űrforgalmat, épületeket, űrhajókat, városokat, ökoszisztémákat, szinte bármit. Továbbá politikusok alatt dolgozó irodisták, minisztériumi megbízottak, és hasonló fontos, de közönségkapcsolatot nem igénylő feladatot látnak el. 
 
@@ -40,10 +40,9 @@ A többi fajhoz képest nem különösebben szociábilisak, evolúciójuk ugrás
 
 Szenvtelenségük sokszor a szervezett bűnözés felé sodorja őket. Gyakran ők a maffiafőnökök és korrupt politikusok jobbkezei.
 
-Az anyanyelvük cserregő, de a papagájok módjára ők is képesek beszélni az Unió sztenderd nyelvén. Mára a legtöbb lorñon gyakorlatilag anyanyelveként beszéli az Unió közös nyelvét. 
+Az anyanyelvük cserregő, de papagájok módjára ők is képesek beszélni az Unió sztenderd nyelvén. Mára a legtöbb lorñon gyakorlatilag anyanyelveként beszéli az Unió közös nyelvét. 
 
 ## Aspektus
 
 - Túlkomplikált tervem mindig jól sül el
 - Az ördög a részletekben rejlik
-
