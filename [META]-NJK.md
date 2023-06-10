@@ -13,7 +13,7 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Doktor Schmetterling](./Helysz%C3%ADn:-Pengan#doktor-schmetterling) (emberiségellenes bűnökkel vádolt kutató és doktor - Pengan bolygóján) ✝️
 - [El Amigo](./Helysz%C3%ADn:-Pengan#el-amigo) (nafta junkie élő hajtómű)
 - [Elior Klosto](./NJK:-Elior-Klosto) (syle maffiafőnök)
-- [El Presidente Rey Generalissimo Excelencia](./Helysz%C3%ADn:-Pengan#el-presidente-rey-generalissimo-excelencia) ✝️
+- [El Presidente Rey Generalissimo Excelencia](./Helysz%C3%ADn:-Pengan#el-presidente-rey-generalissimo-excelencia) (Pengan (volt) uralkodója) ✝️
 - [Erények](./NJK:-Erények-(élő-hajtóművek)) (a Karaván ősi élő hajtóművei)
 - [Geid Baul](./NJK:-Geid-Baul) (Csillagközi maffiózó, ex-szekus, a parti nemezise)
 - [Grkxx27](./NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus) (inszektoid vándorfilozófus)
