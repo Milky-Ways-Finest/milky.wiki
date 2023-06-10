@@ -46,3 +46,4 @@ Az anyanyelvük cserregő, de papagájok módjára ők is képesek beszélni az 
 
 - Túlkomplikált tervem mindig jól sül el
 - Az ördög a részletekben rejlik
+- Jól esik ez a kis napfény két iktatás között
