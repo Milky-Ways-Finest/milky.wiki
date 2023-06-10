@@ -1,6 +1,9 @@
 A [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) területén található bolygó, amely a lebegő városnak, [Zenitopolisznak](./Helysz%C3%ADn:-Zenithopolisz) ad otthont, mely az [Igazságosság](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) nevű [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) lakhelye. Testvérbolygója a [Seppanta](./Helysz%C3%ADn:-Seppanta-bolyg%C3%B3).
 
-## Geológia
+## Története
+⭕
+
+## Geológia, geográfia, földrajz
 
 A bolygónak csak a pereme lakható, mert szinkronizáltan kering a csillaga körül, így egyik oldala folyamatos napfénynek van kitéve, a másik fele pedig állandó éjszakában dermedt meg. Bár még ezeken az extrém féltekéken is élnek különleges fajok, az élet túlnyomó része _A Peremen_ alakult ki, az állandó naplemente balzsamos, mediterrán melegében. Ilantát hatalmas óceánok borítják, így a hőkiegyenlítődés segít a peremen kívüli rendkívüli meleg és hideg kompenzálásában - igaz, még így sem választja szinte senki az örök forróság és a végtelen hideg kontinenseit.
 
