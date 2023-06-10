@@ -1,7 +1,7 @@
 <!-- Bevezető: egy-két mondatos nagyon alap információk. Civilizáció (linkkel), naprendszer (linkkel), kapcsolódó bolygók csak felsorolva. Pár szavas jellemzők. Fontos személyek név szerinti említése. -->
 
 ## Geológia
-<!-- Főbb földtani jellemzők, klimatikus viszonyok, lakható területek, bolygó mozgási/keringési jellemzői, fontos kontinensek, időjárás -->
+<!-- Főbb földtani jellemzők, klimatikus és légköri viszonyok, időjárás, lakható területek, bolygó mozgási/keringési jellemzői, fontos kontinensek. -->
 
 ## Populáció
 <!-- A népesség mennyisége, eloszlása -->
