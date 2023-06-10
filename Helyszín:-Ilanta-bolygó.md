@@ -17,3 +17,11 @@ A fentiek miatt Zenithopolisz szinte megközelíthetetlen modern eszközökkel. 
 ### Populáció
 
 A bolygó populációja igen alacsony, a technológia hiánya szinte mindenkit elriaszt.
+
+### Fajok
+
+A keflárokon kívül számos [lorñon](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Lor%C3%B1on) él a fővárosban.
+
+A peremen, a hegyek és mezők lakói főleg a ⭕TODO⭕ fajokból kerülnek ki.
+
+A bolygó végtelenül fagyos és forró területein hatalmas, állati értelemmel rendelkező lények élnek, melyek igen veszélyesek. A velük való - sikeresen túlélt - találkozások elképesztően ritkák, már csak azért is, mert minek menne oda bárki is.. Így a róluk szóló feljegyzések, eredetük kilétét taglaló leírások erősen meseszerűek és mítikus köntöst kaptak.
