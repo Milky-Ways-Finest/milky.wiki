@@ -1,5 +1,8 @@
 <!-- Bevezető: egy-két mondatos nagyon alap információk. Civilizáció (linkkel), naprendszer (linkkel), kapcsolódó bolygók csak felsorolva. Pár szavas jellemzők. Fontos személyek név szerinti említése. -->
 
+## Története
+<!-- Civilizáció kialakulása, ha tagja egy civilizációnak, ahhoz való csatlakozása. Háborúk, nagy történelmi események. Szövetségek, ellenségek. Status quo. -->
+
 ## Geológia, geográfia, földrajz
 <!-- Főbb földtani jellemzők, klimatikus és légköri viszonyok, időjárás, lakható területek, bolygó mozgási/keringési jellemzői, fontos kontinensek. -->
 
