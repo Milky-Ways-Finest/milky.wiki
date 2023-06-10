@@ -38,8 +38,9 @@ Azok a bolygók és naprendszerek, amelyeken az Unió szervezetének a tartóosz
   - [Ilanta](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Ilanta-bolyg%C3%B3)
     - Főváros: [Zenithopolisz](./Helysz%C3%ADn:-Zenithopolisz) ([Igazságosság](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) székhelye, [keflárok](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Kefl%C3%A1r) lakóhelye)
   - [Seppanta](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Seppanta-bolyg%C3%B3) (Ilanta testvérbolygója, olimpia-bolygó)
-- ⭕XYZ bolygó?
-  - Főváros: [Protopolisz](./Helysz%C3%ADn:-Protopolisz) (Az Unió fővárosa)
+- ⭕ZXV naprendszer? 
+  - ⭕XYZ bolygó?
+    - Főváros: [Protopolisz](./Helysz%C3%ADn:-Protopolisz) (Az Unió fővárosa)
 
 ---
 
