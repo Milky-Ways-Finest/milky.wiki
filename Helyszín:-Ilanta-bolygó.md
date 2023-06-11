@@ -1,4 +1,4 @@
-A [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) - **IGAZ naprendszer** területén található bolygó, amely a lebegő városnak, [Zenitopolisznak](./Helysz%C3%ADn:-Zenithopolisz) ad otthont, mely az [Igazságosság](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) nevű [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) lakhelye.
+A [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) - **IGAZ naprendszer** területén található bolygó. Fővárosa [Zenitopolisz](./Helysz%C3%ADn:-Zenithopolisz) amely az [Igazságosság](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) nevű [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) lakhelye.
 
 Testvérbolygója a [Seppanta](./Helysz%C3%ADn:-Seppanta-bolyg%C3%B3).
 
