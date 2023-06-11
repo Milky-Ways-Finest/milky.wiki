@@ -11,9 +11,9 @@ Diszfunkcionális Unió, hivatalos nevén FŰRÉSZ Unió.
 * **Sz**övetséges
 * **U**niója
 
-Megszámlálhatatlan számú faj nehézkes, lomhán működő szuper PC uniója. A bürokrácia szintje olyan magas, hogy emiatt (mellékhatásként) rendkívül alacsony a korrupció.
+Megszámlálhatatlan számú faj nehézkes, lomhán működő szuper PC uniója. A bürokrácia szintje olyan magas, hogy emiatt (mellékhatásként) rendkívül alacsony a korrupció. [Pénzneme](./%5BStat%5D-P%C3%A9nznemek) a FŰRÉSZÓ.
 
-[Pénzneme](./%5BStat%5D-P%C3%A9nznemek) a FŰRÉSZÓ.
+---
 
 - [Domináns faj, fajok](#domin%C3%A1ns-faj-fajok)
 - [Államberendezkedés](#%C3%A1llamberendezked%C3%A9s)
