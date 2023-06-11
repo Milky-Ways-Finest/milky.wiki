@@ -1,3 +1,7 @@
+⭕ Ez egy draft oldal, ahol vázlatosan a lényeget írjuk le.
+
+⭕ Az átfogalmazott, megfelelő bekezdésekbe tördelt szöveg mehet a végleges [Civilizáció: FŰRÉSZ Unió](./Civilizáció:-FŰRÉSZ-Unió#történelem) szócikkbe.
+
 ## FŰRÉSZ Unió eredete
 
 Torfokkal harcoltak, össze kellett fogni az egymástól külön élő népeknek. Katonai szövetségnek indult. Sok a lakható bolygó, nyersanyag.
