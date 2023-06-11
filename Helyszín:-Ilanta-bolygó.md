@@ -1,7 +1,6 @@
-Lokáció: [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) - **IGAZ naprendszer**
+**Lokáció**: [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) - **IGAZ naprendszer**
 
-Az Unió 
-Fővárosa [Zenitopolisz](./Helysz%C3%ADn:-Zenithopolisz) amely az [Igazságosság](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) nevű [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) lakhelye és az Unió szellemiségének kiindulópontja.
+Itt található az Unió szellemi bölcsője [Zenitopolisz](./Helysz%C3%ADn:-Zenithopolisz) amely az [Igazságosság](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) nevű [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) lakhelye.
 
 Testvérbolygója a [Seppanta](./Helysz%C3%ADn:-Seppanta-bolyg%C3%B3).
 
