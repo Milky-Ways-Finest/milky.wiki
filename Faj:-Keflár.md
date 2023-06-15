@@ -17,6 +17,10 @@ Medúzaszerű szárazföldi faj. Gyakori a testszőrzet, leginkább a szakáll. 
 
 ## Jellemzők
 
-Orgonaszóhoz hasonló sípoló, zenélő nyelven kommunikálnak. Az írásbeliségük különleges, mert egyszerre több csápjukkal írnak egy kör alakú papíron spirálszerűen befelé. Valójában nagyon nehéz így írniuk, mert az írásbeliség megszületése óta a csápjaik az evolúció során máshogyan fejlődtek, és egyre nehezebb lett alkalmazkodniuk az íráshoz.
+Orgonaszóhoz hasonló sípoló, zenélő nyelven kommunikálnak. 
+
+Az írásbeliségük különleges, mert egyszerre több csápjukkal írnak egy kör alakú papíron spirálszerűen befelé. Valójában nagyon nehéz így írniuk, mert az írásbeliség megszületése óta a csápjaik az evolúció során máshogyan fejlődtek, és egyre nehezebb lett alkalmazkodniuk az íráshoz.
+
+Ez az írásmód valójában teljesen alkalmatlan a jog szövegének következetes, összefüggő gondolatiságának a feljegyzésére. Ezért a FŰRÉSZ Unió jogi szövegeit igen nehéz értelmezni és lefordítani. Erre külön szakértőket alkalmaznak a 🔴 TODO 🔴 polip fajból, akiknek épp az a különleges tulajdonsága, hogy a csápjaikkal egyszerre több nyelven képesek írni. 
 
 ## Aspektus
