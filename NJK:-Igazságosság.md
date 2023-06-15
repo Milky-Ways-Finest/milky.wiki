@@ -1,0 +1,36 @@
+Élő hajtómű, a Karaván Erényeinek egyike. Már nem a Karaván tagjaként létezik. A FŰRÉSZ Unió Ilanta bolygóján Zenitholopisz alapítója.
+
+<!-- Kép 350x350 méretben belinkelve a repóból a pics folderből -->
+
+**Faja**: [Élő hajtómű](./Faj:-Élő-hajtómű)
+
+**Született**: év (hány éves)
+
+**Külseje**: Zenithopolisz városa alkotja a testét. A város főterén egy elképesztű méretű orgona a hangképző szerve - tulajdonképpen ezt tekintik Igazságosságnak, mert itt lehet vele beszélni.
+
+**Beszélt nyelv**: a keflárok orgonaszószerű nyelvén tud csak "megszólalni".
+
+**Lakhelye**: [Ilanta bolygó](./Helyszín:-Ilanta-bolygó), [Zenithopolisz](./Helyszín:-Zenithopolisz)
+
+## Háttértörténet
+
+* A kor hajnalán / az előző kor végén teremtették a Karaván alapító népei. A Hajnal farkasai (argyn) fajának egyik tagja áldozta fel a lelkét, hogy abból megszülessen Igazságosság. Az emlékeit nem őrzi, de a személyiségét, faji jellemzőit igen.
+* Az Orion-ködbe érkezésük után, mikor Bölcsesség kivált a Karavánból, arra szavazott, hogy a Karaván bővüljön a Humánoktól vásárolt térhajtóművekkel.
+* A szavazás döntetlenül alakult, széthúzáshoz vezetett, és a többiekkel együtt Igazságosság is elhagyta a Karavánt. Az Orion-ködben telepedett meg. 
+* Megalapította [Zenithopolisz](./Helyszín:-Zenithopolisz) városát Ilanta bolygóján, ahol a keflár faj volt az őshonos. Képes a keflárok sípoló, orgonaszószerű nyelvén hangot képezni, mióta a keflárok épített neki egy erre alkalmas hangszert.
+* Zenithopolisz városának az építőanyaga Igazságosság szerves része.
+* Ő írta a FŰRÉSZ Unió alkotmányát, és annak összes további 237 kiegészítését.
+
+## Jellemzők
+
+Alapvetően jóindulatú, nem előítéletes élőlény.
+Nem meggyőzhetetlen, de alapvetően nagyon szigorúan ragaszkodik az elveihez. 
+
+## Aspektusok
+
+* Az igazság vak
+* A törvény szellemisége, nem a betűje
+
+## Események
+
+<!-- * Felsorolás arról, ami a játékban történt vele -->
