@@ -1,10 +1,12 @@
-A [FŰRÉSZ Unió](./Civilizáció:-FŰRÉSZ-Unió) tagjai.
-
 ![quelm by midjourney](https://raw.githubusercontent.com/Milky-Ways-Finest/milky/master/pics/quelm-small.jpg)
 
 ### Kinézet
 
 Magas, vékony testalkatú, kitinpáncélos lények. Kezeik rákollószerűek, fejükön, hátukon aprócska uszonyok vannak. Teljesen kétéltűek. Furcsa, recsegő, szörcsögő hangon beszélik az anyanyelvüket.
+
+### Szövetség, hovatartozás
+
+A Quelm civilizáció a [FŰRÉSZ Unió](./Civilizáció:-FŰRÉSZ-Unió) tagja.
 
 ### Történet
 
