@@ -41,3 +41,7 @@ A bolygó körül kering egy uniós helyőrségi bázis. Legrosszabb esetben a k
 ## Fontos személyek
 ⭕
 <!-- A bolygón élő, vagy megfordult jelentős személyek, történelmi alakok. -->
+
+## Események
+<!-- Ide jönnek felsorolásszerűen a parti kalandjai során ezen a bolygón történt említésre méltó események -->
+<!-- Link az aktuális kaland ticket-jére innen: https://github.com/Milky-Ways-Finest/milky/issues -->
