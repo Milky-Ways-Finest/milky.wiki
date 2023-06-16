@@ -1,12 +1,14 @@
 ⭕Jelenleg: draft fogalmazás. Rendesen átfogalmazni ⭕
 
-Élő hajtómű, a Karaván Erényeinek egyike. Már nem a Karaván tagjaként létezik. A FŰRÉSZ Unió Ilanta bolygóján Zenitholopisz alapítója.
+Élő hajtómű, a [Karaván](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n) Erényeinek egyike, de jelenleg már saját útját járja. A [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) Ilanta bolygóján Zenitholopisz város alapítója.
 
 <!-- Kép 350x350 méretben belinkelve a repóból a pics folderből -->
 
+## Adatok
+
 **Faja**: [Élő hajtómű](./Faj:-Élő-hajtómű)
 
-**Született**: év (hány éves)
+**Született**: ⭕ év (⭕hány éves)
 
 **Külseje**: Zenithopolisz városa alkotja a testét. A város főterén egy elképesztű méretű orgona a hangképző szerve - tulajdonképpen ezt tekintik Igazságosságnak, mert itt lehet vele beszélni.
 
