@@ -14,7 +14,7 @@
 
 ## Háttértörténet
 
-* A kor hajnalán / az előző kor végén teremtették a Karaván alapító népei. A Hajnal farkasai (argyn) fajának egyik tagja áldozta fel a lelkét, hogy abból megszülessen Igazságosság. Az emlékeit nem őrzi, de a személyiségét, faji jellemzőit igen.
+* A kor hajnalán / az előző kor végén teremtették a Karaván alapító népei. A Hajnal farkasai ([argyn](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Argyn)) fajának egyik tagja áldozta fel a lelkét, hogy abból megszülessen Igazságosság. Az emlékeit nem őrzi, de a személyiségét, faji jellemzőit igen.
 * Az Orion-ködbe érkezésük után, mikor Bölcsesség kivált a Karavánból, arra szavazott, hogy a Karaván bővüljön a Humánoktól vásárolt térhajtóművekkel.
 * A szavazás döntetlenül alakult, széthúzáshoz vezetett, és a többiekkel együtt Igazságosság is elhagyta a Karavánt. Az Orion-ködben telepedett meg. 
 * Megalapította [Zenithopolisz](./Helyszín:-Zenithopolisz) városát [Ilanta](./Helyszín:-Ilanta-bolygó) bolygóján, ahol a [keflár](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Kefl%C3%A1r) faj volt az őshonos. Képes a keflárok sípoló, orgonaszószerű nyelvén hangot képezni, mióta a keflárok épített neki egy erre alkalmas hangszert.
