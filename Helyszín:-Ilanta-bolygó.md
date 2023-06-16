@@ -1,6 +1,6 @@
 **Lokáció**: [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) - ⭕IGAZ⭕ naprendszer
 
-Itt található az Unió szellemi bölcsője [Zenitopolisz](./Helysz%C3%ADn:-Zenithopolisz) amely az [Igazságosság](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) nevű [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) lakhelye.
+Itt található az Unió szellemi bölcsője [Zenitopolisz](./Helysz%C3%ADn:-Zenithopolisz) amely az [Igazságosság](./NJK:-Igazs%C3%A1goss%C3%A1g) nevű [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) lakhelye.
 
 Testvérbolygója a [Seppanta](./Helysz%C3%ADn:-Seppanta-bolyg%C3%B3).
 
@@ -11,7 +11,7 @@ Testvérbolygója a [Seppanta](./Helysz%C3%ADn:-Seppanta-bolyg%C3%B3).
 
 Naprendszerének legbelső bolygója, csak a pereme lakható, mert szinkronizáltan kering a csillaga körül, így egyik oldala folyamatos napfénynek van kitéve, a másik fele pedig állandó éjszakában dermedt meg. Bár még ezeken az extrém féltekéken is élnek különleges fajok, az élet túlnyomó része _A Peremen_ alakult ki, az állandó naplemente balzsamos, mediterrán melegében. Ilantát hatalmas óceánok borítják, így a hőkiegyenlítődés segít a peremen kívüli extrém meleg és hideg kompenzálásában - igaz, még így sem választja szinte senki az örök forróság és a végtelen hideg kontinenseit.
 
-Ilanta kisméretű bolygó, gravitációja meglehetősen alacsony, valamint sűrű a légköre. Ennek köszönhetően lett domináns faj a [keflár](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Kefl%C3%A1r), amely a bolygó adottságainak és a magas páratartalomnak köszönhetően a szárazföldön is létezni képes medúza faj.
+Ilanta kisméretű bolygó, gravitációja meglehetősen alacsony, valamint sűrű a légköre. Ennek köszönhetően lett domináns faj a [keflár](./Faj:-Kefl%C3%A1r), amely a bolygó adottságainak és a magas páratartalomnak köszönhetően a szárazföldön is létezni képes medúza faj.
 
 A Perem zöld gyűrűként fonja körbe a bolygót, dús legelők, hegyek tarkítják, melyek között vidám faházak, kis veteményesek és legelő állatok bukkannak fel.
 
@@ -20,7 +20,7 @@ A Perem zöld gyűrűként fonja körbe a bolygót, dús legelők, hegyek tarkí
 
 ## Technológia (LEVEL-1 titok)
 
-Igazságosság testéből szándékosan olyan elektromágneses hullámokat bocsát ki, amelyek a bolygó nagy részén kis idő elteltével az elektronikai eszközöket tönkreteszik. Ennek oka, hogy az öreg hajtómű nyugalmat és rejteket szeretne. Kiléte nem titok, de  [származása (Karaván)](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#terv-az-%C3%A9l%C5%91-hajt%C3%B3m%C5%B1vek-megalkot%C3%A1s%C3%A1ra) igen.
+Igazságosság testéből szándékosan olyan elektromágneses hullámokat bocsát ki, amelyek a bolygó nagy részén kis idő elteltével az elektronikai eszközöket tönkreteszik. Ennek oka, hogy az öreg hajtómű nyugalmat és rejteket szeretne. Kiléte nem titok, de [származása (Karaván)](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#terv-az-%C3%A9l%C5%91-hajt%C3%B3m%C5%B1vek-megalkot%C3%A1s%C3%A1ra) igen.
 
 A fentiek miatt Zenithopolisz szinte megközelíthetetlen modern eszközökkel. A távolságok leküzdésére hőlégballonokat, pedálos repülőgépeket és hajtányokat használnak. A lebegő várostól pár száz kilométerre rövid időre már le lehet szállni űrhajóval komolyabb műszaki károsodás nélkül, onnan viszont már csak a fent említett mechanikus szerkezetekkel lehet továbbutazni. Ilantát kiterjedt sínhálózat fonja be, melyen főleg hajtányok közlekednek.
 
@@ -44,4 +44,4 @@ A bolygó körül kering két uniós helyőrségi bázis jelentős űrvédelmi k
 
 ## Fontos személyek
 
-- [Igazságosság](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g), az élő hajtómű
+- [Igazságosság](./NJK:-Igazs%C3%A1goss%C3%A1g), az élő hajtómű
