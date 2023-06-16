@@ -10,7 +10,7 @@
 
 **Beszélt nyelv**: a keflárok orgonaszószerű nyelvén tud csak "megszólalni".
 
-**Lakhelye**: [Ilanta bolygó](./Helyszín:-Ilanta-bolygó), [Zenithopolisz](./Helyszín:-Zenithopolisz)
+**Lakhelye**: [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) - [Ilanta bolygó](./Helyszín:-Ilanta-bolygó) - [Zenithopolisz](./Helyszín:-Zenithopolisz)
 
 ## Háttértörténet
 
