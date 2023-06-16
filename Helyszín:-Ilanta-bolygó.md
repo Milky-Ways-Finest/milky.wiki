@@ -45,3 +45,7 @@ A bolygó körül kering két uniós helyőrségi bázis jelentős űrvédelmi k
 ## Fontos személyek
 
 - [Igazságosság](./NJK:-Igazs%C3%A1goss%C3%A1g), az élő hajtómű
+
+## Események
+<!-- Ide jönnek felsorolásszerűen a parti kalandjai során ezen a bolygón történt említésre méltó események -->
+<!-- Link az aktuális kaland ticket-jére innen: https://github.com/Milky-Ways-Finest/milky/issues -->
