@@ -1,6 +1,6 @@
 **Lokáció**: [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) - **IGAZ naprendszer** - [Ilanta bolygó](./Helyszín:-Ilanta-bolygó)
 
-Város, az [Igazságosság](./%5BMicroscope%5D-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g) nevű élő hajtómű székhelye, aki egyike a [Karaván](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n) legendás [Erényeinek](./%5BMicroscope%5D-Karav%C3%A1n#a-h%C3%A9t-hajt%C3%B3m%C5%B1-megsz%C3%BClet%C3%A9se). A város magasan a felszín felett lebeg, mindent behálózó fém vázszerkezete maga Igazságosság teste, aki átnemesítette a beléépített ötvözeteket és levegőben tartja a hatalmas tömeget.
+Város, az [Igazságosság](./NJK:-Igazságosság) nevű élő hajtómű székhelye, aki egyike a [Karaván](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n) legendás [Erényeinek](./%5BMicroscope%5D-Karav%C3%A1n#a-h%C3%A9t-hajt%C3%B3m%C5%B1-megsz%C3%BClet%C3%A9se). A város magasan a felszín felett lebeg, mindent behálózó fém vázszerkezete maga Igazságosság teste, aki átnemesítette a beléépített ötvözeteket és levegőben tartja a hatalmas tömeget.
 
 A hely ógörög hangulatot áraszt, a város közepén fekszik a főtér - más néven **Agóra** -, amelynek kellős közepén, kőépületekbe ágyazva megtalálható a hajtómű orra - itt lehet Igazságossággal személyesen is beszélni. A főváros alapvetően az államigazgatás és az élsportolók otthona. Lakosai a [keflárok](./Faj:-Keflár), szakállas szárazföldi medúzák tógában - sok köztük a filozófus, Igazságossággal együtt a FŰRÉSZ Unió egyik alapítói.
 
