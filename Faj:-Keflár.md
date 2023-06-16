@@ -1,10 +1,12 @@
-Medúzaszerű szárazföldi faj. Gyakori a testszőrzet, leginkább a szakáll. Legtöbbjük bongyor, göndör fürtökkel büszkélkedhet. Áttetsző, lábasfejű, sok végtaggal rendelkező, lebegő élőlények az [Igazságosság nevű Erény királyságában](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n#igazs%C3%A1goss%C3%A1g).  
+Medúzaszerű szárazföldi faj. Gyakori a testszőrzet, leginkább a szakáll. Legtöbbjük bongyor, göndör fürtökkel büszkélkedhet. Áttetsző, lábasfejű, sok végtaggal rendelkező, lebegő élőlények.
 
 <!-- Kép 350x350 méretben belinkelve a repóból a pics folderből -->
 
 ## Kinézet
 
 ## Ökölógia és élőhely
+
+Szinte kizárólag [Ilanta bolygón](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Ilanta-bolyg%C3%B3), annak is [Zenithopolisz](https://github.com/Milky-Ways-Finest/milky/wiki/Helysz%C3%ADn:-Zenithopolisz) városában élnek.
 
 ## Civilizációk
 
