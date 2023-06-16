@@ -17,20 +17,20 @@
 * A kor hajnalán / az előző kor végén teremtették a Karaván alapító népei. A Hajnal farkasai (argyn) fajának egyik tagja áldozta fel a lelkét, hogy abból megszülessen Igazságosság. Az emlékeit nem őrzi, de a személyiségét, faji jellemzőit igen.
 * Az Orion-ködbe érkezésük után, mikor Bölcsesség kivált a Karavánból, arra szavazott, hogy a Karaván bővüljön a Humánoktól vásárolt térhajtóművekkel.
 * A szavazás döntetlenül alakult, széthúzáshoz vezetett, és a többiekkel együtt Igazságosság is elhagyta a Karavánt. Az Orion-ködben telepedett meg. 
-* Megalapította [Zenithopolisz](./Helyszín:-Zenithopolisz) városát Ilanta bolygóján, ahol a keflár faj volt az őshonos. Képes a keflárok sípoló, orgonaszószerű nyelvén hangot képezni, mióta a keflárok épített neki egy erre alkalmas hangszert.
+* Megalapította [Zenithopolisz](./Helyszín:-Zenithopolisz) városát [Ilanta](./Helyszín:-Ilanta-bolygó) bolygóján, ahol a [keflár](https://github.com/Milky-Ways-Finest/milky/wiki/Faj:-Kefl%C3%A1r) faj volt az őshonos. Képes a keflárok sípoló, orgonaszószerű nyelvén hangot képezni, mióta a keflárok épített neki egy erre alkalmas hangszert.
 * Zenithopolisz városának az építőanyaga Igazságosság szerves része.
 * Ő írta a FŰRÉSZ Unió alkotmányát, és annak összes további 237 kiegészítését.
 
 ## Jellemzők
 
-Alapvetően jóindulatú, nem előítéletes élőlény.
-Nem meggyőzhetetlen, de alapvetően nagyon szigorúan ragaszkodik az elveihez. 
+- Alapvetően jóindulatú, nem előítéletes élőlény.
+- Nem meggyőzhetetlen, de alapvetően nagyon szigorúan ragaszkodik az elveihez. 
 
 ## Aspektusok
 
-* Az igazság vak
-* A törvény szellemisége, nem a betűje
+- Az igazság vak
+- A törvény szellemisége, nem a betűje
 
 ## Események
 
-<!-- * Felsorolás arról, ami a játékban történt vele -->
+<!-- Felsorolás arról, ami a játékban történt vele -->
