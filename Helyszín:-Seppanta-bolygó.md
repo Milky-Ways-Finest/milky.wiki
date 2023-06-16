@@ -1,4 +1,4 @@
-A [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) - IGAZ naprendszer területén található terraformált "olimpia"-bolygó.
+A [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) - ⭕IGAZ⭕ naprendszer területén található terraformált "olimpia"-bolygó.
 
 Testvérbolygója az [Ilanta](./Helysz%C3%ADn:-Ilanta-bolyg%C3%B3).
 
