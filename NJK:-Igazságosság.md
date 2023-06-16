@@ -1,3 +1,5 @@
+⭕Jelenleg: draft fogalmazás. Rendesen átfogalmazni ⭕
+
 Élő hajtómű, a Karaván Erényeinek egyike. Már nem a Karaván tagjaként létezik. A FŰRÉSZ Unió Ilanta bolygóján Zenitholopisz alapítója.
 
 <!-- Kép 350x350 méretben belinkelve a repóból a pics folderből -->
