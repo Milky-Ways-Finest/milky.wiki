@@ -44,4 +44,6 @@ A bolygó körül kering egy uniós helyőrségi bázis. Legrosszabb esetben a k
 
 ## Események
 <!-- Ide jönnek felsorolásszerűen a parti kalandjai során ezen a bolygón történt említésre méltó események -->
+
+## Kapcsolódó kalandok
 <!-- Link az aktuális kaland ticket-jére innen: https://github.com/Milky-Ways-Finest/milky/issues -->
