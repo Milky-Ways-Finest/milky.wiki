@@ -33,7 +33,7 @@
 ## Aspektusok
 
 - Az igazság vak
-- A törvény szellemisége, nem a betűje
+- A törvény szellemisége számít, nem a betűje
 
 ## Események
 
