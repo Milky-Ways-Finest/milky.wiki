@@ -295,7 +295,7 @@ Elment remetének és "átlagos" élő hajtóműveket vonzott maga köré követ
 
 ### Igazságosság
 
-Egy saját csillagrendszert ural a [FŰRÉSZ Unióban](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3), amelynek ő az igazságos vezetője. Székhelye a naprendszer egyik bolygója, [Ilanta](./Helysz%C3%ADn:-Ilanta-bolyg%C3%B3), melynek atmoszférájában a lebegő fővárost, [Zenithopoliszt](./Helysz%C3%ADn:-Zenithopolisz) az Unió szellemi és alkotmányos központját tartja a levegőben.
+Egy saját csillagrendszert ural a [FŰRÉSZ Unióban](./Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3), amelynek ő az igazságos vezetője. Székhelye a naprendszer egyik bolygója, [Ilanta](./Helysz%C3%ADn:-Ilanta-bolyg%C3%B3), melynek atmoszférájában a lebegő fővárost, [Zenithopoliszt](./Helysz%C3%ADn:-Zenithopolisz) az Unió szellemi és alkotmányos központját tartja a levegőben. Róla [bővebben itt](./NJK:-Igazságosság).
 
 ---
 
