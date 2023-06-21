@@ -16,6 +16,7 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [El Presidente Rey Generalissimo Excelencia](./Helysz%C3%ADn:-Pengan#el-presidente-rey-generalissimo-excelencia) (Pengan (volt) uralkodója) ✝️
 - [Erények](./NJK:-Erények-(élő-hajtóművek)) (a Karaván ősi élő hajtóművei)
 - [Geid Baul](./NJK:-Geid-Baul) (Csillagközi maffiózó, ex-szekus, a parti nemezise)
+- [Gritunicus](./wiki/NJK:-Gritunicus) (politólógus polip a FŰRÉSZ Unióban)
 - [Grkxx27](./NJK:-Grkxx27-v%C3%A1ndorfiloz%C3%B3fus) (inszektoid vándorfilozófus)
 - [Helmut Temüdzsin](./NJK:-Helmut-Tem%C3%BCdzsin) (torf, szuperhőst megszemélyesítő médiaszereplő)
 - [Hurvis Ulenor](./NJK:-Hurvis-Ulenor) (syle maffiózó, Elior Klosto utódja) ✝️
