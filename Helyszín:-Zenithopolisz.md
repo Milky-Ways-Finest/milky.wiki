@@ -24,4 +24,4 @@ A keflár nép számára fontos a sport, az Olimpia állandóan központi beszé
 
 Igazságosság kiléte nem titok, mindenki tisztában van nevével és fajával, de azzal nem, hogy a [Karavánból](./Civilizáció:-Karaván) származik.
 
-A Lovagrend egyszer nem fizette ki a tartozását mikor háborúztak. A nagykövetségükkel szemben egy hatalmas kijelzőn ott van az aktuális tartozásuk összege.
+A Lovagrend egyszer nem fizette ki a tartozását mikor háborúztak és az Unió kölcsönt adott. A Lovagrend nagykövetségével szemben egy hatalmas kijelzőn látható az aktuális tartozásuk összege - finom jelzésként, hogy "nem felejtettük ám el".
