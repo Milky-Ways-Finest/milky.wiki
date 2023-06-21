@@ -23,3 +23,5 @@ Igazságosság kegyelemben részesítheti a FŰRÉSZ Unió polgárait. Amikor m�
 A keflár nép számára fontos a sport, az Olimpia állandóan központi beszédtéma és fontos tényező.
 
 Igazságosság kiléte nem titok, mindenki tisztában van nevével és fajával, de azzal nem, hogy a [Karavánból](./Civilizáció:-Karaván) származik.
+
+A Lovagrend egyszer nem fizette ki a tartozását mikor háborúztak. A nagykövetségükkel szemben egy hatalmas kijelzőn ott van az aktuális tartozásuk összege.
