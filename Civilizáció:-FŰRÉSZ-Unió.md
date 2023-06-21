@@ -67,7 +67,7 @@ Ld. még [Civilizációk erőviszonyai - Hadi érdekérvényesítő erő szerint
 <!-- vagy pontozott listába szedve, ha h3 címsorokkal tagolva a játék szempontjából fontos szervezetek -->
 
 ## Személyek
-
+- [Gritunicus](./NJK:-Gritunicus), politológus polip
 <!-- vagy pontozott listába szedve, ha h3 címsorokkal tagolva a játék szempontjából fontos személyesek -->
 
 ## Események
