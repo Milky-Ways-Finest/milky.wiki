@@ -22,6 +22,24 @@ Refresh: 5
 
 Össz: 15
 
+## Skills
+
+- Perception
+- Maneuver
+- Physique
+- Astrogation
+- Shoot
+- Stealth
+- Intellect
+- Investigate
+- Spacewise (csak élő hajtómű)
+- Technology (szerelési képességek, ismeretek)
+- Will (kibervédelem)
+- Charisma
+- Intimidation (csak élő)
+- Manipulation (csak élő)
+- Resources (felszereltség) (élőnél: kontaktok, anyagiak stb.)
+
 ## Stunts
 
 - Hátsó szándék: behatolókapszula (alkalmanként egyszer használható)
