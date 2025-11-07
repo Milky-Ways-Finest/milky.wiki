@@ -98,3 +98,8 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 
 ### [Parti eddigi kalandjai](./%5BParti%5D-kalandjai)
 ### [Parti erőforrásai](./%5BParti%5D-er%C5%91forr%C3%A1sai)
+
+# TODO
+
+- Utazás szabályai naprendszereken belül
+- Érzékelők használata - intraplanetáris, interplanetáris lépték (bolygók közelében vs bolygók közötti utazáskor milyen letapogatókat lehet használni)
