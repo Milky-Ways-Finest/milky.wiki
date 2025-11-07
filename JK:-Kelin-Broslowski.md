@@ -52,6 +52,7 @@ Refresh: 6
 - Investigate: 1
 - Streetwise: 2
 - Technology: 0
+- Will: ???
 
 ### Social
 - Charisma: 1
