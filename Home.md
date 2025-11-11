@@ -69,7 +69,6 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 → [Civilizációk helyszínei](./%5BMETA%5D-Helysz%C3%ADnek)
 
 ---
-
 ### META oldalak
 
 - [Nem Játékos Karakterek (NJK)](./%5BMETA%5D-NJK)
@@ -80,11 +79,6 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 - [Microscope](./%5BMETA%5D-Microscope)
 
 ---
-### Nem állandó segítők
-* Hhur, aki különféle frissen elhalt lények testébe képes költözni, majd tovább egy másikba
-* [Rho’Nin](./NJK:-Rho'Nin) (libertárius sáskalény)
-
-
 # TODO
 
 - Utazás szabályai naprendszereken belül
