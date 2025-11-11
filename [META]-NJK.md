@@ -41,5 +41,4 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Zrbiz](./NJK:-Zrbiz,-herny%C3%B3) (a [Csillagpor Élménypark űrállomás](./Helysz%C3%ADn:-Csillagpor-%C3%89lm%C3%A9nypark-%C5%B1r%C3%A1llom%C3%A1s) menedzsere)
 
 ✝️: elhunyt\
-ℹ️: infobróker, infóforrás\
-⭐: parti segítője
+ℹ️: infobróker, infóforrás
