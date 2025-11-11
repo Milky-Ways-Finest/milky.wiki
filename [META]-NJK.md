@@ -21,7 +21,6 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Helmut Temüdzsin](./NJK:-Helmut-Tem%C3%BCdzsin) (torf, szuperhőst megszemélyesítő médiaszereplő)
 - [Hurvis Ulenor](./NJK:-Hurvis-Ulenor) (syle maffiózó, Elior Klosto utódja) ✝️
 - [Kadhira](./NJK:-Kadhira) (Torf kagán)
-- [Kilégzés](./NJK:-Kil%C3%A9gz%C3%A9s) (Értelmes gombatelep, hacker) ⭐
 - [Kommander Generális](./Helysz%C3%ADn:-Pengan#kommander-gener%C3%A1lis) (Harcművész, specialista, katonai parancsnok Penganon) ✝️
 - [Korall báró](./NJK:-Korall-B%C3%A1r%C3%B3) (Tengeri-csillag űrhajó kapitány)
 - [Karm Candyhill](./NJK:-Kram-Candyhill) (Verdant származású Konzorcium-igazgatótanács tag)
@@ -32,11 +31,8 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Madame Puta Hierro](./Helysz%C3%ADn:-Pengan#madame-puta-hierro-%C3%A9s-a-hierro-fi%C3%BAk) (Zsoldos, prostituált, madám, államtitkár Penganon)
 - [Mario](./NJK:-Mario,-a-gengszter-delfin) (gengszter delfin az Expóról)
 - [Mr Teufel](./NJK:-Mr-Teufel) (bérgyilkos alvezér, [Elior Klosto](./NJK:-Elior-Klosto) első embere) ✝️
-- [Művésznő](./NJK:-M%C5%B1v%C3%A9szn%C5%91) (alakváltó beszivárgó) ⭐
 - [Nexi](./NJK:-Nexi) (syle popsztár) ⭐
-- [Overkill](./NJK:-Overkill) (cuki mesterlövész csaj) ⭐
 - [Phin](./NJK:-Phin) (humán birodalmi kémnő)
-- [Rho'Nin](./NJK:-Rho'Nin) (libertárius kibersáska harcos) ⭐
 - [Rox](./NJK:-Rox-(producer)) (valóságshow (ex)producer)
 - [Stekina Danmore](./NJK:-Stekina-Danmore) (A [Tenebra Station](./Helysz%C3%ADn:-Tenebra-Station) igazgatónője)
 - [Ulsatron](./NJK:-Ulsatron) (A [Fuzzballs](./Szervezet:-Fuzzballs-zenekar) zenekar testőrrobotja)  ✝️??
