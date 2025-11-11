@@ -30,7 +30,6 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Madame Puta Hierro](./Helysz%C3%ADn:-Pengan#madame-puta-hierro-%C3%A9s-a-hierro-fi%C3%BAk) (Zsoldos, prostituált, madám, államtitkár Penganon)
 - [Mario](./NJK:-Mario,-a-gengszter-delfin) (gengszter delfin az Expóról)
 - [Mr Teufel](./NJK:-Mr-Teufel) (bérgyilkos alvezér, [Elior Klosto](./NJK:-Elior-Klosto) első embere) ✝️
-- [Nexi](./NJK:-Nexi) (syle popsztár) ⭐
 - [Phin](./NJK:-Phin) (humán birodalmi kémnő)
 - [Rox](./NJK:-Rox-(producer)) (valóságshow (ex)producer)
 - [Stekina Danmore](./NJK:-Stekina-Danmore) (A [Tenebra Station](./Helysz%C3%ADn:-Tenebra-Station) igazgatónője)
