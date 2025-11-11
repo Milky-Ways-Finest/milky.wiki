@@ -80,12 +80,6 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 - [Microscope](./%5BMETA%5D-Microscope)
 
 ---
-
-### Játékos karakterek
-* [Ulfur](./JK:-Ulfur) az űrviking
-* [Imperator Rex](./JK:-Imperator-Rex) a galateán bulicsászár
-* [Kelin Broslowski](./JK:-Kelin-Broslowski) a mestertolvaj syle macskalény
-
 ### A csapat NJK segítői
 * [Afrodité](./J%C3%A1rm%C5%B1:%20Afrodit%C3%A9) az élő hajtómű és űrhajó
 * [Kilégzés](./NJK:-Kil%C3%A9gz%C3%A9s) a hacker gombatelep
@@ -96,8 +90,6 @@ Az Orion-köd szektorban 12 fő civilizáció van jelen, amely politikai tényez
 * Hhur, aki különféle frissen elhalt lények testébe képes költözni, majd tovább egy másikba
 * [Rho’Nin](./NJK:-Rho'Nin) (libertárius sáskalény)
 
-### [Parti eddigi kalandjai](./%5BParti%5D-kalandjai)
-### [Parti erőforrásai](./%5BParti%5D-er%C5%91forr%C3%A1sai)
 
 # TODO
 
