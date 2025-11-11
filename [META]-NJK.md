@@ -8,7 +8,6 @@ A Nem Játékos Karakterek gyűjtő- és metaoldala.
 - [Barlon, a fehér](./Civiliz%C3%A1ci%C3%B3:-Hydro-Sz%C3%B6vets%C3%A9g#barlon-a-feh%C3%A9r) (Hydro-szövetség diplomata delfin)
 - [Bexter Pandora](./NJK:-Bexter-Pandora) (mestertolvaj)
 - [Bifff](./NJK:-Bifff) (űrfuvaros és naftaszőkítő)
-- [Chedar Broslowski](./NJK:-Chedar-Broslowski) (Kelin apja) ⭐
 - [Chivi](./NJK:-Chivi) (a Sneeper szövetség elnökének unokaöccse)
 - [Doktor Schmetterling](./Helysz%C3%ADn:-Pengan#doktor-schmetterling) (emberiségellenes bűnökkel vádolt kutató és doktor - Pengan bolygóján) ✝️
 - [El Amigo](./Helysz%C3%ADn:-Pengan#el-amigo) (nafta junkie élő hajtómű)
