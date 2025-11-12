@@ -1,3 +1,5 @@
+# Items
+
 Tárgyak, objektumok gyűjtő- és metaoldala.
 
 - [Amiara könnye](./Item:-Amiara-k%C3%B6nnye)
@@ -8,3 +10,6 @@ Tárgyak, objektumok gyűjtő- és metaoldala.
 - [Pengan lelke](./Item:-Pengan-lelke)
 - [Szépség Vége 2 és 3](./Item:-Sz%C3%A9ps%C3%A9g-V%C3%A9ge-2-%C3%A9s-3)
 - [Térkapu](./Item:-T%C3%A9rkapu)
+
+
+---

@@ -1,4 +1,4 @@
-## Microscope
+## Világtervezés
 
 A világ egyes részeit, civilizációit részben saját kútfőből, részben a [Microscope](https://www.lamemage.com/microscope/) nevű világépítő szerepjáték rendszer segítségével készítjük el. Ennek gyűjtő, [metaoldala itt található](./%5BMETA%5D-Microscope).
 
@@ -15,6 +15,9 @@ A világot meghatározó titok, például az [Élő hajtóművek](./Faj:-%C3%89l
 ### Level-3 titok
 Csak a mesélő tud róla 🙂
 
+<br />
+
+---
 ## Civilizációk adatlapja
 
 → [Civilizációk erőviszonyai](./Civiliz%C3%A1ci%C3%B3k-er%C5%91viszonyai)
@@ -34,6 +37,9 @@ Minden civilizáció leírható az alábbi - részben számszerűsített, részb
 - Tudományos fejlettség
 - A civilizáció fennállásának ideje
 
+<br />
+
+---
 ## Civilizációk közti viszony
 
 ### Diplomáciai
@@ -48,3 +54,5 @@ Minden civilizáció leírható az alábbi - részben számszerűsített, részb
 - szabad, de vámszabályozott
 - korlátozott
 - tiltott
+
+---

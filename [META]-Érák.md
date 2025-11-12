@@ -1,6 +1,8 @@
+# Érák
+ 
 Az Orion-köd szektorban számos, egymást váltó **éra** zajlott le. Ezek közül 4 olyan kor van, amiről még bármilyen emlék fennmaradt. Az érák alakulását a galaxis forgása befolyásolja: a csillagok keringése kavarja fel az amúgy statikus manahálót, így gyakoratilag az egyes érák a mágia _jellegének_ megváltozásával írhatóak le. Ez a változás mindig földmozgásszerű társadalmi, kulturális, katonai mozgásokat indít be, hiszen sokszor ami addig működött, többé már nem - és viszont. Civilizációk buknak el és emelkednek fel, a mágiatudományok szerepe sokszor átértékelődik.
 
-# 1. Matéria korszaka
+# 1. Matéria korszaka (jelen)
 **5000 évvel ezelőttől mostanáig.** A jelenlegi kor - nagyjából a közepén tartunk. 
 
 A mágia átalakult, és _fókuszokba_ vonult vissza. Ezek a fókuszok lehetnek tárgyak, élő hajtóművek, személyek. Ezeknek a mágikus ereje megnövekedett, de a "szabad mágia" megszűnt. Vannak mágikus térhálózatok, mint amilyen a galateán űr, de ezek passzív mágiát jelentenek csupán.
