@@ -1,6 +1,6 @@
 Faj: [orvó](./Faj:-Orvo), nőnemű
 
-A FŰRÉSZ Unió hírszerzője volt, most magán vállalkozást futtat. [Kelin](https://github.com/Milky-Ways-Finest/milky/blob/master/karakterek/pc/Kelin.md) apjának, Chedar Broslowksinak a szeretője volt.
+A FŰRÉSZ Unió hírszerzője volt, most magán vállalkozást futtat. [Kelin](https://github.com/Milky-Ways-Finest/milky.kalandok/wiki/jk.kelin.broslowski) apjának, Chedar Broslowksinak a szeretője volt.
 
 ### Események
 

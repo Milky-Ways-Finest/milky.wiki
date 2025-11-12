@@ -1,7 +1,7 @@
 * Valódi neve Royo
 * Ékkő, kegytárgy, a "Nyolcak" egyike, amelyek gamma-123-as izotópot sugároznak.
 * Az [Odrienne könnye](./Item:-Odrienne-k%C3%B6nnye-%C3%A9kk%C5%91) ékkővel valaha egyek voltak, a "Nyolcak" (valójában "Kilencek") részeként.
-* Jelenleg [Imperator Rex](https://github.com/Milky-Ways-Finest/milky/blob/master/karakterek/pc/Imperator.md) mellkasába építve létezik.
+* Jelenleg [Imperator Rex](https://github.com/Milky-Ways-Finest/milky.kalandok/wiki/jk.imperator.rex) mellkasába építve létezik.
 
 ### Események
 A [Tenebra Station](./Helysz%C3%ADn:-Tenebra-Station) igazgatónője, [Stekina Danmore](./NJK:-Stekina-Danmore) megvizsgálta és érdekes megállapításokat tett: nyugtalan, nem stabil.

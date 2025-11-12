@@ -4,6 +4,14 @@ A [Microscope](https://www.lamemage.com/microscope/) világépítő rendszer seg
 Segédlet: [Microscope Cheatsheet](https://github.com/Milky-Ways-Finest/milky/blob/master/files/Microscope.RPG.pdf)
 
 ---
+## Templates
+
+- [[TEMPLATE]-Bolygó]([TEMPLATE]-Bolygó.md)
+- [[TEMPLATE]-Civilizáció]([TEMPLATE]-Civilizáció.md)
+- [[TEMPLATE]-Faj]([TEMPLATE]-Faj.md)
+- [[TEMPLATE]-NJK]([TEMPLATE]-NJK.md)
+
+---
 ## Karaván
 - [Project](https://github.com/orgs/Milky-Ways-Finest/projects/1) (kártyák)
 - [Microscope](./%5BMicroscope%5D-Karav%C3%A1n) (világépítés) (nyers formában kifejtett kronológia, a kártyák alapján)
