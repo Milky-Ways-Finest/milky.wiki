@@ -1,6 +1,5 @@
 Faj: Tengeri csillag
 
-Foglalkozás: űrhajó kapitány
+Foglalkozás: felszíni űrhajó kapitány az XYZ bolygón, amin hatalmas óceánok feszülnek.
 
-### Események
-A Bálnahányás gyűjtésnél őt fogadtuk fel az akcióhoz.
+Az ott élő bálnák turhája igazi kincs. Korall Báró tapasztalt "tengeri medve", ért a fenti portéka begyűjtéséhez.
