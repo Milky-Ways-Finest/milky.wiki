@@ -5,7 +5,7 @@ Már egy csepp is elég belőle, hogy [hatalmas távolságokat](./Helysz%C3%ADn:
 Ha valaki egy normál hajtómű meghajtására használja a különleges üzemanyagot, kockáztatja, hogy valami balul sül el: átkerülhet a [tüköruniverzumba](./Helysz%C3%ADn:-T%C3%BCk%C3%B6runiverzum), vagy egyéb váratlan balszerencse érheti.
 
 ## Negatív hatásai
-A nafta drogként hat az élő hajtóművekre, testi gyönyört élnek át a hatására. A többségük számára egyáltalán nem addiktív, de örömmel veszik, ha használhatják. Viszont van egy kisebbség, amely súlyosan függővé tud válni tőle. Ezeknek az embereknek az egyetlen életcélja a szer használata. Egy idő után eljutnak arra a szinte, hogy már nem is utaznak, csak álló helyzetben égetik a naftát. Ez súlyos testi és szellemi leépüléshez vezet.
+A nafta drogként hat az élő hajtóművekre, testi gyönyört élnek át a hatására. A többségük számára egyáltalán nem addiktív, de örömmel veszik, ha használhatják. Viszont van egy kisebbség, amely súlyosan függővé tud válni tőle. Ezeknek az hajtóműveknek az egyetlen életcélja a szer használata. Egy idő után eljutnak arra a szinte, hogy már nem is utaznak, csak álló helyzetben égetik a naftát. Ez súlyos testi és szellemi leépüléshez vezet.
 
 ## Hamisítása
 A naftát lehet hamisítani. Ez egy semmire sem jó folyadék a "_pöceolaj_", de ránézésre pont olyan, mint az igazi, viszont megbetegíti évtizedekre az élő hajtóműveket. Az egyetlen ismert naftaszőkítő [Bifff](./NJK:-Bifff).
