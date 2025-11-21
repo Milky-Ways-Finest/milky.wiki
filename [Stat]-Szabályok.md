@@ -1,6 +1,6 @@
 # Szabályrendszer
 
-Ez a rendszer a Faith Core alapjain nyugszik, számos háziszabállyal átalakítva.
+Ez a rendszer a Fate Core és Fate Condensed alapjain nyugszik, számos háziszabállyal átalakítva.
 
 [Fate Condensed](http://fate-srd.com/fate-condensed)
 
