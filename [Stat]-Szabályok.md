@@ -1,13 +1,17 @@
 # Szabályrendszer
 
+Ez a rendszer a Faith Core alapjain nyugszik, számos háziszabállyal átalakítva.
+
 [Fate Condensed](http://fate-srd.com/fate-condensed)
 
 [The Ladder](https://fate-srd.com/fate-core/taking-action-dice-ladder#the-ladder)
 
+---
 # Alkalmazott opcionális szabályok
 
 [Armor and Weapon Aspects](http://fate-srd.com/fate-system-toolkit/weapons-and-armor-alternatives#armor-and-weapon-aspects)
 
+---
 # Képzettségek
 
 ## Fizikai képzettségek
@@ -34,6 +38,9 @@
 - **Manipulation** (értsd: Meggyőzés/Átverés, Deceive)
 - **Resources** (ld. Resources + Contacts - alvilági is)
 
+<br />
+
+---
 # Karakteralkotás
 
 Ld. Fate Condensed. 
@@ -55,6 +62,9 @@ Piramis elosztás kezdő karaktereknél:
 
 Ld. [néhány példa stunt](./!!Stunts)
 
+<br />
+
+---
 # Konfliktusok
 
 ## Kezdeményezés:
@@ -79,6 +89,9 @@ Manipulation vs. Will (érzelmi fájdalom okozása, érzelmi zsarolás)
 Intimidation vs. Will (megfélemlítés vs. bátorság)
 Charisma vs. Will (befolyásolás vs. befolyásolhatóság)
 
+<br />
+
+---
 # Ellendobások (Opposition)
 
 Ld. [Fate Core: Opposition](https://fate-srd.com/fate-core/actions-outcomes#opposition)
@@ -91,6 +104,9 @@ Stealth vs. Shoot/Perception
 Pilot vs. Pilot
 Move vs. Move
 
+<br />
+
+---
 # Versengés (Contest)
 
 Ld. [Fate Condensed: Contests](https://fate-srd.com/fate-condensed/challenges-conflicts-and-contests#contests)
@@ -101,4 +117,3 @@ Lehetséges passzív és aktív ellenállás is (pl. passzív, ha egymás mellet
 
 Pilot vs. Pilot (üldözés)
 Move vs. Move (üldözés)
-
