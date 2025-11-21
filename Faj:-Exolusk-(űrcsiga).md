@@ -1,4 +1,4 @@
-![exolusk by midjourney](https://raw.githubusercontent.com/Milky-Ways-Finest/milky/master/pics/exolusk-small.png)
+[![exolusk by midjourney](https://raw.githubusercontent.com/Milky-Ways-Finest/milky/master/pics/exolusk-small.png)](https://raw.githubusercontent.com/Milky-Ways-Finest/milky/master/pics/exolusk.png)
 
 Puhatestű, óriási csigaszerű testtel. Páncélos csigaházukban utaznak az űrben és ott is élnek.
 A faj minden tagja nemváltó.
