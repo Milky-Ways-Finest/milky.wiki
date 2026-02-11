@@ -1,3 +1,5 @@
+# Astaala az űrcsiga
+
 Ötméteres űrcsiga kereskedő a Trapezium területéről. Az évszázadok alatt megnövesztett csigaházából űrállomást építtetett, amelynek saját hajtóművei, lakórészei vannak. Kb. háromezer fő tartózkodik egyszerre a fedélzetén. Tolmáccsal beszél a kereskedőpartnereivel.
 
 **Faja**: [Exolusk](./Faj:-Exolusk-(%C5%B1rcsiga)) (űrcsiga), nemváltó

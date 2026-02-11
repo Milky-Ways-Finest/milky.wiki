@@ -1,3 +1,5 @@
+# Faj: Cornu
+
 Kizárólag a [Syle naprendszer](./Helysz%C3%ADn:-Syle-naprendszer) Puer nevű bolygóján élő értelmes, szárnyas, pulikutya szerű lény, amely képes testének mintázatát változtatni.
 
 <!-- Kép 350x350 méretben belinkelve a repóból a pics folderből -->

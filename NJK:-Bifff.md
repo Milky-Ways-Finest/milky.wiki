@@ -1,3 +1,5 @@
+# Bifff
+
 Kövér, [ugla](./Faj:-Ugla) fajú űrfuvaros és naftaszőkítő. Egy 3 méteres, ápolatlan, igénytelen, kőbunkó, gyáva suttyó. Nem túl okos, de ezt kompenzálja a gátlástalansága. Felelősségvállalásra képtelen, ő az Univerzum közepe.
 Igazi seftes, minden szarral (akár szó szerint is) üzletel. Például pöcegödörből kinyert olajat ad el kétes hírű zabáldáknak, és ezek után jóízűen falatozik a főztjükből. Már több, mint 1000 éve a [Tenebra Station](./Helysz%C3%ADn:-Tenebra-Station) lakója, mindent és mindenkit ismer ott.
 

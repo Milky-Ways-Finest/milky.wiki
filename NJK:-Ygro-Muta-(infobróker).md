@@ -1,3 +1,5 @@
+# Ygro Muta (infobróker
+)
 A [Trapezium](./Szektor:-Trapezium) egyik legkeresettebb infóbrókere. [Kingpin](./J%C3%A1rm%C5%B1:-Kingpin) nevű űrhajójával együtt felrobbant, azóta eltűntnek nyilvánították, feltételezhetően halott. A robbanás pillanatában a fedélzeten tartózkodott zsoldosa, [Krr'takh parancsnok](./NJK:-Krr'takh-parancsnok) is.
 
 **Faj**: fungoid

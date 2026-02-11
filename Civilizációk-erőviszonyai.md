@@ -1,4 +1,8 @@
-### Civilizációk általános jellemzői
+# Civilizációk erőviszonyai
+
+Több jellemző szerint rangsoroljuk a civilizációkat.
+
+## Civilizációk általános jellemzői
 
 ℹ️ Faji összetétel lehet
 - full vegyes
@@ -20,7 +24,7 @@
 | Trapezium | x | full vegyes | Törvényen kívüli övezet, vadnyugat. Az a jogod, amit kiharcolsz magadnak. |
 | Tudományos Életközösség | x | x | x |
 
-### Uralt naprendszerek mennyisége alapján
+## Uralt naprendszerek mennyisége alapján
 
 | #  | Civilizáció | Csillagok száma | Megjegyzés |
 | -- | :----------- | --------------- | ---------- |
@@ -38,7 +42,7 @@
 | 12. | Lovagrend | 18 |
 | XX. | Civilizációkon kívüli terület | Kb. 200 | Néhány önálló, kisebb, kevésbé fejlett civilizáció, illetve kisebb cégek területei |
 
-### Hasznos terület (uralt lakott/bányászott/hasznosított bolygók mennyisége) alapján
+## Hasznos terület (uralt lakott/bányászott/hasznosított bolygók mennyisége) alapján
 
 | #  | Civilizáció | Csillagok száma | Kihasználtság | Területe | Megjegyzés |
 | -- | :----------- | --------------- | ------------- | ---------- | ---------- |
@@ -55,7 +59,8 @@
 | 11. | Trapézium | 6 | 0,6% | egybefüggő | Emellett számtalan űrállomás, nem feltétlenül csak csillagok körül, elvégre fény az van dögivel |
 | 12. | Lovagrend | 3 | 100% | tagolt | |
 
-### Hadi érdekérvényesítő erő szerint
+## Hadi érdekérvényesítő erő szerint
+
 | # | Civilizáció  | Egység | Megjegyzés |
 | --- | :-----------   | ------- | ------------------------- |
 | 1. | Humán Birodalom | 20 | Az egész kultúrájuk meritokratikus és a harcművészetekre alapul. Emiatt a lakosság nagy aránya szolgál fegyveres erőknél. Rendkívül fegyelmezett, jól képzett és hatékonyan irányított sereg. A Galateán Császársággal nagyon szoros, kölcsönös szövetséget ápol, így aki megtámadná, annak a másik sereg erejével is számolnia kell. |
@@ -71,7 +76,8 @@
 | 11. | Agra Verdant | 1 | A haderejük szinte kizárólag hatalmas erdő-hadihajókból áll, és abból is kevés van. |
 | 12. | Trapézium | 0 | Bolygó léptékű hadsereggel senki sem rendelkezik jelenleg a Trapéziumban. |
 
-### Gazdasági erő szerint (termelés, kereskedelem)
+## Gazdasági erő szerint (termelés, kereskedelem)
+
 | # | Civilizáció  | Egység | Megjegyzés |
 | --- | :-----------   | ------- | ------------------------- |
 | 1. | Fűrész Unió | xx | xx |
@@ -87,7 +93,8 @@
 | 11. | Agra Verdant | xx | xx |
 | 12. | Trapézium | xx | xx |
 
-### Tudományos fejlettség alapján
+## Tudományos fejlettség alapján
+
 | # | Civilizáció  | Egység | Megjegyzés |
 | --- | :-----------   | ------- | ------------------------- |
 | 1. | Lovagrend | xx | Level-1 titok |
@@ -103,8 +110,10 @@
 | 11. | Trapézium | xx | xx |
 | 12. | Agra Verdant | xx | xx |
 
-### A civilizáció fennállásának ideje alapján
+## A civilizáció fennállásának ideje alapján
+
 Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerben, vagy először bukkant fel az Orion-köd szektorban.
+
 | # | Civilizáció  | Idő | Megjegyzés |
 | --- | :-----------   | ------- | ------------------------- |
 | 1. | Humán Birodalom | 4800 | xx |
@@ -120,7 +129,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | 12. | Hydro szövetség | 1100 | xx |
 | 13. | Konzorcium | 500 | xx |
 
-### Civilizációk közötti diplomáciai viszony
+## Civilizációk közötti diplomáciai viszony
 
 | Civilizáció  | szövetséges| semleges | hidegháborús | nyíltan ellenséges | háborús |
 | :----------- | ------- | ------- | ------- | ------- | ------- |
@@ -137,7 +146,7 @@ Onnantól számolva, amikor először terjeszkedett egy másik csillagrendszerbe
 | Trapezium | x | x | x | x | x |
 | Tudományos Életközösség | x | x | x | x | x |
 
-### Civilizációk közötti kereskedelmi viszony
+## Civilizációk közötti kereskedelmi viszony
 
 | Civilizáció  | szabad | szabad, de vámszabályozott | korlátozott | tiltott |
 | :----------- | ------- | ------- | ------- | ------- | 

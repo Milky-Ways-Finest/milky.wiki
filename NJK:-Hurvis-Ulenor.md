@@ -1,3 +1,5 @@
+# Hurvis Ulenor
+
 70 év körüli (középkorú), ápolt, fehér szőrű, átlagos testalkatú [syle](./Faj:-Syle) maffiózó. Elior Klosto utódja, annak elfoglalt hajójának, a [Mihi Carus](./J%C3%A1rm%C5%B1:-Mihi-Carus)nak egyik tisztje.
 
 Jó modorú, elegáns, 4 részes öltönyt hord, nyakszalaggal. Mély, bársonyos hangja van.

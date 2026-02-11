@@ -1,3 +1,5 @@
+# Mario a gengszer delfin
+
 Egy harci delfin ([yakea](./Faj:-Yakea)) klánfőnök a [Karavánból](./Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n), vizicsikóval a vállán.
 Fő profilja, hogy _Afterburner_ márkájú dzsunka űrhajókat gyártanak űrszemétből, amiket mind arany színűre fújnak, hogy menőbbnek tűnjenek. Az Afterburner a hírhedt "Tesco gazdaságos, alsópolcos" űrhajó a szektorban. Nagyjából 1 útra jó.
 

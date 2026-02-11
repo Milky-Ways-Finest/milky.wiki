@@ -1,3 +1,5 @@
+# Igazságosság
+
 ⭕Jelenleg: draft fogalmazás. Rendesen átfogalmazni ⭕
 
 Élő hajtómű, a [Karaván](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-Karav%C3%A1n) Erényeinek egyike, de jelenleg már saját útját járja. A [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) Ilanta bolygóján Zenitholopisz város alapítója.

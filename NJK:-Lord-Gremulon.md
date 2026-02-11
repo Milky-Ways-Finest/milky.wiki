@@ -1,3 +1,5 @@
+# Lord Gremulon
+
 A [Humán birodalom](./Civiliz%C3%A1ci%C3%B3:-Hum%C3%A1n-Birodalom) mesterdiplomatája.\
 Faj: humán
 

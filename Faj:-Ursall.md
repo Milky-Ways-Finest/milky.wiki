@@ -2,6 +2,4 @@ Apró, bolyhos-szőrös aranyos kis teddy macik, nagy fejjel. A [Karaván](./Civ
 
 Cuki kinézetük ellenére eredeti civilizációjuk vérmágiát és nekromanciát űzött.
 
-### Események
-
 A [Fullballs](./Szervezet:-Fuzzballs-zenekar) zenekar tagjai ebből a fajból származnak.

@@ -1,3 +1,5 @@
+# Korall Báró
+
 Faj: Tengeri csillag
 
 Foglalkozás: felszíni űrhajó kapitány az XYZ bolygón, amin hatalmas óceánok feszülnek.

@@ -1,4 +1,7 @@
-Faja: [syle](./Faj:-Syle)\
+# Mr Teufel
+
+Faja: [syle](./Faj:-Syle)
+
 Feketeszőrű, nyúlánk, félszemű bérgyilkos alvezér, [Elior Klosto](./NJK:-Elior-Klosto) első embere.
 
 ### Események

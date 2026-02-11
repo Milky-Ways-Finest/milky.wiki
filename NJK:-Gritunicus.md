@@ -1,3 +1,5 @@
+# Gritunicus
+
 Híres politológus polip a [FŰRÉSZ Unióban](./Civilizáció:-FŰRÉSZ-Unió), akinek egyes karjai között nincs egyetértés és parázs vitákat szokott folytatni TV adásban - saját magával.
 
 ⭕ Kép

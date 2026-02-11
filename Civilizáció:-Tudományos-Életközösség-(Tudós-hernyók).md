@@ -1,3 +1,5 @@
+# Civilizáció: Tudományos Életközösség (Tudós-hernyók)
+
 **→ [Tudományos Életközösség alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#tudom%C3%A1nyos-%C3%A9letk%C3%B6z%C3%B6ss%C3%A9g)**
 
 Tudós hernyókból álló, békés faj.

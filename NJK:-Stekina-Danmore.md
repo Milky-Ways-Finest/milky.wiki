@@ -1,3 +1,5 @@
+# Stekina Danmore
+
 A [Tenebra Station](./Helysz%C3%ADn:-Tenebra-Station) igazgatónője, a Humán Birodalomból származik.
 Nagyon magas, de átlagos testalkatú, meghatározhatatlan korú nő valahol 50 és 150 év között. Nagyon hosszú, fehér haját bonyolult struktúrába rendezve hordja a fején.
 

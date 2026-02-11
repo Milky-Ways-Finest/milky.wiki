@@ -1,3 +1,5 @@
+# Odrienne-könnye ékkő
+
 * Valódi neve: Sio
 * Faja: Oubros
 * Egykori humán birodalmi dinasztia koronázási ékszere volt, mitológiai babonák kötődnek hozzá. Szerencsét, prosperálást, hadi sikereket hozott annak az uralkodónak, aki koronázáskor megkapta.

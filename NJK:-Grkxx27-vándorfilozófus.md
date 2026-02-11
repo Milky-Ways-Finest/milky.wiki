@@ -1,3 +1,5 @@
+# Grkxx27 vándorfilozófus
+
 Neves inszektoid vándorfilozófus, szakadár, független gondolkodó a [Technoid föderációból](./Civiliz%C3%A1ci%C3%B3:-Technoid-f%C3%B6der%C3%A1ci%C3%B3).
 
 ## Előélete

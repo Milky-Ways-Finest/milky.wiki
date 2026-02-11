@@ -1,3 +1,5 @@
+# Venix Rivo
+
 Faj: [syle](./Faj:-Syle)
 
 [Elior Klosto](./NJK:-Elior-Klosto) syle maffiózó [Puer](./Helysz%C3%ADn:-Syle-naprendszer#puer) bolygón található palazzójának komornyikja és intézője.

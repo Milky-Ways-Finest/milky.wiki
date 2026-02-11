@@ -1,4 +1,4 @@
-## Microscope anyagok
+# Microscope anyagok
 
 A [Microscope](https://www.lamemage.com/microscope/) világépítő rendszer segítségével megalkotott anyagaink.
 Segédlet: [Microscope Cheatsheet](https://github.com/Milky-Ways-Finest/milky/blob/master/files/Microscope.RPG.pdf)

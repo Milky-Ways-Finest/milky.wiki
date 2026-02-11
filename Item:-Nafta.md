@@ -1,3 +1,5 @@
+# Nafta
+
 A szuperüzemanyag szleng elnevezése. Hihetetlenül ritka, szivárványszínű, világító folyadék, az [élő hajtóművek](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) üzemanyaga, amely nagysebességű térközi utazást tesz lehetővé. Iszonyú drága kis mennyiségben is, pár deciből is komplett birtokokat vagy egy jól felszerelt űrhajót lehet venni.
 
 Már egy csepp is elég belőle, hogy [hatalmas távolságokat](./Helysz%C3%ADn:-Orion-k%C3%B6d#k%C3%B6zleked%C3%A9s) a hagyományos hipertérutazás sebességének 10x-esével megtegyenek az élő hajtóművel felszerelt űrhajók, amelyek képesek a megnövekedett sebességhez igazodva is elvégezni a navigációs számításokat. Ezek a hajók jóval ritkábbak, drágábbak az átlagosnál, nem is beszélve róla, hogy hajtóművük saját személyiséggel is bír.

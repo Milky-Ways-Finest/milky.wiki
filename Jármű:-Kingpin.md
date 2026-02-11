@@ -1,3 +1,5 @@
+# Kingpin űrhajó
+
 [Ygro Muta](./NJK:-Ygro-Muta-(infobr%C3%B3ker)) infobróker űrhajója.
 
 ### Események

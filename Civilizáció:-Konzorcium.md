@@ -1,3 +1,5 @@
+# Civilizáció: Konzorcium
+
 **→ [Konzorcium alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#konzorcium)**
 
 Csillagközi nagyvállalat, az **Orion-köd** legnagyobb kereskedelmi szervezete, interplanetáris megavállalat, amely gyakorlatilag _mindennel_ foglalkozik. Technológia, információ, bankszektor. Előszeretettel használnak ki fejletlen bolygókat.

@@ -1,3 +1,5 @@
+# Krr'takh parancsnok
+
 **Faj**: Sáskaember, hímnemű
 
 **Karakter típus**: Az "Egy bogár életének" főgonosz sáskája egy elmebeteg Gene Hackmannel keresztezve. 

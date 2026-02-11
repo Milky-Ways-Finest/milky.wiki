@@ -1,3 +1,5 @@
+# Geid Baul
+
 Csillagközi maffiózó, a [Safe Space](./Szervezet:-Safe-Space) nevű biztonsági cég üzemeltetője, amely a [Gyémánthíd](./Helyszín:-Gyémánthíd) végénél található űrállomáson tevékenykedett.
 
 ### Történetek

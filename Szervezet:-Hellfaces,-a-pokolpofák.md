@@ -1,7 +1,10 @@
+# Hellfaces,-a-pokolpofák
+
 A [Trapéziumban](./Szektor:-Trapezium) portyázó számtalan martalócbanda egyike. Zsoldosmunkákra, fosztogatásra mindig kaphatóak.
 
 ### Jellemzőik
 Létszámuk nem éri el a százat. Tagjaik különböző fajokból verődtek össze, de szinte mindegyikük képes beszélni a humán nyelvet, mert nincs türelmük kommunikálni olyan idegenekkel, akiknek a beszédét nem lehet kiejteni.
 
 ### Események
-Az ő birtokukban volt [Afrodité](https://github.com/Milky-Ways-Finest/milky.kalandok/wiki/njk.afrodite), az [élő hajtóművel](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1)  rendelkező űrhajó, de hogy ők honnan tulajdonították el, az ismeretlen.
+
+Az ő birtokukban volt [Afrodité](https://github.com/Milky-Ways-Finest/milky.kalandok/wiki/njk.afrodite), az [élő hajtómű](./Faj:-%C3%89l%C5%91-hajt%C3%B3m%C5%B1) és űrhajó, de hogy ők honnan tulajdonították el, az ismeretlen.

@@ -1,3 +1,5 @@
+# Civilizáció: Agra Verdant
+
 **→ [Agra Verdant alá tartozó helyszínek](./%5BMETA%5D-Helysz%C3%ADnek#agra-verdant)**
 
 Növényalapú intelligens társadalom, NEM humanoidok. Gondolkodásmódjuk is erősen eltérő. Alapvetően békések, hangképzésre nem képesek, agyhullámokkal, vagy jelek segítségével tudnak kommunikálni. Arra is van példa, hogy a szél segítségével és a levelek, ágak alakításával hangok kiadására is képesek.

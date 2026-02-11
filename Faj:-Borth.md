@@ -1,3 +1,5 @@
+# Faj: Borth
+
 Nagyon magas (2,30m körüliek), nagyon vékony, gülüszemű, rendkívül intelligens faj.
 
 Egy naprendszeren belül élnek, ahol összesen 3 bolygót kolonizáltak.

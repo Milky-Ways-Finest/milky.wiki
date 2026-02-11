@@ -1,3 +1,5 @@
+# Agruk
+
 * Quelm fajú egyén (vörös bőrű, rákpáncélos faj)
 * "Mészáros Lőrinc" tőzsdemágnás, újgazdag balfék
 * szexbotrányai vannak
