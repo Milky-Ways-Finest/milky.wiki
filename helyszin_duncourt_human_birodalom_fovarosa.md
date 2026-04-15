@@ -1,3 +1,5 @@
+# Helyszín: Duncourt (Humán birodalom fővárosa)
+
 A Humán birodalom fővárosa a [Tarsus I](./helyszin_tarsus_i) bolygón.
 
 **Demográfia**: a főváros lakossága gyakorlatilag főként előkelőségekből áll. A lakossága és a város mérete mesterségesen van alacsonyan tartva.

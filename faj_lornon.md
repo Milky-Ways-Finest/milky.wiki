@@ -1,3 +1,5 @@
+# Faj: Lorñon
+
 Kis termetű, madárszerű lények, amelyek egy mohával szimbiózisba lépve alkotnak értelmes fajt. 
 
 A [FŰRÉSZ Unió](./civilizacio_furesz_unio) tagjai. 

@@ -1,3 +1,5 @@
+# Helyszín: Humm bolygó
+
 A [FŰRÉSZ Unió](./civilizacio_furesz_unio) területének legszélén, a [Trapezium](./civilizacio_trapezium) határához közel található szinte teljes egészében víz borította bolygó, melynek értelmes lakói [tecuesan](./faj_tecuesan) csigalények.
 
 

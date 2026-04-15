@@ -1,3 +1,5 @@
+# Helyszín: Cirrus VII — A lebegő város
+
 **🔴TODO🔴: Melyik civilizáció területén helyezkedik el??**
 
 Központi elhelyezkedésű, az Orion-köd fő kultúrái közötti semleges területen helyezkedik el. A hipertérközlekedés szempontjából is ideális a megközelíthetősége.

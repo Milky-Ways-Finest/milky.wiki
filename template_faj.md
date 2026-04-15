@@ -1,3 +1,5 @@
+# TEMPLATE: Faj
+
 <!-- Bevezető: egy-két mondatos nagyon alap információk. Hovatartozás, megjelenés, viselkedés röviden. -->
 
 <!-- Kép 350x350 méretben belinkelve a repóból a pics folderből -->

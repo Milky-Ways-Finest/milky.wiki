@@ -1,3 +1,5 @@
+# Helyszín: Orion köd
+
 ## Asztronómia
 
 A Tejút Galaxisban található csillagköd. Átmérője húsz-harminc fényév, háromezerötszáz bolygónak ad otthont. Egy több száz fényévet átölelő molekulaköd szélén helyezkedik el. A határain öt kapu biztosítja az átjárást más, lakott galaktikus régiókba (jellemzően más csillagködökbe és csillaghalmazokba).

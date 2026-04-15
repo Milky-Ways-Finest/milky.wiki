@@ -1,3 +1,5 @@
+# Helyszín: Gyémánthíd
+
 🔴**TODO**🔴
 
 Bányász űrállomás egy összezsugorodott csillag (kvarkcsillag) körül kering. Az itt kitermelt anyagból készül a [Nafta](./item_nafta) néven emlegetett szuperüzemanyag.

@@ -1,3 +1,5 @@
+# Helyszín: Syle naprendszer
+
 A [FŰRÉSZ Unió](./civilizacio_furesz_unio) területeinek közepén található naprendszer.
 Lakói [syle](./faj_syle) fajú humanoid macskalények.
 

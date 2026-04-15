@@ -1,3 +1,5 @@
+# TEMPLATE: Bolygó
+
 <!-- Lokáció: (Civilizáció link) - (Naprendszer link) -->
 <!-- Bevezető: egy-két mondatos nagyon alap információk. Civilizáció (linkkel), naprendszer (linkkel), kapcsolódó bolygók csak felsorolva. Pár szavas jellemzők. Fontos személyek név szerinti említése. -->
 

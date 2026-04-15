@@ -1,3 +1,5 @@
+# Faj: Humán
+
 Az emberi faj a galaxis egyik legelterjedtebb, legszaporább népsége. Bár megjelenésre messze nem olyan változatosak, mint mondjuk a Technoid föderáció* tagjai, azért a fajuk sokoldalúsága lehetővé tette, hogy számtalan különböző élettérben jól érezzék magukat. Az emberi kitartás galaxisszerte közismert.
 
 _* az emberek kivétel nélkül mind két lábbal, két karral és egy fejjel rendelkeznek, míg sok kultúra és faj tagjai ennél sokkal vegyesebb külső jellemzőket mutatnak._

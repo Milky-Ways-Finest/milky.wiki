@@ -1,3 +1,5 @@
+# Faj: Yakea
+
 Szkafandert viselő, delfinszerű vízi faj, rendkívül intelligensek. A [Karaván](./civilizacio_karavan) egyik alapító faja.
 
 Jól bírják az űrben is, nagyjából egy órát, így például űrhajók külső szerelését előszeretettel bízzák rájuk.

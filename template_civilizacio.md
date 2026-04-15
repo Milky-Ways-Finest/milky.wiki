@@ -1,3 +1,5 @@
+# TEMPLATE: Civilizáció
+
 **[CIVILIZÁCIÓ NEVE] alá tartozó helyszínek** <!-- ez egy link legyen, ami a "[META] Helyszínek" oldal megfelelő #bekezdésére mutat  -->
 
 - [Domináns faj, fajok](#domin%C3%A1ns-faj-fajok)

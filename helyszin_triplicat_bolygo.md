@@ -1,3 +1,5 @@
+# Helyszín: Triplicat bolygó
+
 Brutalista építészeti stílusban építkező bolygó a [FŰRÉSZ Unió](./civilizacio_furesz_unio) területén.
 Uniós szinten kolonizált/benépesített multikulturális bolygó, amely nem tartozik egyetlen néphez, vagy fajhoz sem.
 

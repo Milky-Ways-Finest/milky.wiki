@@ -1,3 +1,5 @@
+# Faj: Terror
+
 A [hiperteret](./helyszin_hiperter) tönkretevő háború fő okozói és aggresszorai. A háború során jött létre a [tüköruniverzum](./helyszin_tukoruniverzum), ahol a Terror mindmáig az elnyomó faj. A Terror tagjai toronymagas, változatos külsejű lények.
 
 ## Level-2 titok

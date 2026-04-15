@@ -1,3 +1,5 @@
+# Helyszín: Klosto palazzo
+
 [Elior Klosto](./njk_elior_klosto) syle maffiózó [Puer](./helyszin_syle_naprendszer#puer) bolygón található volt palazzója, amit a parti elfoglalt és kifosztott, majd Kelin apját Chedar Broslowskit tették meg kormányzónak.
 
 A palazzo a Puer központi kontinensén helyezkedik el, a tengerparti főváros közeli hegyekben nagyjából 100 km távolságban.

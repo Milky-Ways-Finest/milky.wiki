@@ -1,3 +1,5 @@
+# Helyszín: Zenithopolisz
+
 **Lokáció**: [FŰRÉSZ Unió](https://github.com/Milky-Ways-Finest/milky/wiki/Civiliz%C3%A1ci%C3%B3:-F%C5%B0R%C3%89SZ-Uni%C3%B3) - **IGAZ naprendszer** - [Ilanta bolygó](./helyszin_ilanta_bolygo)
 
 Város, az [Igazságosság](./njk_igazsagossag) nevű élő hajtómű székhelye, aki egyike a [Karaván](./civilizacio_karavan) legendás [Erényeinek](./microscope_karavan#a-h%C3%A9t-hajt%C3%B3m%C5%B1-megsz%C3%BClet%C3%A9se). A város magasan a felszín felett lebeg, mindent behálózó fém vázszerkezete maga Igazságosság teste, aki átnemesítette a beléépített ötvözeteket és levegőben tartja a hatalmas tömeget.

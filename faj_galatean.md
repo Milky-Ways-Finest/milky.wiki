@@ -1,3 +1,5 @@
+# Faj: Galateán
+
 Kőlények.
 
 Bővebben: [Galateán császárság](./civilizacio_galatean_csaszarsag)
