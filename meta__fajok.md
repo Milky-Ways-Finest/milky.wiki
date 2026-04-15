@@ -1,0 +1,37 @@
+# Fajok
+
+⭕ TODO: FŰRÉSZ Unió fajainak egyenként saját szócikket és belinkelni őket ide. ⭕
+
+Fajok gyűjtő- és metaoldala.
+
+- [Argyn](./faj_argyn)
+- [Borth](./faj_borth)
+- [Cornu](./faj_cornu)
+- [Exolusk](./faj_exolusk_urcsiga))
+- [Élő hajtómű](./faj_elo_hajtomu)
+- [Fjerfang](./faj_fjerfang)
+- [Fungoid](./faj_fungoid)
+- [Galateán](./faj_galatean)
+- [Haenar](./faj_haenar)
+- [Humán](./faj_human)
+- [Inika](./faj_inika)
+- [Keflár](./faj_keflar)
+- [Lorñon](./faj_lornon)
+- [Quelm](./faj_quelm)
+- [Nekk](./faj_nekk)
+- [Orvo](./faj_orvo)
+- [Sneeper](./faj_sneeper)
+- [Syle](./faj_syle)
+- [Sáskaember](./faj_saskaember)
+- [Tachibana](./faj_tachibana)
+- [Tachionida](./faj_tachionida)
+- [Tecuesan](./faj_tecuesan)
+- [Terror](./faj_terror) (viator)
+- [Toffeldir](./faj_toffeldir)
+- [Torf](./faj_torf)
+- [Traxán](./faj_traxan)
+- [Tudós hernyó](./faj_tudos_hernyo)
+- [Ugla](./faj_ugla)
+- [Ursall](./faj_ursall)
+- [Wouk](./faj_wouk)
+- [Yakea](./faj_yakea)

@@ -1,0 +1,7 @@
+# Chivi
+
+* [Sneeper](./faj_sneeper) fajú lény, zöldes bőrű, humanoid
+* fiatalabb, gazdag, divatos, újgazdag
+* a Sneeper szövetség elnökének unokaöccse
+* felesége celeb
+* a brutalista bolygón az Expón találkoztunk vele
